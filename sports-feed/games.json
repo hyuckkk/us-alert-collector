@@ -1,6 +1,6 @@
 {
  "schema": "school-sports-feed/1",
- "updated": "2026-11-27T21:54:24Z",
+ "updated": "2026-11-28T21:49:58Z",
  "sources_read": [
   "csal",
   "horizon",
@@ -17,8 +17,8 @@
  "errors": [],
  "count": {
   "elementary": 114,
-  "middle": 43,
-  "high": 63
+  "middle": 42,
+  "high": 60
  },
  "games": [
   {
@@ -127,7 +127,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7007605?schoolId=CO11707",
-   "evidence": "Home Wed Dec 2 4:00 PM Northglenn Norse vs Rocky Mountain Lobos Swimming and Diving Girls Varsity"
+   "evidence": "Home Wed Dec 2 4:00 PM Northglenn Norse vs Rocky Mountain Lobos Swimming and Diving Girls Varsity Veteran's Memorial Aquatic Center (Thornton, CO)"
   },
   {
    "source": "csal",
@@ -289,7 +289,7 @@
    "location": "Shadow Ridge Middle School, Thornton",
    "cost": "",
    "url": "https://shadowridge.adams12.org/our-school/calendar",
-   "evidence": "Thursday, December 3 — 8th Grade Boys Basketball Home Game Vs Silver Hills MS — 5:30 PM - 7:30 PM — Shadow Ridge Middle School, 12551 Holly St, Thornton, CO 80241, USA"
+   "evidence": "SRM All School Calendar (Sync) 8th Grade Boys Basketball Home Game Vs Silver Hills MS 5:30 PM - 7:30 PM Shadow Ridge Middle School, 12551 Holly St, Thornton, CO 80241, USA"
   },
   {
    "source": "school-calendar",
@@ -300,14 +300,14 @@
    "date": "2026-12-03",
    "end_date": "",
    "time": "5:30 PM / 6:30 PM",
-   "home": "Silver Hills",
-   "away": "Shadow Ridge",
+   "home": "Silver Hills Middle School",
+   "away": "Shadow Ridge Middle School",
    "sport": "Basketball",
    "team_level": "7th Grade Boys",
    "location": "Silver Hills Middle School, Northglenn",
    "cost": "",
    "url": "https://silverhills.adams12.org/our-school/calendar",
-   "evidence": "Thursday, December 3 | 7th Grade Boys Basketball Game @ Silver Hills vs. Shadow Ridge (A Team-5:30, B Team-6:30)"
+   "evidence": "7th Grade Boys Basketball Game @ Silver Hills vs. Shadow Ridge (A Team-5:30, B Team-6:30)"
   },
   {
    "source": "school-calendar",
@@ -325,25 +325,7 @@
    "location": "Northglenn Middle School, Northglenn",
    "cost": "",
    "url": "https://northglennm.adams12.org/our-school/calendar",
-   "evidence": "NGM: All School Calendar 8th grade boys' basketball vs stem launch | 6 : 00 PM - 7 : 00 PM"
-  },
-  {
-   "source": "school-calendar",
-   "school_id": "stem-lab",
-   "school": "STEM Lab",
-   "level": "middle",
-   "city": "Northglenn",
-   "date": "2026-12-03",
-   "end_date": "",
-   "time": "6:00 PM",
-   "home": "STEM Lab",
-   "away": "Hulstrom",
-   "sport": "Basketball",
-   "team_level": "7th Grade Boys A/B",
-   "location": "STEM Lab, Northglenn",
-   "cost": "",
-   "url": "https://stem.adams12.org/our-school/calendar",
-   "evidence": "SLAB: All School Calendar 7th Grade Boys Basketball Game | 6 : 00 PM - 7 : 00 PM | STEM Lab 11700 Irma Drive Northglenn CO 80233-2198 | STEM Lab vs Hulstrom | 7th Grade A Team game starts @ 6pm | 7th Grade B Team game starts approximately 15 minutes after A team game ends"
+   "evidence": "NGM: All School Calendar 8th grade boys' basketball vs stem launch 6:00 PM - 7:00 PM"
   },
   {
    "source": "gofan",
@@ -757,7 +739,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7007674?schoolId=CO11707",
-   "evidence": "Home Tue Dec 8 4:00 PM Northglenn Norse vs Fossil Ridge Sabercats Swimming and Diving Girls Varsity"
+   "evidence": "Home Tue Dec 8 4:00 PM Northglenn Norse vs Fossil Ridge Sabercats Swimming and Diving Girls Varsity Veteran's Memorial Aquatic Center (Thornton, CO)"
   },
   {
    "source": "gofan",
@@ -793,25 +775,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7035421?schoolId=CO11707",
-   "evidence": "Home Tue Dec 8 7:00 PM Northglenn Norse vs Longmont Trojans Basketball Boys Varsity"
-  },
-  {
-   "source": "gofan",
-   "school_id": "horizon",
-   "school": "Horizon High School",
-   "level": "high",
-   "city": "Thornton",
-   "date": "2026-12-09",
-   "end_date": "",
-   "time": "4:00 PM",
-   "home": "Horizon Hawks",
-   "away": "Fort Collins Lambkins & Boulder Panthers",
-   "sport": "Swimming and Diving",
-   "team_level": "Girls Varsity",
-   "location": "Horizon High School, Thornton",
-   "cost": "",
-   "url": "https://gofan.co/event/7007725?schoolId=CO16331",
-   "evidence": "Home Wed Dec 9 4:00 PM Horizon Hawks vs Fort Collins Lambkins & Boulder Panthers Swimming and Diving Girls Varsity"
+   "evidence": "Home Tue Dec 8 7:00 PM Northglenn Norse vs Longmont Trojans Basketball Boys Varsity Northglenn High School (Northglenn, CO)"
   },
   {
    "source": "csal",
@@ -1009,7 +973,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7035422?schoolId=CO11707",
-   "evidence": "Home Thu Dec 10 6:00 PM Northglenn Norse vs Aurora Central Trojans Basketball Boys Varsity"
+   "evidence": "Home Thu Dec 10 6:00 PM Northglenn Norse vs Aurora Central Trojans Basketball Boys Varsity Northglenn High School (Northglenn, CO)"
   },
   {
    "source": "csal",
@@ -1064,24 +1028,6 @@
    "cost": "",
    "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
    "evidence": "CSAL Varsity FCA Barnes vs SJB Lynch"
-  },
-  {
-   "source": "gofan",
-   "school_id": "standley-lake",
-   "school": "Standley Lake High School",
-   "level": "high",
-   "city": "Westminster",
-   "date": "2026-12-11",
-   "end_date": "",
-   "time": "4:00 PM",
-   "home": "Standley Lake Gators",
-   "away": "Arapahoe Warriors",
-   "sport": "Basketball",
-   "team_level": "Girls Varsity & Boys Varsity/JV",
-   "location": "Standley Lake High School, Westminster",
-   "cost": "",
-   "url": "https://gofan.co/event/6973322?schoolId=CO16384",
-   "evidence": "Home Fri Dec 11 4:00 PM Double Header Standley Lake Gators vs Arapahoe Warriors Basketball Girls Varsity & Boys Varsity/JV"
   },
   {
    "source": "csal",
@@ -1963,7 +1909,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7035638?schoolId=CO11707",
-   "evidence": "Home Dec 19 Dec 20 Multiday Northglenn Norse vs Niwot Cougars Basketball Girls Varsity Starts at 11:30 PM"
+   "evidence": "Home Dec 19 Dec 20 Multiday Northglenn Norse vs Niwot Cougars Basketball Girls Varsity Northglenn High School (Northglenn, CO) Starts at 11:30 PM"
   },
   {
    "source": "gofan",
@@ -2179,7 +2125,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7035423?schoolId=CO11707",
-   "evidence": "Home Tue Jan 5 2027 7:00 PM Northglenn Norse vs Riverdale Ridge High School Basketball Boys Varsity"
+   "evidence": "Home Tue Jan 5 2027 7:00 PM Northglenn Norse vs Riverdale Ridge High School Basketball Boys Varsity Northglenn High School (Northglenn, CO)"
   },
   {
    "source": "gofan",
@@ -2233,7 +2179,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7035639?schoolId=CO11707",
-   "evidence": "Home Thu Jan 7 2027 6:00 PM Northglenn Norse vs Prairie View Thunderhawks Basketball Girls Varsity"
+   "evidence": "Home Thu Jan 7 2027 6:00 PM Northglenn Norse vs Prairie View Thunderhawks Basketball Girls Varsity Northglenn High School (Northglenn, CO)"
   },
   {
    "source": "gofan",
@@ -2252,24 +2198,6 @@
    "cost": "",
    "url": "https://gofan.co/event/6989547?schoolId=CO68951",
    "evidence": "Home Thu Jan 7 2027 7:00 PM Mountain Range Mustangs vs Brighton Bulldogs Basketball Boys Varsity"
-  },
-  {
-   "source": "gofan",
-   "school_id": "standley-lake",
-   "school": "Standley Lake High School",
-   "level": "high",
-   "city": "Westminster",
-   "date": "2027-01-08",
-   "end_date": "",
-   "time": "4:00 PM",
-   "home": "Standley Lake Gators",
-   "away": "Columbine Rebels",
-   "sport": "Basketball",
-   "team_level": "Boys JV/Varsity & Girls Varsity",
-   "location": "Standley Lake High School, Westminster",
-   "cost": "",
-   "url": "https://gofan.co/event/6973573?schoolId=CO16384",
-   "evidence": "Home Fri Jan 8 2027 4:00 PM Double Header Standley Lake Gators vs Columbine Rebels Basketball Boys JV/Varsity & Girls Varsity"
   },
   {
    "source": "csal",
@@ -2593,7 +2521,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7035424?schoolId=CO11707",
-   "evidence": "Home Sat Jan 9 2027 1:00 PM Northglenn Norse vs Wheat Ridge Farmers Basketball Boys Varsity"
+   "evidence": "Home Sat Jan 9 2027 1:00 PM Northglenn Norse vs Wheat Ridge Farmers Basketball Boys Varsity Northglenn High School (Northglenn, CO)"
   },
   {
    "source": "csal",
@@ -2776,24 +2704,6 @@
    "evidence": "CSAL JV Boys Group 3 NAT Aksamit vs GS Turman"
   },
   {
-   "source": "gofan",
-   "school_id": "standley-lake",
-   "school": "Standley Lake High School",
-   "level": "high",
-   "city": "Westminster",
-   "date": "2027-01-12",
-   "end_date": "",
-   "time": "4:00 PM",
-   "home": "Standley Lake Gators",
-   "away": "Loveland Indians",
-   "sport": "Basketball",
-   "team_level": "Boys JV/Varsity & Girls Varsity",
-   "location": "Standley Lake High School, Westminster",
-   "cost": "",
-   "url": "https://gofan.co/event/6973574?schoolId=CO16384",
-   "evidence": "Home Tue Jan 12 2027 4:00 PM Double Header Standley Lake Gators vs Loveland Indians Basketball Boys JV/Varsity & Girls Varsity"
-  },
-  {
    "source": "csal",
    "school_id": "csal",
    "school": "Frassati Catholic Academy",
@@ -2881,7 +2791,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7035640?schoolId=CO11707",
-   "evidence": "Home Tue Jan 12 2027 6:00 PM Northglenn Norse vs Brighton Bulldogs Basketball Girls Varsity"
+   "evidence": "Home Tue Jan 12 2027 6:00 PM Northglenn Norse vs Brighton Bulldogs Basketball Girls Varsity Northglenn High School (Northglenn, CO)"
   },
   {
    "source": "csal",
@@ -3169,7 +3079,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7035425?schoolId=CO11707",
-   "evidence": "Home Thu Jan 14 2027 7:00 PM Northglenn Norse vs Westminster Wolves Basketball Boys Varsity"
+   "evidence": "Home Thu Jan 14 2027 7:00 PM Northglenn Norse vs Westminster Wolves Basketball Boys Varsity Northglenn High School (Northglenn, CO)"
   },
   {
    "source": "csal",
@@ -3655,7 +3565,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7035641?schoolId=CO11707",
-   "evidence": "Home Tue Jan 19 2027 6:00 PM Northglenn Norse vs Mountain Range Mustangs Basketball Girls Varsity"
+   "evidence": "Home Tue Jan 19 2027 6:00 PM Northglenn Norse vs Mountain Range Mustangs Basketball Girls Varsity Northglenn High School (Northglenn, CO)"
   },
   {
    "source": "gofan",
@@ -3763,7 +3673,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7035642?schoolId=CO11707",
-   "evidence": "Home Thu Jan 21 2027 5:30 PM Northglenn Norse vs Boulder Panthers Basketball Girls Varsity"
+   "evidence": "Home Thu Jan 21 2027 5:30 PM Northglenn Norse vs Boulder Panthers Basketball Girls Varsity Northglenn High School (Northglenn, CO)"
   },
   {
    "source": "gofan",
@@ -3799,7 +3709,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7035426?schoolId=CO11707",
-   "evidence": "Home Thu Jan 21 2027 7:00 PM Northglenn Norse vs Boulder Panthers Basketball Boys Varsity"
+   "evidence": "Home Thu Jan 21 2027 7:00 PM Northglenn Norse vs Boulder Panthers Basketball Boys Varsity Northglenn High School (Northglenn, CO)"
   },
   {
    "source": "gofan",
@@ -3947,6 +3857,24 @@
   },
   {
    "source": "gofan",
+   "school_id": "standley-lake",
+   "school": "Standley Lake High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2027-01-26",
+   "end_date": "",
+   "time": "5:30 PM",
+   "home": "Standley Lake Gators",
+   "away": "Arvada West Wildcats",
+   "sport": "Basketball",
+   "team_level": "Girls Varsity",
+   "location": "Standley Lake High School, Westminster",
+   "cost": "",
+   "url": "https://gofan.co/event/6973325?schoolId=CO16384",
+   "evidence": "Home Tue Jan 26 2027 5:30 PM Standley Lake Gators vs Arvada West Wildcats Basketball Girls Varsity"
+  },
+  {
+   "source": "gofan",
    "school_id": "legacy",
    "school": "Legacy High School",
    "level": "high",
@@ -3979,7 +3907,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7035427?schoolId=CO11707",
-   "evidence": "Home Tue Jan 26 2027 7:00 PM Northglenn Norse vs Thornton Trojans Basketball Boys Varsity"
+   "evidence": "Home Tue Jan 26 2027 7:00 PM Northglenn Norse vs Thornton Trojans Basketball Boys Varsity Northglenn High School (Northglenn, CO)"
   }
  ]
 }
