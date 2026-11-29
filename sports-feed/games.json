@@ -1,10 +1,11 @@
 {
  "schema": "school-sports-feed/1",
- "updated": "2026-11-28T21:49:58Z",
+ "updated": "2026-11-29T22:05:42Z",
  "sources_read": [
   "csal",
   "horizon",
   "legacy",
+  "mountain-range",
   "northglenn",
   "northglenn-ms",
   "shadow-ridge-ms",
@@ -18,7 +19,7 @@
  "count": {
   "elementary": 114,
   "middle": 42,
-  "high": 60
+  "high": 66
  },
  "games": [
   {
@@ -289,7 +290,7 @@
    "location": "Shadow Ridge Middle School, Thornton",
    "cost": "",
    "url": "https://shadowridge.adams12.org/our-school/calendar",
-   "evidence": "SRM All School Calendar (Sync) 8th Grade Boys Basketball Home Game Vs Silver Hills MS 5:30 PM - 7:30 PM Shadow Ridge Middle School, 12551 Holly St, Thornton, CO 80241, USA"
+   "evidence": "Thursday, December 3 SRM All School Calendar (Sync) 8th Grade Boys Basketball Home Game Vs Silver Hills MS 5:30 PM - 7:30 PM Shadow Ridge Middle School, 12551 Holly St, Thornton, CO 80241, USA"
   },
   {
    "source": "school-calendar",
@@ -301,7 +302,7 @@
    "end_date": "",
    "time": "5:30 PM / 6:30 PM",
    "home": "Silver Hills Middle School",
-   "away": "Shadow Ridge Middle School",
+   "away": "Shadow Ridge",
    "sport": "Basketball",
    "team_level": "7th Grade Boys",
    "location": "Silver Hills Middle School, Northglenn",
@@ -325,7 +326,7 @@
    "location": "Northglenn Middle School, Northglenn",
    "cost": "",
    "url": "https://northglennm.adams12.org/our-school/calendar",
-   "evidence": "NGM: All School Calendar 8th grade boys' basketball vs stem launch 6:00 PM - 7:00 PM"
+   "evidence": "Thursday, December 3 | NGM: All School Calendar 8th grade boys basketball vs stem launch | 6 : 00 PM - 7 : 00 PM"
   },
   {
    "source": "gofan",
@@ -1028,6 +1029,24 @@
    "cost": "",
    "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
    "evidence": "CSAL Varsity FCA Barnes vs SJB Lynch"
+  },
+  {
+   "source": "gofan",
+   "school_id": "standley-lake",
+   "school": "Standley Lake High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2026-12-11",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Standley Lake Gators",
+   "away": "Arapahoe Warriors",
+   "sport": "Basketball",
+   "team_level": "Girls Varsity & Boys Varsity/JV",
+   "location": "Standley Lake High School, Westminster",
+   "cost": "",
+   "url": "https://gofan.co/event/6973322?schoolId=CO16384",
+   "evidence": "Home Fri Dec 11 4:00 PM Double Header Standley Lake Gators vs Arapahoe Warriors Basketball Girls Varsity & Boys Varsity/JV"
   },
   {
    "source": "csal",
@@ -2200,6 +2219,24 @@
    "evidence": "Home Thu Jan 7 2027 7:00 PM Mountain Range Mustangs vs Brighton Bulldogs Basketball Boys Varsity"
   },
   {
+   "source": "gofan",
+   "school_id": "standley-lake",
+   "school": "Standley Lake High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2027-01-08",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Standley Lake Gators",
+   "away": "Columbine Rebels",
+   "sport": "Basketball",
+   "team_level": "Boys JV/Varsity & Girls Varsity",
+   "location": "Standley Lake High School, Westminster",
+   "cost": "",
+   "url": "https://gofan.co/event/6973573?schoolId=CO16384",
+   "evidence": "Home Fri Jan 8 2027 4:00 PM Double Header Standley Lake Gators vs Columbine Rebels Basketball Boys JV/Varsity & Girls Varsity"
+  },
+  {
    "source": "csal",
    "school_id": "csal",
    "school": "Shrine of St. Anne",
@@ -2702,6 +2739,24 @@
    "cost": "",
    "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
    "evidence": "CSAL JV Boys Group 3 NAT Aksamit vs GS Turman"
+  },
+  {
+   "source": "gofan",
+   "school_id": "standley-lake",
+   "school": "Standley Lake High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2027-01-12",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Standley Lake Gators",
+   "away": "Loveland Indians",
+   "sport": "Basketball",
+   "team_level": "Boys JV/Varsity & Girls Varsity",
+   "location": "Standley Lake High School, Westminster",
+   "cost": "",
+   "url": "https://gofan.co/event/6973574?schoolId=CO16384",
+   "evidence": "Home Tue Jan 12 2027 4:00 PM Double Header Standley Lake Gators vs Loveland Indians Basketball Boys JV/Varsity & Girls Varsity"
   },
   {
    "source": "csal",
@@ -3893,6 +3948,24 @@
   },
   {
    "source": "gofan",
+   "school_id": "mountain-range",
+   "school": "Mountain Range High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2027-01-26",
+   "end_date": "",
+   "time": "7:00 PM",
+   "home": "Mountain Range Mustangs",
+   "away": "Riverdale Ridge High School",
+   "sport": "Basketball",
+   "team_level": "Boys Varsity",
+   "location": "Mountain Range High School, Westminster",
+   "cost": "",
+   "url": "https://gofan.co/event/6989551?schoolId=CO68951",
+   "evidence": "Home Tue Jan 26 2027 7:00 PM Mountain Range Mustangs vs Riverdale Ridge High School Basketball Boys Varsity"
+  },
+  {
+   "source": "gofan",
    "school_id": "northglenn",
    "school": "Northglenn High School",
    "level": "high",
@@ -3908,6 +3981,42 @@
    "cost": "",
    "url": "https://gofan.co/event/7035427?schoolId=CO11707",
    "evidence": "Home Tue Jan 26 2027 7:00 PM Northglenn Norse vs Thornton Trojans Basketball Boys Varsity Northglenn High School (Northglenn, CO)"
+  },
+  {
+   "source": "gofan",
+   "school_id": "northglenn",
+   "school": "Northglenn High School",
+   "level": "high",
+   "city": "Northglenn",
+   "date": "2027-01-28",
+   "end_date": "",
+   "time": "6:00 PM",
+   "home": "Northglenn Norse",
+   "away": "Riverdale Ridge High School",
+   "sport": "Basketball",
+   "team_level": "Girls Varsity",
+   "location": "Northglenn High School, Northglenn",
+   "cost": "",
+   "url": "https://gofan.co/event/7035645?schoolId=CO11707",
+   "evidence": "Home Thu Jan 28 2027 6:00 PM Northglenn Norse vs Riverdale Ridge High School Basketball Girls Varsity Northglenn High School (Northglenn, CO)"
+  },
+  {
+   "source": "gofan",
+   "school_id": "mountain-range",
+   "school": "Mountain Range High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2027-01-28",
+   "end_date": "",
+   "time": "7:00 PM",
+   "home": "Mountain Range Mustangs",
+   "away": "Prairie View Thunderhawks",
+   "sport": "Basketball",
+   "team_level": "Boys Varsity",
+   "location": "Mountain Range High School, Westminster",
+   "cost": "",
+   "url": "https://gofan.co/event/6989552?schoolId=CO68951",
+   "evidence": "Home Thu Jan 28 2027 7:00 PM Mountain Range Mustangs vs Prairie View Thunderhawks Basketball Boys Varsity"
   }
  ]
 }
