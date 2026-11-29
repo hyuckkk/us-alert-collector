@@ -1,0 +1,490 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "started_at_utc": "2026-11-29T23:32:54Z",
+  "finished_at_utc": "2026-11-29T23:35:56Z",
+  "search_requests": 50,
+  "queries": [
+    "Colorado 2027 July August special event public open house airport fly in airshow free Colorado 2027",
+    "Colorado 2027 summer kids free hands on science festival engineering public July August",
+    "Colorado 2027 summer public tours dam mine power plant open house special event",
+    "Colorado December 2026 free public open house aviation hands on kids Denver Boulder",
+    "Colorado 2027 July August steam train special event railroad festival free",
+    "Colorado 2027 July August rodeo mutton bustin registration kids fair free",
+    "Colorado 2027 summer youth outdoor free fishing archery camp registration",
+    "Colorado 2027 July August national park permit lottery special tours reservations",
+    "Colorado 2027 July August robotics competition public festival school university",
+    "Colorado 2027 summer airshow schedule Colorado aviation day",
+    "Colorado 2027 \"July\" \"free\" \"festival\" aviation balloon steam engine family 2027 Colorado",
+    "Colorado 2027 \"August\" \"free\" \"air show\" fly-in Colorado",
+    "Colorado 2027 \"July\" \"open house\" observatory public science",
+    "Colorado 2027 \"August\" \"open house\" airport Colorado fly in",
+    "Colorado 2027 \"July\" \"August\" \"free\" youth clinic mountain bike BMX",
+    "Colorado 2027 summer \"registration\" \"free\" camp Denver aviation STEM",
+    "Colorado 2027 \"July\" \"free admission\" tractor show threshing steam",
+    "Colorado 2027 \"August\" \"free admission\" tractor show threshing steam",
+    "Colorado 2027 \"July\" \"free\" \"rodeo\" kids festival official",
+    "Colorado 2027 \"July\" \"August\" \"lottery\" permit wilderness recreation.gov Colorado",
+    "Colorado 2027 winter free ski jumping competition spectator Steamboat January February 2027",
+    "Colorado 2027 July August \"2027\" \"free\" \"festival\" dragon boat Colorado official",
+    "Colorado 2027 summer \"2027\" \"free\" \"public\" \"competition\" model aircraft Colorado",
+    "Colorado 2027 July August \"2027\" \"free\" \"festival\" mountain bike Colorado race spectator",
+    "Colorado 2027 summer \"2027\" \"public\" \"rocket\" launch Colorado club",
+    "Colorado 2027 \"July\" \"free\" \"demonstrations\" festival Colorado blacksmith",
+    "Colorado December 2026 \"free\" \"hands-on\" \"open house\" Colorado science Denver",
+    "Colorado 2027 \"July\" \"August\" \"2027\" \"free\" \"tour\" historic mine special event",
+    "Westminster Colorado Steamboat Springs driving distance miles",
+    "2027 Steamboat Winter Carnival button cost 2027 registration January",
+    "2027 Colorado Leadville Boom Days official dates mining competition",
+    "2027 Colorado Dragon Boat festival official cdbf date",
+    "Westminster Colorado Leadville Colorado driving distance miles",
+    "Leadville Boom Days 2027 burro race mining competition free official",
+    "Westminster CO Grand Lake Colorado driving distance",
+    "site:grandlakeskijor.com 2027 schedule Friday January 29 skijoring time",
+    "Grand Lake Skijoring January 29 2027 Friday race schedule time",
+    "Grand County Colorado Winding River Ranch skijoring temporary use permit October 27 2026 approved denied November 2026",
+    "Grand Lake skijoring Winding River Ranch permit November 2026 Grand County commissioners decision",
+    "site:co.grand.co.us skijoring \"October 27\" 2026 temporary use permit",
+    "site:co.grand.co.us skijoring 2026 permit approved winding river ranch",
+    "2027 3 lakes ice fishing contest destination granby January 29 registration youth",
+    "Colorado 2027 summer \"2027\" \"free\" \"hands-on\" \"festival\" Colorado engineering event kids",
+    "2027 Colorado robotics FIRST regional competition spectator free Denver Colorado 2027 official",
+    "2027 Colorado high school robotics competition free spectators Denver March 2027",
+    "2027 Colorado \"free\" \"public\" \"open house\" university engineering April 2027",
+    "2027 Colorado \"free\" \"public\" \"rocket\" competition Colorado university",
+    "2027 Colorado \"free\" \"public\" \"airshow\" airport 2027 Colorado",
+    "site:cpw.state.co.us fishing license 2026 Colorado one day resident nonresident cost 2027 January",
+    "Westminster Colorado Granby Colorado driving distance miles"
+  ],
+  "url_read_attempts": 28,
+  "successful_page_reads": 26,
+  "failed_page_reads": 2,
+  "failed_searches": 0,
+  "official_detail_verified": 20,
+  "official_detail_urls": [
+    "https://www.lsop.colostate.edu/cns-announcement/open-house-2/",
+    "https://www.lsop.colostate.edu/open-house/",
+    "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2027",
+    "https://wingsmuseum.org/education/winter-camp-2026/",
+    "https://wingsmuseum.org/events/santa-in-the-hangar-at-air-space-musuem-2026/",
+    "https://wingsmuseum.org/events/santa-in-the-hangar-at-exploration-of-flight/",
+    "https://coloradotu.org/youthcamp/",
+    "https://coloradorailroadmuseum.org/timetable/train-rides/",
+    "https://douglascountyfairandrodeo.com/schedule/",
+    "https://www.denverastro.org/events/open-house-01-16-27/",
+    "https://www.sswsc.org/event/winter-carnival-2027/",
+    "https://www.leadvilletwinlakes.com/event/leadville-boom-days-celebration/",
+    "https://www.steamboatchamber.com/events/annual-events/steamboat-winter-carnival/",
+    "https://www.cdbf.org/",
+    "https://www.grandlakeskijor.com/home",
+    "https://www.zeffy.com/en-US/ticketing/grand-lake-skijoring",
+    "https://www.grandlakeskijor.com/experience-event",
+    "https://www.grandlakeskijor.com/plan-your-visit",
+    "https://www.destinationgranby.com/events/3-lakes-ice-fishing-contest/",
+    "https://www.destinationgranby.com/rules-regulations-3-lakes-ice-fishing-contest/"
+  ],
+  "url_read_attempt_log": [
+    {
+      "url": "https://www.lsop.colostate.edu/cns-announcement/open-house-2/",
+      "status": "success"
+    },
+    {
+      "url": "https://www.lsop.colostate.edu/open-house/",
+      "status": "success"
+    },
+    {
+      "url": "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2027",
+      "status": "success"
+    },
+    {
+      "url": "https://wingsmuseum.org/education/winter-camp-2026/",
+      "status": "success"
+    },
+    {
+      "url": "https://wingsmuseum.org/events/santa-in-the-hangar-at-air-space-musuem-2026/",
+      "status": "success"
+    },
+    {
+      "url": "https://wingsmuseum.org/events/santa-in-the-hangar-at-exploration-of-flight/",
+      "status": "success"
+    },
+    {
+      "url": "https://coloradotu.org/youthcamp/",
+      "status": "success"
+    },
+    {
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/",
+      "status": "success"
+    },
+    {
+      "url": "https://douglascountyfairandrodeo.com/schedule/",
+      "status": "success"
+    },
+    {
+      "url": "https://www.denverastro.org/events/open-house-01-16-27/",
+      "status": "success"
+    },
+    {
+      "url": "https://www.sswsc.org/event/winter-carnival-2027/",
+      "status": "success"
+    },
+    {
+      "url": "https://www.sswsc.org/event/winter-carnival-2027/",
+      "status": "success"
+    },
+    {
+      "url": "https://www.leadvilletwinlakes.com/event/leadville-boom-days-celebration/",
+      "status": "success"
+    },
+    {
+      "url": "https://www.leadvilleboomdays.org/",
+      "status": "failed_502"
+    },
+    {
+      "url": "https://www.steamboatchamber.com/events/annual-events/steamboat-winter-carnival/",
+      "status": "success"
+    },
+    {
+      "url": "https://www.cdbf.org/",
+      "status": "success"
+    },
+    {
+      "url": "https://www.grandlakeskijor.com/home",
+      "status": "success"
+    },
+    {
+      "url": "https://www.sswsc.org/event/winter-carnival-2027/",
+      "status": "success"
+    },
+    {
+      "url": "https://www.steamboatchamber.com/events/annual-events/steamboat-winter-carnival/",
+      "status": "success"
+    },
+    {
+      "url": "https://www.zeffy.com/en-US/ticketing/grand-lake-skijoring",
+      "status": "success"
+    },
+    {
+      "url": "https://www.grandlakeskijor.com/experience-event",
+      "status": "success"
+    },
+    {
+      "url": "https://www.zeffy.com/en-US/ticketing/grand-lake-skijoring",
+      "status": "success"
+    },
+    {
+      "url": "https://www.grandlakeskijor.com/experience-event",
+      "status": "success"
+    },
+    {
+      "url": "https://www.grandlakeskijor.com/plan-your-visit",
+      "status": "success"
+    },
+    {
+      "url": "https://www.destinationgranby.com/events/3-lakes-ice-fishing-contest/",
+      "status": "success"
+    },
+    {
+      "url": "https://www.destinationgranby.com/rules-regulations-3-lakes-ice-fishing-contest/",
+      "status": "success"
+    },
+    {
+      "url": "https://www.destinationgranby.com/events/3-lakes-ice-fishing-contest/",
+      "status": "success"
+    },
+    {
+      "url": "https://www.cognitoforms.com/DestinationGranby/_20273LakesIceFishingContestRegistrationFormJan29312027",
+      "status": "failed_no_readable_content"
+    }
+  ],
+  "candidate_events": 40,
+  "duplicate_candidates": 2,
+  "rejected_events": 16,
+  "held_events": 22,
+  "qualified_events": 0,
+  "known_by_collector": 0,
+  "verified_collector_misses": 0,
+  "submitted_events": 0,
+  "delivered_events": 0,
+  "account_remaining_usage": "unknown",
+  "qualified_urls": [],
+  "candidates": [
+    {
+      "title": "Sky Explorers winter camp 2026",
+      "status": "rejected",
+      "reason": "Dec 21–23, age 8–12, $239 ordinary paid camp; prior independent rejection.",
+      "url": "https://wingsmuseum.org/education/winter-camp-2026/"
+    },
+    {
+      "title": "Aerospace Makers Lab winter camp 2026",
+      "status": "rejected",
+      "reason": "Dec 28–30, age 8–12, $239 ordinary paid camp; prior independent rejection.",
+      "url": "https://wingsmuseum.org/education/winter-camp-2026/"
+    },
+    {
+      "title": "Thornton Dino Fest 2027",
+      "status": "held",
+      "reason": "Aug 7 9–12, hands-on STEM all ages; free parking is confirmed but admission price not stated.",
+      "url": "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2027"
+    },
+    {
+      "title": "Routt County Fair Mutton Bustin",
+      "status": "held",
+      "reason": "Old August 15–16 listing, $10 age 3–8 under 70 lb; 2027 date and eligibility unconfirmed.",
+      "url": "https://www.routtcountyfair.org/p/about/enter-events-here"
+    },
+    {
+      "title": "Georgetown Energy Museum",
+      "status": "rejected",
+      "reason": "Free functioning hydroelectric plant museum, ordinary summer opening, not a special event.",
+      "url": "https://georgetownenergymuseum.com/"
+    },
+    {
+      "title": "Colorado TU River Conservation and Fly Fishing Camp",
+      "status": "rejected",
+      "reason": "June 13–19 2027, age 14–18, selective essay application; outside household stay and children age range.",
+      "url": "https://coloradotu.org/youthcamp/"
+    },
+    {
+      "title": "Railroad Museum Wild West Days",
+      "status": "held",
+      "reason": "2026 listing is past; 2027 dates TBA.",
+      "url": "https://coloradorailroadmuseum.org/wild-west/"
+    },
+    {
+      "title": "Santa in the Hangar Lowry",
+      "status": "rejected",
+      "reason": "Dec 19; helicopter arrival weather-dependent; ordinary paid museum visit with holiday activities, no rare public aircraft access specified.",
+      "url": "https://wingsmuseum.org/events/santa-in-the-hangar-at-air-space-musuem-2026/"
+    },
+    {
+      "title": "Douglas County Fair Mutton Bustin",
+      "status": "held",
+      "reason": "Prior-year sold-out event age 5–7 and under 50 lb; 2027 details not published.",
+      "url": "https://douglascountyfairandrodeo.com/event/mutton-bustin-4/"
+    },
+    {
+      "title": "Centennial State Limited special steam train",
+      "status": "rejected",
+      "reason": "July 31–Aug 1 2026 already elapsed.",
+      "url": "https://cumbrestoltec.com/centennial-state-limited/"
+    },
+    {
+      "title": "Railroad Museum Harvest Haunt Express",
+      "status": "held",
+      "reason": "2027 dates TBA, normal admission and ride pricing.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Colorado Youth Outdoors CORE",
+      "status": "rejected",
+      "reason": "Regular multi-week course, not unusual one-off; current season not household stay.",
+      "url": "https://www.coloradoyo.org/programs/core/"
+    },
+    {
+      "title": "Wings Scout Merit Badge Workshop",
+      "status": "rejected",
+      "reason": "Nov 21 2026 elapsed.",
+      "url": "https://denver.kidsoutandabout.com/content/scout-merit-badge-workshop-wings-over-rockies"
+    },
+    {
+      "title": "Colorado Youth Outdoors summer camp",
+      "status": "held",
+      "reason": "Age 10–14; 2027 dates and costs not confirmed.",
+      "url": "https://www.coloradoyo.org/programs/summer-camp/"
+    },
+    {
+      "title": "Santa in the Hangar Centennial Airport",
+      "status": "rejected",
+      "reason": "Dec 5; holiday activities and helicopter arrival, normal paid attraction, no exceptional direct access.",
+      "url": "https://wingsmuseum.org/events/santa-in-the-hangar-at-exploration-of-flight/"
+    },
+    {
+      "title": "Colorado Youth Outdoors 3D Archery Tourney",
+      "status": "held",
+      "reason": "Old August 10 listing, no confirmed 2027 date/price.",
+      "url": "https://www.coloradoyo.org/programs/open-to-public-days/"
+    },
+    {
+      "title": "Colorado Youth Outdoors Family Fishing Derby",
+      "status": "held",
+      "reason": "June 2025 listing only, no current date.",
+      "url": "https://www.coloradoyo.org/programs/open-to-public-days/"
+    },
+    {
+      "title": "Chamberlin Observatory January open house",
+      "status": "rejected",
+      "reason": "Monthly event, official body says July 18 while header says Jan 16 2027; not sufficiently exceptional.",
+      "url": "https://www.denverastro.org/events/open-house-01-16-27/"
+    },
+    {
+      "title": "Roar Over the Rockies",
+      "status": "rejected",
+      "reason": "Military airshow in Montana, outside Colorado scope.",
+      "url": "https://greatfallsairshow.com/"
+    },
+    {
+      "title": "Erie Concerts in the Park",
+      "status": "rejected",
+      "reason": "Ordinary recurring concert and provisional date.",
+      "url": "https://festivalnet.com/77652/Erie-Colorado/Festival-Concerts/Concerts-in-the-Park-July"
+    },
+    {
+      "title": "Erie Balloon Festival 2027",
+      "status": "duplicate",
+      "reason": "Prior external-inbox/chatgpt/20261031T232318Z.json includes July 9–11 2027.",
+      "url": "https://erieballoonfestival.com/"
+    },
+    {
+      "title": "CSU Little Shop of Physics Open House",
+      "status": "duplicate",
+      "reason": "Prior external-inbox/chatgpt/20261117T234645Z.json confirmed March 7 2027, free all ages, 300+ experiments.",
+      "url": "https://www.lsop.colostate.edu/open-house/"
+    },
+    {
+      "title": "Trestle Bike Park clinic",
+      "status": "rejected",
+      "reason": "Normal commercial $189 clinic plus lift, age 14+, dates not clearly 2027.",
+      "url": "https://www.trestlebikepark.com/clinics/"
+    },
+    {
+      "title": "Douglas County Hometown Rodeo",
+      "status": "held",
+      "reason": "2026 article; 2027 free rodeo date unconfirmed.",
+      "url": "https://livewelldougco.com/douglas-county-fair-rodeo-2026-events-tickets-rodeo-schedule-family-fun/"
+    },
+    {
+      "title": "DMNS Summer Science Camp",
+      "status": "held",
+      "reason": "Aggregator June 1–Aug 6 2027 dates; official 2027 fees and scholarships not verified.",
+      "url": "https://enrichment.kids/co/denver/science-camps-1"
+    },
+    {
+      "title": "Douglas County Fair 2027",
+      "status": "held",
+      "reason": "Official July 30–Aug 8, individual exceptional program details and pricing pending.",
+      "url": "https://douglascountyfairandrodeo.com/schedule/"
+    },
+    {
+      "title": "Colorado Railroad Museum Power Days",
+      "status": "held",
+      "reason": "2027 dates TBA.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Colorado Railroad Museum SCFD Free Days",
+      "status": "held",
+      "reason": "2027 dates TBA; timed reservations required.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Steamboat Winter Carnival 2027",
+      "status": "held",
+      "reason": "Feb 2–7, kids jumping ages 4–11 Feb 4, horse events ages 6–14 Feb 6–7, pre-registration dates listed but inconsistent Jan 29/30; required button price only 2026 $15 verified. Road 158 miles. Before household arrival.",
+      "url": "https://www.sswsc.org/event/winter-carnival-2027/"
+    },
+    {
+      "title": "Grand Lake Skijoring 2027",
+      "status": "held",
+      "reason": "Jan 29–31 ranch, Fri 9–4, Sat/Sun 8–6; Fri family $10, weekend early bird $110 adult x2 + three children <=12 free, deadline Dec 29; public venue temporary-use permit outcome not verified after prior downtown cancellation. 104–106 road miles. Do not submit until permit confirmed.",
+      "url": "https://www.grandlakeskijor.com/plan-your-visit"
+    },
+    {
+      "title": "Colorado Dragon Boat Festival 2027",
+      "status": "held",
+      "reason": "Official organizer still shows Aug 29–30 2026, unofficial 2027 claims conflict.",
+      "url": "https://www.cdbf.org/"
+    },
+    {
+      "title": "Leadville Boom Days 2027",
+      "status": "held",
+      "reason": "New official local tourism calendar Aug 6–8 free, 102 road miles; organizer page 502, 2027 mining/burro competition and activity timetable not verified.",
+      "url": "https://www.leadvilletwinlakes.com/event/leadville-boom-days-celebration/"
+    },
+    {
+      "title": "3 Lakes Ice Fishing Contest 2027",
+      "status": "held",
+      "reason": "Jan 29–31; advance $70/$80/$90 per adult for 1/2/3 days; free children category, age 16+ needs license; 88 road miles to Granby. Self-guided ice fishing with variable ice hazard, no instruction/equipment provision verified, registration form returned no readable details, no exact family total including gear. For experienced anglers only; not a general family recommendation.",
+      "url": "https://www.destinationgranby.com/events/3-lakes-ice-fishing-contest/"
+    },
+    {
+      "title": "Crystal Festival Routt County",
+      "status": "rejected",
+      "reason": "July 17–18 2027 free but primarily commercial vendor show; hands-on class conditions not established.",
+      "url": "https://www.eventeny.com/events/crystal-festival-routt-county-36492/"
+    },
+    {
+      "title": "FIRST Pikes Peak Regional 2027",
+      "status": "held",
+      "reason": "March 4–7 FIRST versus March 5–7 local; spectator schedule/price not confirmed.",
+      "url": "https://frc-events.firstinspires.org/2027/cosp"
+    },
+    {
+      "title": "FIRST Denver Regional 2027",
+      "status": "held",
+      "reason": "April 7–10 candidate, public viewing hours and pricing not yet verified.",
+      "url": "https://coloradofirst.org/programs/frc/frc-regional-event-information/"
+    },
+    {
+      "title": "VEX Grizzly Grapple",
+      "status": "held",
+      "reason": "Feb 6 middle school team event, $100 team fee, Dec 1 team registration; public spectator access not established.",
+      "url": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-27-66760.html"
+    },
+    {
+      "title": "Colorado VEX V5 State Championships",
+      "status": "held",
+      "reason": "March 5–6, invitational tournament; spectator conditions unverified.",
+      "url": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-27-66050.html"
+    },
+    {
+      "title": "Grand Lake Nordic Center free tubing",
+      "status": "rejected",
+      "reason": "Ordinary seasonal amenity, not limited special event.",
+      "url": "https://www.grandlakerecreation.com/nordiccenter/"
+    },
+    {
+      "title": "Colorado Dragon Boat Film Festival",
+      "status": "rejected",
+      "reason": "March 5–7 2027; screenings/discussions excluded.",
+      "url": "https://www.cdfilm.org/"
+    }
+  ],
+  "collector_comparison": {
+    "sources_total": 71,
+    "sources_enabled": 55,
+    "sources_sha": "cccb6669198f22679b7b3d70ea090500988bc336",
+    "queries_sha": "107e43181f5667fcec91d79d8ff4f5293d87bd5c",
+    "report": "reports/fullsystem-run.json (run 20261022T004300Z; old dry run, not current operational DB)",
+    "known_by_collector_note": "No matching native collector event was found in inspected historical report; current DB completeness unknown. Prior external inbox submissions are not proof of native collector discovery.",
+    "comparison_terms": [
+      "Little Shop of Physics",
+      "Winter Chill Camp",
+      "Sky Explorers",
+      "Aerospace Makers Lab",
+      "Dino Fest",
+      "Santa in the Hangar",
+      "River Conservation and Fly Fishing Camp",
+      "Steamboat Winter Carnival",
+      "Steamboat Springs Winter Carnival",
+      "Leadville Boom Days",
+      "Grand Lake Skijoring",
+      "Erie Balloon Festival"
+    ],
+    "previous_submissions": [
+      "external-inbox/chatgpt/20261117T234645Z.json",
+      "external-inbox/chatgpt/20261031T232318Z.json"
+    ],
+    "prior_run": "research/gpt-workload/runs/20261128T233647Z.json",
+    "current_db": "unknown",
+    "actual_delivered_total": "unknown",
+    "workflow": ".github/workflows/external-inbox.yml"
+  },
+  "source_improvement_suggestions": [
+    "Monitor SSWSC event schedule and separate updated carnival ticket pricing; do not treat historical $15 as 2027.",
+    "Monitor Leadville tourism calendar and organizer independently: tourism now has 2027 date, organizer 502; require specific competitions before submitting.",
+    "Monitor county temporary-use permit decision for Grand Lake Skijoring before recommending tickets, distinguish cancelled downtown site from ranch proposal.",
+    "Watch FIRST regional public/team schedule, VEX spectator access and Colorado Youth Outdoors annual public-day updates."
+  ],
+  "notes": "Search_requests counts 50 explicit web search query records, excluding GitHub connector calls. URL reads count explicit open/click/find records, including repeated page views; failed empty form counted as content read failure. Official verification counts 20 distinct official/authorized pages with readable details, not 20 fully qualified events; several are official schedule or fee pages with missing conditions. Candidate count covers individually screened opportunities, not every search hit or generic festival aggregate. No submission: no candidate met new-value and verification conditions. End time marks end of research before log write/re-read. No collector code or delivery settings modified."
+}
