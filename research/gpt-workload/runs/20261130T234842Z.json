@@ -1,0 +1,495 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "started_at_utc": "2026-11-30T23:45:31Z",
+  "finished_at_utc": "2026-11-30T23:48:42Z",
+  "search_requests": 55,
+  "queries": [
+    "Colorado 2027 airshow airport open house free aircraft tours July August September",
+    "Colorado 2027 youth aviation camp free registration EAA Young Eagles December 2026",
+    "Colorado December 2026 free hands on science engineering event kids Denver Westminster",
+    "Colorado 2027 national park special permits lottery December 1 2026 rafting camping",
+    "Pikes Peak international hill climb 2027 tickets December 1 2026 price",
+    "Colorado 2027 summer free hands on kids fishing festival outdoor skills registration",
+    "Colorado 2027 university engineering design expo robot competition public free",
+    "Colorado December 2026 public tour special facility open house Denver airport fire station",
+    "Colorado 2027 railroad special event steam locomotive cab ride tickets",
+    "Colorado 2027 air force academy public event air show graduation aircraft",
+    "Colorado 2027 \"free\" \"air show\" airport Colorado 2027 July August",
+    "Colorado 2027 \"free\" \"open house\" airport summer Colorado",
+    "Colorado 2027 \"free\" \"rodeo\" kids mutton bustin July August registration",
+    "Colorado 2027 \"free\" \"touch a truck\" July August Colorado",
+    "Colorado 2027 \"free\" \"festival\" \"hands-on\" science July August Colorado",
+    "Colorado 2027 \"free\" \"robot\" competition public Denver Colorado",
+    "Colorado 2027 \"free\" \"fly-in\" airport July August Colorado",
+    "Colorado 2027 \"lottery\" permit river recreation December 1 Dinosaur Colorado",
+    "Colorado 2027 \"registration\" \"camp\" \"free\" aerospace youth Colorado summer",
+    "Colorado 2027 \"open house\" national laboratory public tour Colorado",
+    "site:ppihc.org \"Fan Fest\" \"2027\" June 26 free",
+    "site:ppihc.org \"children\" \"2027\" tickets race day",
+    "Colorado 2027 summer \"registration\" \"free\" kids mountain bike skills festival",
+    "Colorado 2027 \"July\" \"free\" \"demonstrations\" festival blacksmith steam",
+    "Colorado 2027 \"August\" \"free\" \"demonstrations\" festival museum",
+    "Denver Colorado December 2026 free \"hands-on\" \"open house\" family special",
+    "Colorado December 2026 \"free\" \"behind the scenes\" tour family",
+    "Colorado 2027 \"July\" \"public\" \"rocket launch\" club",
+    "Colorado 2027 \"August\" \"public\" \"fly-in\" airport",
+    "Colorado 2027 \"July\" \"free\" \"aircraft\" festival airport",
+    "Westminster Colorado to Colorado Springs driving distance Pikes Peak highway Cascade",
+    "Westminster Colorado to Alma Colorado driving distance",
+    "Pikes Peak Fan Fest June 26 2027 free Colorado Springs official event",
+    "Colorado 2027 free kids bike race July August registration Colorado mountain bike",
+    "Colorado 2027 \"July\" \"2027\" \"free\" aviation event airshow Colorado airport fly in",
+    "Colorado 2027 \"August\" \"2027\" \"free\" \"festival\" \"train rides\" Colorado",
+    "Colorado 2027 summer \"2027\" \"free\" \"kids\" \"fishing\" derby registration",
+    "Colorado 2027 \"July\" \"2027\" \"free\" \"kids\" \"rodeo\" fair Colorado",
+    "Colorado 2027 July August \"2027\" \"free\" \"open house\" historic ranch museum",
+    "Colorado December 2026 \"free\" \"hands-on\" \"registration\" aviation science kids special event",
+    "Colorado summer 2027 aviation camp registration ages kids air museum Denver 2027",
+    "Colorado 2027 youth space camp registration 2027 Colorado Springs Challenger Wings",
+    "Colorado 2027 \"summer\" \"registration\" \"free\" kids camp outdoor Colorado Parks Wildlife",
+    "Colorado 2027 \"July\" \"2027\" \"free\" \"kids\" \"workshop\" science Colorado",
+    "Colorado 2027 \"August\" \"2027\" \"hands-on\" festival Colorado family",
+    "Colorado 2027 July August \"2027\" \"free\" \"public\" \"competition\" model aircraft",
+    "Colorado 2027 model train convention public rides July August",
+    "Colorado 2027 \"July\" \"2027\" \"free\" \"open house\" fire department",
+    "Colorado \"2027\" \"July\" \"free\" \"air show\" Rocky Mountain Metropolitan Airport",
+    "Colorado 2027 summer historic airplane ride public B-29 B-17 air tour dates",
+    "Colorado 2027 \"July\" \"2027\" \"free\" \"festival\" \"racing\" boats",
+    "Colorado \"2027\" \"July\" \"public\" \"open house\" observatory astronomy",
+    "Rocky Mountain Aero Group Build Fly 2027 camp tuition price",
+    "Westminster Colorado Glenwood Springs road distance",
+    "Colorado Arvada Majestic View nature camp 2027 July August fees"
+  ],
+  "url_read_attempts": 23,
+  "successful_page_reads": 20,
+  "failed_page_reads": 3,
+  "in_page_find_operations": 4,
+  "official_detail_verified": 17,
+  "official_verifications": [
+    {
+      "url": "https://ppihc.org/tickets-camping-permits-fans/",
+      "finding": "Legacy content includes explicit 2021 practice date; excluded as authority for current child pricing"
+    },
+    {
+      "url": "https://events.humanitix.com/2027-pikes-peak-international-hill-climb/tickets",
+      "finding": "2027 ticket products, fee amounts, release midnight MST Dec 1"
+    },
+    {
+      "url": "https://www.bikesignup.com/Race/Info/CO/Alma/RaceInTheCloudsAlmaDirtFestival2026",
+      "finding": "2027 children free race; discrepancy between 1 PM description and 1:30 PM registration listing"
+    },
+    {
+      "url": "https://events.vex.com/robot-competitions/vex-iq-competition/VE-IQ-27-67164.html",
+      "finding": "Feb 27 2027 free team tournament, no public spectator confirmation"
+    },
+    {
+      "url": "https://www.lsop.colostate.edu/open-house/",
+      "finding": "Mar 7 2027 public free science open house; duplicate"
+    },
+    {
+      "url": "https://www.recreation.gov/permits/250014",
+      "finding": "Permit fees and expert whitewater experience requirement"
+    },
+    {
+      "url": "https://chapters.eaa.org/eaa1627/young-eagles",
+      "finding": "2026 only dates, all expired"
+    },
+    {
+      "url": "https://ppihc.org/",
+      "finding": "2027 race June 27 and Fan Fest June 26; release Dec 1 2026"
+    },
+    {
+      "url": "https://www.challengercolorado.org/news-events/event-calendar.html/event/2026/12/12/second-saturday-science/583030",
+      "finding": "Free Dec 12 rocket STEM event previously submitted"
+    },
+    {
+      "url": "https://www.ridgwayrendezvous.com/about",
+      "finding": "2027 Aug 14-15 festival, regular summer Saturday rail rides"
+    },
+    {
+      "url": "https://douglascountyfairandrodeo.com/schedule/",
+      "finding": "July 30-Aug 8 2027 dates, activities yet to be announced"
+    },
+    {
+      "url": "https://events.humanitix.com/2027-pikes-peak-international-hill-climb",
+      "finding": "2027 organizer FAQ age 10 and under free, sale ends 10 AM race day, no refunds, no movement between spectator areas, Pits/Turn 1 early departure"
+    },
+    {
+      "url": "https://www.rockymountainaerogroup.com/summercamp",
+      "finding": "June and July 2027 dates, ages 10-16, Feb 1 opening; current tuition absent"
+    },
+    {
+      "url": "https://www.arvadaco.gov/1112/Camps",
+      "finding": "Feb 2 2027 registration, nature camp themes"
+    },
+    {
+      "url": "https://denverzoo.org/safari-camps/",
+      "finding": "2027 registration dates, pricing pending"
+    },
+    {
+      "url": "https://csuspur.org/camps/",
+      "finding": "2027 January registration planned, exact dates and prices absent"
+    },
+    {
+      "url": "https://wingsmuseum.org/education/winter-camp-2026/",
+      "finding": "Two standard-price $239 winter camps"
+    }
+  ],
+  "candidate_events": 46,
+  "duplicate_candidates": 3,
+  "rejected_events": 16,
+  "held_events": 26,
+  "qualified_events": 1,
+  "known_by_collector": 0,
+  "verified_collector_misses": 0,
+  "submitted_events": 1,
+  "delivered_events": 0,
+  "failed_searches": 0,
+  "account_remaining_usage": "unknown",
+  "qualified_urls": [
+    "https://events.humanitix.com/2027-pikes-peak-international-hill-climb"
+  ],
+  "submission": {
+    "path": "external-inbox/chatgpt/20261130T234755Z.json",
+    "commit": "12e69f43e57299c8457fe126de8ff574d6d96ae7",
+    "readback_verified": true,
+    "actual_delivery": "unknown"
+  },
+  "collector_comparison": {
+    "source_count": 71,
+    "enabled_count": 55,
+    "source_sha": "cccb6669198f22679b7b3d70ea090500988bc336",
+    "queries_sha": "107e43181f5667fcec91d79d8ff4f5293d87bd5c",
+    "comparison_terms": [
+      "Little Shop of Physics",
+      "Pikes Peak International Hill Climb",
+      "Rise of Robotiqs",
+      "Fan Fest",
+      "Dinosaur Green",
+      "Speed! CU Wizards",
+      "Alma Dirt Festival",
+      "Build & Fly Summer Camp",
+      "Majestic View Nature Center",
+      "Winter Chill Camp",
+      "Ridgway Rendezvous",
+      "Douglas County Fair",
+      "Season of Lights",
+      "Pikes Peak Hill Climb"
+    ],
+    "records": [
+      "reports/model-compare.json",
+      "eval/recommend_backfill_all.json",
+      "external-inbox/chatgpt/20261111T000415Z.json",
+      "prior inbox and research log search excerpts"
+    ],
+    "current_run_report": "reports/run.json returned 404; latest collector artifact and Worker DB not accessed; exact overlap and rejection status unknown",
+    "native_event_match": "No positive native collector match in inspected records; prior external inbox does not prove native collection.",
+    "source_gap": "ppihc.org not in 71 configured sources. Prior research held race pending actual ticket prices; no evidence of actual collector miss."
+  },
+  "source_improvements": [
+    {
+      "url": "https://ppihc.org/",
+      "queries": [
+        "Pikes Peak International Hill Climb tickets on sale",
+        "race to the clouds spectator pits carpool ticket release",
+        "Pikes Peak Fan Fest public admission"
+      ],
+      "reason": "Specific release and child FAQ on organizer ticket platform; monitor year-specific booking page, do not rely on legacy 2021 ticket page."
+    },
+    {
+      "url": "https://events.vex.com/",
+      "queries": [
+        "Colorado VEX IQ tournament spectator admission",
+        "Colorado student robotics competition public spectators"
+      ],
+      "reason": "Team registration fee is not spectator admission; require separate evidence."
+    },
+    {
+      "url": "https://bouldercounty.gov/event/take-a-kid-mountain-biking-day/",
+      "queries": [
+        "Boulder County Take a Kid Mountain Biking Day free loaner bikes 2027"
+      ],
+      "reason": "Potential high-value public outdoor skills opportunity; 2027 not yet announced."
+    }
+  ],
+  "candidates": [
+    {
+      "title": "Pikes Peak International Hill Climb 2027 Pits/Turn 1",
+      "status": "qualified",
+      "reason": "Prior held 20261126; current host booking confirms price and eligibility. Release Dec 1 local; family arrival boundary, local residents eligible.",
+      "url": "https://events.humanitix.com/2027-pikes-peak-international-hill-climb/tickets"
+    },
+    {
+      "title": "Pikes Peak Fan Fest June 26 2027",
+      "status": "held",
+      "reason": "Organizer homepage confirms date; detailed page blocked on three open attempts; free status in snippets not independently opened.",
+      "url": "https://ppihc.org/fan-fest/"
+    },
+    {
+      "title": "EAA Boulder Young Eagles",
+      "status": "held",
+      "reason": "2026 sessions expired; 2027 dates not published.",
+      "url": "https://chapters.eaa.org/eaa1627/young-eagles"
+    },
+    {
+      "title": "Colorado Railroad Museum 2027 themed steam-up and free admission series",
+      "status": "held",
+      "reason": "2027 dates TBA; no specific opportunity yet.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Wings veterans coffee Dec 12",
+      "status": "rejected",
+      "reason": "Coffee/social event targeted to veterans and support networks, not rare hands-on experience.",
+      "url": "https://wingsmuseum.org/"
+    },
+    {
+      "title": "Westminster Wonder Lab Dec 5",
+      "status": "rejected",
+      "reason": "Ordinary preschool activity, ages 2-5.",
+      "url": "https://www.westofdenverevents.com/events/wonder-lab-ch-westminster-public-library-westminster-2026-12-05"
+    },
+    {
+      "title": "Hyland Hills Mad Science Dec 3",
+      "status": "rejected",
+      "reason": "Ordinary recurring enrichment class; no exceptional subsidy shown.",
+      "url": "https://coloradokidsguide.com/events/mad-science-of-colorado-nasa-academy-of-future-space-explore-2026"
+    },
+    {
+      "title": "CU Wizards Speed Dec 5",
+      "status": "rejected",
+      "reason": "Previously rejected monthly talk/demo, language-intensive.",
+      "url": "https://events.kin-club.com/boulder-co/events/evt_238d9b3011dcb1097eb7"
+    },
+    {
+      "title": "CSU Little Shop of Physics Mar 7 2027",
+      "status": "duplicate",
+      "reason": "Prior ChatGPT inbox 20261117T234645Z.json.",
+      "url": "https://www.lsop.colostate.edu/open-house/"
+    },
+    {
+      "title": "Dinosaur Green/Yampa 2027 permit lottery",
+      "status": "held",
+      "reason": "Mandatory comparable class III+ experience, technical noncommercial rafting; not straightforward family outing; group equipment and entrance costs extra.",
+      "url": "https://www.recreation.gov/permits/250014"
+    },
+    {
+      "title": "Eagle Cowboys Forever Rodeo mutton bustin",
+      "status": "held",
+      "reason": "Official participation details are 2026 only.",
+      "url": "https://www.cowboysforeverfoundation.org/rodeo-info"
+    },
+    {
+      "title": "Roar Over Rockies Aug 2027",
+      "status": "rejected",
+      "reason": "Montana, not Colorado.",
+      "url": "https://greatfallsairshow.com/"
+    },
+    {
+      "title": "Rise of Robotiqs Feb 27 2027",
+      "status": "held",
+      "reason": "Free registered VEX teams; public spectator admission and access not stated.",
+      "url": "https://events.vex.com/robot-competitions/vex-iq-competition/VE-IQ-27-67164.html"
+    },
+    {
+      "title": "Mines Blaster's Blast Feb 20 2027",
+      "status": "held",
+      "reason": "Team waitlist and $125 registration; spectator admission not stated.",
+      "url": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-27-66939.html"
+    },
+    {
+      "title": "Castle Rock Touch-A-Truck",
+      "status": "held",
+      "reason": "2026 date expired, 2027 date not confirmed.",
+      "url": "https://www.douglasco.gov/fairground-events/touch-a-truck-08222026/"
+    },
+    {
+      "title": "Pikes Peak or Bust Rodeo mutton bustin",
+      "status": "held",
+      "reason": "Only 2026 dates and price confirmed.",
+      "url": "https://www.pikespeakorbust.org/more-details/"
+    },
+    {
+      "title": "Carbondale Wild West Rodeo child riding",
+      "status": "held",
+      "reason": "Recurring Thursdays; 2027 exact registration/price not established.",
+      "url": "https://carbondalerodeo.com/join-us-rodeo/family-fun/"
+    },
+    {
+      "title": "Argonne open house",
+      "status": "rejected",
+      "reason": "Illinois and past 2026 date.",
+      "url": "https://www.anl.gov/article/see-science-in-action-at-argonnes-june-27-open-house"
+    },
+    {
+      "title": "Alma Dirt Festival free kids bike/run June 25",
+      "status": "held",
+      "reason": "12 and under, free registration deadline June 23; listing 1:30 vs narrative 1 PM, arrival boundary; prior held.",
+      "url": "https://www.bikesignup.com/Race/Info/CO/Alma/RaceInTheCloudsAlmaDirtFestival2026"
+    },
+    {
+      "title": "Boulder County Take a Kid Mountain Biking",
+      "status": "held",
+      "reason": "Strong free loaner and skills clinic but Oct 3 2026 past; 2027 not announced.",
+      "url": "https://bouldercounty.gov/event/take-a-kid-mountain-biking-day/"
+    },
+    {
+      "title": "South Park Handmade in Colorado exhibition",
+      "status": "rejected",
+      "reason": "Long-running museum exhibition, not unusual interactive access; no exceptional price for adults.",
+      "url": "https://www.historycolorado.org/exhibit/south-park-handmade-colorado"
+    },
+    {
+      "title": "Crested Butte Devo summer programs",
+      "status": "held",
+      "reason": "Tuition assistance application open, but tuition and household eligibility unverified.",
+      "url": "https://crestedbuttedevo.com/programs/"
+    },
+    {
+      "title": "Ridgway Rendezvous 2027",
+      "status": "rejected",
+      "reason": "Regular summer Saturday train rides, ordinary craft festival; prior rejection.",
+      "url": "https://www.ridgwayrendezvous.com/about"
+    },
+    {
+      "title": "Children's Museum Snow Days",
+      "status": "rejected",
+      "reason": "Recurring seasonal general admission program.",
+      "url": "https://visitdenver.com/things-to-do/fall-winter/festivals-events/new-years-eve-weekend/"
+    },
+    {
+      "title": "Mile High Tree 2026",
+      "status": "rejected",
+      "reason": "Repeated seasonal display, no special access.",
+      "url": "https://visitdenver.com/things-to-do/fall-winter/festivals-events/new-years-eve-weekend/"
+    },
+    {
+      "title": "Mile High Drone Shows 2026",
+      "status": "held",
+      "reason": "Free repeated holiday drone show, not checked against official event-specific prior submissions in this run.",
+      "url": "https://visitdenver.com/things-to-do/fall-winter/festivals-events/new-years-eve-weekend/"
+    },
+    {
+      "title": "Santa in LoHi dog bakery",
+      "status": "rejected",
+      "reason": "Ordinary commercial venue holiday photo event.",
+      "url": "https://www.rallytakesthetrain.com/christmas-events/denver-co"
+    },
+    {
+      "title": "CPW beginner MTB lesson",
+      "status": "held",
+      "reason": "2026 date expired; 2027 schedule not found.",
+      "url": "https://cpw.state.co.us/event/biking/2026/08/beginners-mountain-bike-lesson-level-2"
+    },
+    {
+      "title": "Challenger Season of Lights Dec 12",
+      "status": "duplicate",
+      "reason": "Prior inbox 20261119T235433Z.json.",
+      "url": "https://www.challengercolorado.org/news-events/event-calendar.html/event/2026/12/12/second-saturday-science/583030"
+    },
+    {
+      "title": "Leadville Boom Days 2027",
+      "status": "held",
+      "reason": "2027 specific competition schedule not yet confirmed; prior held.",
+      "url": "https://www.leadvilletwinlakes.com/event/leadville-boom-days-celebration/"
+    },
+    {
+      "title": "Douglas County Fair 2027 youth rodeo",
+      "status": "held",
+      "reason": "2027 fair dates official, exact activity and entry fees unpublished.",
+      "url": "https://douglascountyfairandrodeo.com/schedule/"
+    },
+    {
+      "title": "Erie youth fishing derby",
+      "status": "held",
+      "reason": "FAQ free age 5-12 and first 100 loan/gift rods; no 2027 date.",
+      "url": "https://www.erieco.gov/m/faq"
+    },
+    {
+      "title": "RMAG Build & Fly June 21-25 2027",
+      "status": "held",
+      "reason": "Before arrival, current tuition absent.",
+      "url": "https://www.rockymountainaerogroup.com/summercamp"
+    },
+    {
+      "title": "RMAG Build & Fly July 26-30 2027",
+      "status": "duplicate",
+      "reason": "Prior inbox 20261111T000415Z.json verified; current tuition absent.",
+      "url": "https://www.rockymountainaerogroup.com/summercamp"
+    },
+    {
+      "title": "Wings 2027 summer aerospace camp",
+      "status": "held",
+      "reason": "Only 2026 dates and pricing surfaced.",
+      "url": "https://enrichment.kids/co/denver/air-space-summer-camp"
+    },
+    {
+      "title": "Crestone Music Festival 2027",
+      "status": "held",
+      "reason": "Workshop proposal solicitation, no confirmed visitor activity/prices.",
+      "url": "https://tom-dessain.squarespace.com/get-involved"
+    },
+    {
+      "title": "NMRA 2027 model railroad conventions",
+      "status": "rejected",
+      "reason": "Results are WY/TN/WA, outside Colorado.",
+      "url": "https://www.nmra.org/states/colorado"
+    },
+    {
+      "title": "Wings Sky Explorers Dec 21-23",
+      "status": "rejected",
+      "reason": "Normal $239 camp, no exceptional subsidy.",
+      "url": "https://wingsmuseum.org/education/winter-camp-2026/"
+    },
+    {
+      "title": "Wings Aerospace Makers Lab Dec 28-30",
+      "status": "rejected",
+      "reason": "Normal $239 camp, no exceptional subsidy.",
+      "url": "https://wingsmuseum.org/education/winter-camp-2026/"
+    },
+    {
+      "title": "Denver Zoo Summer Safari 2027",
+      "status": "held",
+      "reason": "Jan 13 public registration, June-Aug dates, 2027 price pending.",
+      "url": "https://denverzoo.org/safari-camps/"
+    },
+    {
+      "title": "Arvada Majestic View 2027 nature camps",
+      "status": "held",
+      "reason": "Feb 2 opening, pricing/age details not fully verified, ordinary summer themes; repo model comparison mentions source only, not proof of event collection.",
+      "url": "https://www.arvadaco.gov/1112/Camps"
+    },
+    {
+      "title": "Arapahoe Flight Club aviation camp",
+      "status": "held",
+      "reason": "Dates align with 2026 weekdays; 2027 dates not confirmed; $749 regular camp.",
+      "url": "https://www.arapahoefc.com/summer-aviation-camp"
+    },
+    {
+      "title": "B-29 Doc Wings tour",
+      "status": "rejected",
+      "reason": "Official page is 2022 past event.",
+      "url": "https://wingsmuseum.org/resources/press-releases/b-29-doc-superfortress-to-soar-into-wings-over-the-rockies/"
+    },
+    {
+      "title": "CSU Spur summer camp 2027",
+      "status": "held",
+      "reason": "January registration plan and scholarship priority, specific dates and fees pending.",
+      "url": "https://csuspur.org/camps/"
+    },
+    {
+      "title": "Wings group tours",
+      "status": "rejected",
+      "reason": "Regular booking minimum 10, not five-person limited event.",
+      "url": "https://wingsmuseum.org/education/groups-and-tours/"
+    },
+    {
+      "title": "Poudre River Fest 2027",
+      "status": "held",
+      "reason": "Only unofficial expected date; official date not established.",
+      "url": "https://www.mountaintimevacationrentals.com/events"
+    }
+  ],
+  "notes": "One web search query record counts as one request; explicit open/click attempts include repeat opens; four in-page finds separately counted. Three Fan Fest opens failed (verification challenge twice, inaccessible www once). Distinct successfully opened official pages counted including legacy/expired pages used to disqualify candidates; these are not 17 fully qualified events. Candidate unit is a specifically screened opportunity or undated related series where no dates are available, not every raw search result; repeated search hits collapsed. Start timestamp from execution context, finish timestamp observed UTC at end of research and before log commit. Earlier-held race newly qualifies because official 2027 Humanitix prices and child rules now published; public release is still upcoming locally. Same-car 2 paid seats $178.94, 3 paid $236.42, 4/5 paid $262.54; children 10 and under free, all need seatbelts. Exact household arrival unknown, mark as arrival boundary/local residents. No code or delivery settings changed. Current workflow external-inbox.yml merges former chatgpt-inbox.yml. No direct Telegram calls, no new bots, no private information."
+}
