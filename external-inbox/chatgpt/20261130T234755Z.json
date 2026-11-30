@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "created_at_utc": "2026-11-30T23:47:55Z",
+  "test": false,
+  "events": [
+    {
+      "title": "2027 Pikes Peak International Hill Climb — Pits & Turn 1 spectator access (ticket release)",
+      "url": "https://events.humanitix.com/2027-pikes-peak-international-hill-climb",
+      "start_date": "2027-06-27",
+      "end_date": "2027-06-27",
+      "time": "7:30 AM MDT race start; ticket sales open December 1, 2026 at 12:00 AM MST; gates 2:30 AM, Pits/Turn 1 recommended arrival 4:30 AM; latest entry 10 AM",
+      "location": "Pikes Peak Highway, 5069 Pikes Peak Hwy, Cascade-Chipita Park, CO",
+      "cost": "Pits & Turn 1 carpool: 2 paying attendees $178.94; 3 $236.42; 4 or 5 $262.54, including listed booking fees. Children 10 and under free per 2027 organizer FAQ; all occupants need seatbelts. No refunds.",
+      "age": "Public spectators including children; 10 and under free per current 2027 FAQ, age 11+ needs ticket. Same vehicle for carpool. High altitude, weather and motor-racing spectator risks.",
+      "audience": "family",
+      "description": "105th annual mountain race with rare public access to competitor pits and up-close race cars and drivers, plus Turn 1 viewing. Pits/Turn 1 permits early departure unlike other zones. Official 2027 ticket release is Dec 1 2026 at midnight MST; online only until 10 AM on race day, subject to availability. Official organizer home https://ppihc.org/ and detailed ticket price https://events.humanitix.com/2027-pikes-peak-international-hill-climb/tickets. Colorado Springs is approximately 80 road miles from Westminster; mountain venue farther. Late-June arrival boundary: useful to local residents, visiting households only if already in Colorado. No actual tickets reserved. Official 2027 FAQ supersedes legacy 2021 page's different child age rule."
+    }
+  ]
+}
