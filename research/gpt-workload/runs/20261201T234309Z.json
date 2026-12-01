@@ -1,0 +1,402 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "started_at_utc": "2026-12-01T23:40:05.817Z",
+  "finished_at_utc": "2026-12-01T23:43:09.831Z",
+  "search_requests": 30,
+  "queries": [
+    "Colorado 2027 summer public free event historic steam threshing machinery demonstration July August festival",
+    "Colorado 2027 free public model aviation competition airport July August RC airshow",
+    "Colorado 2027 summer mine tour special underground open house public Colorado July August",
+    "Colorado 2027 public behind the scenes dam power plant tour special open house summer",
+    "Denver Colorado December 2026 free kids engineering hands on special event robotics open house",
+    "Colorado 2027 summer youth outdoor skills free camp fishing wildlife registration",
+    "Colorado 2027 train special event steam locomotive roundhouse tour July August",
+    "Colorado 2027 summer public kids free rodeo mutton bustin fair registration",
+    "Colorado 2027 summer public free fire rescue open house touch a truck July August",
+    "Colorado 2027 summer free family hands on archaeology excavation event",
+    "Colorado 2027 \"July\" \"free\" \"championship\" spectators drone air model rockets",
+    "Colorado 2027 \"August\" \"free\" \"demonstrations\" steam engine festival Longmont",
+    "Colorado 2027 July August \"free\" \"race\" kids soap box derby Colorado",
+    "Colorado 2027 \"July\" \"free\" \"open house\" observatory telescope Colorado",
+    "Colorado 2027 \"August\" \"free\" \"open house\" aviation airport Colorado",
+    "Colorado 2027 \"July\" \"free\" \"festival\" kayak whitewater competition Colorado",
+    "Colorado 2027 \"July\" \"free\" \"festival\" hot air balloon Colorado",
+    "Colorado 2027 \"July\" \"free\" \"competition\" firefighter lumberjack mining Colorado",
+    "Denver Colorado December 2026 special public tour free factory behind the scenes December",
+    "Colorado 2027 \"summer\" \"registration\" \"free\" youth aviation academy engineering camp Colorado",
+    "Colorado 2027 July August summer event \"2027\" \"airshow\" Colorado air show dates",
+    "Colorado 2027 July August \"2027\" \"fly-in\" Colorado airport",
+    "Colorado 2027 \"2027\" \"free\" \"robotics\" competition Colorado public",
+    "Colorado 2027 \"2027\" \"free\" \"hands-on\" science festival Colorado summer",
+    "Colorado 2027 \"2027\" \"steam\" festival Colorado July August tractor",
+    "Colorado 2027 July August public \"2027\" \"open house\" Colorado university engineering",
+    "Colorado 2027 summer \"2027\" \"free\" \"camp\" kids Colorado aviation",
+    "Colorado 2027 July August \"2027\" \"festival\" \"kayak\" Colorado river",
+    "Colorado 2027 \"2027\" \"championship\" \"free\" spectators Colorado July August cycling",
+    "Colorado 2027 July August \"2027\" \"festival\" \"demonstrations\" Colorado mining"
+  ],
+  "url_read_attempts": 12,
+  "successful_page_reads": 12,
+  "failed_page_reads": 0,
+  "in_page_find_operations": 7,
+  "official_detail_verified": 12,
+  "official_verifications": [
+    {
+      "url": "https://extension.colostate.edu/jefferson/offering/enor-environmental-discovery-camp/",
+      "finding": "2027 dates, Jan 1 registration, $350/week, $50 sibling discount, grades 4–8"
+    },
+    {
+      "url": "https://nationalwestern.com/rodeos/mutton-bustin/",
+      "finding": "2027 Jan 9–24, registration open, ages 5–7 and <=55 pounds; fee not stated"
+    },
+    {
+      "url": "https://coloradotu.org/youthcamp/",
+      "finding": "2027 June 13–19 Almont, ages 14–18; 2027 cost pending"
+    },
+    {
+      "url": "https://bouldercolorado.gov/services/junior-ranger-program",
+      "finding": "Paid summer employment age 14–17, March 1 applications"
+    },
+    {
+      "url": "https://www.colorado.edu/sciencediscovery/teen-science-cafe",
+      "finding": "December dates and future monthly schedule; high school only"
+    },
+    {
+      "url": "https://www.unco.edu/nhs/centers-institutes/mathematics-science-teaching-institute/science-fair/",
+      "finding": "Feb 11 2027, public admission not established"
+    },
+    {
+      "url": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-27-66939.html",
+      "finding": "Feb 20 2027, team price $125; spectator terms unverified"
+    },
+    {
+      "url": "https://erieballoonfestival.com/",
+      "finding": "July 9–11 2027 free admission and parking; prior submission"
+    },
+    {
+      "url": "https://www.lsop.colostate.edu/open-house/",
+      "finding": "March 7 2027 free all ages; prior submission"
+    },
+    {
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/",
+      "finding": "2027 steam-up special dates TBA"
+    },
+    {
+      "url": "https://www.coloradospringssports.org/events/rockymountainstategames/",
+      "finding": "July 16–18 2027; event-specific conditions unresolved"
+    },
+    {
+      "url": "https://events.vex.com/robot-competitions/vex-iq-competition/VE-IQ-27-67164.html",
+      "finding": "Feb 27 2027 free team event, no slots, spectator conditions unverified"
+    }
+  ],
+  "candidate_events": 43,
+  "duplicate_candidates": 3,
+  "rejected_events": 23,
+  "held_events": 17,
+  "qualified_events": 0,
+  "known_by_collector": 0,
+  "verified_collector_misses": 0,
+  "submitted_events": 0,
+  "delivered_events": 0,
+  "failed_searches": 0,
+  "account_remaining_usage": "unknown",
+  "qualified_urls": [],
+  "candidates": [
+    {
+      "title": "Wild West Days 2027",
+      "status": "held",
+      "reason": "2027 date TBA; 2026 price not carried forward",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Small Wonders Weekend 2027",
+      "status": "held",
+      "reason": "2027 date TBA",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Harvest Haunt Express 2027",
+      "status": "held",
+      "reason": "2027 date TBA",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "River Conservation and Fly Fishing Camp",
+      "status": "held",
+      "reason": "June 13–19 2027 Almont; ages 14–18, before family arrival; price/application dates not published",
+      "url": "https://coloradotu.org/youthcamp/"
+    },
+    {
+      "title": "MY Denver LEGO Robotics Wash Park",
+      "status": "rejected",
+      "reason": "Dec 4–18 recurring introductory class; registration unavailable in listing",
+      "url": "https://www.activekids.com/denver-co/stem/classes/myd-my-denver-lego-robotics-wash-park-2026"
+    },
+    {
+      "title": "MY Denver LEGO Robotics Athmar",
+      "status": "rejected",
+      "reason": "Nov 30–Dec 14 recurring introductory class, already started",
+      "url": "https://www.activekids.com/denver-co/stem/classes/myd-my-denver-lego-robotics-athmar-2026"
+    },
+    {
+      "title": "National Western Stock Show In-Rodeo Mutton Bustin",
+      "status": "held",
+      "reason": "Jan 9–24 2027 registration open, ages 5–7 as of Jan 1, <=55 lb; fee and individual performance assignment not stated; local residents before family arrival",
+      "url": "https://nationalwestern.com/rodeos/mutton-bustin/"
+    },
+    {
+      "title": "NASA Academy of Future Space Explorers",
+      "status": "rejected",
+      "reason": "Recurring commercial science class; listing inconsistent about event ending",
+      "url": "https://coloradokidsguide.com/events/mad-science-of-colorado-nasa-academy-of-future-space-explore-2026"
+    },
+    {
+      "title": "Freaky Physics",
+      "status": "rejected",
+      "reason": "$99 ordinary commercial after-school series already underway",
+      "url": "https://www.active.com/denver-co/science/camp/freaky-physics-2026"
+    },
+    {
+      "title": "Left Hand Outdoor Challenge 2026–27",
+      "status": "rejected",
+      "reason": "Applications closed Aug 12 2026; age 14–18; next season not announced",
+      "url": "https://bouldercounty.gov/open-space/get-involved/left-hand-outdoor-challenge/"
+    },
+    {
+      "title": "Yesteryear Farm Show",
+      "status": "held",
+      "reason": "Old Aug 22 listing not verified for 2027",
+      "url": "https://oldirongarage.com/event/yesteryear-farm-show-2/"
+    },
+    {
+      "title": "Boulder Junior Ranger summer employment",
+      "status": "rejected",
+      "reason": "Paid job for ages 14–17; not public recreation; family children below age range",
+      "url": "https://bouldercolorado.gov/services/junior-ranger-program"
+    },
+    {
+      "title": "Pikes Peak or Bust Mutton Bustin",
+      "status": "held",
+      "reason": "Official July 2026 schedule only, 2027 details missing",
+      "url": "https://www.pikespeakorbust.org/more-details/mutton-bustin-fan-zone-and-vendors/"
+    },
+    {
+      "title": "DMNS Home School Day Dec 1",
+      "status": "rejected",
+      "reason": "Same-day listing, homeschool qualification and ordinary admission; no special experience established",
+      "url": "https://ma.to/event/home-school-day-at-the-museum-01-dec-2026"
+    },
+    {
+      "title": "CPW Junior Ranger Academy",
+      "status": "held",
+      "reason": "2026 full with waitlist; no 2027 schedule",
+      "url": "https://cpw.state.co.us/event/education/2026/07/junior-ranger-academy-full-waitlist"
+    },
+    {
+      "title": "Colorado Railroad Museum Spring Break 2027",
+      "status": "held",
+      "reason": "Dates and themes TBA; normal-price rides",
+      "url": "https://coloradorailroadmuseum.org/youth-and-families/"
+    },
+    {
+      "title": "International Archaeology Day",
+      "status": "held",
+      "reason": "Oct 17 2026 expired; 2027 not posted",
+      "url": "https://www.artsandvenuesdenver.com/events/detail/international-archaeology-day"
+    },
+    {
+      "title": "Victor Lowell Thomas Museum gold panning",
+      "status": "rejected",
+      "reason": "Ordinary seasonal admission; cemetery special tour 2027 date not posted",
+      "url": "https://victormuseum.com/"
+    },
+    {
+      "title": "ENOR Environmental Discovery Camp",
+      "status": "rejected",
+      "reason": "Jan 1 registration, June 28–July 2 and July 12–16 family window; grades 4–8, $350/week $50 sibling discount, scholarships possible but not confirmed; no exceptional price/rare access established",
+      "url": "https://extension.colostate.edu/jefferson/offering/enor-environmental-discovery-camp/"
+    },
+    {
+      "title": "Castle Rock Touch-A-Truck",
+      "status": "held",
+      "reason": "2026 Aug 22 past; 2027 not verified",
+      "url": "https://www.douglasco.gov/fairground-events/touch-a-truck-08222026/"
+    },
+    {
+      "title": "Eagle Stars Stripes & Rodeo",
+      "status": "held",
+      "reason": "July 2 2027; 6pm signups for mutton bustin/calf scramble; fees and age unverified",
+      "url": "https://vailvalleypartnership.growthzoneapp.com/communitycalendar/Details/cowboys-forever-foundation-rodeo-series-stars-stripes-rodeo-2006187?sourceTypeId=Website"
+    },
+    {
+      "title": "South Park Archaeology Day",
+      "status": "held",
+      "reason": "Prior-year July 12 event passed; no 2027 date",
+      "url": "https://exploreparkcounty.com/event/archaeology-day/"
+    },
+    {
+      "title": "Chamberlin Observatory Jan 16 open house",
+      "status": "rejected",
+      "reason": "Monthly recurring open house and copied July text inconsistent with date",
+      "url": "https://www.denverastro.org/events/open-house-01-16-27/"
+    },
+    {
+      "title": "Chamberlin Observatory Dec 12 listing",
+      "status": "rejected",
+      "reason": "Conflicting Oct 17 and July 18 dates on December URL; recurring",
+      "url": "https://www.denverastro.org/events/open-house-12-12-26-2/"
+    },
+    {
+      "title": "Bibamba chocolate factory tour",
+      "status": "rejected",
+      "reason": "Recurring commercial tour",
+      "url": "https://www.goingson.co/greaterdenver/edgewater/edgewater-public-market/chocolate-factory-tour-and-guided-tasting-2026-12-13"
+    },
+    {
+      "title": "Denver Mint tour",
+      "status": "rejected",
+      "reason": "Routine free tour, not one-off opening",
+      "url": "https://www.usmint.gov/about/tours-and-locations/denver/tour-denver-mint"
+    },
+    {
+      "title": "Roar Over the Rockies",
+      "status": "rejected",
+      "reason": "Great Falls Montana outside Colorado scope",
+      "url": "https://greatfallsairshow.com/"
+    },
+    {
+      "title": "Santa's Factory bingo",
+      "status": "rejected",
+      "reason": "Ordinary recurring bingo at commercial venue",
+      "url": "https://www.eventbrite.com/e/bingo-with-mrs-claus-at-santas-factory-tickets-2005052533101"
+    },
+    {
+      "title": "Never Summer snowboard factory tour",
+      "status": "rejected",
+      "reason": "Recurring tours, same-day listing; no new special access shown",
+      "url": "https://venunite.com/events/never-summer-industries-factory-tour-42"
+    },
+    {
+      "title": "Summer Sizzler kids dash",
+      "status": "rejected",
+      "reason": "Ordinary running event, free without merchandise only",
+      "url": "https://www.paddlesignup.com/Race/Events/CO/Denver/SummerSizzlerDenver"
+    },
+    {
+      "title": "Erie Balloon Festival",
+      "status": "duplicate",
+      "reason": "Prior inbox 20261031T232318Z.json; 2027 July 9–11 reconfirmed",
+      "url": "https://erieballoonfestival.com/"
+    },
+    {
+      "title": "Seed & Smith grow tour",
+      "status": "rejected",
+      "reason": "Routine commercial adult-only tour",
+      "url": "https://seedandsmith.com/book-a-grow-tour/"
+    },
+    {
+      "title": "Rocky Mountain State Games",
+      "status": "held",
+      "reason": "July 16–18 2027 announced; sport-specific public participation, prices and registration not confirmed",
+      "url": "https://www.coloradospringssports.org/events/rockymountainstategames/"
+    },
+    {
+      "title": "SCCA Freedom Sprints",
+      "status": "duplicate",
+      "reason": "Prior inbox 20261126T235417Z.json; public pits access previously submitted",
+      "url": "https://www.coloradoscca.org/event/2027-freedom-sprints/"
+    },
+    {
+      "title": "CSU Little Shop of Physics Open House",
+      "status": "duplicate",
+      "reason": "Prior inbox 20261117T234645Z.json; 2027 March 7 reconfirmed",
+      "url": "https://www.lsop.colostate.edu/open-house/"
+    },
+    {
+      "title": "CU Teen Science Cafe Dec 3 and 10 plus Jan-Apr series",
+      "status": "rejected",
+      "reason": "Free high school only; recurring discussion format, no rare access; family children below age range",
+      "url": "https://www.colorado.edu/sciencediscovery/teen-science-cafe"
+    },
+    {
+      "title": "Rise of Robotiqs Level Up Tournament",
+      "status": "held",
+      "reason": "Feb 27 2027 team slots 0; public spectator eligibility not established",
+      "url": "https://events.vex.com/robot-competitions/vex-iq-competition/VE-IQ-27-67164.html"
+    },
+    {
+      "title": "Colorado School of Mines Blaster's Blast",
+      "status": "held",
+      "reason": "Feb 20 2027 high school teams $125; public spectator terms unverified",
+      "url": "https://events.vex.com/robot-competitions/vex-robotics-competition/VE-V5-27-66939.html"
+    },
+    {
+      "title": "Eagle Lake Counselor-in-Training",
+      "status": "rejected",
+      "reason": "Ages 16–17 five-week religious leadership program; family age mismatch",
+      "url": "https://fireflysummer.com/events/eagle-lake-camps-counselor-in-training-cit-at-overnight"
+    },
+    {
+      "title": "Camp Spirit Colorado",
+      "status": "rejected",
+      "reason": "Restricted medical eligibility, applications closed",
+      "url": "https://butterflychildrenfund.org/camp-spirit-colorado/"
+    },
+    {
+      "title": "Longs Peak Science and Engineering Fair",
+      "status": "held",
+      "reason": "Feb 11 2027 school regional competition; general spectator admission and cost not confirmed",
+      "url": "https://www.unco.edu/nhs/centers-institutes/mathematics-science-teaching-institute/science-fair/"
+    },
+    {
+      "title": "Badger Steam & Gas Engine Club show",
+      "status": "rejected",
+      "reason": "Wisconsin, outside Colorado",
+      "url": "https://badgersteamandgas.com/"
+    },
+    {
+      "title": "Glacier View Ranch summer camp",
+      "status": "rejected",
+      "reason": "Ordinary paid camp $500 nonmember tween session; limited age fit",
+      "url": "https://www.rmcyouth.org/campsessions"
+    }
+  ],
+  "collector_comparison": {
+    "sources_total": 71,
+    "sources_active": 55,
+    "queries_checked": true,
+    "collector_operational_db": "unknown",
+    "latest_run_artifact": "unknown",
+    "known_by_collector_actual": "unknown",
+    "collector_rejection_actual": "unknown",
+    "prior_external_submissions_verified": 3,
+    "duplicate_evidence": [
+      "external-inbox/chatgpt/20261031T232318Z.json",
+      "external-inbox/chatgpt/20261117T234645Z.json",
+      "external-inbox/chatgpt/20261126T235417Z.json"
+    ],
+    "workflow": "The requested .github/workflows/chatgpt-inbox.yml returned 404 twice; current .github/workflows/external-inbox.yml explicitly replaces it and triggers on external-inbox/**/*.json. docs/ISSUE-20.md confirms migration. No changes made."
+  },
+  "source_improvements": [
+    {
+      "url": "https://nationalwestern.com/rodeos/mutton-bustin/",
+      "reason": "Specific youth participation page, existing parent source disabled; monitor fee/performance confirmation"
+    },
+    {
+      "url": "https://coloradotu.org/youthcamp/",
+      "reason": "Specific outdoor conservation camp; monitor pricing, eligibility for older local teens"
+    },
+    {
+      "url": "https://www.unco.edu/nhs/centers-institutes/mathematics-science-teaching-institute/science-fair/",
+      "reason": "Regional school competition, verify public exhibit viewing before recommending"
+    }
+  ],
+  "query_improvements": [
+    "mutton bustin registration fee",
+    "public viewing science fair",
+    "steam threshing demonstration Colorado"
+  ],
+  "notes": "30 actual independent web search queries in 3 batches; 12 explicit page opens and 7 in-page find operations, with GitHub connector reads counted separately. Candidate count is manually screened distinct event/program groups, repeated result pages collapsed; not raw SERP hits. Official pages opened include negative/incomplete findings, not confirmed eligible events. No new qualifying event; no inbox file and no Telegram call. Actual operational collector discovery, drop and delivery totals unavailable; zero means zero proven, not proof of absence. Existing code/settings untouched. Distance verification not completed for held/excluded candidates; no event submitted. No source or query change."
+}
