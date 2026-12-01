@@ -20,6 +20,10 @@
 -105.09149
 ],
 "apex ice arena|fort collins": null,
+"blue arena|loveland": [
+40.44412,
+-104.98941
+],
 "bmp blessed miguel pro, 3050 w 76th ave, westminster|westminster": [
 39.83384,
 -105.02624
@@ -31,6 +35,11 @@
 "cadet west gym|usafa": [
 38.99124,
 -104.85883
+],
+"campus sites|": null,
+"campus site|": [
+39.74115,
+-105.00727
 ],
 "clune arena, usafa|colorado springs": [
 38.99124,
@@ -95,6 +104,10 @@
 "horizon high school, thornton|thornton": [
 39.9442,
 -104.92621
+],
+"kansas city, mo.|kansas city": [
+39.25571,
+-94.51672
 ],
 "legacy high school, broomfield|broomfield": [
 39.94551,
@@ -168,6 +181,7 @@
 40.01013,
 -105.26903
 ],
+"the orleans arena|las vegas": null,
 "thornton high school, thornton|thornton": [
 39.8664,
 -104.98052
@@ -183,5 +197,9 @@
 "west - st. thomas|charlotte amalie": [
 39.47429,
 -100.7486
+],
+"west valley city, utah|west valley city": [
+40.69679,
+-111.9867
 ]
 }
