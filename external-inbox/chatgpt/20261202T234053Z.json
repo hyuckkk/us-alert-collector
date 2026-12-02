@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "created_at_utc": "2026-12-02T23:40:53.660Z",
+  "test": false,
+  "events": [
+    {
+      "title": "2027 Rooftop Rodeo Family Night — Discounted Admission and Mutton Bustin Opportunity",
+      "url": "https://www.rooftoprodeo.com/rodeo-tickets.html",
+      "start_date": "2027-07-05",
+      "end_date": "2027-07-05",
+      "time": "5:00 PM gates; 6:45 PM pre-show; 7:00 PM rodeo (MDT)",
+      "location": "Estes Park Events Complex, Granny May Arena, 1125 Rooftop Way, Estes Park, CO 80517",
+      "cost": "General admission $29.59/adult, $8.60/child age 3–12 on July 5 (regular child $21.19), under 3 free; 2 adults + 3 children age 3–12 $84.98 including fees vs $122.75 regular. Optional Mutton Bustin $30 per eligible entrant plus rodeo admission ($114.98 total with one entrant in example family).",
+      "age": "Public, all ages; discounted child tickets ages 3–12. Optional Mutton Bustin ages 5–8, weight 55 lb or less on event day; helmet and vest provided; closed-toe shoes, long sleeves and pants required.",
+      "audience": "family",
+      "description": "Town of Estes Park annual western rodeo, one-night family discount of about 59% per child; public tickets went on sale Nov 24 2026 at 10 AM MST, official ticket portal https://www.rodeoticket.com/rodeos/rooftop-rodeo/2027/tickets (live inventory not confirmed). Optional actual sheep riding: https://www.rooftoprodeo.com/mutton-bustin.html announces online entry April 1 2027 at 10 AM local, maximum 10 contestants per night, nonrefundable $30 fee, check-in by 5:30 PM. Eligibility must be checked independently. About 56 road miles / 90 km from Westminster city to Estes Park. Prior independent research held the rodeo pending dates and prices; no positive existing submission match in inspected GitHub search; native collector completeness unknown. Optional behind-chutes tour has unverified price and is not included."
+    }
+  ]
+}
