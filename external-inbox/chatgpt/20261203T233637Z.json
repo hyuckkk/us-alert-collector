@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "created_at_utc": "2026-12-03T23:36:37.191Z",
+  "test": false,
+  "events": [
+    {
+      "title": "Colorado Youth Outdoors 2027 Family Fishing Derby — One-Day Public Pond Access",
+      "url": "https://www.coloradoyo.org/events/",
+      "start_date": "2027-06-19",
+      "end_date": "2027-06-19",
+      "time": "Morning fishing, lunch around noon (America/Denver); precise start/end times not yet published",
+      "location": "Colorado Youth Outdoors, 4927 E County Road 36, Fort Collins, CO 80528, USA; entrance on Kechter Road",
+      "cost": "$5/person, children 5 and under free; five people aged 6+ = $25 total including fishing, available loan equipment, hamburger lunch and one raffle ticket each. Travel extra.",
+      "age": "All ages welcome; public access, no fishing license required for this event. Catch and release only; no live bait.",
+      "audience": "family",
+      "description": "One day each year when CYO opens its normally nonpublic ponds to the public. Loan equipment and instructors available; $5 includes lunch and raffle ticket. Organizer now explicitly confirms June 19, 2027 and registration opens May 2027; exact opening day, registration deadline, start time and capacity not yet published. Before late-June household arrival, suitable for local residents. Westminster to Fort Collins city-level road reference approximately 58–61 miles, exact ZIP-to-site route unverified. Official source https://www.coloradoyo.org/events/ and location https://www.coloradoyo.org/contact-us/fort-collins/."
+    }
+  ]
+}
