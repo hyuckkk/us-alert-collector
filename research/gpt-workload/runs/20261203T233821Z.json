@@ -1,0 +1,384 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "started_at_utc": "2026-12-03T23:33:57.454Z",
+  "finished_at_utc": "2026-12-03T23:38:21.795Z",
+  "search_requests": 39,
+  "queries": [
+    "Colorado 2027 air show airport open house free September Longmont airshow 2027",
+    "Colorado 2027 free kids flight young eagles rally dates summer",
+    "Colorado 2027 summer public open house science laboratory observatory tour hands on",
+    "Colorado 2027 kids free fishing festival youth outdoor skills registration",
+    "Colorado 2027 railroad special event steam locomotive roundhouse tour summer",
+    "Colorado 2027 national park permit lottery special tours Colorado December registration",
+    "Colorado 2027 free public robotics competition student summer festival",
+    "Colorado December 2026 public open house airport fire station special hands on kids Denver",
+    "Colorado 2027 rocketry launch public spectators SCORE Tripoli Colorado",
+    "Colorado 2027 summer free youth aviation camp registration Colorado",
+    "site:coloradofirst.org/event 2027 Colorado FIRST robotics regional spectators free Denver",
+    "Colorado 2027 \"open house\" \"free\" airport airshow museum summer 2027",
+    "Colorado 2027 \"free\" \"hands-on\" festival July August Colorado science",
+    "Colorado 2027 \"free\" \"kids\" \"registration\" outdoor festival July August",
+    "Colorado 2027 steam train \"special\" locomotive photo charter public event",
+    "Colorado 2027 \"free\" \"spectators\" championship unusual summer competition",
+    "Colorado 2027 \"open house\" observatory summer public astronomy telescope",
+    "Colorado 2027 \"free\" \"try\" outdoor sports festival kids July August",
+    "Colorado 2027 national park special permit lottery black canyon dinosaur guided tour December",
+    "Broomfield Colorado kids fishing derby 2027 April May date free equipment",
+    "2027 Colorado July August special event model train railfan steam excursion 2027 Colorado",
+    "2027 Colorado July August \"free\" \"festival\" \"hands-on\" Colorado kids outdoor",
+    "2027 Colorado summer \"open house\" aviation public airport Colorado",
+    "2027 Colorado summer \"free\" youth mountain bike race registration festival Colorado",
+    "2027 Colorado free public dragon boat race festival July August",
+    "2027 Colorado \"free\" \"spectators\" July August race festival Colorado",
+    "2027 Colorado July August special tours mine dam power plant public open house",
+    "Broomfield 2027 spring program guide fishing derby site:broomfield.org",
+    "Westminster Colorado to Tom Frost Reservoir Broomfield distance 80234",
+    "Colorado FIRST 2027 robotics competition spectators free Colorado regional Denver",
+    "Broomfield 2027 kids fishing derby May 1 registration phone Tom Frost Reservoir Broomfield Colorado",
+    "Broomfield Tom Frost Reservoir address Westminster 80234 distance",
+    "Broomfield 2027 spring program guide December 3 December 17 registration phone B-REx Broomfield",
+    "Colorado 2027 summer national park lottery permits Maroon Bells Conundrum Hot Springs reservation 2027 release dates",
+    "Colorado 2027 July August special event air show steam train festival free public Colorado official 2027",
+    "2027 Colorado outdoor festival free kids gear fishing archery July 2027 official",
+    "Colorado 2027 summer free kids camp aviation aerospace registration scholarship Colorado 2027",
+    "Westminster Colorado to Fort Collins Colorado road distance miles Colorado Youth Outdoors 4927 East County Road 36",
+    "Colorado Youth Outdoors Family Fishing Derby June 19 2027 registration Colorado"
+  ],
+  "url_read_attempts": 37,
+  "successful_page_reads": 35,
+  "failed_page_reads": 2,
+  "official_detail_verified": 27,
+  "official_detail_urls": [
+    "https://fliphtml5.com/hutyb/2027-Spring-Program-Guide-for-B-REx/",
+    "https://cobroomfieldweb.myvscloud.com/webtrac/web/iteminfo.html?FMID=360193631&Module=AR",
+    "https://www.broomfield.org/4151/Fishing-Derby",
+    "https://frc-events.firstinspires.org/2027/code",
+    "https://www.slvmodelers.org/rocketry/ldrs-45",
+    "https://www.eaa301.org/young-eagles",
+    "https://www.colorado.edu/center/spacegrant/statewide-programs/cosgc-design-challenges/colorado-robotics-challenge",
+    "https://runscore.runsignup.com/Race/Events/CO/Alma/RaceInTheCloudsAlmaDirtFestival2026",
+    "https://www.almafoundation.com/race-in-the-clouds/",
+    "https://www.tripolicolorado.org/launch-info/launch-info.html",
+    "https://tripolisoutherncolorado.com/tra-so-col-info-pages",
+    "https://coloradorailroadmuseum.org/timetable/train-rides/",
+    "https://www.flydenver.com/business-and-community/ceea/career-pathways/getting-your-wings/",
+    "https://events.vex.com/robot-competitions/vex-iq-competition/VE-IQ-27-67164.html",
+    "https://www.denverastro.org/events/open-house-01-16-27/",
+    "https://www.lsop.colostate.edu/open-house/",
+    "https://sustainablelivingassociation.org/earth-day-fort-collins/",
+    "https://www.longmontairportcommunity.com/events-details/2027-longmont-airport-airshow-and-expo",
+    "https://cobroomfieldweb.myvscloud.com/webtrac/web/search.html?category=green&display=detail&module=AR",
+    "https://www.coloradoyo.org/events/",
+    "https://www.rockymountainaerogroup.com/summercamp",
+    "https://www.visitmaroonbells.com/",
+    "https://www.cortezco.gov/1011/The-Cortez-Outdoor-Discovery-Expo",
+    "https://www.axs.com/events/1722471/international-sportsmen-s-expo-2027-tickets",
+    "https://csuspur.org/camps/",
+    "https://wyrulec.com/cooperative-youth-leadership-camp",
+    "https://mvcranefest.org/"
+  ],
+  "additional_general_pages_read": [
+    "https://www.longmontairportcommunity.com/events",
+    "https://scronline.net/",
+    "https://ncrocketry.club/about-us/frequently-asked-questions/"
+  ],
+  "failed_page_read_urls": [
+    "https://coloradofirst.org/event/stem-school-highlands-ranch-first-lego-league-explore-festival-2027/",
+    "https://coloradofirst.org/programs/frc/frc-regional-event-information/"
+  ],
+  "candidate_events": 44,
+  "duplicate_candidates": 2,
+  "rejected_events": 16,
+  "held_events": 25,
+  "qualified_events": 1,
+  "known_by_collector": 0,
+  "verified_collector_misses": 0,
+  "submitted_events": 1,
+  "delivered_events": 0,
+  "failed_searches": 0,
+  "account_remaining_usage": "unknown",
+  "qualified_urls": [
+    "https://www.coloradoyo.org/events/"
+  ],
+  "candidates": [
+    {
+      "title": "Broomfield Kids' Fishing Derby",
+      "status": "held",
+      "reason": "May 1 2027, 6–12, free instruction/poles/bait, 8/9/10 AM; registration portal shows available but item disallows WebTrac/mobile and date field blank; public derby page still 2026. Exact registration mechanism and distance not confirmed.",
+      "url": "https://fliphtml5.com/hutyb/2027-Spring-Program-Guide-for-B-REx/"
+    },
+    {
+      "title": "LDRS 45",
+      "status": "held",
+      "reason": "June 10–14 2027; Nov 29 update says lease expected by year end; site and spectator price unknown.",
+      "url": "https://www.slvmodelers.org/rocketry/ldrs-45"
+    },
+    {
+      "title": "Longmont Airport Airshow",
+      "status": "held",
+      "reason": "Sep 11 2027 free listing but identical 11:30 PM start/end placeholders, program unannounced.",
+      "url": "https://www.longmontairportcommunity.com/events-details/2027-longmont-airport-airshow-and-expo"
+    },
+    {
+      "title": "EAA 301 Young Eagles",
+      "status": "held",
+      "reason": "Free ages 8–17, 2027 dates not posted.",
+      "url": "https://www.eaa301.org/young-eagles"
+    },
+    {
+      "title": "DEN Project Takeoff",
+      "status": "held",
+      "reason": "2026 date past; next dates unknown.",
+      "url": "https://www.flydenver.com/business-and-community/ceea/career-pathways/getting-your-wings/"
+    },
+    {
+      "title": "Colorado Robotics Challenge",
+      "status": "rejected",
+      "reason": "Apr 10 2027, participating students at affiliated institutions only; public viewing not advertised.",
+      "url": "https://www.colorado.edu/center/spacegrant/statewide-programs/cosgc-design-challenges/colorado-robotics-challenge"
+    },
+    {
+      "title": "STEM School Highlands Ranch FIRST LEGO League Explore",
+      "status": "held",
+      "reason": "Apr 17 2027, search excerpt says free subject to school guidelines; detail open failed.",
+      "url": "https://coloradofirst.org/event/stem-school-highlands-ranch-first-lego-league-explore-festival-2027/"
+    },
+    {
+      "title": "Pikes Peak FRC Regional",
+      "status": "held",
+      "reason": "Mar 5–7 2027, local detail read failed; public schedule/price unknown.",
+      "url": "https://coloradofirst.org/programs/frc/frc-regional-event-information/"
+    },
+    {
+      "title": "Denver FRC Regional",
+      "status": "held",
+      "reason": "National Apr 7–10 vs local Apr 9–12 conflict; public schedule/price not verified.",
+      "url": "https://frc-events.firstinspires.org/2027/code"
+    },
+    {
+      "title": "Rise of Robotiqs",
+      "status": "held",
+      "reason": "Feb 27 2027 team entry free; spectator admission unknown.",
+      "url": "https://events.vex.com/robot-competitions/vex-iq-competition/VE-IQ-27-67164.html"
+    },
+    {
+      "title": "SCORE recurring rocket launches",
+      "status": "held",
+      "reason": "2027 dates available, public spectator costs/age specifics not stated; weather dependent; series screened once.",
+      "url": "https://tripolisoutherncolorado.com/tra-so-col-info-pages"
+    },
+    {
+      "title": "Tripoli Colorado launches",
+      "status": "held",
+      "reason": "Weather-dependent recurring launches; visitor welcome but organizer cautions unsuitable for small children; specific 2027 event/date not verified.",
+      "url": "https://www.tripolicolorado.org/launch-info/launch-info.html"
+    },
+    {
+      "title": "Northern Colorado Rocketry launches",
+      "status": "held",
+      "reason": "Spectators including children generally attend, larger spring/fall launches; special 2027 dates/cost not confirmed.",
+      "url": "https://ncrocketry.club/about-us/frequently-asked-questions/"
+    },
+    {
+      "title": "Railroad Museum Small Wonders Weekend",
+      "status": "held",
+      "reason": "Hands-on model train operation; 2027 date TBD.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Railroad Museum Wild West Days",
+      "status": "held",
+      "reason": "Steam locomotive and gold panning demos; 2027 date TBD.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Railroad Museum Harvest Haunt",
+      "status": "held",
+      "reason": "2027 date TBD; regular prices.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Little Shop of Physics Open House",
+      "status": "duplicate",
+      "reason": "Prior inbox directly reread: external-inbox/chatgpt/20261117T234645Z.json.",
+      "url": "https://www.lsop.colostate.edu/open-house/"
+    },
+    {
+      "title": "Chamberlin Observatory open house",
+      "status": "rejected",
+      "reason": "Monthly event, conflicting Jan 16/July 18 dates.",
+      "url": "https://www.denverastro.org/events/open-house-01-16-27/"
+    },
+    {
+      "title": "Alma Pedal & Dash Bash",
+      "status": "held",
+      "reason": "Free 12 and under June 25, registration June 23 deadline; prior held, organizer date/time inconsistent; before household arrival.",
+      "url": "https://www.almafoundation.com/race-in-the-clouds/"
+    },
+    {
+      "title": "ALMAGeddon winter triathlon",
+      "status": "rejected",
+      "reason": "Jan 16 advanced high-altitude winter endurance event; specialized equipment, not high-value accessible general opportunity.",
+      "url": "https://www.almafoundation.com/race-in-the-clouds/"
+    },
+    {
+      "title": "Fort Collins Earth Day",
+      "status": "rejected",
+      "reason": "Apr 24 2027 free bug zoo and activities but ordinary community festival without sufficiently rare opportunity.",
+      "url": "https://sustainablelivingassociation.org/earth-day-fort-collins/"
+    },
+    {
+      "title": "DEN CATS",
+      "status": "rejected",
+      "reason": "Routine airport therapy-animal passenger programming.",
+      "url": "https://www.flydenver.com/at-the-airport/passenger-events/"
+    },
+    {
+      "title": "DEN Classic Carolers",
+      "status": "rejected",
+      "reason": "Routine passenger entertainment.",
+      "url": "https://www.flydenver.com/at-the-airport/passenger-events/"
+    },
+    {
+      "title": "DEN Santa Sightings",
+      "status": "rejected",
+      "reason": "Routine seasonal passenger entertainment; dates grouped.",
+      "url": "https://www.flydenver.com/at-the-airport/passenger-events/"
+    },
+    {
+      "title": "DEN Electric Violinist",
+      "status": "rejected",
+      "reason": "Routine passenger entertainment.",
+      "url": "https://www.flydenver.com/at-the-airport/passenger-events/"
+    },
+    {
+      "title": "DEN Air Glow",
+      "status": "rejected",
+      "reason": "Airport display, no rare direct opportunity; calendar date Nov 17 already past.",
+      "url": "https://www.flydenver.com/at-the-airport/passenger-events/"
+    },
+    {
+      "title": "Maroon Bells parking/shuttle reservations",
+      "status": "held",
+      "reason": "2027 release in February, exact day not announced; $10 vehicle parking plus possible fee vs shuttle $16 adult/$10 child; check release.",
+      "url": "https://www.visitmaroonbells.com/"
+    },
+    {
+      "title": "Conundrum Hot Springs wilderness permit",
+      "status": "held",
+      "reason": "Unofficial Feb 15 date; 2027 official permit release date unverified, demanding wilderness hike.",
+      "url": "https://www.recreation.gov/"
+    },
+    {
+      "title": "Cortez Outdoor Discovery Expo",
+      "status": "held",
+      "reason": "June 5 2027 3–6 PM hands-on workshops and fishing derby; price and registration details not announced; far from Westminster.",
+      "url": "https://www.cortezco.gov/1011/The-Cortez-Outdoor-Discovery-Expo"
+    },
+    {
+      "title": "Denver International Sportsmen's Expo",
+      "status": "held",
+      "reason": "Jan 7–10 2027, children <=15 free and youth fishing pond, adult total not verified; official ticket schedule has typo.",
+      "url": "https://www.axs.com/events/1722471/international-sportsmen-s-expo-2027-tickets"
+    },
+    {
+      "title": "CSU Spur summer camps",
+      "status": "held",
+      "reason": "2027 registration January, scholarships possible; 2027 schedule/tuition not published.",
+      "url": "https://csuspur.org/camps/"
+    },
+    {
+      "title": "RMAG Build & Fly June session",
+      "status": "held",
+      "reason": "June 21–25 2027, ages 10–16, opens Feb 1; tuition absent.",
+      "url": "https://www.rockymountainaerogroup.com/summercamp"
+    },
+    {
+      "title": "RMAG Build & Fly July session",
+      "status": "duplicate",
+      "reason": "July 26–30; prior submitted inbox 20261111T000415Z.json confirmed via GitHub search and previous log; current price not stated.",
+      "url": "https://www.rockymountainaerogroup.com/summercamp"
+    },
+    {
+      "title": "Wyrulec Cooperative Youth Leadership Camp",
+      "status": "rejected",
+      "reason": "Free July 10–15; grades 10–12 completed and parent on utility service line or employee; ineligible for general household.",
+      "url": "https://wyrulec.com/cooperative-youth-leadership-camp"
+    },
+    {
+      "title": "Colorado Youth Outdoors Family Fishing Derby",
+      "status": "qualified",
+      "reason": "June 19 2027, registration opens May, all ages, $5/person (<=5 free); one annual day public pond access, equipment/instructors/lunch/raffle included, no fishing license; morning, lunch around noon; precise times/deadline unknown. Prior 20261202T234237Z.json held because 2027 date absent; current primary page resolves it. City-level Westminster–Fort Collins drive 58–61 mi, not exact ZIP-to-venue. Local residents before household arrival.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "Railroad Museum SCFD Free Days",
+      "status": "held",
+      "reason": "2027 dates TBD; free reservation; optional train $5 adults/$2 children.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Monte Vista Crane Festival",
+      "status": "held",
+      "reason": "Mar 5–7 2027; rare migration tours but specific tour/pass total unverified; free craft fair alone not enough.",
+      "url": "https://mvcranefest.org/"
+    },
+    {
+      "title": "Cherry Creek Arts Festival",
+      "status": "rejected",
+      "reason": "Secondary calendar July 2–4, ordinary art festival no distinctive experience verified.",
+      "url": "https://www.epiceventscolorado.com/festivals/2027/"
+    },
+    {
+      "title": "CYO NoCo Winter Wonderland",
+      "status": "rejected",
+      "reason": "Recurring drive-through light show $25 vehicle.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO The Maverick",
+      "status": "rejected",
+      "reason": "Expensive sold-out fundraiser; not suitable.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO Camo Cup",
+      "status": "rejected",
+      "reason": "Golf fundraiser $1,500/foursome.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO 3D Archery Shoot",
+      "status": "held",
+      "reason": "August 2027 date TBD; beginner equipment/instruction, all ages; price unknown.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO The Scoot",
+      "status": "rejected",
+      "reason": "Sep 24 fundraiser dinner/live music, ordinary paid entertainment.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO Pick Your Own Pumpkin",
+      "status": "rejected",
+      "reason": "Ordinary seasonal pumpkin activity, suggested $5/pumpkin.",
+      "url": "https://www.coloradoyo.org/events/"
+    }
+  ],
+  "notes": "Count individual submitted web search query records, not batches; search results alone not page reads. 37 URL operations include open/click/find, repeats counted; 35 successful, 2 failed, 30 distinct successful pages of which 27 event-related detail/registration/organizer pages (not all eligibility fully verified), 3 general pages. Candidate list counts individually screened opportunities, related repeated slots/series grouped; incidental results not treated as candidates. Search with GitHub connector is separately excluded from web count. Current sources.json 71 entries, 55 enabled (sha cccb6669198f22679b7b3d70ea090500988bc336); queries.json sha 107e43181f5667fcec91d79d8ff4f5293d87bd5c; external-inbox.yml sha a6d496638630a3bd620413ab585a1b46287f4c20. CYO not registered; searches of repository title and prior logs show previous independent holds but no matching inbox submission in retrieved results. Actual scheduled collector reports/DB not obtained; known_by_collector and verified_collector_misses are counts of evidence, actual numbers unknown; collector rejection count unknown. No actual delivery proof; inbox workflow queued (47228916409). Distances only city-level for submitted event, exact ZIP-to-site and held/rejected distances unverified. No military special open house newly confirmed in this limited search. No code or bot setting changes. Improve by tracking CYO events page (new 2027 date in current events vs stale old public-days page), city program guides and registration activity IDs, LDRS site status, RMAG camp tuition release, Maroon Bells exact release date, and search terms 'one day of the year ponds open to the public', 'family fishing derby equipment included', 'outdoor discovery expo', 'build and fly camp'. No private info stored.",
+  "submission": {
+    "path": "external-inbox/chatgpt/20261203T233637Z.json",
+    "commit": "a5319cdb40d11a75cbeb21ac9b20fbcbf52c043c",
+    "readback_match": true,
+    "workflow_run_id": 47228916409,
+    "workflow_status": "queued"
+  },
+  "distance_sources": [
+    "https://www.rome2rio.com/s/Westminster-CO-USA/Fort-Collins",
+    "https://www.travelmath.com/distance/from/Westminster%2C%2BCO/to/Fort%2BCollins%2C%2BCO"
+  ],
+  "collector_rejected_events": "unknown",
+  "actual_delivery_status": "unknown"
+}
