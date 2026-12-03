@@ -1,6 +1,6 @@
 {
  "schema": "school-sports-feed/1",
- "updated": "2026-12-02T21:47:27Z",
+ "updated": "2026-12-03T21:53:53Z",
  "sources_read": [
   "csal",
   "horizon",
@@ -16,173 +16,11 @@
  ],
  "errors": [],
  "count": {
-  "elementary": 113,
-  "middle": 40,
-  "high": 76
+  "elementary": 107,
+  "middle": 38,
+  "high": 75
  },
  "games": [
-  {
-   "source": "gofan",
-   "school_id": "northglenn",
-   "school": "Northglenn High School",
-   "level": "high",
-   "city": "Northglenn",
-   "date": "2026-12-02",
-   "end_date": "",
-   "time": "4:00 PM",
-   "home": "Northglenn Norse",
-   "away": "Rocky Mountain Lobos",
-   "sport": "Swimming and Diving",
-   "team_level": "Girls Varsity",
-   "location": "Northglenn High School, Northglenn",
-   "cost": "",
-   "url": "https://gofan.co/event/7007605?schoolId=CO11707",
-   "evidence": "Home Wed Dec 2 4:00 PM Northglenn Norse vs Rocky Mountain Lobos Swimming and Diving Girls Varsity"
-  },
-  {
-   "source": "csal",
-   "school_id": "csal",
-   "school": "Nativity: Faith & Reason",
-   "level": "elementary",
-   "city": "Broomfield",
-   "date": "2026-12-02",
-   "end_date": "",
-   "time": "5:00 PM",
-   "home": "Nativity: Faith & Reason (Mahlberg)",
-   "away": "Shrine of St. Anne (Romero)",
-   "sport": "Basketball",
-   "team_level": "5·6학년 JV Girls Group 2",
-   "location": "NAT Nativity: Faith & Reason, 900 W Midway Blvd, Broomfield",
-   "cost": "",
-   "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
-   "evidence": "CSAL JV Girls Group 2 NAT Mahlberg vs SA Romero"
-  },
-  {
-   "source": "csal",
-   "school_id": "csal",
-   "school": "Frassati Catholic Academy",
-   "level": "elementary",
-   "city": "Thornton",
-   "date": "2026-12-02",
-   "end_date": "",
-   "time": "5:00 PM",
-   "home": "Frassati Catholic Academy (Johnson)",
-   "away": "Our Lady of Loreto (Love)",
-   "sport": "Basketball",
-   "team_level": "5·6학년 JV Boys Group 3",
-   "location": "FCA Frassati Catholic Academy, 3952 Cottonwood Lakes Blvd, Thornton",
-   "cost": "",
-   "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
-   "evidence": "CSAL JV Boys Group 3 FCA Johnson vs OLOL Love"
-  },
-  {
-   "source": "csal",
-   "school_id": "csal",
-   "school": "Nativity: Faith & Reason",
-   "level": "elementary",
-   "city": "Broomfield",
-   "date": "2026-12-02",
-   "end_date": "",
-   "time": "6:00 PM",
-   "home": "Nativity: Faith & Reason (Suppes/Torp)",
-   "away": "Shrine of St. Anne (Stine)",
-   "sport": "Basketball",
-   "team_level": "5·6학년 JV Girls Group 1",
-   "location": "NAT Nativity: Faith & Reason, 900 W Midway Blvd, Broomfield",
-   "cost": "",
-   "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
-   "evidence": "CSAL JV Girls Group 1 NAT Suppes/Torp vs SA Stine"
-  },
-  {
-   "source": "csal",
-   "school_id": "csal",
-   "school": "Frassati Catholic Academy",
-   "level": "middle",
-   "city": "Thornton",
-   "date": "2026-12-02",
-   "end_date": "",
-   "time": "6:00 PM",
-   "home": "Frassati Catholic Academy (Larizza)",
-   "away": "St. James (Girls)",
-   "sport": "Basketball",
-   "team_level": "7·8학년 Varsity Girls Group 2",
-   "location": "FCA Frassati Catholic Academy, 3952 Cottonwood Lakes Blvd, Thornton",
-   "cost": "",
-   "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
-   "evidence": "CSAL Varsity Girls Group 2 FCA Larizza vs SJ Girls"
-  },
-  {
-   "source": "csal",
-   "school_id": "csal",
-   "school": "Nativity: Faith & Reason",
-   "level": "elementary",
-   "city": "Broomfield",
-   "date": "2026-12-02",
-   "end_date": "",
-   "time": "7:00 PM",
-   "home": "Nativity: Faith & Reason (Aksamit)",
-   "away": "Shrine of St. Anne (Rickert)",
-   "sport": "Basketball",
-   "team_level": "5·6학년 JV Boys Group 3",
-   "location": "NAT Nativity: Faith & Reason, 900 W Midway Blvd, Broomfield",
-   "cost": "",
-   "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
-   "evidence": "CSAL JV Boys Group 3 NAT Aksamit vs SA Rickert"
-  },
-  {
-   "source": "csal",
-   "school_id": "csal",
-   "school": "Frassati Catholic Academy",
-   "level": "elementary",
-   "city": "Thornton",
-   "date": "2026-12-02",
-   "end_date": "",
-   "time": "7:00 PM",
-   "home": "Frassati Catholic Academy (Altman)",
-   "away": "St. James (Girls)",
-   "sport": "Basketball",
-   "team_level": "5·6학년 JV Girls Group 2",
-   "location": "FCA Frassati Catholic Academy, 3952 Cottonwood Lakes Blvd, Thornton",
-   "cost": "",
-   "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
-   "evidence": "CSAL JV Girls Group 2 FCA   Altman vs SJ Girls"
-  },
-  {
-   "source": "csal",
-   "school_id": "csal",
-   "school": "Nativity: Faith & Reason",
-   "level": "middle",
-   "city": "Broomfield",
-   "date": "2026-12-02",
-   "end_date": "",
-   "time": "8:00 PM",
-   "home": "Nativity: Faith & Reason (Roche)",
-   "away": "Shrine of St. Anne (Hawkins)",
-   "sport": "Basketball",
-   "team_level": "7·8학년 Varsity Boys Group 1",
-   "location": "NAT Nativity: Faith & Reason, 900 W Midway Blvd, Broomfield",
-   "cost": "",
-   "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
-   "evidence": "CSAL Varsity Boys Group 1 NAT Roche vs SA Hawkins"
-  },
-  {
-   "source": "csal",
-   "school_id": "csal",
-   "school": "Frassati Catholic Academy",
-   "level": "elementary",
-   "city": "Thornton",
-   "date": "2026-12-02",
-   "end_date": "",
-   "time": "8:00 PM",
-   "home": "Frassati Catholic Academy (Larry)",
-   "away": "St. James (Boys)",
-   "sport": "Basketball",
-   "team_level": "5·6학년 JV Boys Group 2",
-   "location": "FCA Frassati Catholic Academy, 3952 Cottonwood Lakes Blvd, Thornton",
-   "cost": "",
-   "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
-   "evidence": "CSAL JV Boys Group 2 FCA  Larry vs SJ Boys"
-  },
   {
    "source": "school-calendar",
    "school_id": "shadow-ridge-ms",
@@ -199,7 +37,7 @@
    "location": "Shadow Ridge Middle School, Thornton",
    "cost": "",
    "url": "https://shadowridge.adams12.org/our-school/calendar",
-   "evidence": "8th Grade Boys Basketball Home Game Vs Silver Hills MS"
+   "evidence": "8th Grade Boys Basketball Home Game Vs Silver Hills MS | 5:30 PM - 7:30 PM | Shadow Ridge Middle School, 12551 Holly St, Thornton, CO 80241, USA"
   },
   {
    "source": "school-calendar",
@@ -209,7 +47,7 @@
    "city": "Northglenn",
    "date": "2026-12-03",
    "end_date": "",
-   "time": "5:30 PM (A Team), 6:30 PM (B Team)",
+   "time": "5:30 PM (A), 6:30 PM (B)",
    "home": "Silver Hills Middle School",
    "away": "Shadow Ridge Middle School",
    "sport": "Basketball",
@@ -235,7 +73,7 @@
    "location": "Northglenn Middle School, Northglenn",
    "cost": "",
    "url": "https://northglennm.adams12.org/our-school/calendar",
-   "evidence": "NGM: All School Calendar 8th grade boys' basketball vs stem launch | 6:00 PM - 7:00 PM"
+   "evidence": "8th grade boys' basketball vs stem launch — 6:00 PM - 7:00 PM"
   },
   {
    "source": "school-calendar",
@@ -247,13 +85,13 @@
    "end_date": "",
    "time": "6:00 PM",
    "home": "STEM Lab",
-   "away": "Hulstrom K-8",
+   "away": "Hulstrom",
    "sport": "Basketball",
-   "team_level": "7th Grade Boys",
+   "team_level": "7th Grade Boys A/B",
    "location": "STEM Lab, Northglenn",
    "cost": "",
    "url": "https://stem.adams12.org/our-school/calendar",
-   "evidence": "SLAB: All School Calendar 7th Grade Boys Basketball Game | 6:00 PM - 7:00 PM | STEM Lab 11700 Irma Drive Northglenn CO 80233-2198"
+   "evidence": "7th Grade Boys Basketball Game — 6:00 PM - 7:00 PM — STEM Lab 11700 Irma Drive Northglenn CO 80233-2198; STEM Lab vs Hulstrom; 7th Grade A Team game starts @ 6pm; 7th Grade B Team game starts approximately 15 minutes after A team game ends"
   },
   {
    "source": "gofan",
@@ -685,7 +523,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011600?schoolId=CO16331",
-   "evidence": "Home Tue Dec  8 7:00 PM Horizon Hawks vs Mountain Range Mustangs Basketball Boys Varsity"
+   "evidence": "Home Tue Dec 8 7:00 PM Horizon Hawks vs Mountain Range Mustangs Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -883,7 +721,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011601?schoolId=CO16331",
-   "evidence": "Home Thu Dec  10 6:00 PM Horizon Hawks vs Holy Family Tigers Basketball Boys Varsity"
+   "evidence": "Home Thu Dec 10 6:00 PM Horizon Hawks vs Holy Family Tigers Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -1045,7 +883,7 @@
    "location": "Standley Lake High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6966274?schoolId=CO16384",
-   "evidence": "Home Dec 11 Dec 12 Multiday Standley Lake Gators vs Castle View Sabercats Hockey Boys Varsity | Ice Centre at the Promenade (Westminster, CO)Starts at 8:00 PM"
+   "evidence": "Home Dec 11 Dec 12 Multiday Standley Lake Gators vs Castle View Sabercats Hockey Boys Varsity Starts at 8:00 PM"
   },
   {
    "source": "csal",
@@ -1315,7 +1153,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7004316?schoolId=CO68954",
-   "evidence": "Home Mon Dec  14 7:00 PM Legacy Lightning vs Prairie View Thunderhawks Basketball Girls Varsity"
+   "evidence": "Home Mon Dec 14 7:00 PM Legacy Lightning vs Prairie View Thunderhawks Basketball Girls Varsity"
   },
   {
    "source": "csal",
@@ -1405,7 +1243,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011620?schoolId=CO16331",
-   "evidence": "Home Tue Dec  15 6:00 PM Horizon Hawks vs Thunderridge Grizzlies Basketball Girls Varsity"
+   "evidence": "Home Tue Dec 15 6:00 PM Horizon Hawks vs Thunderridge Grizzlies Basketball Girls Varsity"
   },
   {
    "source": "csal",
@@ -1441,7 +1279,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101776?schoolId=CO68954",
-   "evidence": "Home Tue Dec  15 7:00 PM Legacy Lightning vs Castle View Sabercats Basketball Boys Varsity"
+   "evidence": "Home Tue Dec 15 7:00 PM Legacy Lightning vs Castle View Sabercats Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -1495,7 +1333,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7007829?schoolId=CO16331",
-   "evidence": "Home Wed Dec  16 4:00 PM Horizon Hawks vs Rocky Mountain Lobos Swimming and Diving Girls Varsity"
+   "evidence": "Home Wed Dec 16 4:00 PM Horizon Hawks vs Rocky Mountain Lobos Swimming and Diving Girls Varsity"
   },
   {
    "source": "csal",
@@ -1639,7 +1477,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101854?schoolId=CO68954",
-   "evidence": "Home Wed Dec  16 7:00 PM Legacy Lightning vs Montview High School Basketball Girls Varsity"
+   "evidence": "Home Wed Dec 16 7:00 PM Legacy Lightning vs Montview High School Basketball Girls Varsity"
   },
   {
    "source": "csal",
@@ -1837,7 +1675,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101777?schoolId=CO68954",
-   "evidence": "Home Fri Dec  18 7:00 PM Legacy Lightning vs Mountain Range Mustangs Basketball Boys Varsity"
+   "evidence": "Home Fri Dec 18 7:00 PM Legacy Lightning vs Mountain Range Mustangs Basketball Boys Varsity"
   },
   {
    "source": "csal",
@@ -1873,7 +1711,7 @@
    "location": "Standley Lake High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6966275?schoolId=CO16384",
-   "evidence": "Home Dec 18 Dec 19 Multiday Standley Lake Gators vs Ralston Valley Senior Mustangs Hockey Boys Varsity | Ice Centre at the Promenade (Westminster, CO)Starts at 8:00 PM"
+   "evidence": "Home Dec 18 Dec 19 Multiday Standley Lake Gators vs Ralston Valley Senior Mustangs Hockey Boys Varsity Starts at 8:00 PM"
   },
   {
    "source": "gofan",
@@ -1883,7 +1721,7 @@
    "city": "Northglenn",
    "date": "2026-12-19",
    "end_date": "2026-12-20",
-   "time": "11:30 PM",
+   "time": "",
    "home": "Northglenn Norse",
    "away": "Niwot Cougars",
    "sport": "Basketball",
@@ -1909,7 +1747,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011602?schoolId=CO16331",
-   "evidence": "Home Sat Jan  2 2027 7:00 PM Horizon Hawks vs Chaparral Wolverines Basketball Boys Varsity"
+   "evidence": "Home Sat Jan 2 2027 7:00 PM Horizon Hawks vs Chaparral Wolverines Basketball Boys Varsity"
   },
   {
    "source": "csal",
@@ -1963,7 +1801,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011621?schoolId=CO16331",
-   "evidence": "Home Tue Jan  5 2027 5:30 PM Horizon Hawks vs Fort Collins Lambkins Basketball Girls Varsity"
+   "evidence": "Home Tue Jan 5 2027 5:30 PM Horizon Hawks vs Fort Collins Lambkins Basketball Girls Varsity"
   },
   {
    "source": "gofan",
@@ -1981,7 +1819,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7004317?schoolId=CO68954",
-   "evidence": "Home Tue Jan  5 2027 5:30 PM Legacy Lightning vs Rocky Mountain Lobos Basketball Girls Varsity"
+   "evidence": "Home Tue Jan 5 2027 5:30 PM Legacy Lightning vs Rocky Mountain Lobos Basketball Girls Varsity"
   },
   {
    "source": "csal",
@@ -2053,7 +1891,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011603?schoolId=CO16331",
-   "evidence": "Home Tue Jan  5 2027 7:00 PM Horizon Hawks vs Fort Collins Lambkins Basketball Boys Varsity"
+   "evidence": "Home Tue Jan 5 2027 7:00 PM Horizon Hawks vs Fort Collins Lambkins Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -2071,7 +1909,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101778?schoolId=CO68954",
-   "evidence": "Home Tue Jan  5 2027 7:00 PM Legacy Lightning vs Rocky Mountain Lobos Basketball Boys Varsity"
+   "evidence": "Home Tue Jan 5 2027 7:00 PM Legacy Lightning vs Rocky Mountain Lobos Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -2125,7 +1963,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7007926?schoolId=CO68954",
-   "evidence": "Home Wed Jan  6 2027 4:00 PM Legacy Lightning vs Rocky Mountain Lobos Swimming and Diving Girls Varsity"
+   "evidence": "Home Wed Jan 6 2027 4:00 PM Legacy Lightning vs Rocky Mountain Lobos Swimming and Diving Girls Varsity"
   },
   {
    "source": "gofan",
@@ -2431,7 +2269,7 @@
    "location": "Standley Lake High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6966279?schoolId=CO16384",
-   "evidence": "Home Jan 8 Jan 9 Multiday Standley Lake Gators vs Poudre Impalas Hockey Boys Varsity | Ice Centre at the Promenade (Westminster, CO)Starts at 8:00 PM"
+   "evidence": "Home Jan 8 Jan 9 Multiday Standley Lake Gators vs Poudre Impalas Hockey Boys Varsity Starts at 8:00 PM"
   },
   {
    "source": "csal",
@@ -2719,7 +2557,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7115659?schoolId=CO68954",
-   "evidence": "Home Mon Jan  11 2027 7:00 PM Legacy Lightning vs Aurora Science & Tech Basketball Girls Varsity"
+   "evidence": "Home Mon Jan 11 2027 7:00 PM Legacy Lightning vs Aurora Science & Tech Basketball Girls Varsity"
   },
   {
    "source": "csal",
@@ -2935,7 +2773,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7008139?schoolId=CO16331",
-   "evidence": "Home Wed Jan  13 2027 4:00 PM Horizon Hawks vs Broomfield Senior Eagles Swimming and Diving Girls Varsity"
+   "evidence": "Home Wed Jan 13 2027 4:00 PM Horizon Hawks vs Broomfield Senior Eagles Swimming and Diving Girls Varsity"
   },
   {
    "source": "csal",
@@ -2989,7 +2827,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011632?schoolId=CO16331",
-   "evidence": "Home Wed Jan  13 2027 6:30 PM Horizon Hawks vs Fort Collins Lambkins Wrestling Boys Varsity"
+   "evidence": "Home Wed Jan 13 2027 6:30 PM Horizon Hawks vs Fort Collins Lambkins Wrestling Boys Varsity"
   },
   {
    "source": "csal",
@@ -3025,7 +2863,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101878?schoolId=CO68954",
-   "evidence": "Home Wed Jan  13 2027 7:00 PM Legacy Lightning vs Centaurus Warriors Wrestling Boys Varsity"
+   "evidence": "Home Wed Jan 13 2027 7:00 PM Legacy Lightning vs Centaurus Warriors Wrestling Boys Varsity"
   },
   {
    "source": "csal",
@@ -3079,7 +2917,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011633?schoolId=CO16331",
-   "evidence": "Home Thu Jan  14 2027 6:00 PM Horizon Hawks vs Broomfield Senior Eagles Wrestling Boys Varsity"
+   "evidence": "Home Thu Jan 14 2027 6:00 PM Horizon Hawks vs Broomfield Senior Eagles Wrestling Boys Varsity"
   },
   {
    "source": "csal",
@@ -3187,7 +3025,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011622?schoolId=CO16331",
-   "evidence": "Home Fri Jan  15 2027 5:30 PM Horizon Hawks vs Erie Tigers Basketball Girls Varsity"
+   "evidence": "Home Fri Jan 15 2027 5:30 PM Horizon Hawks vs Erie Tigers Basketball Girls Varsity"
   },
   {
    "source": "gofan",
@@ -3205,7 +3043,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7004318?schoolId=CO68954",
-   "evidence": "Home Fri Jan  15 2027 5:30 PM Legacy Lightning vs Fossil Ridge Sabercats Basketball Girls Varsity"
+   "evidence": "Home Fri Jan 15 2027 5:30 PM Legacy Lightning vs Fossil Ridge Sabercats Basketball Girls Varsity"
   },
   {
    "source": "csal",
@@ -3295,7 +3133,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011604?schoolId=CO16331",
-   "evidence": "Home Fri Jan  15 2027 7:00 PM Horizon Hawks vs Erie Tigers Basketball Boys Varsity"
+   "evidence": "Home Fri Jan 15 2027 7:00 PM Horizon Hawks vs Erie Tigers Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -3313,7 +3151,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101779?schoolId=CO68954",
-   "evidence": "Home Fri Jan  15 2027 7:00 PM Legacy Lightning vs Fossil Ridge Sabercats Basketball Boys Varsity"
+   "evidence": "Home Fri Jan 15 2027 7:00 PM Legacy Lightning vs Fossil Ridge Sabercats Basketball Boys Varsity"
   },
   {
    "source": "csal",
@@ -3588,24 +3426,6 @@
   {
    "source": "csal",
    "school_id": "csal",
-   "school": "Shrine of St. Anne",
-   "level": "elementary",
-   "city": "Arvada",
-   "date": "2027-01-16",
-   "end_date": "",
-   "time": "9:00 AM",
-   "home": "Shrine of St. Anne (Ford)",
-   "away": "Shrine of St. Anne (Meyer)",
-   "sport": "Basketball",
-   "team_level": "3rd/4th Mixed Boys",
-   "location": "SA Shrine of St. Anne Main, 7320 Grant Pl, Arvada",
-   "cost": "",
-   "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
-   "evidence": "CSAL 3rd/4th Mixed Boys SA Ford vs SA Meyer"
-  },
-  {
-   "source": "csal",
-   "school_id": "csal",
    "school": "Most Precious Blood",
    "level": "elementary",
    "city": "Broomfield",
@@ -3620,6 +3440,24 @@
    "cost": "",
    "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
    "evidence": "CSAL 3rd Grade Boys MPB Crews vs SJB Gallagher"
+  },
+  {
+   "source": "csal",
+   "school_id": "csal",
+   "school": "Shrine of St. Anne",
+   "level": "elementary",
+   "city": "Arvada",
+   "date": "2027-01-16",
+   "end_date": "",
+   "time": "9:00 AM",
+   "home": "Shrine of St. Anne (Ford)",
+   "away": "Shrine of St. Anne (Meyer)",
+   "sport": "Basketball",
+   "team_level": "3rd/4th Mixed Boys",
+   "location": "SA Shrine of St. Anne Main, 7320 Grant Pl, Arvada",
+   "cost": "",
+   "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
+   "evidence": "CSAL 3rd/4th Mixed Boys SA Ford vs SA Meyer"
   },
   {
    "source": "gofan",
@@ -3763,7 +3601,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011634?schoolId=CO16331",
-   "evidence": "Home Thu Jan  21 2027 6:30 PM Horizon Hawks vs Mountain Range Mustangs Wrestling Boys Varsity"
+   "evidence": "Home Thu Jan 21 2027 6:30 PM Horizon Hawks vs Mountain Range Mustangs Wrestling Boys Varsity"
   },
   {
    "source": "gofan",
@@ -3817,7 +3655,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011623?schoolId=CO16331",
-   "evidence": "Home Fri Jan  22 2027 5:30 PM Horizon Hawks vs Fairview Knights Basketball Girls Varsity"
+   "evidence": "Home Fri Jan 22 2027 5:30 PM Horizon Hawks vs Fairview Knights Basketball Girls Varsity"
   },
   {
    "source": "gofan",
@@ -3834,8 +3672,8 @@
    "team_level": "Girls Varsity",
    "location": "Legacy High School, Broomfield",
    "cost": "",
-   "url": "https://gofan.co/event/7101780?schoolId=CO68954",
-   "evidence": "Home Fri Jan  22 2027 5:30 PM Legacy Lightning vs Broomfield Senior Eagles Basketball Girls Varsity"
+   "url": "https://gofan.co/event/7004319?schoolId=CO68954",
+   "evidence": "Home Fri Jan 22 2027 5:30 PM Legacy Lightning vs Broomfield Senior Eagles Basketball Girls Varsity"
   },
   {
    "source": "gofan",
@@ -3853,7 +3691,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011605?schoolId=CO16331",
-   "evidence": "Home Fri Jan  22 2027 7:00 PM Horizon Hawks vs Fairview Knights Basketball Boys Varsity"
+   "evidence": "Home Fri Jan 22 2027 7:00 PM Horizon Hawks vs Fairview Knights Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -3870,8 +3708,8 @@
    "team_level": "Boys Varsity",
    "location": "Legacy High School, Broomfield",
    "cost": "",
-   "url": "https://gofan.co/event/7004320?schoolId=CO68954",
-   "evidence": "Home Fri Jan  22 2027 7:00 PM Legacy Lightning vs Broomfield Senior Eagles Basketball Boys Varsity"
+   "url": "https://gofan.co/event/7101780?schoolId=CO68954",
+   "evidence": "Home Fri Jan 22 2027 7:00 PM Legacy Lightning vs Broomfield Senior Eagles Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -3889,7 +3727,7 @@
    "location": "Standley Lake High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6966280?schoolId=CO16384",
-   "evidence": "Home Fri Jan  22 2027 7:45 PM Standley Lake Gators vs Pine Creek Eagles Hockey Boys Varsity"
+   "evidence": "Home Fri Jan 22 2027 7:45 PM Standley Lake Gators vs Pine Creek Eagles Hockey Boys Varsity"
   },
   {
    "source": "gofan",
@@ -3907,7 +3745,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011606?schoolId=CO16331",
-   "evidence": "Home Sat Jan  23 2027 1:00 PM Horizon Hawks vs Denver East Angels Basketball Boys Varsity"
+   "evidence": "Home Sat Jan 23 2027 1:00 PM Horizon Hawks vs Denver East Angels Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -3942,8 +3780,8 @@
    "team_level": "Girls Varsity",
    "location": "Legacy High School, Broomfield",
    "cost": "",
-   "url": "https://gofan.co/event/7101781?schoolId=CO68954",
-   "evidence": "Home Tue Jan  26 2027 5:30 PM Legacy Lightning vs Horizon Hawks Basketball Girls Varsity"
+   "url": "https://gofan.co/event/7004320?schoolId=CO68954",
+   "evidence": "Home Tue Jan 26 2027 5:30 PM Legacy Lightning vs Horizon Hawks Basketball Girls Varsity"
   },
   {
    "source": "gofan",
@@ -3961,7 +3799,7 @@
    "location": "Standley Lake High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6973325?schoolId=CO16384",
-   "evidence": "Home Tue Jan  26 2027 5:30 PM Standley Lake Gators vs Arvada West Wildcats Basketball Girls Varsity"
+   "evidence": "Home Tue Jan 26 2027 5:30 PM Standley Lake Gators vs Arvada West Wildcats Basketball Girls Varsity"
   },
   {
    "source": "gofan",
@@ -3978,8 +3816,8 @@
    "team_level": "Boys Varsity",
    "location": "Legacy High School, Broomfield",
    "cost": "",
-   "url": "https://gofan.co/event/6982610?schoolId=CO68954",
-   "evidence": "Home Tue Jan  26 2027 7:00 PM Legacy Lightning vs Horizon Hawks Basketball Boys Varsity"
+   "url": "https://gofan.co/event/7101781?schoolId=CO68954",
+   "evidence": "Home Tue Jan 26 2027 7:00 PM Legacy Lightning vs Horizon Hawks Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -4105,7 +3943,7 @@
    "location": "Standley Lake High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6966276?schoolId=CO16384",
-   "evidence": "Home Jan 29 Jan 30 Multiday Standley Lake Gators vs Colorado Mustangs Hockey Boys Varsity | Ice Centre at the Promenade (Westminster, CO)Starts at 8:00 PM"
+   "evidence": "Home Jan 29 Jan 30 Multiday Standley Lake Gators vs Colorado Mustangs Hockey Boys Varsity Starts at 8:00 PM"
   },
   {
    "source": "gofan",
@@ -4123,7 +3961,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7012505?schoolId=CO16331",
-   "evidence": "Home Sat Jan  30 2027 1:00 PM Horizon Hawks vs Thornton Unlabeled Boys Varsity"
+   "evidence": "Home Sat Jan 30 2027 1:00 PM Horizon Hawks vs Thornton Unlabeled Boys Varsity"
   },
   {
    "source": "gofan",
@@ -4141,7 +3979,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7073295?schoolId=CO16331",
-   "evidence": "Home Sat Jan  30 2027 1:00 PM Horizon Hawks vs Thornton Trojans Basketball Boys Varsity"
+   "evidence": "Home Sat Jan 30 2027 1:00 PM Horizon Hawks vs Thornton Trojans Basketball Boys Varsity"
   }
  ]
 }
