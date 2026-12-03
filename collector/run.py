@@ -626,12 +626,14 @@ class Run:
         # 맥북 판정기(Codex)가 추출을 맡고 있으면 Claude API 가 막혀도 대기열은 처리된다.
         # 대기 항목이 모두 fallback_minutes 보다 새것이면 맥북이 따라잡는 중이므로 '검증 전 정보'를 보내지 않는다.
         # 맥북이 꺼져 항목이 오래 쌓이면 다시 보낸다.
+        # 기준은 대기열에 (다시) 들어온 시각 updated_at. 상세 변경으로 다시 넣은 항목은 first_seen 이 며칠 전이라
+        # first_seen 으로 재면 방금 넣은 것도 '오래 쌓임'으로 보여 잘못 울린다(12-02 visitgolden 16건).
         c = self.models.get("recommend_codex", {})
         if c.get("enabled") and c.get("mac_extract") and rows:
             cutoff = datetime.now(timezone.utc) - timedelta(minutes=int(c.get("fallback_minutes", 180)))
             def _old(r):
                 try:
-                    return datetime.fromisoformat(str(r.get("first_seen")).replace("Z", "+00:00")) < cutoff
+                    return datetime.fromisoformat(str(r.get("updated_at") or r.get("first_seen")).replace("Z", "+00:00")) < cutoff
                 except ValueError:
                     return True
             rows = [r for r in rows if _old(r)]

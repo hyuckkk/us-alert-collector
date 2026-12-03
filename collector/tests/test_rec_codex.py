@@ -182,3 +182,15 @@ def test_unverified_notice_resumes_when_queue_gets_old():
             {"source_id": "s", "url": "https://x.org/2", "title": "new", "first_seen": fresh}]
     out, api = _fallback(rows)
     assert out["needed"] and [i["title"] for i in api.sent[0]] == ["old"]
+
+
+def test_requeued_item_with_old_first_seen_is_not_old():
+    """상세 변경으로 방금 다시 들어온 항목은 first_seen 이 오래돼도 경보 대상이 아니다(12-02 visitgolden 오경보)."""
+    now = datetime.now(timezone.utc)
+    rows = [{"source_id": "visitgolden", "url": "https://x.org/e/1", "title": "[상세 변경] a",
+             "first_seen": (now - timedelta(days=6)).isoformat(), "updated_at": (now - timedelta(minutes=2)).isoformat()}]
+    out, api = _fallback(rows)
+    assert out == {"needed": False, "reason": "mac_codex_keeping_up"} and not api.sent
+    rows[0]["updated_at"] = (now - timedelta(hours=5)).isoformat()
+    out, api = _fallback(rows)
+    assert out["needed"] and api.sent, "다시 들어온 뒤로도 오래 남으면 보냄"

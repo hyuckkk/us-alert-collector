@@ -60,7 +60,7 @@ class WorkerAPI:
             for x in items:
                 old = self._mem.get(x["key"], {})
                 self._mem[x["key"]] = {**x, "status": "queued", "attempts": 0, "result": None, "first_seen": old.get("first_seen", now),
-                                       "lease_until": None, "lease_id": None}
+                                       "updated_at": now, "lease_until": None, "lease_id": None}
             return len(items)
         n = 0
         for i in range(0, len(items), 25):

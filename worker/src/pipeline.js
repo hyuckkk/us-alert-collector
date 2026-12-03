@@ -162,7 +162,7 @@ export async function queue(env, body) {
   // peek: 임대 없이 보기만(검증 전 정보 안내용)
   if (op === "peek") {
     const rows = await all(env.DB.prepare(
-      "SELECT key, source_id, url, title, priority, status, attempts, first_seen FROM pending WHERE status = 'queued' ORDER BY priority DESC, first_seen LIMIT ?")
+      "SELECT key, source_id, url, title, priority, status, attempts, first_seen, updated_at FROM pending WHERE status = 'queued' ORDER BY priority DESC, first_seen LIMIT ?")
       .bind(Math.min(Math.max(body.limit | 0, 1), 400)));
     return { ok: true, items: rows };
   }
