@@ -1,0 +1,786 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "started_at_utc": "2026-12-04T23:47:41Z",
+  "finished_at_utc": "2026-12-04T23:50:12Z",
+  "search_requests": 43,
+  "queries": [
+    "Colorado 2027 airport open house airshow free September July August airport fly in public aircraft",
+    "Colorado 2027 free kids hands on STEM festival summer July August university open house",
+    "Colorado 2027 public military open house space base air show Colorado Springs",
+    "Colorado 2027 national park special tour reservations lottery summer Colorado",
+    "Colorado December 2026 free hands on special event airport train museum open house children Denver",
+    "Colorado 2027 summer free kids fishing archery outdoor skills festival July August",
+    "Colorado 2027 rocket launch public schedule Colorado rocketry",
+    "Colorado 2027 school robotics competition public free Denver summer festival",
+    "Colorado 2027 \"free\" \"airshow\" September airport fly-in 2027 Colorado",
+    "Colorado 2027 \"open house\" \"airport\" fly in July August September 2027",
+    "Colorado 2027 \"free\" \"hands-on\" festival July August kids Colorado",
+    "Colorado 2027 \"free\" \"demonstrations\" July August festival Colorado historic mining train",
+    "Colorado 2027 \"free\" \"kids\" \"July\" \"August\" outdoor expo wildlife fishing",
+    "Colorado 2027 \"open house\" fire station public tours special event summer",
+    "Colorado 2027 \"registration\" \"free\" youth aviation camp summer Colorado",
+    "Colorado 2027 \"free\" \"August\" \"festival\" steam train vintage machinery",
+    "Colorado 2027 steam engine threshing show July August antique tractor demonstrations admission",
+    "Colorado 2027 summer festival \"free\" \"rides\" railroad mining history August July Colorado",
+    "Colorado 2027 \"free\" \"tour\" water treatment plant open house public dam July August",
+    "Colorado 2027 \"free\" \"airshow\" Longmont airport September 11",
+    "Colorado 2027 youth \"free\" \"camp\" registration summer fly fishing conservation",
+    "Colorado 2027 \"free\" \"open house\" science laboratory public summer",
+    "Colorado 2027 \"free\" \"demonstrations\" \"August\" mining competition burro race Leadville",
+    "Colorado 2027 \"free\" \"race\" BMX national championship spectators July August Colorado",
+    "Westminster Colorado to Colorado Springs driving distance miles",
+    "Westminster Colorado to Arvada Majestic View Nature Center driving distance",
+    "Colorado 2027 \"free\" \"spectators\" \"July\" competition festival rodeo BMX model aircraft",
+    "Colorado 2027 \"free\" \"spectators\" \"August\" competition festival kids",
+    "Colorado 2027 \"free\" \"public\" \"July\" \"rocket\" launch club",
+    "Colorado 2027 \"free\" \"public\" \"August\" \"aircraft\" fly in airport",
+    "Colorado 2027 \"free\" \"public\" \"July\" \"train\" roundhouse open house",
+    "Colorado 2027 \"free\" \"public\" \"August\" \"mining\" competition burro",
+    "2027 Colorado air show Thunderbirds Blue Angels schedule Colorado 2027 airshow official",
+    "2027 Colorado national park special tour lottery permit 2027 recreation.gov Colorado",
+    "2027 Colorado model rocket launch schedule SCORE CRASH Tripoli Colorado 2027",
+    "2027 Colorado free youth outdoor adventure day registration Colorado summer 2027",
+    "2027 Colorado \"free\" \"public\" \"open house\" special facility 2027 summer Colorado",
+    "site:scronline.net SCORE Pueblo rocket launch spectators free spectator fees December 5 2026",
+    "site:scronline.net SCORE rocket launch spectator public free Pueblo launch hours Hudson Ranch",
+    "site:ncrocketry.club spectators free launch spectators welcome Northern Colorado Rocketry FAQ",
+    "site:ncrocketry.club December 5 2026 launch go no go atlas site",
+    "Colorado 2028 July August air show eclipse special public festival Colorado 2028 dates",
+    "Colorado 2028 summer national park lottery special tour Colorado July August 2028 events"
+  ],
+  "url_read_attempts": 26,
+  "successful_page_reads": 23,
+  "failed_page_reads": 3,
+  "official_detail_verified": 15,
+  "official_detail_urls": [
+    "https://ppwgs.org/index.php/koi/pond-tour",
+    "https://www.arvadaco.gov/1112/Camps",
+    "https://www.cortezco.gov/1011/The-Cortez-Outdoor-Discovery-Expo",
+    "https://www.museum.littletonco.gov/Events-Programs/Hands-On-History-Day",
+    "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2027",
+    "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2026",
+    "https://mvcranefest.org/",
+    "https://wingsmuseum.org/events/santa-in-the-hangar-at-exploration-of-flight/",
+    "https://www.colorado.edu/center/spacegrant/statewide-programs/cosgc-design-challenges/colorado-robotics-challenge",
+    "https://coloradorailroadmuseum.org/timetable/train-rides/",
+    "https://www.highlandsranchwater.org/request-a-tour-speaker",
+    "https://www.longmontairportcommunity.com/events-details/2027-longmont-airport-airshow-and-expo",
+    "https://tripolisoutherncolorado.com/tra-so-col-info-pages",
+    "https://ncrocketry.club/about-us/launch-schedule/",
+    "https://www.slvmodelers.org/rocketry/ldrs-45"
+  ],
+  "url_reads": [
+    {
+      "url": "https://ppwgs.org/index.php/koi/pond-tour",
+      "success": true,
+      "kind": "detail"
+    },
+    {
+      "url": "https://www.arvadaco.gov/1112/Camps",
+      "success": true,
+      "kind": "detail"
+    },
+    {
+      "url": "https://www.cortezco.gov/1011/The-Cortez-Outdoor-Discovery-Expo",
+      "success": true,
+      "kind": "detail"
+    },
+    {
+      "url": "https://www.museum.littletonco.gov/Events-Programs/Hands-On-History-Day",
+      "success": true,
+      "kind": "detail"
+    },
+    {
+      "url": "https://coloradofirst.org/event/stem-school-highlands-ranch-first-lego-league-explore-festival-2027/",
+      "success": false,
+      "kind": "unavailable"
+    },
+    {
+      "url": "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2027",
+      "success": true,
+      "kind": "detail"
+    },
+    {
+      "url": "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2026",
+      "success": true,
+      "kind": "detail historical comparison"
+    },
+    {
+      "url": "https://www.longmontairportcommunity.com/events",
+      "success": true,
+      "kind": "listing"
+    },
+    {
+      "url": "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/Park-Programs-and-Events",
+      "success": false,
+      "kind": "unavailable"
+    },
+    {
+      "url": "https://wingsmuseum.org/events/",
+      "success": true,
+      "kind": "listing"
+    },
+    {
+      "url": "https://www.arvadaco.gov/1112/Camps",
+      "success": true,
+      "kind": "repeat read lines 75"
+    },
+    {
+      "url": "https://mvcranefest.org/",
+      "success": true,
+      "kind": "detail"
+    },
+    {
+      "url": "https://wingsmuseum.org/events/santa-in-the-hangar-at-exploration-of-flight/",
+      "success": true,
+      "kind": "detail"
+    },
+    {
+      "url": "https://www.colorado.edu/center/spacegrant/statewide-programs/cosgc-design-challenges/colorado-robotics-challenge",
+      "success": true,
+      "kind": "detail"
+    },
+    {
+      "url": "https://coloradofirst.org/programs/frc/frc-regional-event-information/",
+      "success": false,
+      "kind": "unavailable"
+    },
+    {
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/",
+      "success": true,
+      "kind": "detail"
+    },
+    {
+      "url": "https://www.highlandsranchwater.org/request-a-tour-speaker",
+      "success": true,
+      "kind": "detail"
+    },
+    {
+      "url": "https://www.longmontairportcommunity.com/events-details/2027-longmont-airport-airshow-and-expo",
+      "success": true,
+      "kind": "detail click"
+    },
+    {
+      "url": "https://tripolisoutherncolorado.com/tra-so-col-info-pages",
+      "success": true,
+      "kind": "detail"
+    },
+    {
+      "url": "https://ncrocketry.club/about-us/launch-schedule/",
+      "success": true,
+      "kind": "detail"
+    },
+    {
+      "url": "https://www.slvmodelers.org/rocketry/ldrs-45",
+      "success": true,
+      "kind": "detail"
+    },
+    {
+      "url": "https://scronline.net/",
+      "success": true,
+      "kind": "supporting official spectator and fee policy"
+    },
+    {
+      "url": "https://scronline.net/flying-site/",
+      "success": true,
+      "kind": "supporting official location"
+    },
+    {
+      "url": "https://ncrocketry.club/about-us/frequently-asked-questions/",
+      "success": true,
+      "kind": "supporting official spectator policy click"
+    },
+    {
+      "url": "https://www.arvadaco.gov/1112/Camps",
+      "success": true,
+      "kind": "repeat read lines 53"
+    },
+    {
+      "url": "https://www.longmontairportcommunity.com/events-details/2027-longmont-airport-airshow-and-expo",
+      "success": true,
+      "kind": "repeat read lines 43"
+    }
+  ],
+  "candidate_events": 81,
+  "duplicate_candidates": 3,
+  "rejected_events": 19,
+  "held_events": 59,
+  "qualified_events": 0,
+  "known_by_collector": 0,
+  "verified_collector_misses": 0,
+  "submitted_events": 0,
+  "delivered_events": 0,
+  "failed_searches": 0,
+  "account_remaining_usage": "unknown",
+  "qualified_urls": [],
+  "candidates": [
+    {
+      "title": "DEN December passenger entertainment series",
+      "status": "rejected",
+      "reason": "Routine airport entertainment, not special facility access",
+      "url": "https://www.flydenver.com/at-the-airport/passenger-events/"
+    },
+    {
+      "title": "Santa at Union Station",
+      "status": "rejected",
+      "reason": "Routine holiday photo visits",
+      "url": "https://www.denverunionstation.com/events/santa-at-the-station-2026/"
+    },
+    {
+      "title": "CSU Little Shop of Physics Open House 2027",
+      "status": "duplicate",
+      "reason": "Exact prior inbox event 20261117T234645Z.json re-read",
+      "url": "https://www.lsop.colostate.edu/open-house/"
+    },
+    {
+      "title": "Santa in the Hangar at Exploration of Flight",
+      "status": "held",
+      "reason": "Dec 5 2026 helicopter arrival conditional; ticket total not confirmed",
+      "url": "https://wingsmuseum.org/events/santa-in-the-hangar-at-exploration-of-flight/"
+    },
+    {
+      "title": "FIRST LEGO League Explore Highlands Ranch 2027",
+      "status": "held",
+      "reason": "Apr 17 free spectators subject to local restrictions; direct page blocked",
+      "url": "https://coloradofirst.org/event/stem-school-highlands-ranch-first-lego-league-explore-festival-2027/"
+    },
+    {
+      "title": "Polar Express Colorado Railroad Museum 2026",
+      "status": "rejected",
+      "reason": "Commercial seasonal ride at normal ticket price",
+      "url": "https://coloradorailroadmuseum.org/railroad-event-calendar/"
+    },
+    {
+      "title": "Children's Museum Snow Days",
+      "status": "rejected",
+      "reason": "Regular paid museum admission",
+      "url": "https://www.mychildsmuseum.org/events"
+    },
+    {
+      "title": "Christmas in Color",
+      "status": "rejected",
+      "reason": "Routine commercial holiday light show",
+      "url": "https://visitdenver.com/milehighholidays/holiday-weekends/christmas-weekend/"
+    },
+    {
+      "title": "Lakewood Trout Fishing Tournament",
+      "status": "held",
+      "reason": "May 1 2027; detail page blocked; price/ages missing",
+      "url": "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/Park-Programs-and-Events"
+    },
+    {
+      "title": "Lakewood Migratory Bird Day",
+      "status": "held",
+      "reason": "May 8 2027; activity and price not established",
+      "url": "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/Park-Programs-and-Events"
+    },
+    {
+      "title": "Lakewood Let's Go Fishing",
+      "status": "held",
+      "reason": "June 5 2027 free in listing but ages and registration unverified; direct page failed",
+      "url": "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/Park-Programs-and-Events"
+    },
+    {
+      "title": "Lakewood Let's Go Camping",
+      "status": "held",
+      "reason": "June 11 2027 first-time campers; cost/conditions missing",
+      "url": "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/Park-Programs-and-Events"
+    },
+    {
+      "title": "National Trails Day Volunteer Project Lakewood",
+      "status": "rejected",
+      "reason": "Volunteer trail maintenance not priority experience",
+      "url": "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/Park-Programs-and-Events"
+    },
+    {
+      "title": "Rise of Robotiqs tournament",
+      "status": "held",
+      "reason": "Feb 27 2027 free team registration; public spectator access not verified",
+      "url": "https://events.vex.com/robot-competitions/vex-iq-competition/VE-IQ-27-67164.html"
+    },
+    {
+      "title": "Colorado Robotics Challenge at Great Sand Dunes",
+      "status": "held",
+      "reason": "Apr 10 2027 affiliate student teams only; spectator access unknown",
+      "url": "https://www.colorado.edu/center/spacegrant/statewide-programs/cosgc-design-challenges/colorado-robotics-challenge"
+    },
+    {
+      "title": "Cortez Outdoor Discovery Expo and fishing derby",
+      "status": "held",
+      "reason": "June 5 2027 hands-on climbing, biking, fishing, archery; expo fee and age rules not posted",
+      "url": "https://www.cortezco.gov/1011/The-Cortez-Outdoor-Discovery-Expo"
+    },
+    {
+      "title": "RMNP 2027 timed entry",
+      "status": "held",
+      "reason": "2027 schedule not officially verified",
+      "url": "https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm"
+    },
+    {
+      "title": "Wings veterans coffee hour",
+      "status": "rejected",
+      "reason": "Veterans-specific routine social event",
+      "url": "https://wingsmuseum.org/events/"
+    },
+    {
+      "title": "Santa in the Hangar at Air & Space Museum",
+      "status": "held",
+      "reason": "Dec 19 2026; admission total and exact program not verified",
+      "url": "https://wingsmuseum.org/events/"
+    },
+    {
+      "title": "Cockpit Demo Day",
+      "status": "held",
+      "reason": "Dec 19 2026; actual aircraft, admission and access conditions not checked",
+      "url": "https://wingsmuseum.org/events/"
+    },
+    {
+      "title": "Winter Chill Camp Sky Explorers",
+      "status": "held",
+      "reason": "Dec 21-23 2026 drone challenge; pricing/ages not verified",
+      "url": "https://wingsmuseum.org/events/"
+    },
+    {
+      "title": "Winter Chill Camp Aerospace Makers Lab",
+      "status": "held",
+      "reason": "Dec 28-30 2026; pricing/ages not verified",
+      "url": "https://wingsmuseum.org/events/"
+    },
+    {
+      "title": "Paint a Plane mural workshop",
+      "status": "held",
+      "reason": "May 1 2027 retired aircraft hands-on; pricing/age restrictions missing",
+      "url": "https://wingsmuseum.org/events/"
+    },
+    {
+      "title": "Thornton Dino Fest 2027",
+      "status": "held",
+      "reason": "Aug 7 2027 9–12; all ages; 2026 free but 2027 admission not expressly stated",
+      "url": "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2027"
+    },
+    {
+      "title": "Broomfield Polar Express storytime",
+      "status": "rejected",
+      "reason": "English reading event; not rare hands-on opportunity",
+      "url": "https://www.rallytakesthetrain.com/christmas-events/polar-express-storytime-at-the-depot-broomfield-co"
+    },
+    {
+      "title": "Colorado FIRST FRC Pikes Peak Regional",
+      "status": "held",
+      "reason": "Mar 5–7 2027; details inaccessible and spectator pricing unverified",
+      "url": "https://coloradofirst.org/programs/frc/frc-regional-event-information/"
+    },
+    {
+      "title": "CYO Family Fishing Derby 2027",
+      "status": "duplicate",
+      "reason": "Exact inbox 20261203T233637Z.json re-read",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO Maverick 2027",
+      "status": "rejected",
+      "reason": "Sold out, high-cost clay shooting fundraiser, not target",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "DEN Project Takeoff",
+      "status": "held",
+      "reason": "2026 date past; 2027 free aviation simulator schedule unannounced",
+      "url": "https://www.flydenver.com/business-and-community/ceea/career-pathways/getting-your-wings/"
+    },
+    {
+      "title": "Steamboat Art in the Park",
+      "status": "rejected",
+      "reason": "Ordinary art vendor fair, no distinctive hands-on activities confirmed",
+      "url": "https://www.steamboatcreates.org/depot-art-center/art-in-the-park/"
+    },
+    {
+      "title": "Dinosaur Express Train 2027",
+      "status": "held",
+      "reason": "2027 dates TBA; paid ticket cost not established",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Colorado Power Days 2027",
+      "status": "held",
+      "reason": "Steam/antique machinery, dates TBA; normal admission plus ride",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Wild West Days 2027",
+      "status": "held",
+      "reason": "Steam train and demonstrations, dates TBA",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Harvest Haunt Express 2027",
+      "status": "held",
+      "reason": "Dates TBA; regular admission and ride prices",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Colorado Railroad Museum SCFD free days 2027",
+      "status": "held",
+      "reason": "Free general admission with advance reservation, 2027 dates and optional ride fee unconfirmed",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Littleton Hands-On History Day",
+      "status": "rejected",
+      "reason": "Sept 13 2027, free but homeschool K–5 only; inconsistent FAQ dates; not generally accessible",
+      "url": "https://www.museum.littletonco.gov/Events-Programs/Hands-On-History-Day"
+    },
+    {
+      "title": "Crystal Festival Routt County",
+      "status": "held",
+      "reason": "July 17–18 2027 free vendor expo; cost of geology workshops and scope not verified",
+      "url": "https://www.eventeny.com/events/crystal-festival-routt-county-36492/"
+    },
+    {
+      "title": "Monte Vista Crane Festival",
+      "status": "held",
+      "reason": "Mar 5–7 2027; special guided wildlife experiences require separate pass and ticket; total unconfirmed",
+      "url": "https://mvcranefest.org/"
+    },
+    {
+      "title": "Durango Blues Train",
+      "status": "rejected",
+      "reason": "Paid music-focused train; not distinctive affordable family experience",
+      "url": "https://www.durangobluestrain.com/"
+    },
+    {
+      "title": "Adams County Fire Station Open Houses",
+      "status": "held",
+      "reason": "Oct 2026 past; 2027 public dates not announced",
+      "url": "https://acfpd.specialdistrict.org/2026-fire-station-open-houses"
+    },
+    {
+      "title": "Douglas County Fall Festival",
+      "status": "held",
+      "reason": "2026 free helicopter/first responder event past; 2027 date unknown",
+      "url": "https://www.douglasco.gov/open-space-natural-resources/open-space-fall-festival/"
+    },
+    {
+      "title": "Glenwood Springs Aviation Expo Young Eagles",
+      "status": "held",
+      "reason": "2026 event past; 2027 free flight schedule unannounced",
+      "url": "https://www.rockymountainaerogroup.com/calendar"
+    },
+    {
+      "title": "Cherry Creek Arts Festival",
+      "status": "rejected",
+      "reason": "Routine art market, no verified exceptional 2027 experience",
+      "url": "https://cherryarts.org/events/cherry-creek-arts-festival/things-to-do/"
+    },
+    {
+      "title": "Erie Youth Fishing Derby",
+      "status": "held",
+      "reason": "Free poles first 100 kids; 2027 date not verified",
+      "url": "https://www.erieco.gov/m/faq"
+    },
+    {
+      "title": "Cherry Creek State Park Junior Ranger Day Camp",
+      "status": "held",
+      "reason": "Free Denver metro ages 7–12, old closed listing; 2027 date not verified",
+      "url": "https://cpwconnect.state.co.us/ActivityRegistration/11f23d8a-ce04-440e-9eb8-174547e6ab03"
+    },
+    {
+      "title": "Colorado Dragon Boat Festival",
+      "status": "held",
+      "reason": "2027 date TBA",
+      "url": "https://www.epiceventscolorado.com/annual/colorado-dragon-boat-festival/"
+    },
+    {
+      "title": "Greeley Fire Open House",
+      "status": "held",
+      "reason": "2026 past; hose and truck experience but no 2027 date",
+      "url": "https://greeleyco.gov/fire/connect-with-us/annual-open-house/"
+    },
+    {
+      "title": "Longmont Airport Airshow and Expo 2027",
+      "status": "held",
+      "reason": "Sept 11 2027 free; organizer page shows same start/end at 11:30 PM and no program; cannot confirm real event time",
+      "url": "https://www.longmontairportcommunity.com/events-details/2027-longmont-airport-airshow-and-expo"
+    },
+    {
+      "title": "Highlands Ranch Water treatment tours",
+      "status": "held",
+      "reason": "2026 full; spring 2027 reopening, precise booking dates/cost/eligibility unknown",
+      "url": "https://www.highlandsranchwater.org/request-a-tour-speaker"
+    },
+    {
+      "title": "CU Sommers-Bausch Observatory open houses",
+      "status": "rejected",
+      "reason": "Routine weekly public opening",
+      "url": "https://www.colorado.edu/sbo/open-houses"
+    },
+    {
+      "title": "CU Mountain Research Station open house",
+      "status": "held",
+      "reason": "2027 special open house date not posted; ordinary seminars excluded",
+      "url": "https://www.colorado.edu/mrs/visit/events"
+    },
+    {
+      "title": "Pikes Peak Koi & Water Garden Society private pond tour",
+      "status": "held",
+      "reason": "July 31–Aug 1 2027 9–4, free public private gardens, map/address due week before; age/access and specific route unverified; Westminster to Colorado Springs city 80 mi/129 km only",
+      "url": "https://ppwgs.org/index.php/koi/pond-tour"
+    },
+    {
+      "title": "Marcy Gulch Wastewater Treatment Plant open house",
+      "status": "held",
+      "reason": "Past May 21 announcement, no confirmed 2027 date",
+      "url": "https://www.highlandsranchwater.org/community-invited-to-explore-marcy-gulch-wastewater-treatment-plant-at-open-house-may-21"
+    },
+    {
+      "title": "Denver Zoo Summer Safari Camp",
+      "status": "held",
+      "reason": "2027 Jan 13 public signup, June–Aug; fees TBA",
+      "url": "https://denverzoo.org/safari-camps/"
+    },
+    {
+      "title": "CSU Spur Summer Camps 2027",
+      "status": "held",
+      "reason": "January registration, scholarships, schedule/fee TBA",
+      "url": "https://csuspur.org/camps/"
+    },
+    {
+      "title": "Yesteryear Farm Show",
+      "status": "held",
+      "reason": "Steam threshing and tractor demos, old listing; 2027 dates not confirmed",
+      "url": "https://oldirongarage.com/event/yesteryear-farm-show-2/"
+    },
+    {
+      "title": "Colorado Springs Bailey Water Treatment Plant tours",
+      "status": "rejected",
+      "reason": "Ordinary group tours by arrangement, no special timed event",
+      "url": "https://www.csu.org/facilities/edward-bailey-water-treatment-plant"
+    },
+    {
+      "title": "Majestic View Nature Center camps",
+      "status": "rejected",
+      "reason": "2027 Feb 2 noon registration, age 7–11, $375 per child/week; 3 children $1125 if eligible; needs-based discount unquantified, ordinary paid camp",
+      "url": "https://www.arvadaco.gov/1112/Camps"
+    },
+    {
+      "title": "Eagle County BMX weekly racing",
+      "status": "rejected",
+      "reason": "Routine weekly racing not exceptional tournament",
+      "url": "https://www.usabmx.com/tracks/co-eagle-county-bmx-%28co%29/about"
+    },
+    {
+      "title": "COSROCS regional rocket competitions",
+      "status": "held",
+      "reason": "Winterfest and Pikes Peak or Blast 2027 dates not yet confirmed",
+      "url": "https://www.cosrocs.org/htmlpages/home.html"
+    },
+    {
+      "title": "Leadville Boom Days",
+      "status": "held",
+      "reason": "2027 mining and burro events not independently confirmed in this run; prior date reported",
+      "url": "https://www.epiceventscolorado.com/annual/leadville-boom-days/"
+    },
+    {
+      "title": "MUDGIRL Denver 2027",
+      "status": "rejected",
+      "reason": "Ordinary paid commercial obstacle race, no exceptional discount confirmed",
+      "url": "https://www.mudgirlrun.us/denver-2027"
+    },
+    {
+      "title": "CSU Christman Field fly-in",
+      "status": "held",
+      "reason": "2025 postponed event; no 2027 date confirmed",
+      "url": "https://www.yahoo.com/news/dozens-aircraft-coming-csus-christman-160201944.html"
+    },
+    {
+      "title": "International Snow Sculpture Championships",
+      "status": "duplicate",
+      "reason": "Exact prior inbox 20261125T233315Z.json re-read",
+      "url": "https://gobreck.com/event/international-snow-sculpture-championships/"
+    },
+    {
+      "title": "Cortez Rendezvous Balloon Rally",
+      "status": "held",
+      "reason": "Aug 2027 exact date TBA",
+      "url": "https://visitfourcorners.com/family-friendly-events-in-the-four-corners/"
+    },
+    {
+      "title": "La Plata County Fair",
+      "status": "held",
+      "reason": "Aug 4–8 2027 listing; distinctive programs and pricing unverified",
+      "url": "https://visitfourcorners.com/family-friendly-events-in-the-four-corners/"
+    },
+    {
+      "title": "Buena Vista Contin-Tail Rock Show",
+      "status": "held",
+      "reason": "Aug 2027 dates TBA; actual hands-on activities not established",
+      "url": "https://xpopress.com/show/profile/211/buena-vista-contin-tail-gem-mineral-fossil-show"
+    },
+    {
+      "title": "Platte Valley Airpark 60th Anniversary Fly-In",
+      "status": "rejected",
+      "reason": "Aug 2026 past one-off, monthly coffee not qualifying",
+      "url": "https://plattevalleyairpark.com/community/"
+    },
+    {
+      "title": "Rocky Mountain State Games",
+      "status": "held",
+      "reason": "July 16–18 2027; individual sport schedules, fees, spectators unclear",
+      "url": "https://www.coloradospringssports.org/events/rockymountainstategames/"
+    },
+    {
+      "title": "Colorado Whitewater Downriver Race/Rodeo",
+      "status": "held",
+      "reason": "Old undated season listing, no 2027 dates confirmed; membership required for competitors",
+      "url": "https://www.coloradowhitewater.org/racing-competition?emulatemode=2"
+    },
+    {
+      "title": "Rocky Mountain Car Show & Swap Meet",
+      "status": "held",
+      "reason": "2026 past; 2027 warbird ride/aircraft display dates and fees unknown",
+      "url": "https://collectorcarcouncil.com/rmcs/"
+    },
+    {
+      "title": "USAF Academy Graduation 2027",
+      "status": "held",
+      "reason": "Preliminary external dates conflict May 27 vs June 3; official confirmation/access absent",
+      "url": "https://www.airshowcenter.com/news/announce/2/usaf-thunderbirds/2027"
+    },
+    {
+      "title": "Dinosaur Green & Yampa high-use permit lottery 2027",
+      "status": "held",
+      "reason": "Open lottery listing; private rafting skill/equipment and suitability not verified this run",
+      "url": "https://www.recreation.gov/lottery/available"
+    },
+    {
+      "title": "SCORE 2026 Dec 5 launch",
+      "status": "held",
+      "reason": "GO posted, public welcome, 8–4 waiver not actual event hours; explicit spectator fee unknown, distance not verified",
+      "url": "https://tripolisoutherncolorado.com/tra-so-col-info-pages"
+    },
+    {
+      "title": "SCORE 2027 launch series",
+      "status": "held",
+      "reason": "First/third Saturdays dates confirmed including July 3/17 and Aug 7/21; spectator fee and actual hours/weather unknown; one recurring series",
+      "url": "https://tripolisoutherncolorado.com/tra-so-col-info-pages"
+    },
+    {
+      "title": "NCR Dec 5 2026 Atlas Launch",
+      "status": "held",
+      "reason": "9–4 planned; spectator fees not explicitly stated, weather and actual venue-distance unverified",
+      "url": "https://ncrocketry.club/about-us/launch-schedule/"
+    },
+    {
+      "title": "LDRS 45 national rocketry event",
+      "status": "held",
+      "reason": "June 10–14 2027 before family arrival; 7–3 daily, Mon noon close; Nov 29 update still awaiting lease; registration anticipated Jan 1, price/site/public access TBD",
+      "url": "https://www.slvmodelers.org/rocketry/ldrs-45"
+    },
+    {
+      "title": "SCORE Chili Blaster",
+      "status": "held",
+      "reason": "2023 spectator free and child rocket booth historical; 2027 date/terms not confirmed",
+      "url": "https://scronline.net/event/chili-blaster-12/"
+    },
+    {
+      "title": "Arapahoe County Fair 2028",
+      "status": "held",
+      "reason": "July 27–30 2028 date in official FAQ snippet; specific programs and pricing unknown",
+      "url": "https://www.arapahoecountyfair.com/p/about/faqs"
+    },
+    {
+      "title": "USAF Academy Graduation 2028",
+      "status": "held",
+      "reason": "June 1 2028 secondary listing, no official confirmation",
+      "url": "https://aeropattern.com/airshows/state/co"
+    },
+    {
+      "title": "Overland Expo Mountain West 2027",
+      "status": "held",
+      "reason": "Aug 20–22 2027 secondary listing, official location and distinct discounted activity not verified",
+      "url": "https://pickrv.co/state/colorado/event/summer-peak"
+    }
+  ],
+  "collector_comparison": {
+    "sources_total": 71,
+    "sources_enabled": 55,
+    "queries_checked": true,
+    "workflow_path": ".github/workflows/external-inbox.yml",
+    "prior_inbox_files_listed": 43,
+    "full_inbox_comparison": "incomplete: bulk read exceeded tool-call limit; three targeted submissions directly re-read; prior research log checked",
+    "collector_reports": [
+      {
+        "artifact_id": 15901184022,
+        "run_id": "20261204T233013ZL",
+        "mode": "light",
+        "completed": false,
+        "event_count": 0,
+        "alert_count": 0
+      },
+      {
+        "artifact_id": 15890962253,
+        "run_id": "20261204T210631Z",
+        "mode": "full",
+        "completed": true,
+        "event_count": 0,
+        "alert_count": 0
+      },
+      {
+        "artifact_id": 15880800931,
+        "run_id": "20261204T191535Z",
+        "mode": "full",
+        "completed": true,
+        "event_count": 0,
+        "alert_count": 0
+      },
+      {
+        "artifact_id": 15880452471,
+        "run_id": "20261204T192704ZL",
+        "mode": "light",
+        "completed": false,
+        "event_count": 0,
+        "alert_count": 0
+      }
+    ],
+    "operational_db": "unknown",
+    "individual_rejected_candidates_by_collector": "unknown",
+    "actual_known_by_collector": "unknown",
+    "actual_delivery": "unknown",
+    "duplicate_evidence": [
+      "external-inbox/chatgpt/20261117T234645Z.json",
+      "external-inbox/chatgpt/20261125T233315Z.json",
+      "external-inbox/chatgpt/20261203T233637Z.json"
+    ],
+    "recommendations": [
+      {
+        "url": "https://www.slvmodelers.org/rocketry/ldrs-45",
+        "reason": "Monitor national rocketry event lease and spectator terms; expected registration Jan 2027."
+      },
+      {
+        "url": "https://tripolisoutherncolorado.com/tra-so-col-info-pages",
+        "reason": "Monitor local launch GO/NO-GO and 2027 dates; verify spectator fee separately."
+      },
+      {
+        "url": "https://www.cortezco.gov/1011/The-Cortez-Outdoor-Discovery-Expo",
+        "reason": "Monitor municipal hands-on outdoor skills festival cost/age details."
+      },
+      {
+        "url": "https://ppwgs.org/index.php/koi/pond-tour",
+        "reason": "Optional monitor private garden access; route released week before event."
+      },
+      {
+        "url": "https://www.longmontairportcommunity.com/events-details/2027-longmont-airport-airshow-and-expo",
+        "reason": "Monitor correction to identical 11:30 PM start/end and actual aviation program."
+      }
+    ],
+    "suggested_queries": [
+      "LDRS spectator registration",
+      "rocket launch GO NO GO Colorado",
+      "private facility open house family",
+      "outdoor discovery expo hands-on fishing archery",
+      "airport airshow static display registration"
+    ]
+  },
+  "notes": "Search count counts individual query strings including two route verification requests. Candidate unit is distinct named event/program or one recurring series; historical programs screened when relevant to future opportunities. Only explicitly opened distinct organizer event/program detail URLs counted; generic calendar and supporting pages excluded. Candidate counts are screened results, not every incidental search hit. No new submission: missing price, access, date or distance, or value/eligibility insufficient. No full route checks for held/rejected items; Colorado Springs city distance only. Four run reports downloaded and inspected; two complete and two incomplete, all empty events/alerts and aggregate drop reasons, not sufficient to establish item-level miss or rejection. No collector code/settings changed, no direct Telegram calls. Research completion time precedes log persistence/re-read."
+}
