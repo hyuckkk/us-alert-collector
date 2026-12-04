@@ -26,7 +26,7 @@
  *   GET  /admin/compare         3경로(GitHub 수집기·Claude·ChatGPT) 발견 대조
  *   GET  /admin/export          누적 기록 내보내기(JSON)
  *   GET|POST /admin/usage       월별 AI 사용량
- *   POST /admin/candidates      정보원 후보(op 없음: 추가, unverified: 검증할 후보, verify: 검증 결과 → 소유자 질문)
+ *   POST /admin/candidates      정보원 후보(op 없음: 추가, unverified: 검증할 후보, verify: 검증 결과 → 자동 추가/건너뜀 후 요약)
  *   GET  /admin/sources-extra   승격된 정보원
  *   POST /admin/queue           수집기 처리 대기열 {op: check|add|take|take_rec|result|stats}
  *   POST /rec/queue, /rec/enqueue  맥북 추천 판정기 전용(REC_RUNNER_KEY): await_rec 꺼내기·연장·결과, 판정된 행사 등록

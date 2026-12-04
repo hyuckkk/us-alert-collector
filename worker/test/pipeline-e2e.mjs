@@ -182,24 +182,29 @@ try {
     assert.equal(last.length, 1); assert.ok(!/hyland/.test(last[0].payload.text) && /새 문제/.test(last[0].payload.text));
   });
 
-  await step("정보원 후보: 2회 발견 → 자동 검증 결과를 붙여 소유자에게 질문 → 추가 누르면 sources-extra 에 등록", async () => {
+  await step("정보원 후보: 2회 발견 → 자동 검증 결과로 스스로 추가/건너뜀 → 요약만 보고", async () => {
     const c = { url: "https://newsite.org/events", name: "New Site", reason: "kids classes", bots: ["kids"] };
-    await admin("/admin/candidates", { candidates: [c] });
-    let r = await admin("/admin/candidates", { candidates: [c] });
-    assert.equal(r.awaiting_verification, 1);
+    const d = { url: "https://dup.example.com/x", name: "Dup Site", reason: "same", bots: ["life"] };
+    await admin("/admin/candidates", { candidates: [c, d] });
+    let r = await admin("/admin/candidates", { candidates: [c, d] });
+    assert.equal(r.awaiting_verification, 2);
     const todo = await admin("/admin/candidates", { op: "unverified" });
-    assert.equal(todo.items.length, 1);
+    assert.equal(todo.items.length, 2);
+    const id = (u) => todo.items.find((x) => x.url === u).id;
     const n = E.calls.length;
-    r = await admin("/admin/candidates", { op: "verify", results: [{ id: todo.items[0].id, verified: { fetchable: true, eventish: 12, future_dates: 5, official: true, type: "html" } }] });
-    assert.equal(r.asked, 1);
-    const q = sends(n, OWNER)[0];
-    assert.match(q.payload.text, /자동 검증: 조회 가능 · 행사 링크 12개/);
-    const data = q.payload.reply_markup.inline_keyboard[0][0].callback_data;
-    assert.match(data, /^cpro:/);
-    await hook("life", E.cb(OWNER, data, 9));
+    r = await admin("/admin/candidates", { op: "verify", results: [
+      { id: id(c.url), verified: { fetchable: true, eventish: 12, future_dates: 5, official: true, type: "html" } },
+      { id: id(d.url), verified: { fetchable: true, eventish: 22, future_dates: 0, official: true, duplicate_of: "gap-1", type: "html" } }] });
+    assert.equal(r.added, 1); assert.equal(r.skipped, 1);
+    const q = sends(n, OWNER);
+    assert.equal(q.length, 1);
+    assert.match(q[0].payload.text, /감시 목록에 추가 1곳/);
+    assert.match(q[0].payload.text, /이미 보는 사이트/);
+    assert.ok(!q[0].payload.reply_markup);
     const s = await admin("/admin/sources-extra");
-    assert.equal(s.sources[0].url, c.url);
-    assert.deepEqual(s.sources[0].bots, ["kids"]);
+    const got = s.sources.find((x) => x.url === c.url);
+    assert.ok(got); assert.deepEqual(got.bots, ["kids"]);
+    assert.ok(!s.sources.find((x) => x.url === d.url));
   });
 
   await step("주간 보고 → 소유자 DM", async () => {
