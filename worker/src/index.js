@@ -26,10 +26,11 @@
  *   GET  /admin/compare         3경로(GitHub 수집기·Claude·ChatGPT) 발견 대조
  *   GET  /admin/export          누적 기록 내보내기(JSON)
  *   GET|POST /admin/usage       월별 AI 사용량
- *   POST /admin/candidates      정보원 후보(op 없음: 추가, unverified: 검증할 후보, verify: 검증 결과 → 자동 추가/건너뜀 후 요약)
+ *   POST /admin/candidates      정보원 후보(op 없음: 추가, unverified: 검증할 후보, verify: 검증 결과 저장만(질문 없음))
  *   GET  /admin/sources-extra   승격된 정보원
  *   POST /admin/queue           수집기 처리 대기열 {op: check|add|take|take_rec|result|stats}
  *   POST /rec/queue, /rec/enqueue  맥북 추천 판정기 전용(REC_RUNNER_KEY): await_rec 꺼내기·연장·결과, 판정된 행사 등록
+ *   GET/POST /rec/candidates     맥북 Claude 정보원 후보 검토: 대기 후보 목록 / {decisions:[{id,add,reason}]} 반영 + 소유자 요약
  *   GET  /admin/event-index     같은 행사 판별용 최근 행사 목록
  *   POST /admin/watch           상세 페이지 재검사 {op: due|update|stats}
  *   GET  /admin/ai-health       AI 중단 여부 · POST /admin/unverified  AI 장기 중단 시 검증 전 정보(소유자만)
@@ -596,6 +597,7 @@ export default {
     if (p.startsWith("/rec/")) {
       if (!isRecRunner(env, request) && !isAdmin(env, request)) return json({ ok: false, error: "unauthorized" }, 401);
       if (p === "/rec/event-index" && request.method === "GET") return json(await pipeline.eventIndex(env));
+      if (p === "/rec/candidates" && request.method === "GET") return json(await pipeline.reviewCandidates(env, "GET"));
       if (request.method !== "POST") return json({ ok: false, error: "not found" }, 404);
       let body = {};
       try { body = await request.json(); } catch { body = {}; }
@@ -605,6 +607,7 @@ export default {
         return json(await pipeline.queue(env, body));
       }
       if (p === "/rec/enqueue") return json(await pipeline.enqueue(env, body));
+      if (p === "/rec/candidates") return json(await pipeline.reviewCandidates(env, "POST", body));
       return json({ ok: false, error: "not found" }, 404);
     }
 

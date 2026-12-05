@@ -1345,28 +1345,12 @@ export async function candidates(env, body, url) {
     return { ok: true, items: await all(env.DB.prepare("SELECT id, url, name, bots, hits FROM candidates WHERE status = 'pending' AND hits >= 2 AND verified IS NULL LIMIT 10")) };
   }
   if (body.op === "verify") {
-    // 2026-12-05 소유자 지시: 후보마다 묻지 않고 자동 검증 결과로 넣기/빼기를 스스로 정한 뒤 한 번에 요약만 보낸다.
+    // 2026-12-05 소유자 지시: 봇은 묻지도 정하지도 않는다. 검증 결과만 저장해 두면 맥북 Claude 가 페이지를 직접 열어 보고 정한다(/rec/candidates).
     const res = (body.results || []).filter((x) => x && x.id).slice(0, 10);
     for (const v of res) {
       await env.DB.prepare("UPDATE candidates SET verified = ? WHERE id = ?").bind(JSON.stringify({ ...v.verified, checked_at: now }), v.id).run();
     }
-    // 예전에 버튼으로 물어 놓고 답을 못 받은 후보도 같이 정리한다.
-    const todo = await all(env.DB.prepare("SELECT * FROM candidates WHERE status = 'pending' AND verified IS NOT NULL LIMIT 50"));
-    const added = [], skipped = [];
-    for (const c of todo) {
-      const why = autoCandidateVerdict(JSON.parse(c.verified || "{}"));
-      await decideCandidate(env, c.id, why.add);
-      await env.DB.prepare("UPDATE candidates SET notified = 1 WHERE id = ?").bind(c.id).run();
-      (why.add ? added : skipped).push(`· ${c.name || c.url} — ${why.reason}`);
-    }
-    if (added.length || skipped.length) {
-      const lines = ["🔎 정보원 후보 자동 정리"];
-      if (added.length) lines.push(`\n➕ 감시 목록에 추가 ${added.length}곳`, ...added);
-      if (skipped.length) lines.push(`\n건너뜀 ${skipped.length}곳`, ...skipped);
-      lines.push("\n/candidates 로 목록을 볼 수 있습니다.");
-      await notifyOwner(env, lines.join("\n"));
-    }
-    return { ok: true, asked: 0, added: added.length, skipped: skipped.length };
+    return { ok: true, asked: 0, stored: res.length };
   }
   const list = (body.candidates || []).filter((c) => c && /^https?:\/\//.test(c.url || "")).slice(0, 30);
   const rows = [];
@@ -1382,16 +1366,28 @@ export async function candidates(env, body, url) {
   return { ok: true, upserted: rows.length, awaiting_verification: waiting.n };
 }
 
-// 자동 판정: 이미 보는 사이트·조회 불가·행사 없음은 건너뛰고, 공식 사이트이거나 행사·날짜가 보이면 넣는다.
-// 넣는 비용(수집 1건)이 작고 잘못 넣어도 AI 판정이 걸러 주므로, 애매하면 넣는 쪽으로 기운다.
-export function autoCandidateVerdict(v) {
-  if (v.duplicate_of) return { add: false, reason: "이미 보는 사이트" };
-  if (!v.fetchable) return { add: false, reason: "자동 조회 막힘" };
-  const ev = Number(v.eventish || 0), fut = Number(v.future_dates || 0);
-  if (ev === 0 && fut === 0) return { add: false, reason: "행사 링크 없음" };
-  if (v.official) return { add: true, reason: `공식 사이트, 행사 링크 ${ev}개` };
-  if (fut >= 1 || ev >= 3) return { add: true, reason: `행사 링크 ${ev}개 · 앞으로의 날짜 ${fut}개` };
-  return { add: false, reason: `행사 링크 ${ev}개뿐, 날짜 없음` };
+// 맥북 Claude 검토용: 검증까지 끝난 대기 후보 목록, 그리고 검토 결과 반영 + 소유자에게 요약 한 통.
+export async function reviewCandidates(env, method, body) {
+  if (method === "GET") {
+    const rows = await all(env.DB.prepare("SELECT id, url, name, reason, bots, hits, verified FROM candidates WHERE status = 'pending' AND verified IS NOT NULL ORDER BY last_seen DESC LIMIT 30"));
+    return { ok: true, items: rows.map((r) => ({ ...r, bots: JSON.parse(r.bots || "[]"), verified: JSON.parse(r.verified || "{}") })) };
+  }
+  const ds = (body.decisions || []).filter((x) => x && x.id && typeof x.add === "boolean").slice(0, 30);
+  const added = [], skipped = [];
+  for (const d of ds) {
+    const c = await env.DB.prepare("SELECT * FROM candidates WHERE id = ? AND status = 'pending'").bind(d.id).first();
+    if (!c) continue;
+    await decideCandidate(env, c.id, d.add);
+    await env.DB.prepare("UPDATE candidates SET notified = 1 WHERE id = ?").bind(c.id).run();
+    (d.add ? added : skipped).push(`· ${c.name || c.url} — ${String(d.reason || "").slice(0, 120)}`);
+  }
+  if (added.length || skipped.length) {
+    const lines = ["🔎 정보원 후보 검토 (Claude가 페이지 확인)"];
+    if (added.length) lines.push(`\n➕ 감시 목록에 추가 ${added.length}곳`, ...added);
+    if (skipped.length) lines.push(`\n건너뜀 ${skipped.length}곳`, ...skipped);
+    await notifyOwner(env, lines.join("\n"));
+  }
+  return { ok: true, added: added.length, skipped: skipped.length };
 }
 
 export async function decideCandidate(env, id, promote) {

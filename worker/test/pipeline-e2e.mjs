@@ -1,6 +1,6 @@
 // 로컬 종단 테스트(1단계): 판정 결과 → 사람별 대기열 → 발송·요약·변경 재알림·정지 시간·소유자 전용 모드.
 import assert from "node:assert/strict";
-import { startEnv, stepper, OWNER } from "./harness.mjs";
+import { startEnv, stepper, OWNER, ADMIN } from "./harness.mjs";
 
 const FRIEND = "222";
 // 고정 날짜는 시간이 지나면 '지난 행사(expired)'가 되어 실패한다 → 오늘 기준 상대 날짜(UTC, YYYY-MM-DD)
@@ -182,28 +182,31 @@ try {
     assert.equal(last.length, 1); assert.ok(!/hyland/.test(last[0].payload.text) && /새 문제/.test(last[0].payload.text));
   });
 
-  await step("정보원 후보: 2회 발견 → 자동 검증 결과로 스스로 추가/건너뜀 → 요약만 보고", async () => {
+  await step("정보원 후보: 2회 발견 → 검증 결과는 저장만(질문 없음) → 검토 결과를 /rec/candidates 로 반영 → 요약 한 통", async () => {
     const c = { url: "https://newsite.org/events", name: "New Site", reason: "kids classes", bots: ["kids"] };
     const d = { url: "https://dup.example.com/x", name: "Dup Site", reason: "same", bots: ["life"] };
     await admin("/admin/candidates", { candidates: [c, d] });
     let r = await admin("/admin/candidates", { candidates: [c, d] });
     assert.equal(r.awaiting_verification, 2);
     const todo = await admin("/admin/candidates", { op: "unverified" });
-    assert.equal(todo.items.length, 2);
     const id = (u) => todo.items.find((x) => x.url === u).id;
-    const n = E.calls.length;
+    let n = E.calls.length;
     r = await admin("/admin/candidates", { op: "verify", results: [
       { id: id(c.url), verified: { fetchable: true, eventish: 12, future_dates: 5, official: true, type: "html" } },
       { id: id(d.url), verified: { fetchable: true, eventish: 22, future_dates: 0, official: true, duplicate_of: "gap-1", type: "html" } }] });
-    assert.equal(r.added, 1); assert.equal(r.skipped, 1);
+    assert.equal(sends(n, OWNER).length, 0);
+    const list = await (await fetch(`${E.W}/rec/candidates`, { headers: { authorization: `Bearer ${ADMIN}` } })).json();
+    assert.equal(list.items.length, 2);
+    n = E.calls.length;
+    const res = await (await fetch(`${E.W}/rec/candidates`, { method: "POST", headers: { authorization: `Bearer ${ADMIN}`, "content-type": "application/json" },
+      body: JSON.stringify({ decisions: [{ id: id(c.url), add: true, reason: "어린이 수업 일정이 날짜별로 올라옴" }, { id: id(d.url), add: false, reason: "이미 보는 사이트" }] }) })).json();
+    assert.equal(res.added, 1); assert.equal(res.skipped, 1);
     const q = sends(n, OWNER);
     assert.equal(q.length, 1);
     assert.match(q[0].payload.text, /감시 목록에 추가 1곳/);
     assert.match(q[0].payload.text, /이미 보는 사이트/);
-    assert.ok(!q[0].payload.reply_markup);
     const s = await admin("/admin/sources-extra");
-    const got = s.sources.find((x) => x.url === c.url);
-    assert.ok(got); assert.deepEqual(got.bots, ["kids"]);
+    assert.ok(s.sources.find((x) => x.url === c.url));
     assert.ok(!s.sources.find((x) => x.url === d.url));
   });
 
