@@ -1,13 +1,17 @@
 {
  "id": "littleton-museum-events",
  "url": "https://www.museum.littletonco.gov/Events-Programs",
- "pages": 0,
- "read_at": "2026-12-05T03:43:35Z",
+ "pages": 2,
+ "read_at": "2026-12-05T20:41:04Z",
  "ok": true,
  "error": "",
- "final_url": "https://www.museum.littletonco.gov/Events-Programs",
- "title": "利特尔顿博物馆的活动和项目",
+ "final_url": "https://www.museum.littletonco.gov/Events-Programs?dlv_OC%20CL%20Museum%20Events%20Listing=(pageindex=3)",
+ "title": "Events & Programs Littleton Museum",
  "links": [
+  [
+   "https://www.museum.littletonco.gov/Events-Programs",
+   "Skip to main content"
+  ],
   [
    "https://www.museum.littletonco.gov/Events-Programs?oc_lang=en-US",
    "English Select this as your preferred language"
@@ -37,12 +41,12 @@
    "Arabic Select this as your preferred language"
   ],
   [
-   "https://www.museum.littletonco.gov/Events-Programs?oc_lang=en-US",
-   "English Select this as your preferred language"
-  ],
-  [
    "https://www.museum.littletonco.gov/Events-Programs?oc_lang=es",
    "Spanish Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?oc_lang=zh-CN",
+   "Chinese (Simplified) Select this as your preferred language"
   ],
   [
    "https://www.museum.littletonco.gov/Events-Programs?oc_lang=ko",
@@ -62,136 +66,1156 @@
   ],
   [
    "https://www.museum.littletonco.gov/Home",
-   "利特尔顿博物馆 - 科罗拉多州利特尔顿市 - 主页 - 标志"
+   "Littleton Museum - City of Littleton CO - Home - Logo"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit",
+   "Plan Your Visit"
   ],
   [
    "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Littleton-Museum-at-a-Glance",
-   "利特尔顿博物馆概览"
+   "Littleton Museum at a Glance"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Museum-Map",
+   "Museum Map"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Museum-Store",
+   "Museum Store"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Rules-and-Guidelines",
+   "Rules and Guidelines"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Groups-and-Field-Trips",
+   "Groups and Field Trips"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Location-Hours",
+   "Location & Hours"
   ],
   [
    "https://www.museum.littletonco.gov/Visit/Location-Hours/Map-to-Littleton-Museum",
-   "前往利特尔顿博物馆的地图"
+   "Map to Littleton Museum"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Location-Hours/Hours-of-Operation",
+   "Hours of Operation"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Accessibility",
+   "Visitor Accessibility"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits",
+   "Exhibits"
   ],
   [
    "https://www.museum.littletonco.gov/Exhibits/Outside-Exhibits-Living-History",
-   "户外展览（活历史）"
+   "Outside Exhibits (Living History)"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits",
+   "Inside Exhibits"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/History-Gallery",
+   "History Gallery"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/Art-Gallery",
+   "Art Gallery"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/Culture-Gallery",
+   "Culture Gallery"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Past-Exhibits",
+   "Past Exhibits"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Previous-Exhibits",
+   "Previous Exhibits"
   ],
   [
    "https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Own-an-Original",
-   "拥有一件原创作品"
+   "Own an Original"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Eye-of-the-Camera",
+   "Eye of the Camera"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs",
+   "Events & Programs"
   ],
   [
    "https://www.museum.littletonco.gov/Events-Programs/History-Adventures",
-   "历史探险 2026"
+   "History Adventures 2026"
   ],
   [
-   "https://www.museum.littletonco.gov/Research/Littleton-History/Chronology-of-Littleton-History",
-   "利特尔顿历史年表"
+   "https://www.museum.littletonco.gov/Events-Programs/Daily-Farm-Programs",
+   "Daily Farm Programs"
   ],
   [
-   "https://www.museum.littletonco.gov/Research/Littleton-History/Littleton-History-Videos",
-   "利特尔顿历史视频"
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources",
+   "Learning Resources"
   ],
   [
-   "https://www.museum.littletonco.gov/Research/Littleton-History/Historic-Littleton-Buildings",
-   "利特尔顿历史建筑"
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Museum-at-Home",
+   "Museum at Home"
   ],
   [
-   "https://www.museum.littletonco.gov/About-Us/About-the-Museum/Smithsonian-Affiliation",
-   "史密森学会附属机构"
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Interpretive-Videos",
+   "Interpretive Videos"
   ],
   [
-   "https://www.museum.littletonco.gov/About-Us/Support-Us/Friends-of-the-Littleton-Library-and-Museum",
-   "利特尔顿图书馆和博物馆之友"
-  ],
-  [
-   "https://www.museum.littletonco.gov/Public-Art/The-History-of-Public-Art-in-Littleton",
-   "利特尔顿公共艺术史"
-  ],
-  [
-   "https://www.museum.littletonco.gov/Public-Art/Littleton-Arts-Culture-Board",
-   "利特尔顿艺术文化委员会"
-  ],
-  [
-   "https://www.museum.littletonco.gov/Public-Art/Littleton-Culture-Arts-Partners-Group-CAP",
-   "利特尔顿文化艺术合作伙伴集团（CAP）"
-  ],
-  [
-   "https://www.museum.littletonco.gov/Public-Art/Arts-Culture-Grants",
-   "艺术与文化补助金"
-  ],
-  [
-   "https://www.museum.littletonco.gov/Events-Programs/History-Adventures",
-   "历史探险 2026\n\n利特尔顿博物馆的夏季项目已经有超过 50 年的历史了！"
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Teacher-Resources",
+   "Teacher Resources"
   ],
   [
    "https://www.museum.littletonco.gov/Events-Programs/Hands-On-History-Day",
-   "历史体验日\n\n2027年9月13日星期一，我们邀请在家上学的学生（幼儿园至五年级）及其家长来学习19世纪利特尔顿的实用手工艺。需提前注册。"
+   "Hands-On History Day"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research",
+   "Research"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Research-Center",
+   "Museum Research Center"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History",
+   "Littleton History"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/General-History",
+   "General History"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Chronology-of-Littleton-History",
+   "Chronology of Littleton History"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Biographies",
+   "Biographies"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Other-Topics",
+   "Other Topics"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Littleton-History-Videos",
+   "Littleton History Videos"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Historic-Littleton-Buildings",
+   "Historic Littleton Buildings"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Museum-Collections",
+   "Museum Collections"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Museum-Collections/Search-the-Collection",
+   "Search the Collection"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us",
+   "About Us"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Exhibitor-Information",
+   "Exhibitor Information"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Museum-Feedback",
+   "Museum Feedback"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/About-the-Museum",
+   "About the Museum"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/About-the-Museum/Smithsonian-Affiliation",
+   "Smithsonian Affiliation"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Support-Us",
+   "Support Us"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Support-Us/Volunteering",
+   "Volunteering"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Support-Us/Donations",
+   "Donations"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Support-Us/Friends-of-the-Littleton-Library-and-Museum",
+   "Friends of the Littleton Library and Museum"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Newsletter-Signup",
+   "Newsletter Signup"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Get-Involved",
+   "Get Involved"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art",
+   "Public Art"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/The-History-of-Public-Art-in-Littleton",
+   "The History of Public Art in Littleton"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Littleton-Arts-Culture-Board",
+   "Littleton Arts & Culture Board"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Littleton-Culture-Arts-Partners-Group-CAP",
+   "Littleton Culture & Arts Partners Group (CAP)"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Arts-Culture-Grants",
+   "Arts & Culture Grants"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Opportunities-for-Artists",
+   "Opportunities for Artists"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/State-of-the-Arts-in-Littleton",
+   "State of the Arts"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Mural-Program",
+   "Mural Program"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Arts-Culture-Directory",
+   "Arts & Culture Directory"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/History-Adventures",
+   "History Adventures 2026\n\nThe Littleton Museum summer programs have been a tradition for over 50 years!"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Daily-Farm-Programs",
+   "Daily Farm Programs"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources",
+   "Learning Resources"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Hands-On-History-Day",
+   "Hands-On History Day\n\nOn Monday, September 13, 2027, homeschool students (grades K-5) and their parents are invited to learn practical handicrafts from 19th-century Littleton. Pre-registration is required."
   ],
   [
    "https://www.museum.littletonco.gov/Events-Programs/Summer-Concert-Series",
-   "夏季音乐会系列\n\n欢迎您与社区居民一起到博物馆前的草坪参加夏季音乐会系列活动。音乐会免费，草坪座位先到先得。音乐会将于六月和七月的七个星期三举行，时间为晚上 6:30 至 8:00。"
+   "Summer Concert Series\n\nJoin your community at the museum front lawn for the Summer Concert Series. The concert series is free, with open lawn seating on a first come, first serve basis. Concerts take place on seven Wednesdays in June & July, from 6:30 p.m. - 8 p.m."
   ],
   [
    "https://www.museum.littletonco.gov/Events-Programs/Events/Holidays-Evening",
-   "假日之夜\n\n13\n12月\n2026\n假日之夜将于 2026 年 12 月 13 日星期日下午 5 点至晚上 8 点在利特尔顿博物馆举行。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件"
+   "Holiday's Evening\n\n13\nDec\n2026\nHoliday’s Evening is on Sunday, December 13, 2026 from 5 to 8 p.m. at the Littleton Museum.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events"
   ],
   [
    "https://www.museum.littletonco.gov/Events-Programs/Events/Dec-24-2026-Museum-Closes-Noon",
-   "2026年12月24日：博物馆中午闭馆\n\n24\n12月\n2026\n利特尔顿博物馆将于 2026 年 12 月 24 日圣诞夜中午闭馆。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件"
+   "Dec 24 2026: Museum Closes Noon\n\n24\nDec\n2026\nThe Littleton Museum closes at noon on December 24, 2026 for Christmas Eve.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events"
   ],
   [
    "https://www.museum.littletonco.gov/Events-Programs/Events/Dec-25-2026-Museum-Closed",
-   "2026年12月25日：博物馆闭馆\n\n25\n12月\n2026\n利特尔顿博物馆将于 2026 年 12 月 25 日圣诞节闭馆。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件"
+   "Dec 25 2026: Museum Closed\n\n25\nDec\n2026\nThe Littleton Museum is closed on December 25, 2026 for Christmas.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events"
   ],
   [
    "https://www.museum.littletonco.gov/Events-Programs/Events/Dec-31-2026-Museum-Closes-3-pm",
-   "2026年12月31日：博物馆下午3点闭馆\n\n31\n12月\n2026\n利特尔顿博物馆将于2026年12月31日（除夕夜）下午3点闭馆。最后入场时间为下午2点30分。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件"
+   "Dec 31 2026: Museum Closes 3 pm\n\n31\nDec\n2026\nThe Littleton Museum closes at 3 p.m. on December 31, 2026 for New Year's Eve. Last entry at 2:30 p.m.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events"
   ],
   [
    "https://www.museum.littletonco.gov/Events-Programs/Events/Colo-Rodeo",
-   "科罗拉多牛仔竞技！百年州的牛仔竞技历史\n\n24\n二月\n2027\n探索科罗拉多州与牛仔竞技的惊人联系，包括第一场官方牛仔竞技比赛和职业牛仔竞技名人堂。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 讲座和研讨会"
+   "Colo-Rodeo! Rodeo History in the Centennial State\n\n24\nFeb\n2027\nDiscover Colorado’s surprising connections to rodeo, including the first official rodeo and the Professional Rodeo Hall of Fame.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Talks & workshops"
   ],
   [
    "https://www.museum.littletonco.gov/Events-Programs/Events/Divine-Bovine",
-   "神圣的牛\n\n27\n三月\n2027\n欢迎参加 2027 年 3 月 27 日星期六上午 10 点至下午 3 点举行的“神圣牛节”。\n\n这是一个适合所有年龄段的欢乐节日，而且免费入场。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件"
+   "Divine Bovine\n\n27\nMar\n2027\nJoin us for Divine Bovine on Saturday, March 27, 2027 from 10 a.m. to 3 p.m.\n\nIt's a fun day for all ages and there is no charge for admission.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events"
   ],
   [
    "https://www.museum.littletonco.gov/Events-Programs/Events/March-28-Museum-Closed",
-   "3月28日：博物馆闭馆\n\n28\n三月\n2027\n利特尔顿博物馆将于 2027 年 3 月 28 日复活节闭馆。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件"
+   "March 28: Museum Closed\n\n28\nMar\n2027\nThe Littleton Museum is closed on March 28, 2027 for Easter.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events"
   ],
   [
    "https://www.museum.littletonco.gov/Events-Programs/Events/Sheep-to-Shawl",
-   "从羊到披肩\n\n01\n可能\n2027\n欢迎您于2027年5月1日（星期六）上午10点至下午3点前来参加“从绵羊到披肩”活动，亲眼见证羊毛从新鲜剪下的羊毛变成我们熟知和喜爱的羊毛制品的过程。活动免费入场，适合全家参与。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件"
+   "Sheep to Shawl\n\n01\nMay\n2027\nJoin us on Saturday, May 1, 2027 from 10 a.m. to 3 p.m. for Sheep to Shawl and see wool transformed from freshly shorn fleece into the woolen items we know and love. No fee for admission – fun for the whole family.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: M"
   ],
   [
    "https://www.museum.littletonco.gov/Events-Programs/Events/Heritage-Breeds",
-   "传统品种及其重要性\n\n19\n可能\n2027\n加入我们，了解为什么每个农场都选择了特定的品种，以及我们正在采取哪些措施来帮助保护濒危牲畜物种。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 讲座和研讨会"
+   "Heritage Breeds & Why They Matter\n\n19\nMay\n2027\nJoin us and discover why particular breeds were chosen for each farm- and what we're doing to help preserve endangered livestock species.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Talks & workshops"
   ],
   [
    "https://www.museum.littletonco.gov/Events-Programs/Events/June-9-2027-Concert",
-   "2027年6月9日：音乐会\n\n09\n俊\n2027\n乐队：待定，将于 2027 年 3 月公布。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 音乐与艺术"
+   "June 9, 2027: Concert\n\n09\nJun\n2027\nBands: TBD, announcements in March 2027.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music & arts"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs",
+   "Open the calendar popup."
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs",
+   "Open the calendar popup."
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs",
+   "Back to top"
+  ],
+  [
+   "https://www.google.com/maps/place/Littleton+Museum/@39.6067145,-105.0038898,17z/data=!3m1!4b1!4m5!3m4!1s0x876c81b0e995588f:0x1f8438efa846e01c!8m2!3d39.606723!4d-105.0017472",
+   "View on Map"
+  ],
+  [
+   "https://www.littletonco.gov/Home",
+   "City of Littleton"
+  ],
+  [
+   "https://visitlittleton.org/",
+   "Visit Littleton"
   ],
   [
    "https://www.library.littletonco.gov/Home",
-   "贝米斯公共图书馆"
+   "Bemis Public Library"
+  ],
+  [
+   "https://www.police.littletonco.gov/Home",
+   "Littleton Police"
   ],
   [
    "https://www.facebook.com/LittletonMuseum/",
-   "在 Facebook 上关注我们"
+   "Like Us on Facebook"
   ],
   [
    "https://twitter.com/CityofLittleton?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor",
-   "关注我们的推特账号"
+   "Follow us on twitter"
   ],
   [
    "https://www.youtube.com/channel/UCQwavY7HdcFs7bIucBHVynw",
-   "观看我们的 YouTube 频道"
+   "Watch our YouTube Channel"
   ],
   [
    "https://www.instagram.com/littletonmuseum/?hl=en",
-   "在 Instagram 上关注我们"
+   "Follow Us on Instagram"
+  ],
+  [
+   "https://www.littletonco.gov/Government/City-Policies/Digital-Accessibility-Statement",
+   "Digital Accessibility Statement"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC%20CL%20Museum%20Events%20Listing=(pageindex=2)",
+   "Skip to main content"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&oc_lang=en-US",
+   "English Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&oc_lang=es",
+   "Spanish Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&oc_lang=zh-CN",
+   "Chinese (Simplified) Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&oc_lang=ko",
+   "Korean Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&oc_lang=ru",
+   "Russian Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&oc_lang=vi",
+   "Vietnamese Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&oc_lang=ar",
+   "Arabic Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&oc_lang=es",
+   "Spanish Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&oc_lang=zh-CN",
+   "Chinese (Simplified) Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&oc_lang=ko",
+   "Korean Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&oc_lang=ru",
+   "Russian Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&oc_lang=vi",
+   "Vietnamese Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&oc_lang=ar",
+   "Arabic Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Home",
+   "Littleton Museum - City of Littleton CO - Home - Logo"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit",
+   "Plan Your Visit"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Littleton-Museum-at-a-Glance",
+   "Littleton Museum at a Glance"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Museum-Map",
+   "Museum Map"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Museum-Store",
+   "Museum Store"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Rules-and-Guidelines",
+   "Rules and Guidelines"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Groups-and-Field-Trips",
+   "Groups and Field Trips"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Location-Hours",
+   "Location & Hours"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Location-Hours/Map-to-Littleton-Museum",
+   "Map to Littleton Museum"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Location-Hours/Hours-of-Operation",
+   "Hours of Operation"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Accessibility",
+   "Visitor Accessibility"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits",
+   "Exhibits"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Outside-Exhibits-Living-History",
+   "Outside Exhibits (Living History)"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits",
+   "Inside Exhibits"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/History-Gallery",
+   "History Gallery"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/Art-Gallery",
+   "Art Gallery"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/Culture-Gallery",
+   "Culture Gallery"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Past-Exhibits",
+   "Past Exhibits"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Previous-Exhibits",
+   "Previous Exhibits"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Own-an-Original",
+   "Own an Original"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Eye-of-the-Camera",
+   "Eye of the Camera"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs",
+   "Events & Programs"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/History-Adventures",
+   "History Adventures 2026"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Daily-Farm-Programs",
+   "Daily Farm Programs"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources",
+   "Learning Resources"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Museum-at-Home",
+   "Museum at Home"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Interpretive-Videos",
+   "Interpretive Videos"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Teacher-Resources",
+   "Teacher Resources"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Hands-On-History-Day",
+   "Hands-On History Day"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research",
+   "Research"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Research-Center",
+   "Museum Research Center"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History",
+   "Littleton History"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/General-History",
+   "General History"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Chronology-of-Littleton-History",
+   "Chronology of Littleton History"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Biographies",
+   "Biographies"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Other-Topics",
+   "Other Topics"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Littleton-History-Videos",
+   "Littleton History Videos"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Historic-Littleton-Buildings",
+   "Historic Littleton Buildings"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Museum-Collections",
+   "Museum Collections"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Museum-Collections/Search-the-Collection",
+   "Search the Collection"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us",
+   "About Us"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Exhibitor-Information",
+   "Exhibitor Information"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Museum-Feedback",
+   "Museum Feedback"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/About-the-Museum",
+   "About the Museum"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/About-the-Museum/Smithsonian-Affiliation",
+   "Smithsonian Affiliation"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Support-Us",
+   "Support Us"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Support-Us/Volunteering",
+   "Volunteering"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Support-Us/Donations",
+   "Donations"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Support-Us/Friends-of-the-Littleton-Library-and-Museum",
+   "Friends of the Littleton Library and Museum"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Newsletter-Signup",
+   "Newsletter Signup"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Get-Involved",
+   "Get Involved"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art",
+   "Public Art"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/The-History-of-Public-Art-in-Littleton",
+   "The History of Public Art in Littleton"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Littleton-Arts-Culture-Board",
+   "Littleton Arts & Culture Board"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Littleton-Culture-Arts-Partners-Group-CAP",
+   "Littleton Culture & Arts Partners Group (CAP)"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Arts-Culture-Grants",
+   "Arts & Culture Grants"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Opportunities-for-Artists",
+   "Opportunities for Artists"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/State-of-the-Arts-in-Littleton",
+   "State of the Arts"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Mural-Program",
+   "Mural Program"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Arts-Culture-Directory",
+   "Arts & Culture Directory"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/History-Adventures",
+   "History Adventures 2026\n\nThe Littleton Museum summer programs have been a tradition for over 50 years!"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Daily-Farm-Programs",
+   "Daily Farm Programs"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources",
+   "Learning Resources"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Hands-On-History-Day",
+   "Hands-On History Day\n\nOn Monday, September 13, 2027, homeschool students (grades K-5) and their parents are invited to learn practical handicrafts from 19th-century Littleton. Pre-registration is required."
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Summer-Concert-Series",
+   "Summer Concert Series\n\nJoin your community at the museum front lawn for the Summer Concert Series. The concert series is free, with open lawn seating on a first come, first serve basis. Concerts take place on seven Wednesdays in June & July, from 6:30 p.m. - 8 p.m."
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Events/Summer-Concert-Series-June-16-2027",
+   "June 16, 2027: Concert\n\n16\nJun\n2027\nSummer Concert Series: June 16, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music & arts"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Events/Juneteenth-Museum-Closed",
+   "Museum Closed for Juneteenth\n\n18\nJun\n2027\nThe Littleton Museum is closed on June 18 and 19, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Events/Summer-Concert-Series-June-23-2027",
+   "June 23, 2027: Concert\n\n23\nJun\n2027\nSummer Concert Series: June 23, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music & arts"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Events/July-2-and-4-Museum-Closed",
+   "July 2 and 4 - Museum Closed\n\n02\nJul\n2027\nThe Littleton Museum is closed on July 2 and 4 for staff holiday in observance of the Fourth of July. We are open July 3!\n\nLittleton Museum, 6028 S Gallup St,  80120\n\n1 more date\n\nTagged as: Major events"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Events/July-7-No-Concert",
+   "No Concert Today\n\n07\nJul\n2027\nNo concert the week of Independence Day\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Events/July-14-2027",
+   "July 14 2027\n\n14\nJul\n2027\nWednesday, July 14, 2027: 6:30 p.m. - 8 p.m.\nBand: TBD, announcements in March 2027.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music & arts"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Events/Summer-Concert-Series-July-21-2027",
+   "July 21, 2027: Concert\n\n21\nJul\n2027\nSummer Concert Series: July 21, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music & arts"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Events/Summer-Concert-Series-July-28-2027",
+   "July 28, 2027: Concert\n\n28\nJul\n2027\nSummer Concert Series: July 28, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music & arts"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Events/Aug-14-Museum-Opens-1-pm",
+   "August 14: Museum Opens 1 pm\n\n14\nAug\n2027\nThe Littleton Museum opens at 1 p.m. on Saturday, August 14, 2027 to accommodate the closure of Gallup St for the Western Welcome Week Parade.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Events/Harvest-Festival",
+   "Harvest Festival\n\n09\nOct\n2027\nCome Get Outside, Get Your Pumpkins, and Have Fun!\nBuy your Halloween pumpkins and enjoy wagon rides and other fun activities.\n\nLittleton Museum, 6028 S. Gallup Street,  80120\n\nTagged as: Major events"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC%20CL%20Museum%20Events%20Listing=(pageindex=2)",
+   "Previous"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC%20CL%20Museum%20Events%20Listing=(pageindex=2)",
+   "Open the calendar popup."
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC%20CL%20Museum%20Events%20Listing=(pageindex=2)",
+   "Open the calendar popup."
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC%20CL%20Museum%20Events%20Listing=(pageindex=2)",
+   "Back to top"
+  ],
+  [
+   "https://www.google.com/maps/place/Littleton+Museum/@39.6067145,-105.0038898,17z/data=!3m1!4b1!4m5!3m4!1s0x876c81b0e995588f:0x1f8438efa846e01c!8m2!3d39.606723!4d-105.0017472",
+   "View on Map"
+  ],
+  [
+   "https://www.littletonco.gov/Home",
+   "City of Littleton"
+  ],
+  [
+   "https://visitlittleton.org/",
+   "Visit Littleton"
+  ],
+  [
+   "https://www.library.littletonco.gov/Home",
+   "Bemis Public Library"
+  ],
+  [
+   "https://www.police.littletonco.gov/Home",
+   "Littleton Police"
+  ],
+  [
+   "https://www.facebook.com/LittletonMuseum/",
+   "Like Us on Facebook"
+  ],
+  [
+   "https://twitter.com/CityofLittleton?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor",
+   "Follow us on twitter"
+  ],
+  [
+   "https://www.youtube.com/channel/UCQwavY7HdcFs7bIucBHVynw",
+   "Watch our YouTube Channel"
+  ],
+  [
+   "https://www.instagram.com/littletonmuseum/?hl=en",
+   "Follow Us on Instagram"
+  ],
+  [
+   "https://www.littletonco.gov/Government/City-Policies/Digital-Accessibility-Statement",
+   "Digital Accessibility Statement"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC%20CL%20Museum%20Events%20Listing=(pageindex=3)",
+   "Skip to main content"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&oc_lang=en-US",
+   "English Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&oc_lang=es",
+   "Spanish Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&oc_lang=zh-CN",
+   "Chinese (Simplified) Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&oc_lang=ko",
+   "Korean Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&oc_lang=ru",
+   "Russian Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&oc_lang=vi",
+   "Vietnamese Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&oc_lang=ar",
+   "Arabic Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&oc_lang=es",
+   "Spanish Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&oc_lang=zh-CN",
+   "Chinese (Simplified) Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&oc_lang=ko",
+   "Korean Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&oc_lang=ru",
+   "Russian Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&oc_lang=vi",
+   "Vietnamese Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&oc_lang=ar",
+   "Arabic Select this as your preferred language"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Home",
+   "Littleton Museum - City of Littleton CO - Home - Logo"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit",
+   "Plan Your Visit"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Littleton-Museum-at-a-Glance",
+   "Littleton Museum at a Glance"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Museum-Map",
+   "Museum Map"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Museum-Store",
+   "Museum Store"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Rules-and-Guidelines",
+   "Rules and Guidelines"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Groups-and-Field-Trips",
+   "Groups and Field Trips"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Location-Hours",
+   "Location & Hours"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Location-Hours/Map-to-Littleton-Museum",
+   "Map to Littleton Museum"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Location-Hours/Hours-of-Operation",
+   "Hours of Operation"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Visit/Accessibility",
+   "Visitor Accessibility"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits",
+   "Exhibits"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Outside-Exhibits-Living-History",
+   "Outside Exhibits (Living History)"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits",
+   "Inside Exhibits"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/History-Gallery",
+   "History Gallery"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/Art-Gallery",
+   "Art Gallery"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/Culture-Gallery",
+   "Culture Gallery"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Past-Exhibits",
+   "Past Exhibits"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Previous-Exhibits",
+   "Previous Exhibits"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Own-an-Original",
+   "Own an Original"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Eye-of-the-Camera",
+   "Eye of the Camera"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs",
+   "Events & Programs"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/History-Adventures",
+   "History Adventures 2026"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Daily-Farm-Programs",
+   "Daily Farm Programs"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources",
+   "Learning Resources"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Museum-at-Home",
+   "Museum at Home"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Interpretive-Videos",
+   "Interpretive Videos"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Teacher-Resources",
+   "Teacher Resources"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Hands-On-History-Day",
+   "Hands-On History Day"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research",
+   "Research"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Research-Center",
+   "Museum Research Center"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History",
+   "Littleton History"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/General-History",
+   "General History"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Chronology-of-Littleton-History",
+   "Chronology of Littleton History"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Biographies",
+   "Biographies"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Other-Topics",
+   "Other Topics"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Littleton-History-Videos",
+   "Littleton History Videos"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Littleton-History/Historic-Littleton-Buildings",
+   "Historic Littleton Buildings"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Museum-Collections",
+   "Museum Collections"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Research/Museum-Collections/Search-the-Collection",
+   "Search the Collection"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us",
+   "About Us"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Exhibitor-Information",
+   "Exhibitor Information"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Museum-Feedback",
+   "Museum Feedback"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/About-the-Museum",
+   "About the Museum"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/About-the-Museum/Smithsonian-Affiliation",
+   "Smithsonian Affiliation"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Support-Us",
+   "Support Us"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Support-Us/Volunteering",
+   "Volunteering"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Support-Us/Donations",
+   "Donations"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Support-Us/Friends-of-the-Littleton-Library-and-Museum",
+   "Friends of the Littleton Library and Museum"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Newsletter-Signup",
+   "Newsletter Signup"
+  ],
+  [
+   "https://www.museum.littletonco.gov/About-Us/Get-Involved",
+   "Get Involved"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art",
+   "Public Art"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/The-History-of-Public-Art-in-Littleton",
+   "The History of Public Art in Littleton"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Littleton-Arts-Culture-Board",
+   "Littleton Arts & Culture Board"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Littleton-Culture-Arts-Partners-Group-CAP",
+   "Littleton Culture & Arts Partners Group (CAP)"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Arts-Culture-Grants",
+   "Arts & Culture Grants"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Opportunities-for-Artists",
+   "Opportunities for Artists"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/State-of-the-Arts-in-Littleton",
+   "State of the Arts"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Mural-Program",
+   "Mural Program"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Public-Art/Arts-Culture-Directory",
+   "Arts & Culture Directory"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/History-Adventures",
+   "History Adventures 2026\n\nThe Littleton Museum summer programs have been a tradition for over 50 years!"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Daily-Farm-Programs",
+   "Daily Farm Programs"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Learning-Resources",
+   "Learning Resources"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Hands-On-History-Day",
+   "Hands-On History Day\n\nOn Monday, September 13, 2027, homeschool students (grades K-5) and their parents are invited to learn practical handicrafts from 19th-century Littleton. Pre-registration is required."
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Summer-Concert-Series",
+   "Summer Concert Series\n\nJoin your community at the museum front lawn for the Summer Concert Series. The concert series is free, with open lawn seating on a first come, first serve basis. Concerts take place on seven Wednesdays in June & July, from 6:30 p.m. - 8 p.m."
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Events/Oct-24-Museum-Opens-1-pm",
+   "Oct 24: Museum Opens 1 pm\n\n24\nOct\n2027\nThe Littleton Museum opens at 1 p.m. on Sunday, October 24, 2027 to accommodate the closure of Gallup St for the Littleton Stride event.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Events/Nov-11-Museum-Closed",
+   "Nov 11: Museum Closed\n\n11\nNov\n2027\nThe Littleton Museum is closed on November 11, 2027.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Events/Overland-Guidebook",
+   "The Overland Guidebook and How to Use it\n\n17\nNov\n2027\nJoin us for The Overland Guidebook and How to Use It as we explore historic guides, including Randolph B. Marcy’s Prairie Traveler and William Parsons’ Gold Mines of Western Kansas.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Talks & "
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs/Events/Nov-25-26-Museum-Closed",
+   "Nov 25 & 26 - Museum Closed\n\n25\nNov\n2027\nThe Littleton Museum is closed on Thursday, November 25 and Friday, November 26, 2027 for Thanksgiving.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\n1 more date\n\nTagged as: Major events"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC%20CL%20Museum%20Events%20Listing=(pageindex=3)",
+   "Previous"
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC%20CL%20Museum%20Events%20Listing=(pageindex=3)",
+   "Open the calendar popup."
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC%20CL%20Museum%20Events%20Listing=(pageindex=3)",
+   "Open the calendar popup."
+  ],
+  [
+   "https://www.museum.littletonco.gov/Events-Programs?dlv_OC%20CL%20Museum%20Events%20Listing=(pageindex=3)",
+   "Back to top"
+  ],
+  [
+   "https://www.google.com/maps/place/Littleton+Museum/@39.6067145,-105.0038898,17z/data=!3m1!4b1!4m5!3m4!1s0x876c81b0e995588f:0x1f8438efa846e01c!8m2!3d39.606723!4d-105.0017472",
+   "View on Map"
+  ],
+  [
+   "https://www.littletonco.gov/Home",
+   "City of Littleton"
+  ],
+  [
+   "https://visitlittleton.org/",
+   "Visit Littleton"
+  ],
+  [
+   "https://www.library.littletonco.gov/Home",
+   "Bemis Public Library"
+  ],
+  [
+   "https://www.police.littletonco.gov/Home",
+   "Littleton Police"
+  ],
+  [
+   "https://www.facebook.com/LittletonMuseum/",
+   "Like Us on Facebook"
+  ],
+  [
+   "https://twitter.com/CityofLittleton?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor",
+   "Follow us on twitter"
+  ],
+  [
+   "https://www.youtube.com/channel/UCQwavY7HdcFs7bIucBHVynw",
+   "Watch our YouTube Channel"
+  ],
+  [
+   "https://www.instagram.com/littletonmuseum/?hl=en",
+   "Follow Us on Instagram"
+  ],
+  [
+   "https://www.littletonco.gov/Government/City-Policies/Digital-Accessibility-Statement",
+   "Digital Accessibility Statement"
   ]
  ],
- "html": "<html><body><a href=\"https://www.museum.littletonco.gov/Events-Programs\">跳至内容</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?oc_lang=en-US\">English Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?oc_lang=es\">Spanish Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?oc_lang=zh-CN\">Chinese (Simplified) Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?oc_lang=ko\">Korean Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?oc_lang=ru\">Russian Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?oc_lang=vi\">Vietnamese Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?oc_lang=ar\">Arabic Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Home\">利特尔顿博物馆 - 科罗拉多州利特尔顿市 - 主页 - 标志</a>\n<a href=\"https://www.museum.littletonco.gov/Visit\">访问</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Plan-Your-Visit\">计划您的行程</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Littleton-Museum-at-a-Glance\">利特尔顿博物馆概览</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Museum-Map\">博物馆地图</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Museum-Store\">博物馆商店</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Rules-and-Guidelines\">规则和指南</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Groups-and-Field-Trips\">团体和实地考察</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Location-Hours\">地点及营业时间</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Location-Hours/Map-to-Littleton-Museum\">前往利特尔顿博物馆的地图</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Location-Hours/Hours-of-Operation\">营业时间</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Accessibility\">访客无障碍设施</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits\">展品</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Outside-Exhibits-Living-History\">户外展览（活历史）</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits\">展厅内部</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/History-Gallery\">历史画廊</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/Art-Gallery\">美术馆</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/Culture-Gallery\">文化画廊</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Past-Exhibits\">往届展览</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Previous-Exhibits\">以往展览</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Own-an-Original\">拥有一件原创作品</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Eye-of-the-Camera\">摄像机的眼睛</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/History-Adventures\">历史探险 2026</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Daily-Farm-Programs\">每日农场节目</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Learning-Resources\">学习资源</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Museum-at-Home\">居家博物馆</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Interpretive-Videos\">解说视频</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Teacher-Resources\">教师资源</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Hands-On-History-Day\">历史体验日</a>\n<a href=\"https://www.museum.littletonco.gov/Research\">研究</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Research-Center\">博物馆研究中心</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Littleton-History\">利特尔顿历史</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Littleton-History/General-History\">通史</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Littleton-History/Chronology-of-Littleton-History\">利特尔顿历史年表</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Littleton-History/Biographies\">传记</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Littleton-History/Other-Topics\">其他主题</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Littleton-History/Littleton-History-Videos\">利特尔顿历史视频</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Littleton-History/Historic-Littleton-Buildings\">利特尔顿历史建筑</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Museum-Collections\">博物馆藏品</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Museum-Collections/Search-the-Collection\">搜索馆藏</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us\">关于我们</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Exhibitor-Information\">参展商信息</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Museum-Feedback\">博物馆反馈</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/About-the-Museum\">关于博物馆</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/About-the-Museum/Smithsonian-Affiliation\">史密森学会附属机构</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Support-Us\">支持我们</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Support-Us/Volunteering\">志愿服务</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Support-Us/Donations\">捐款</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Support-Us/Friends-of-the-Littleton-Library-and-Museum\">利特尔顿图书馆和博物馆之友</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Newsletter-Signup\">订阅电子报</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/FAQs\">常见问题解答</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Get-Involved\">介入</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art\">公共艺术</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/The-History-of-Public-Art-in-Littleton\">利特尔顿公共艺术史</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/Littleton-Arts-Culture-Board\">利特尔顿艺术文化委员会</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/Littleton-Culture-Arts-Partners-Group-CAP\">利特尔顿文化艺术合作伙伴集团（CAP）</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/Arts-Culture-Grants\">艺术与文化补助金</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/Opportunities-for-Artists\">艺术家的机会</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/State-of-the-Arts-in-Littleton\">最新艺术</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/Mural-Program\">壁画项目</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/Arts-Culture-Directory\">艺术与文化目录</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Summer-Concert-Series\">夏季音乐会系列\n\n欢迎您与社区居民一起到博物馆前的草坪参加夏季音乐会系列活动。音乐会免费，草坪座位先到先得。音乐会将于六月和七月的七个星期三举行，时间为晚上 6:30 至 8:00。</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Holidays-Evening\">假日之夜\n\n13\n12月\n2026\n假日之夜将于 2026 年 12 月 13 日星期日下午 5 点至晚上 8 点在利特尔顿博物馆举行。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Dec-24-2026-Museum-Closes-Noon\">2026年12月24日：博物馆中午闭馆\n\n24\n12月\n2026\n利特尔顿博物馆将于 2026 年 12 月 24 日圣诞夜中午闭馆。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Dec-25-2026-Museum-Closed\">2026年12月25日：博物馆闭馆\n\n25\n12月\n2026\n利特尔顿博物馆将于 2026 年 12 月 25 日圣诞节闭馆。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Dec-31-2026-Museum-Closes-3-pm\">2026年12月31日：博物馆下午3点闭馆\n\n31\n12月\n2026\n利特尔顿博物馆将于2026年12月31日（除夕夜）下午3点闭馆。最后入场时间为下午2点30分。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Colo-Rodeo\">科罗拉多牛仔竞技！百年州的牛仔竞技历史\n\n24\n二月\n2027\n探索科罗拉多州与牛仔竞技的惊人联系，包括第一场官方牛仔竞技比赛和职业牛仔竞技名人堂。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 讲座和研讨会</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Divine-Bovine\">神圣的牛\n\n27\n三月\n2027\n欢迎参加 2027 年 3 月 27 日星期六上午 10 点至下午 3 点举行的“神圣牛节”。\n\n这是一个适合所有年龄段的欢乐节日，而且免费入场。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/March-28-Museum-Closed\">3月28日：博物馆闭馆\n\n28\n三月\n2027\n利特尔顿博物馆将于 2027 年 3 月 28 日复活节闭馆。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Sheep-to-Shawl\">从羊到披肩\n\n01\n可能\n2027\n欢迎您于2027年5月1日（星期六）上午10点至下午3点前来参加“从绵羊到披肩”活动，亲眼见证羊毛从新鲜剪下的羊毛变成我们熟知和喜爱的羊毛制品的过程。活动免费入场，适合全家参与。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Heritage-Breeds\">传统品种及其重要性\n\n19\n可能\n2027\n加入我们，了解为什么每个农场都选择了特定的品种，以及我们正在采取哪些措施来帮助保护濒危牲畜物种。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 讲座和研讨会</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/June-9-2027-Concert\">2027年6月9日：音乐会\n\n09\n俊\n2027\n乐队：待定，将于 2027 年 3 月公布。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 音乐与艺术</a>\n<a href=\"https://www.google.com/maps/place/Littleton+Museum/@39.6067145,-105.0038898,17z/data=!3m1!4b1!4m5!3m4!1s0x876c81b0e995588f:0x1f8438efa846e01c!8m2!3d39.606723!4d-105.0017472\">查看地图，电话</a>\n<a href=\"https://www.littletonco.gov/Home\">利特尔顿市</a>\n<a href=\"https://visitlittleton.org/\">参观利特尔顿</a>\n<a href=\"https://www.library.littletonco.gov/Home\">贝米斯公共图书馆</a>\n<a href=\"https://www.police.littletonco.gov/Home\">利特尔顿警方</a>\n<a href=\"https://www.facebook.com/LittletonMuseum/\">在 Facebook 上关注我们</a>\n<a href=\"https://twitter.com/CityofLittleton?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor\">关注我们的推特账号</a>\n<a href=\"https://www.youtube.com/channel/UCQwavY7HdcFs7bIucBHVynw\">观看我们的 YouTube 频道</a>\n<a href=\"https://www.instagram.com/littletonmuseum/?hl=en\">在 Instagram 上关注我们</a>\n<a href=\"https://www.si.edu/\"></a>\n<a href=\"https://www.littletonco.gov/Government/City-Policies/Digital-Accessibility-Statement\">数字无障碍声明</a>\n<div>跳至内容\nChinese (Simplified)\nis your current preferred language.\n访问\n展品\n活动与项目\n研究\n关于我们\n公共艺术\n\n按 Esc 键关闭菜单。焦点将自动跳转到第一个菜单项。\n\n搜索\n首页 / 活动与项目\n活动与项目\n程序\n\n历史探险 2026\n\n利特尔顿博物馆的夏季项目已经有超过 50 年的历史了！\n\n每日农场节目\n\n学习资源\n\n \n\n历史体验日\n\n2027年9月13日星期一，我们邀请在家上学的学生（幼儿园至五年级）及其家长来学习19世纪利特尔顿的实用手工艺。需提前注册。\n\n夏季音乐会系列\n\n欢迎您与社区居民一起到博物馆前的草坪参加夏季音乐会系列活动。音乐会免费，草坪座位先到先得。音乐会将于六月和七月的七个星期三举行，时间为晚上 6:30 至 8:00。\n\n活动\n\n找到 24 个结果\n假日之夜\n\n13\n12月\n2026\n假日之夜将于 2026 年 12 月 13 日星期日下午 5 点至晚上 8 点在利特尔顿博物馆举行。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件\n\n2026年12月24日：博物馆中午闭馆\n\n24\n12月\n2026\n利特尔顿博物馆将于 2026 年 12 月 24 日圣诞夜中午闭馆。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件\n\n2026年12月25日：博物馆闭馆\n\n25\n12月\n2026\n利特尔顿博物馆将于 2026 年 12 月 25 日圣诞节闭馆。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件\n\n2026年12月31日：博物馆下午3点闭馆\n\n31\n12月\n2026\n利特尔顿博物馆将于2026年12月31日（除夕夜）下午3点闭馆。最后入场时间为下午2点30分。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件\n\n科罗拉多牛仔竞技！百年州的牛仔竞技历史\n\n24\n二月\n2027\n探索科罗拉多州与牛仔竞技的惊人联系，包括第一场官方牛仔竞技比赛和职业牛仔竞技名人堂。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 讲座和研讨会\n\n神圣的牛\n\n27\n三月\n2027\n欢迎参加 2027 年 3 月 27 日星期六上午 10 点至下午 3 点举行的“神圣牛节”。\n\n这是一个适合所有年龄段的欢乐节日，而且免费入场。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件\n\n3月28日：博物馆闭馆\n\n28\n三月\n2027\n利特尔顿博物馆将于 2027 年 3 月 28 日复活节闭馆。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件\n\n从羊到披肩\n\n01\n可能\n2027\n欢迎您于2027年5月1日（星期六）上午10点至下午3点前来参加“从绵羊到披肩”活动，亲眼见证羊毛从新鲜剪下的羊毛变成我们熟知和喜爱的羊毛制品的过程。活动免费入场，适合全家参与。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 重大事件\n\n传统品种及其重要性\n\n19\n可能\n2027\n加入我们，了解为什么每个农场都选择了特定的品种，以及我们正在采取哪些措施来帮助保护濒危牲畜物种。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 讲座和研讨会\n\n2027年6月9日：音乐会\n\n09\n俊\n2027\n乐队：待定，将于 2027 年 3 月公布。\n\n利特尔顿博物馆，地址：6028 S Gallup St, 80120\n\n标签： 音乐与艺术\n\n1\n2\n3\n下一个\n第 1 页，共 3 页\n搜索事件\n按短语或关键词\n按日期\n月/日/年\n\t\n打开日历弹窗。\n到\n月/日/年\n\t\n打开日历弹窗。\n按类别\n\n输入内容以筛选可用选项。按上下箭头键在选项之间移动。按 Enter 键选择或取消选择选项。可以选择多个选项。选中的选项会显示在输入框上方。\n\n当前已选选项\n自由的\n\n返回顶部\n网站页脚\n联系我们\n\n利特尔顿博物馆，地址\n：6028 S. Gallup Street\n, Littleton, CO 80120，\n查看地图，电话\n：303-795-3950\n\n网站页脚\n访问利特尔顿的其他景点\n利特尔顿市\n参观利特尔顿\n贝米斯公共图书馆\n利特尔顿警方\n网站页脚\n分享与连接\n在 Facebook 上关注我们\n关注我们的推特账号\n观看我们的 YouTube 频道\n在 Instagram 上关注我们\n\n网站页脚\n博物馆开放时间\n\n周二至周六：上午 9 点至下午 5 点；\n周日：上午 11 点至下午 5 点；\n最后入场时间为下午 4:30。\n\n周一及节假日休息\n\n \n\n数字无障碍声明\n\n© 2026 利特尔顿博物馆 - 科罗拉多州利特尔顿市</div></body></html>"
+ "html": "<html><body><a href=\"https://www.museum.littletonco.gov/Events-Programs\">Skip to main content</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?oc_lang=en-US\">English Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?oc_lang=es\">Spanish Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?oc_lang=zh-CN\">Chinese (Simplified) Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?oc_lang=ko\">Korean Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?oc_lang=ru\">Russian Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?oc_lang=vi\">Vietnamese Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?oc_lang=ar\">Arabic Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Home\">Littleton Museum - City of Littleton CO - Home - Logo</a>\n<a href=\"https://www.museum.littletonco.gov/Visit\">Visit</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Plan-Your-Visit\">Plan Your Visit</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Littleton-Museum-at-a-Glance\">Littleton Museum at a Glance</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Museum-Map\">Museum Map</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Museum-Store\">Museum Store</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Rules-and-Guidelines\">Rules and Guidelines</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Groups-and-Field-Trips\">Groups and Field Trips</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Location-Hours\">Location &amp; Hours</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Location-Hours/Map-to-Littleton-Museum\">Map to Littleton Museum</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Location-Hours/Hours-of-Operation\">Hours of Operation</a>\n<a href=\"https://www.museum.littletonco.gov/Visit/Accessibility\">Visitor Accessibility</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits\">Exhibits</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Outside-Exhibits-Living-History\">Outside Exhibits (Living History)</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits\">Inside Exhibits</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/History-Gallery\">History Gallery</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/Art-Gallery\">Art Gallery</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/Culture-Gallery\">Culture Gallery</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Past-Exhibits\">Past Exhibits</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Previous-Exhibits\">Previous Exhibits</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Own-an-Original\">Own an Original</a>\n<a href=\"https://www.museum.littletonco.gov/Exhibits/Past-Exhibits/Eye-of-the-Camera\">Eye of the Camera</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/History-Adventures\">History Adventures 2026</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Daily-Farm-Programs\">Daily Farm Programs</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Learning-Resources\">Learning Resources</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Museum-at-Home\">Museum at Home</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Interpretive-Videos\">Interpretive Videos</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Learning-Resources/Teacher-Resources\">Teacher Resources</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Hands-On-History-Day\">Hands-On History Day</a>\n<a href=\"https://www.museum.littletonco.gov/Research\">Research</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Research-Center\">Museum Research Center</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Littleton-History\">Littleton History</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Littleton-History/General-History\">General History</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Littleton-History/Chronology-of-Littleton-History\">Chronology of Littleton History</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Littleton-History/Biographies\">Biographies</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Littleton-History/Other-Topics\">Other Topics</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Littleton-History/Littleton-History-Videos\">Littleton History Videos</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Littleton-History/Historic-Littleton-Buildings\">Historic Littleton Buildings</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Museum-Collections\">Museum Collections</a>\n<a href=\"https://www.museum.littletonco.gov/Research/Museum-Collections/Search-the-Collection\">Search the Collection</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us\">About Us</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Exhibitor-Information\">Exhibitor Information</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Museum-Feedback\">Museum Feedback</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/About-the-Museum\">About the Museum</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/About-the-Museum/Smithsonian-Affiliation\">Smithsonian Affiliation</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Support-Us\">Support Us</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Support-Us/Volunteering\">Volunteering</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Support-Us/Donations\">Donations</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Support-Us/Friends-of-the-Littleton-Library-and-Museum\">Friends of the Littleton Library and Museum</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Newsletter-Signup\">Newsletter Signup</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/FAQs\">FAQs</a>\n<a href=\"https://www.museum.littletonco.gov/About-Us/Get-Involved\">Get Involved</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art\">Public Art</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/The-History-of-Public-Art-in-Littleton\">The History of Public Art in Littleton</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/Littleton-Arts-Culture-Board\">Littleton Arts &amp; Culture Board</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/Littleton-Culture-Arts-Partners-Group-CAP\">Littleton Culture &amp; Arts Partners Group (CAP)</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/Arts-Culture-Grants\">Arts &amp; Culture Grants</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/Opportunities-for-Artists\">Opportunities for Artists</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/State-of-the-Arts-in-Littleton\">State of the Arts</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/Mural-Program\">Mural Program</a>\n<a href=\"https://www.museum.littletonco.gov/Public-Art/Arts-Culture-Directory\">Arts &amp; Culture Directory</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Summer-Concert-Series\">Summer Concert Series\n\nJoin your community at the museum front lawn for the Summer Concert Series. The concert series is free, with open lawn seating on a first come, first serve basis. Concerts take place on seven Wednesdays in June &amp; July, from 6:30 p.m. - 8 p.m.</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Holidays-Evening\">Holiday&#x27;s Evening\n\n13\nDec\n2026\nHoliday’s Evening is on Sunday, December 13, 2026 from 5 to 8 p.m. at the Littleton Museum.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Dec-24-2026-Museum-Closes-Noon\">Dec 24 2026: Museum Closes Noon\n\n24\nDec\n2026\nThe Littleton Museum closes at noon on December 24, 2026 for Christmas Eve.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Dec-25-2026-Museum-Closed\">Dec 25 2026: Museum Closed\n\n25\nDec\n2026\nThe Littleton Museum is closed on December 25, 2026 for Christmas.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Dec-31-2026-Museum-Closes-3-pm\">Dec 31 2026: Museum Closes 3 pm\n\n31\nDec\n2026\nThe Littleton Museum closes at 3 p.m. on December 31, 2026 for New Year&#x27;s Eve. Last entry at 2:30 p.m.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Colo-Rodeo\">Colo-Rodeo! Rodeo History in the Centennial State\n\n24\nFeb\n2027\nDiscover Colorado’s surprising connections to rodeo, including the first official rodeo and the Professional Rodeo Hall of Fame.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Talks &amp; workshops</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Divine-Bovine\">Divine Bovine\n\n27\nMar\n2027\nJoin us for Divine Bovine on Saturday, March 27, 2027 from 10 a.m. to 3 p.m.\n\nIt&#x27;s a fun day for all ages and there is no charge for admission.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/March-28-Museum-Closed\">March 28: Museum Closed\n\n28\nMar\n2027\nThe Littleton Museum is closed on March 28, 2027 for Easter.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Sheep-to-Shawl\">Sheep to Shawl\n\n01\nMay\n2027\nJoin us on Saturday, May 1, 2027 from 10 a.m. to 3 p.m. for Sheep to Shawl and see wool transformed from freshly shorn fleece into the woolen items we know and love. No fee for admission – fun for the whole family.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: M</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Heritage-Breeds\">Heritage Breeds &amp; Why They Matter\n\n19\nMay\n2027\nJoin us and discover why particular breeds were chosen for each farm- and what we&#x27;re doing to help preserve endangered livestock species.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Talks &amp; workshops</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/June-9-2027-Concert\">June 9, 2027: Concert\n\n09\nJun\n2027\nBands: TBD, announcements in March 2027.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music &amp; arts</a>\n<a href=\"https://www.google.com/maps/place/Littleton+Museum/@39.6067145,-105.0038898,17z/data=!3m1!4b1!4m5!3m4!1s0x876c81b0e995588f:0x1f8438efa846e01c!8m2!3d39.606723!4d-105.0017472\">View on Map</a>\n<a href=\"https://www.littletonco.gov/Home\">City of Littleton</a>\n<a href=\"https://visitlittleton.org/\">Visit Littleton</a>\n<a href=\"https://www.library.littletonco.gov/Home\">Bemis Public Library</a>\n<a href=\"https://www.police.littletonco.gov/Home\">Littleton Police</a>\n<a href=\"https://www.facebook.com/LittletonMuseum/\">Like Us on Facebook</a>\n<a href=\"https://twitter.com/CityofLittleton?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor\">Follow us on twitter</a>\n<a href=\"https://www.youtube.com/channel/UCQwavY7HdcFs7bIucBHVynw\">Watch our YouTube Channel</a>\n<a href=\"https://www.instagram.com/littletonmuseum/?hl=en\">Follow Us on Instagram</a>\n<a href=\"https://www.si.edu/\"></a>\n<a href=\"https://www.littletonco.gov/Government/City-Policies/Digital-Accessibility-Statement\">Digital Accessibility Statement</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC%20CL%20Museum%20Events%20Listing=(pageindex=2)\">Skip to main content</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&amp;oc_lang=en-US\">English Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&amp;oc_lang=es\">Spanish Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&amp;oc_lang=zh-CN\">Chinese (Simplified) Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&amp;oc_lang=ko\">Korean Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&amp;oc_lang=ru\">Russian Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&amp;oc_lang=vi\">Vietnamese Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d2)&amp;oc_lang=ar\">Arabic Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Summer-Concert-Series-June-16-2027\">June 16, 2027: Concert\n\n16\nJun\n2027\nSummer Concert Series: June 16, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music &amp; arts</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Juneteenth-Museum-Closed\">Museum Closed for Juneteenth\n\n18\nJun\n2027\nThe Littleton Museum is closed on June 18 and 19, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Summer-Concert-Series-June-23-2027\">June 23, 2027: Concert\n\n23\nJun\n2027\nSummer Concert Series: June 23, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music &amp; arts</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/July-2-and-4-Museum-Closed\">July 2 and 4 - Museum Closed\n\n02\nJul\n2027\nThe Littleton Museum is closed on July 2 and 4 for staff holiday in observance of the Fourth of July. We are open July 3!\n\nLittleton Museum, 6028 S Gallup St,  80120\n\n1 more date\n\nTagged as: Major events</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/July-7-No-Concert\">No Concert Today\n\n07\nJul\n2027\nNo concert the week of Independence Day\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/July-14-2027\">July 14 2027\n\n14\nJul\n2027\nWednesday, July 14, 2027: 6:30 p.m. - 8 p.m.\nBand: TBD, announcements in March 2027.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music &amp; arts</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Summer-Concert-Series-July-21-2027\">July 21, 2027: Concert\n\n21\nJul\n2027\nSummer Concert Series: July 21, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music &amp; arts</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Summer-Concert-Series-July-28-2027\">July 28, 2027: Concert\n\n28\nJul\n2027\nSummer Concert Series: July 28, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music &amp; arts</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Aug-14-Museum-Opens-1-pm\">August 14: Museum Opens 1 pm\n\n14\nAug\n2027\nThe Littleton Museum opens at 1 p.m. on Saturday, August 14, 2027 to accommodate the closure of Gallup St for the Western Welcome Week Parade.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Harvest-Festival\">Harvest Festival\n\n09\nOct\n2027\nCome Get Outside, Get Your Pumpkins, and Have Fun!\nBuy your Halloween pumpkins and enjoy wagon rides and other fun activities.\n\nLittleton Museum, 6028 S. Gallup Street,  80120\n\nTagged as: Major events</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC%20CL%20Museum%20Events%20Listing=(pageindex=3)\">Skip to main content</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&amp;oc_lang=en-US\">English Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&amp;oc_lang=es\">Spanish Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&amp;oc_lang=zh-CN\">Chinese (Simplified) Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&amp;oc_lang=ko\">Korean Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&amp;oc_lang=ru\">Russian Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&amp;oc_lang=vi\">Vietnamese Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs?dlv_OC+CL+Museum+Events+Listing=(pageindex%3d3)&amp;oc_lang=ar\">Arabic Select this as your preferred language</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Oct-24-Museum-Opens-1-pm\">Oct 24: Museum Opens 1 pm\n\n24\nOct\n2027\nThe Littleton Museum opens at 1 p.m. on Sunday, October 24, 2027 to accommodate the closure of Gallup St for the Littleton Stride event.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Nov-11-Museum-Closed\">Nov 11: Museum Closed\n\n11\nNov\n2027\nThe Littleton Museum is closed on November 11, 2027.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events</a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Overland-Guidebook\">The Overland Guidebook and How to Use it\n\n17\nNov\n2027\nJoin us for The Overland Guidebook and How to Use It as we explore historic guides, including Randolph B. Marcy’s Prairie Traveler and William Parsons’ Gold Mines of Western Kansas.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Talks &amp; </a>\n<a href=\"https://www.museum.littletonco.gov/Events-Programs/Events/Nov-25-26-Museum-Closed\">Nov 25 &amp; 26 - Museum Closed\n\n25\nNov\n2027\nThe Littleton Museum is closed on Thursday, November 25 and Friday, November 26, 2027 for Thanksgiving.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\n1 more date\n\nTagged as: Major events</a>\n<div>Skip to main content\nEnglish\nis your current preferred language.\nVisit\nExhibits\nEvents &amp; Programs\nResearch\nAbout Us\nPublic Art\n\nSelect the Escape key to close the menu. Focus will then be set to the first menu item.\n\nSearch\nHome / Events &amp; Programs\nEvents &amp; Programs\nPrograms\n\nHistory Adventures 2026\n\nThe Littleton Museum summer programs have been a tradition for over 50 years!\n\nDaily Farm Programs\n\nLearning Resources\n\n \n\nHands-On History Day\n\nOn Monday, September 13, 2027, homeschool students (grades K-5) and their parents are invited to learn practical handicrafts from 19th-century Littleton. Pre-registration is required.\n\nSummer Concert Series\n\nJoin your community at the museum front lawn for the Summer Concert Series. The concert series is free, with open lawn seating on a first come, first serve basis. Concerts take place on seven Wednesdays in June &amp; July, from 6:30 p.m. - 8 p.m.\n\nEvents\n\n24 Result(s) Found\nHoliday&#x27;s Evening\n\n13\nDec\n2026\nHoliday’s Evening is on Sunday, December 13, 2026 from 5 to 8 p.m. at the Littleton Museum.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events\n\nDec 24 2026: Museum Closes Noon\n\n24\nDec\n2026\nThe Littleton Museum closes at noon on December 24, 2026 for Christmas Eve.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events\n\nDec 25 2026: Museum Closed\n\n25\nDec\n2026\nThe Littleton Museum is closed on December 25, 2026 for Christmas.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events\n\nDec 31 2026: Museum Closes 3 pm\n\n31\nDec\n2026\nThe Littleton Museum closes at 3 p.m. on December 31, 2026 for New Year&#x27;s Eve. Last entry at 2:30 p.m.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events\n\nColo-Rodeo! Rodeo History in the Centennial State\n\n24\nFeb\n2027\nDiscover Colorado’s surprising connections to rodeo, including the first official rodeo and the Professional Rodeo Hall of Fame.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Talks &amp; workshops\n\nDivine Bovine\n\n27\nMar\n2027\nJoin us for Divine Bovine on Saturday, March 27, 2027 from 10 a.m. to 3 p.m.\n\nIt&#x27;s a fun day for all ages and there is no charge for admission.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events\n\nMarch 28: Museum Closed\n\n28\nMar\n2027\nThe Littleton Museum is closed on March 28, 2027 for Easter.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events\n\nSheep to Shawl\n\n01\nMay\n2027\nJoin us on Saturday, May 1, 2027 from 10 a.m. to 3 p.m. for Sheep to Shawl and see wool transformed from freshly shorn fleece into the woolen items we know and love. No fee for admission – fun for the whole family.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events\n\nHeritage Breeds &amp; Why They Matter\n\n19\nMay\n2027\nJoin us and discover why particular breeds were chosen for each farm- and what we&#x27;re doing to help preserve endangered livestock species.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Talks &amp; workshops\n\nJune 9, 2027: Concert\n\n09\nJun\n2027\nBands: TBD, announcements in March 2027.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music &amp; arts\n\n1\n2\n3\nNext\nPage 1 of 3\nSearch Events\nBy Phrase or Keyword\nBy Date\nMM/DD/YYYY\n\t\nOpen the calendar popup.\nTo\nMM/DD/YYYY\n\t\nOpen the calendar popup.\nBy Category\n\nType to filter available options. Press up and down arrow keys to move between options. Press Enter key to select or unselect an option. Multiple options may be selected. Selected options are placed above the input field.\n\nCurrently selected options\nFree\n\nBack to top\nSite Footer\nContact Us\n\nLittleton Museum\n6028 S. Gallup Street\nLittleton, CO 80120\nView on Map\nT 303-795-3950\n\nSite Footer\nVisit Other Littleton Sites\nCity of Littleton\nVisit Littleton\nBemis Public Library\nLittleton Police\nSite Footer\nShare &amp; Connect\nLike Us on Facebook\nFollow us on twitter\nWatch our YouTube Channel\nFollow Us on Instagram\n\nSite Footer\nMuseum Hours of Operation\n\nTuesday - Saturday: 9 am - 5 pm\nSunday: 11 am - 5 pm\nLast entry at 4:30 pm\n\nClosed Monday and holidays\n\n \n\nDigital Accessibility Statement\n\n© 2026 Littleton Museum - City of Littleton CO\nSkip to main content\nEnglish\nis your current preferred language.\nVisit\nExhibits\nEvents &amp; Programs\nResearch\nAbout Us\nPublic Art\n\nSelect the Escape key to close the menu. Focus will then be set to the first menu item.\n\nSearch\nHome / Events &amp; Programs\nEvents &amp; Programs\nPrograms\n\nHistory Adventures 2026\n\nThe Littleton Museum summer programs have been a tradition for over 50 years!\n\nDaily Farm Programs\n\nLearning Resources\n\n \n\nHands-On History Day\n\nOn Monday, September 13, 2027, homeschool students (grades K-5) and their parents are invited to learn practical handicrafts from 19th-century Littleton. Pre-registration is required.\n\nSummer Concert Series\n\nJoin your community at the museum front lawn for the Summer Concert Series. The concert series is free, with open lawn seating on a first come, first serve basis. Concerts take place on seven Wednesdays in June &amp; July, from 6:30 p.m. - 8 p.m.\n\nEvents\n\n24 Result(s) Found\nJune 16, 2027: Concert\n\n16\nJun\n2027\nSummer Concert Series: June 16, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music &amp; arts\n\nMuseum Closed for Juneteenth\n\n18\nJun\n2027\nThe Littleton Museum is closed on June 18 and 19, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events\n\nJune 23, 2027: Concert\n\n23\nJun\n2027\nSummer Concert Series: June 23, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music &amp; arts\n\nJuly 2 and 4 - Museum Closed\n\n02\nJul\n2027\nThe Littleton Museum is closed on July 2 and 4 for staff holiday in observance of the Fourth of July. We are open July 3!\n\nLittleton Museum, 6028 S Gallup St,  80120\n\n1 more date\n\nTagged as: Major events\n\nNo Concert Today\n\n07\nJul\n2027\nNo concert the week of Independence Day\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events\n\nJuly 14 2027\n\n14\nJul\n2027\nWednesday, July 14, 2027: 6:30 p.m. - 8 p.m.\nBand: TBD, announcements in March 2027.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music &amp; arts\n\nJuly 21, 2027: Concert\n\n21\nJul\n2027\nSummer Concert Series: July 21, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music &amp; arts\n\nJuly 28, 2027: Concert\n\n28\nJul\n2027\nSummer Concert Series: July 28, 2027\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Music &amp; arts\n\nAugust 14: Museum Opens 1 pm\n\n14\nAug\n2027\nThe Littleton Museum opens at 1 p.m. on Saturday, August 14, 2027 to accommodate the closure of Gallup St for the Western Welcome Week Parade.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events\n\nHarvest Festival\n\n09\nOct\n2027\nCome Get Outside, Get Your Pumpkins, and Have Fun!\nBuy your Halloween pumpkins and enjoy wagon rides and other fun activities.\n\nLittleton Museum, 6028 S. Gallup Street,  80120\n\nTagged as: Major events\n\nPrevious\n1\n2\n3\nNext\nPage 2 of 3\nSearch Events\nBy Phrase or Keyword\nBy Date\nMM/DD/YYYY\n\t\nOpen the calendar popup.\nTo\nMM/DD/YYYY\n\t\nOpen the calendar popup.\nBy Category\n\nType to filter available options. Press up and down arrow keys to move between options. Press Enter key to select or unselect an option. Multiple options may be selected. Selected options are placed above the input field.\n\nCurrently selected options\nFree\n\nBack to top\nSite Footer\nContact Us\n\nLittleton Museum\n6028 S. Gallup Street\nLittleton, CO 80120\nView on Map\nT 303-795-3950\n\nSite Footer\nVisit Other Littleton Sites\nCity of Littleton\nVisit Littleton\nBemis Public Library\nLittleton Police\nSite Footer\nShare &amp; Connect\nLike Us on Facebook\nFollow us on twitter\nWatch our YouTube Channel\nFollow Us on Instagram\n\nSite Footer\nMuseum Hours of Operation\n\nTuesday - Saturday: 9 am - 5 pm\nSunday: 11 am - 5 pm\nLast entry at 4:30 pm\n\nClosed Monday and holidays\n\n \n\nDigital Accessibility Statement\n\n© 2026 Littleton Museum - City of Littleton CO\nSkip to main content\nEnglish\nis your current preferred language.\nVisit\nExhibits\nEvents &amp; Programs\nResearch\nAbout Us\nPublic Art\n\nSelect the Escape key to close the menu. Focus will then be set to the first menu item.\n\nSearch\nHome / Events &amp; Programs\nEvents &amp; Programs\nPrograms\n\nHistory Adventures 2026\n\nThe Littleton Museum summer programs have been a tradition for over 50 years!\n\nDaily Farm Programs\n\nLearning Resources\n\n \n\nHands-On History Day\n\nOn Monday, September 13, 2027, homeschool students (grades K-5) and their parents are invited to learn practical handicrafts from 19th-century Littleton. Pre-registration is required.\n\nSummer Concert Series\n\nJoin your community at the museum front lawn for the Summer Concert Series. The concert series is free, with open lawn seating on a first come, first serve basis. Concerts take place on seven Wednesdays in June &amp; July, from 6:30 p.m. - 8 p.m.\n\nEvents\n\n24 Result(s) Found\nOct 24: Museum Opens 1 pm\n\n24\nOct\n2027\nThe Littleton Museum opens at 1 p.m. on Sunday, October 24, 2027 to accommodate the closure of Gallup St for the Littleton Stride event.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events\n\nNov 11: Museum Closed\n\n11\nNov\n2027\nThe Littleton Museum is closed on November 11, 2027.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Major events\n\nThe Overland Guidebook and How to Use it\n\n17\nNov\n2027\nJoin us for The Overland Guidebook and How to Use It as we explore historic guides, including Randolph B. Marcy’s Prairie Traveler and William Parsons’ Gold Mines of Western Kansas.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\nTagged as: Talks &amp; workshops\n\nNov 25 &amp; 26 - Museum Closed\n\n25\nNov\n2027\nThe Littleton Museum is closed on Thursday, November 25 and Friday, November 26, 2027 for Thanksgiving.\n\nLittleton Museum, 6028 S Gallup St,  80120\n\n1 more date\n\nTagged as: Major events\n\nPrevious\n1\n2\n3\nPage 3 of 3\nSearch Events\nBy Phrase or Keyword\nBy Date\nMM/DD/YYYY\n\t\nOpen the calendar popup.\nTo\nMM/DD/YYYY\n\t\nOpen the calendar popup.\nBy Category\n\nType to filter available options. Press up and down arrow keys to move between options. Press Enter key to select or unselect an option. Multiple options may be selected. Selected options are placed above the input field.\n\nCurrently selected options\nFree\n\nBack to top\nSite Footer\nContact Us\n\nLittleton Museum\n6028 S. Gallup Street\nLittleton, CO 80120\nView on Map\nT 303-795-3950\n\nSite Footer\nVisit Other Littleton Sites\nCity of Littleton\nVisit Littleton\nBemis Public Library\nLittleton Police\nSite Footer\nShare &amp; Connect\nLike Us on Facebook\nFollow us on twitter\nWatch our YouTube Channel\nFollow Us on Instagram\n\nSite Footer\nMuseum Hours of Operation\n\nTuesday - Saturday: 9 am - 5 pm\nSunday: 11 am - 5 pm\nLast entry at 4:30 pm\n\nClosed Monday and holidays\n\n \n\nDigital Accessibility Statement\n\n© 2026 Littleton Museum - City of Littleton CO</div></body></html>"
 }
