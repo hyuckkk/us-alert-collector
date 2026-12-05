@@ -1,0 +1,641 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "started_at_utc": "2026-12-05T23:45:34Z",
+  "finished_at_utc": "2026-12-05T23:48:12Z",
+  "search_requests": 50,
+  "queries": [
+    "Colorado 2027 free public engineering open house laboratory facility tour Denver Boulder summer",
+    "Colorado 2027 airport fly in free airplane rides young eagles calendar July August",
+    "Colorado 2027 free youth outdoor skills day fishing archery camp registration summer",
+    "Colorado 2027 steam tractor show threshing demonstration train festival July August admission",
+    "Colorado 2027 free public student robotics competition engineering expo Colorado Denver",
+    "Colorado 2027 public military aviation airshow open house Colorado Springs Pueblo schedule",
+    "Colorado 2027 national monument ranger special tour lottery reservations cliff dwelling",
+    "Colorado 2027 free family hands on maker faire science festival Colorado July August September",
+    "Denver Colorado December 2026 free special access tour hands on children events December",
+    "Colorado 2027 free kids ski snowboarding program registration fourth fifth grade pass",
+    "Denver Zoo December 2026 kids free adult admission price December 2026 official",
+    "Fort Collins Brickies Creation Festival 2027 building competition registration fee age Westminster distance",
+    "Colorado 2027 \"open house\" \"free\" airport museum fire station public July August",
+    "Colorado 2027 \"free\" \"demonstrations\" tractor steam engine festival",
+    "Colorado 2027 \"free\" \"hands-on\" kids summer festival July August science",
+    "Colorado 2027 special event free public \"July\" \"competition\" Colorado family unusual",
+    "Westminster Colorado Fort Collins driving distance miles Old Town",
+    "Westminster Colorado Denver Zoo driving distance miles",
+    "2027 Colorado air show aviation festival schedule site:airshowstuff.com",
+    "Colorado 2027 county fair free demolition derby kids pedal tractor competition July August",
+    "Colorado 2027 national park cliff dwelling tour reservation Mesa Verde 2027",
+    "Colorado 2027 free kids outdoor camp scholarship youth fishing Colorado registration",
+    "Colorado 2027 event free public \"2027\" \"open house\" airport aviation Colorado",
+    "Colorado 2027 \"2027\" \"free\" \"hands-on\" festival Colorado summer children July August",
+    "Colorado 2027 \"2027\" \"free\" \"spectators\" competition Colorado July August",
+    "\"Kids Free December\" \"Denver Zoo\" 2026",
+    "\"2027\" Colorado \"free\" \"airshow\" airport September",
+    "\"2027\" Colorado \"free\" \"fly-in\" airport July",
+    "\"2027\" Colorado \"free\" \"rodeo\" \"July\" family",
+    "\"2027\" Colorado \"free\" \"train rides\" festival",
+    "\"2027\" Colorado \"free\" \"touch a truck\"",
+    "\"2027\" Colorado \"free\" \"mining\" competition festival",
+    "\"2027\" Colorado \"free\" \"aircraft\" festival",
+    "Ridgway Railroad Museum free train rides August 14 2027 Ridgway Rendezvous museum official",
+    "Westminster Colorado to Ridgway Colorado driving distance",
+    "Westminster Colorado to Denver Zoo distance drive",
+    "Ridgway railroad museum train rides free every Saturday summer Galloping Goose Colorado official",
+    "Denver Zoo winter December 2026 children free Denver zoo reservation December 2026 admission",
+    "2027 Colorado \"free\" \"championship\" spectators Denver July August event",
+    "2027 Colorado \"free\" \"demonstration\" \"August\" historic festival competition",
+    "2027 Colorado \"free\" \"open to the public\" \"July\" event competition",
+    "2027 Colorado \"free\" \"registration\" \"youth\" outdoor event July August",
+    "2027 Colorado \"free\" \"public\" \"September\" air show expo Longmont",
+    "2027 Colorado \"free\" \"public\" \"July\" \"BMX\" race",
+    "2027 Colorado national championship competition spectators free Colorado summer 2027 cycling climbing kayaking",
+    "2027 Colorado national championship public spectator free model airplane RC competition summer",
+    "2027 Colorado \"free admission\" \"2027\" festival July August unusual competition",
+    "2027 Colorado \"free\" \"spectators\" \"2027\" dog agility championship Colorado",
+    "2027 Colorado \"free\" \"public\" \"2027\" robotics competition Denver FIRST",
+    "2027 Colorado festival \"2027\" \"free\" \"kids\" balloon festival airshow"
+  ],
+  "url_read_attempts": 17,
+  "successful_page_reads": 16,
+  "failed_page_reads": 1,
+  "official_detail_verified": 12,
+  "official_detail_urls": [
+    "https://www.brickiescreationfestival.com/",
+    "https://denverzoo.org/events/winter-at-dzca/",
+    "https://www.epicpass.com/info/epic-schoolkids/colorado.aspx?VRI_v99=p01_DataAxleHeroA&ampid=f1bc0148-4402-3fab-a049-b0c892a12192&tc_1=1",
+    "https://www.eaa301.org/young-eagles",
+    "https://www.colorado.edu/center/spacegrant/statewide-programs/cosgc-design-challenges/colorado-robotics-challenge",
+    "https://denverzoo.org/hours-admission/",
+    "https://www.ridgwayrendezvous.com/about",
+    "https://www.nps.gov/meve/planyourvisit/cliff_dwelling_tours.htm",
+    "https://csuspur.org/camps/",
+    "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2027",
+    "https://denverzoo.org/Free-Days/",
+    "https://coloradorailroadmuseum.org/timetable/train-rides/"
+  ],
+  "official_verified_details": [
+    {
+      "url": "https://www.brickiescreationfestival.com/",
+      "finding": "July 17 2027 12–5:30 free building zones; prior submission"
+    },
+    {
+      "url": "https://denverzoo.org/events/winter-at-dzca/",
+      "finding": "December children 3–15 free, timed reservations; prior research explicitly calls duplicate"
+    },
+    {
+      "url": "https://www.epicpass.com/info/epic-schoolkids/colorado.aspx?VRI_v99=p01_DataAxleHeroA&ampid=f1bc0148-4402-3fab-a049-b0c892a12192&tc_1=1",
+      "finding": "2027/28 enrollment spring, exact date unknown"
+    },
+    {
+      "url": "https://www.eaa301.org/young-eagles",
+      "finding": "Free flight ages 8–17, 2027 dates not announced"
+    },
+    {
+      "url": "https://www.colorado.edu/center/spacegrant/statewide-programs/cosgc-design-challenges/colorado-robotics-challenge",
+      "finding": "April 10 2027; affiliate student teams only, spectators not verified"
+    },
+    {
+      "url": "https://denverzoo.org/hours-admission/",
+      "finding": "Adult $27 youth $19; December family $54 instead of $111, existing promotion; closed Christmas"
+    },
+    {
+      "url": "https://www.ridgwayrendezvous.com/about",
+      "finding": "Aug 14–15 2027, ordinary craft fair, free train rides Saturdays, stale entertainment schedule dates; Denver 350 miles per tourism office"
+    },
+    {
+      "url": "https://www.nps.gov/meve/planyourvisit/cliff_dwelling_tours.htm",
+      "finding": "2027 schedule not released; prior reservations 14 days ahead"
+    },
+    {
+      "url": "https://csuspur.org/camps/",
+      "finding": "Jan 2027 registration, ages 5–18, scholarships, details pending"
+    },
+    {
+      "url": "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2027",
+      "finding": "Aug 7 2027 9–12, hands-on STEM; admission cost still absent"
+    },
+    {
+      "url": "https://denverzoo.org/Free-Days/",
+      "finding": "Jan 8, Jan 18, Feb 21 2027; releases Dec 29, Jan 8, Feb 11; $0 for up to five; prior free-day history, exact new dates not matched to DB; hold pending novelty check"
+    },
+    {
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/",
+      "finding": "2027 discounted SCFD days $5 adult/$2 child optional ride, dates TBA; themed rides dates TBA"
+    }
+  ],
+  "url_reads": [
+    {
+      "url": "https://www.brickiescreationfestival.com/",
+      "success": true
+    },
+    {
+      "url": "https://denverzoo.org/events/winter-at-dzca/",
+      "success": true
+    },
+    {
+      "url": "https://www.epicpass.com/info/epic-schoolkids/colorado.aspx?VRI_v99=p01_DataAxleHeroA&ampid=f1bc0148-4402-3fab-a049-b0c892a12192&tc_1=1",
+      "success": true
+    },
+    {
+      "url": "https://www.eaa301.org/young-eagles",
+      "success": true
+    },
+    {
+      "url": "https://www.colorado.edu/center/spacegrant/statewide-programs/cosgc-design-challenges/colorado-robotics-challenge",
+      "success": true
+    },
+    {
+      "url": "https://www.brickiescreationfestival.com/registrationpreview",
+      "success": false,
+      "reason": "inaccessible via web"
+    },
+    {
+      "url": "https://www.brickiescreationfestival.com/what",
+      "success": true,
+      "verified_detail": false
+    },
+    {
+      "url": "https://www.brickiescreationfestival.com/how",
+      "success": true,
+      "verified_detail": false
+    },
+    {
+      "url": "https://denverzoo.org/hours-admission/",
+      "success": true
+    },
+    {
+      "url": "https://www.ridgwayrendezvous.com/about",
+      "success": true
+    },
+    {
+      "url": "https://www.nps.gov/meve/planyourvisit/cliff_dwelling_tours.htm",
+      "success": true
+    },
+    {
+      "url": "https://csuspur.org/camps/",
+      "success": true
+    },
+    {
+      "url": "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2027",
+      "success": true
+    },
+    {
+      "url": "https://denverzoo.org/Free-Days/",
+      "success": true
+    },
+    {
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/",
+      "success": true
+    },
+    {
+      "url": "https://www.ridgwayrendezvous.com/about",
+      "success": true,
+      "kind": "repeat viewport"
+    },
+    {
+      "url": "https://denverzoo.org/events/winter-at-dzca/",
+      "success": true,
+      "kind": "repeat viewport"
+    }
+  ],
+  "candidate_events": 81,
+  "duplicate_candidates": 8,
+  "rejected_events": 50,
+  "held_events": 23,
+  "qualified_events": 0,
+  "known_by_collector": "unknown",
+  "verified_collector_misses": 0,
+  "submitted_events": 0,
+  "delivered_events": 0,
+  "failed_searches": 0,
+  "account_remaining_usage": "unknown",
+  "notes": "50 actual search query records, not web batch calls. Candidate count is distinct items screened, including prior submissions and grouped free-day series; not all raw search snippets. No new inbox submission. Collector sources 79 active 70; config source and query SHA checked; workflow external-inbox.yml unchanged. GitHub search, four prior inbox files, prior workload logs, dry-run, lessons read; not a comprehensive DB or current artifact comparison. Prior workload says December zoo promo found by collector but current LESSONS file did not contain winter-at-dzca literal; cannot independently establish operational count. No confirmed misses or new collector rejection decisions. Earlier independent rejection of Ridgway confirmed. Exact 80234 travel distances not obtained; tourism office Denver-Ridgway 350 mi, city-level Westminster-Denver 8.8 mi (not zoo-specific). User-facing notifications unnecessary.",
+  "qualified_urls": [],
+  "candidates": [
+    {
+      "title": "Brickies Creation Festival 2027",
+      "status": "duplicate",
+      "reason": "external-inbox/chatgpt/20261120T233500Z.json reread"
+    },
+    {
+      "title": "Denver Zoo Kids Free December 2026",
+      "status": "duplicate",
+      "reason": "prior research 20261112T234227Z and 20261113T235431Z explicitly classify as already known; current official prices $54 vs $111 for five; no operational DB proof"
+    },
+    {
+      "title": "CSU Little Shop of Physics 2027",
+      "status": "duplicate",
+      "reason": "external-inbox/chatgpt/20261117T234645Z.json reread"
+    },
+    {
+      "title": "Rooftop Rodeo Family Night 2027",
+      "status": "duplicate",
+      "reason": "external-inbox/chatgpt/20261202T234053Z.json reread"
+    },
+    {
+      "title": "Tribute to Aviation 2027",
+      "status": "duplicate",
+      "reason": "external-inbox/chatgpt/20261127T234459Z.json reread"
+    },
+    {
+      "title": "Mile High Drone Shows 2026",
+      "status": "duplicate",
+      "reason": "existing external-inbox/chatgpt/20261111T000415Z.json search excerpt"
+    },
+    {
+      "title": "CYO Family Fishing Derby 2027",
+      "status": "duplicate",
+      "reason": "previous submission 20261203T233637Z.json in previous run"
+    },
+    {
+      "title": "Erie Balloon Festival 2027",
+      "status": "duplicate",
+      "reason": "previous submission noted in prior research"
+    },
+    {
+      "title": "Epic SchoolKids 2027/28",
+      "status": "held",
+      "reason": "Spring enrollment announced, precise date and new season terms not published"
+    },
+    {
+      "title": "EAA 301 Young Eagles 2027",
+      "status": "held",
+      "reason": "free ages 8–17, schedule pending"
+    },
+    {
+      "title": "Denver Zoo 2027 Jan 8, Jan 18, Feb 21 Community Free Days",
+      "status": "held",
+      "reason": "three dated sessions treated as one series; $0, releases Dec 29/Jan 8/Feb 11; source is monitored; exact operational novelty unknown; earlier free-day events already documented; no new file"
+    },
+    {
+      "title": "Mesa Verde Cliff Dwelling Tours 2027",
+      "status": "held",
+      "reason": "schedule and price pending"
+    },
+    {
+      "title": "CSU Spur summer camps 2027",
+      "status": "held",
+      "reason": "January registration, scholarship and tuition details pending"
+    },
+    {
+      "title": "Thornton Dino Fest 2027",
+      "status": "held",
+      "reason": "admission price not stated"
+    },
+    {
+      "title": "Colorado Railroad Museum Dinosaur Express 2027",
+      "status": "held",
+      "reason": "dates TBA"
+    },
+    {
+      "title": "Colorado Railroad Museum Power Days 2027",
+      "status": "held",
+      "reason": "dates TBA, regular admission"
+    },
+    {
+      "title": "Colorado Railroad Museum Wild West Days 2027",
+      "status": "held",
+      "reason": "dates TBA"
+    },
+    {
+      "title": "Colorado Railroad Museum Harvest Haunt 2027",
+      "status": "held",
+      "reason": "dates TBA"
+    },
+    {
+      "title": "Colorado Railroad Museum SCFD free days 2027",
+      "status": "held",
+      "reason": "dates TBA"
+    },
+    {
+      "title": "Colorado Railroad Museum Boulder County free days 2027",
+      "status": "held",
+      "reason": "dates TBA, residency limitation"
+    },
+    {
+      "title": "Rocky Mountain State Games 2027",
+      "status": "held",
+      "reason": "sport-specific eligibility and pricing pending"
+    },
+    {
+      "title": "Colorado Dragon Boat Festival 2027",
+      "status": "held",
+      "reason": "dates TBA"
+    },
+    {
+      "title": "Leadville Boom Days 2027",
+      "status": "held",
+      "reason": "official updated activity details pending"
+    },
+    {
+      "title": "Douglas County Fair & Rodeo 2027",
+      "status": "held",
+      "reason": "specific discounted or unusual participation details pending"
+    },
+    {
+      "title": "Arapahoe County Fair 2027",
+      "status": "held",
+      "reason": "2027 program and admission not established"
+    },
+    {
+      "title": "CYO 3D Archery Shoot 2027",
+      "status": "held",
+      "reason": "August date and cost TBA"
+    },
+    {
+      "title": "Total Archery Challenge Sunlight 2027",
+      "status": "held",
+      "reason": "registration opens TBA; total cost unknown"
+    },
+    {
+      "title": "USA Cycling Collegiate Road Nationals Grand Junction May 6–9 2027",
+      "status": "held",
+      "reason": "new schedule Nov 17; public spectator price, exact course and access unknown"
+    },
+    {
+      "title": "Carbondale Mountain Fair 2027",
+      "status": "held",
+      "reason": "wood splitting contest dates and rules pending"
+    },
+    {
+      "title": "Loveland Sweetheart Festival Feb 12–13 2027",
+      "status": "held",
+      "reason": "live ice carving listed but event schedule retains stale dates; current detailed schedule not verified"
+    },
+    {
+      "title": "Western Sky Balloon Festival 2027",
+      "status": "held",
+      "reason": "date and actual activities not verified"
+    },
+    {
+      "title": "Colorado Robotics Challenge 2027",
+      "status": "rejected",
+      "reason": "participation restricted to affiliate institution students; public access unknown"
+    },
+    {
+      "title": "Denver Zoo Lights 2026",
+      "status": "rejected",
+      "reason": "regular seasonal paid light show"
+    },
+    {
+      "title": "Zoo Lights Sensory Friendly Night 2026",
+      "status": "rejected",
+      "reason": "ordinary paid seasonal event, not a new rare opportunity"
+    },
+    {
+      "title": "Zoo Lights Adult Nights 2026",
+      "status": "rejected",
+      "reason": "ordinary paid adult event"
+    },
+    {
+      "title": "Denver Museum Magical Winter Nights",
+      "status": "rejected",
+      "reason": "paid lights event"
+    },
+    {
+      "title": "Larimer Lights",
+      "status": "rejected",
+      "reason": "ordinary holiday shopping"
+    },
+    {
+      "title": "Western Wonderland",
+      "status": "rejected",
+      "reason": "market and unverified ride availability; no confirmed unusual free activity"
+    },
+    {
+      "title": "RiNo-FUL Life",
+      "status": "rejected",
+      "reason": "ordinary crafts/market, dates nearly ended"
+    },
+    {
+      "title": "Merry Market McGregor Square",
+      "status": "rejected",
+      "reason": "ordinary holiday market"
+    },
+    {
+      "title": "Denver Public Library family storytime",
+      "status": "rejected",
+      "reason": "weekly routine"
+    },
+    {
+      "title": "Colorado State Capitol tours",
+      "status": "rejected",
+      "reason": "weekday routine"
+    },
+    {
+      "title": "Denver Art Museum architecture tours",
+      "status": "rejected",
+      "reason": "monthly routine"
+    },
+    {
+      "title": "Denver Art Museum Mindful Looking",
+      "status": "rejected",
+      "reason": "routine language-heavy program"
+    },
+    {
+      "title": "Denver Art Museum Foxy and Shmoxy",
+      "status": "rejected",
+      "reason": "monthly routine"
+    },
+    {
+      "title": "Denver Art Museum SCFD Dec 8",
+      "status": "rejected",
+      "reason": "regular free admission, no special activity identified"
+    },
+    {
+      "title": "Children's Museum Snow Days",
+      "status": "rejected",
+      "reason": "ordinary seasonal paid admission"
+    },
+    {
+      "title": "Mile High Tree",
+      "status": "rejected",
+      "reason": "ordinary light display"
+    },
+    {
+      "title": "Golden Candlelight Nights",
+      "status": "rejected",
+      "reason": "ordinary parade/market"
+    },
+    {
+      "title": "Yesteryear Farm Show",
+      "status": "rejected",
+      "reason": "old event date not verified for 2027"
+    },
+    {
+      "title": "Colorado Ski Country Passport 2026/27",
+      "status": "rejected",
+      "reason": "current season only; future version unconfirmed"
+    },
+    {
+      "title": "CSU Spur routine visit",
+      "status": "rejected",
+      "reason": "regular free facility admission"
+    },
+    {
+      "title": "RMMA Fall Carnival 2026",
+      "status": "rejected",
+      "reason": "past October 24 event"
+    },
+    {
+      "title": "NWSS school visits 2027",
+      "status": "rejected",
+      "reason": "organized school groups, not independent family"
+    },
+    {
+      "title": "NWSS Youth Art Contest",
+      "status": "rejected",
+      "reason": "Colorado student eligibility; no family activity"
+    },
+    {
+      "title": "Cherry Creek Arts Festival 2027",
+      "status": "rejected",
+      "reason": "ordinary art market"
+    },
+    {
+      "title": "Pitkin Airport Ready Together",
+      "status": "rejected",
+      "reason": "public meeting, excluded"
+    },
+    {
+      "title": "Ridgway Rendezvous 2027",
+      "status": "rejected",
+      "reason": "ordinary arts fair; Saturday museum rides routine, stale August 8/9 schedule; prior rejection reconfirmed"
+    },
+    {
+      "title": "Diggerland Touch-A-Truck",
+      "status": "rejected",
+      "reason": "outside Colorado"
+    },
+    {
+      "title": "True North homeschool stock show discount",
+      "status": "rejected",
+      "reason": "homeschool/membership conditions and inconsistent date"
+    },
+    {
+      "title": "Rocky Mountain Coral Show 2027",
+      "status": "rejected",
+      "reason": "commercial sales expo; $5 entry, no confirmed participatory experience"
+    },
+    {
+      "title": "Rhythms on the Rio 2027",
+      "status": "rejected",
+      "reason": "ordinary paid music festival"
+    },
+    {
+      "title": "CYO Maverick",
+      "status": "rejected",
+      "reason": "sold out and expensive"
+    },
+    {
+      "title": "CYO Camo Cup",
+      "status": "rejected",
+      "reason": "expensive golf fundraiser"
+    },
+    {
+      "title": "CYO Scoot",
+      "status": "rejected",
+      "reason": "commercial fundraiser"
+    },
+    {
+      "title": "CYO Pick Your Own Pumpkin",
+      "status": "rejected",
+      "reason": "ordinary seasonal pumpkin picking"
+    },
+    {
+      "title": "Poudre beaver walk",
+      "status": "rejected",
+      "reason": "dated year not confirmed; ordinary guided walk"
+    },
+    {
+      "title": "Colorado Day Union Station",
+      "status": "rejected",
+      "reason": "2026 event already past"
+    },
+    {
+      "title": "Colorado Championship golf",
+      "status": "rejected",
+      "reason": "2026 tournament already past"
+    },
+    {
+      "title": "CBA Camp Ember",
+      "status": "rejected",
+      "reason": "2026 past; future edition not confirmed, member event"
+    },
+    {
+      "title": "Elevation Celebration 2027",
+      "status": "rejected",
+      "reason": "ordinary street fair"
+    },
+    {
+      "title": "Cheesman Park Art Fest 2027",
+      "status": "rejected",
+      "reason": "ordinary art market"
+    },
+    {
+      "title": "Keystone River Run Art Festival 2027",
+      "status": "rejected",
+      "reason": "ordinary art market"
+    },
+    {
+      "title": "America's Mountain Music Festival 2027",
+      "status": "rejected",
+      "reason": "ordinary paid concert"
+    },
+    {
+      "title": "Crested Butte Arts Festival 2027",
+      "status": "rejected",
+      "reason": "ordinary art market"
+    },
+    {
+      "title": "Colorado Black Arts Festival 2027",
+      "status": "rejected",
+      "reason": "ordinary festival"
+    },
+    {
+      "title": "FAN EXPO Denver 2027",
+      "status": "rejected",
+      "reason": "ordinary commercial convention"
+    },
+    {
+      "title": "Denver Chalk Art Festival 2027",
+      "status": "rejected",
+      "reason": "no confirmed rare participatory benefit"
+    },
+    {
+      "title": "Aspen Music Festival 2027",
+      "status": "rejected",
+      "reason": "ordinary concert"
+    },
+    {
+      "title": "Bravo Vail 2027",
+      "status": "rejected",
+      "reason": "ordinary concert"
+    },
+    {
+      "title": "Colorado Renaissance Festival 2027",
+      "status": "rejected",
+      "reason": "ordinary paid attraction"
+    }
+  ],
+  "collector_comparison": {
+    "sources_total": 79,
+    "sources_enabled": 70,
+    "source_sha": "3b2b2274eb69bf6c7cc1bdcb75bfad7b956b0b7a",
+    "queries_sha": "107e43181f5667fcec91d79d8ff4f5293d87bd5c",
+    "metrics_sha": "f6a954ff4bfab29fd2263193933e5154f3321f2b",
+    "workflow_sha": "a6d496638630a3bd620413ab585a1b46287f4c20",
+    "previous_inbox_directly_reread": 4,
+    "operational_db_access": "unknown",
+    "current_run_artifacts_checked": 0,
+    "collector_rejected_events": "unknown",
+    "suggestions": [
+      "Monitor USA Cycling national championship announcement https://usacycling.org/article/usa-cycling-announces-2027-national-championship-schedule and sport-specific public spectator pages; search by collegiate championship and spectator access.",
+      "Monitor https://www.eaa301.org/young-eagles for dated 2027 rallies; free flights 8–17.",
+      "Monitor https://www.nps.gov/meve/planyourvisit/cliff_dwelling_tours.htm for 2027 schedule release; source and keyword expansion to cliff dwelling tours and rolling reservation.",
+      "Monitor direct https://denverzoo.org/Free-Days/ for dated release events, distinguishing individual reservation windows and prior delivery.",
+      "Monitor https://www.epicpass.com/info/epic-schoolkids/colorado.aspx for exact 2027/28 enrollment."
+    ]
+  }
+}
