@@ -12,6 +12,7 @@ import re
 import urllib.parse
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
+from pathlib import Path
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 
@@ -312,8 +313,95 @@ def set_param(url: str, key: str, value) -> str:
     return urllib.parse.urlunsplit(u._replace(query=urllib.parse.urlencode(q)))
 
 
+def _post_filter(res: FetchResult, source: dict) -> FetchResult:
+    # 제목으로 미리 거르기(토큰 0): 예) 대학 경기 일정에서 원정 경기·관심 밖 종목 제외
+    inc = re.compile(source["include"], re.I) if source.get("include") else None
+    exc = re.compile(source["exclude"], re.I) if source.get("exclude") else None
+    if inc or exc:
+        before = len(res.entries)
+        res.entries = [e for e in res.entries if (not inc or inc.search(e.title)) and not (exc and exc.search(e.title))]
+        res.filtered = before - len(res.entries)
+    if source.get("max_age_days"):  # 오래된 글이 쌓인 뉴스 피드(예: RMNP 1,000건): 최근 게시글만. 게시일을 모르면 남긴다
+        cut = datetime.now(timezone.utc).date() - timedelta(days=int(source["max_age_days"]))
+        before = len(res.entries)
+        res.entries = [e for e in res.entries if not (_pub(e.published) and _pub(e.published) < cut)]
+        res.filtered = (res.filtered or 0) + before - len(res.entries)
+    return res
+
+
+# ---------------------------------------------------------------- 맥북 Aside 사본(2026-12-05)
+# 서버에서 403 등으로 막히는 공식 페이지는 맥북 프로그램(aside_us_pages.py, AI 없음)이 Aside 브라우저로 열어
+# aside/pages/<id>.json(목록의 링크·본문)과 aside/pages/detail/<해시>.txt(행사 상세 본문)로 올린다.
+# "via": "aside" 정보원은 인터넷 대신 이 사본을 읽고, 나머지(추출·판정)는 다른 정보원과 똑같이 처리한다.
+ASIDE_DIR = Path(__file__).resolve().parent.parent / "aside" / "pages"
+ASIDE_MAX_AGE_H = 72
+
+
+def _dom(url: str) -> str:
+    return ".".join(_host(url).split(".")[-2:])
+
+
+def aside_key(url: str) -> str:
+    return hashlib.sha1(url.encode()).hexdigest()[:16]
+
+
+def fetch_aside(source: dict, root: Path | None = None) -> FetchResult:
+    d = root or ASIDE_DIR
+    f = d / f"{source['id']}.json"
+    if not f.exists():
+        return FetchResult(False, error="aside snapshot missing")
+    snap = json.loads(f.read_text(encoding="utf-8"))
+    try:
+        age_h = (datetime.now(timezone.utc) - datetime.fromisoformat(snap["read_at"].replace("Z", "+00:00"))).total_seconds() / 3600
+    except (KeyError, ValueError):
+        return FetchResult(False, error="aside snapshot without read_at")
+    if age_h > ASIDE_MAX_AGE_H:
+        return FetchResult(False, error=f"aside snapshot stale {int(age_h)}h")
+    if not snap.get("ok"):
+        return FetchResult(False, error="aside: " + str(snap.get("error") or "not opened")[:150])
+    html = snap.get("html") or ""
+    res = FetchResult(True, 200, "aside/snapshot", len(html))
+    if source.get("mode") == "page-change" or "links" not in snap:
+        res.entries = parse_html(html, source)
+    else:
+        # 맥북이 다음 페이지·더 보기까지 넘기며 모은 링크. 같은 기관 도메인(하위 주소 포함)만, 행사처럼 보이는 주소만.
+        pat = re.compile(source["link_pattern"], re.I) if source.get("link_pattern") else EVENTISH
+        doms = {_dom(source["url"]), _dom(snap.get("final_url") or source["url"])} | set(source.get("aside_domains", []))
+        base = normalize_url(source["url"]).rstrip("/")
+        seen = set()
+        for href, label in snap["links"]:
+            label = clean_text(label, 300)
+            if len(label) < 8 or not href.startswith("http"):
+                continue
+            url = normalize_url(href)
+            if _dom(url) not in doms or url in seen or url.rstrip("/") == base:
+                continue
+            sp = urllib.parse.urlsplit(url)
+            if not pat.search(sp.path + "?" + sp.query):
+                continue
+            seen.add(url)
+            res.entries.append(Entry(source["id"], url, label))
+    for e in res.entries:
+        if source.get("mode") == "page-change":
+            continue
+        df = d / "detail" / f"{aside_key(e.url)}.txt"
+        if df.exists():
+            text = clean_text(df.read_text(encoding="utf-8"), 20000)
+            e.extra["fingerprint"] = fingerprint(text)[0]
+            start = event_body_start(text, e.title)
+            e.text = text[start:start + 4500]
+            e.extra["detail_ok"] = True
+    return res
+
+
 def fetch_source(source: dict, secrets=None, probe: bool = False, client: httpx.Client | None = None) -> FetchResult:
     secrets = secrets or {}
+    if source.get("via") == "aside":
+        try:
+            res = fetch_aside(source)
+        except Exception as e:  # noqa: BLE001
+            return FetchResult(False, error=f"aside {type(e).__name__}: {str(e)[:150]}")
+        return _post_filter(res, source)
     url = gnews_url(source["query"]) if source["type"] == "gnews" else source["url"]
     need = source.get("requires_secret")
     if need:
@@ -365,19 +453,7 @@ def fetch_source(source: dict, secrets=None, probe: bool = False, client: httpx.
             res.entries = parse_html(text, source)
         else:
             res.ok, res.error = False, f"unknown type {t}"
-        # 제목으로 미리 거르기(토큰 0): 예) 대학 경기 일정에서 원정 경기·관심 밖 종목 제외
-        inc = re.compile(source["include"], re.I) if source.get("include") else None
-        exc = re.compile(source["exclude"], re.I) if source.get("exclude") else None
-        if inc or exc:
-            before = len(res.entries)
-            res.entries = [e for e in res.entries if (not inc or inc.search(e.title)) and not (exc and exc.search(e.title))]
-            res.filtered = before - len(res.entries)
-        if source.get("max_age_days"):  # 오래된 글이 쌓인 뉴스 피드(예: RMNP 1,000건): 최근 게시글만. 게시일을 모르면 남긴다
-            cut = datetime.now(timezone.utc).date() - timedelta(days=int(source["max_age_days"]))
-            before = len(res.entries)
-            res.entries = [e for e in res.entries if not (_pub(e.published) and _pub(e.published) < cut)]
-            res.filtered = (res.filtered or 0) + before - len(res.entries)
-        return res
+        return _post_filter(res, source)
     except Exception as e:  # noqa: BLE001  정보원 하나의 이상한 응답이 실행 전체를 멈추지 않게
         return FetchResult(False, error=f"{type(e).__name__}: {str(e)[:200]}")
     finally:

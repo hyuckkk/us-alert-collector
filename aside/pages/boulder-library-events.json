@@ -1,0 +1,357 @@
+{
+ "id": "boulder-library-events",
+ "url": "https://calendar.boulderlibrary.org/events?r=days&n=45",
+ "pages": 0,
+ "read_at": "2026-12-05T03:52:11Z",
+ "ok": true,
+ "error": "",
+ "final_url": "https://calendar.boulderlibrary.org/events?r=days&n=45",
+ "title": "Events Listing page",
+ "links": [
+  [
+   "https://calendar.boulderlibrary.org/events?r=days&n=45",
+   "Skip to main content"
+  ],
+  [
+   "https://calendar.boulderlibrary.org/events?r=days&n=7",
+   "Calendar"
+  ],
+  [
+   "https://boulderlibrary.org/about/contact-us/?utm_source=header&utm_medium=above-search&utm_campaign=one",
+   "Contact Us"
+  ],
+  [
+   "https://boulder.marmot.org/MyAccount/Home",
+   "My Account"
+  ],
+  [
+   "https://boulder.marmot.org/MyAccount/Home",
+   "Account Login"
+  ],
+  [
+   "https://boulderlibrary.org/card/",
+   "Get a Library Account"
+  ],
+  [
+   "https://boulderlibrary.org/card/",
+   "Checkout, Renew & Return"
+  ],
+  [
+   "https://boulder.marmot.org/MyAccount/Profile",
+   "Update My Account"
+  ],
+  [
+   "https://boulderlibrary.org/card/text-message-notifications/",
+   "Text Message Notifications"
+  ],
+  [
+   "https://boulder.marmot.org/",
+   "Full Catalog"
+  ],
+  [
+   "https://localhistory.boulderlibrary.org/",
+   "Local History Search"
+  ],
+  [
+   "https://research.boulderlibrary.org/ReadingRoom",
+   "Find a Great Read"
+  ],
+  [
+   "https://research.boulderlibrary.org/articles/academic-research",
+   "Article Databases"
+  ],
+  [
+   "https://research.boulderlibrary.org/blogs/ReadingRoom/StaffPicks",
+   "Staff Picks"
+  ],
+  [
+   "https://research.boulderlibrary.org/eCollections",
+   "Download & Stream"
+  ],
+  [
+   "https://research.boulderlibrary.org/eCollections/audiobooks",
+   "Audiobooks"
+  ],
+  [
+   "https://research.boulderlibrary.org/eCollections/eMag",
+   "eMagazines & News"
+  ],
+  [
+   "https://frontrange.overdrive.com/",
+   "Overdrive"
+  ],
+  [
+   "https://frontrange.overdrive.com/frontrange/kids",
+   "OverDrive for Kids"
+  ],
+  [
+   "https://frontrange.overdrive.com/frontrange-boulder/content/collections/featured/4",
+   "OverDrive Digital Magazines"
+  ],
+  [
+   "https://boulderlibrary.kanopystreaming.com/",
+   "Kanopy Streaming"
+  ],
+  [
+   "https://research.boulderlibrary.org/eCollections/eMag",
+   "New York Times Digital"
+  ],
+  [
+   "https://research.boulderlibrary.org/research",
+   "Research"
+  ],
+  [
+   "https://research.boulderlibrary.org/lifelong-learning",
+   "Lifelong Learning"
+  ],
+  [
+   "https://boulderlibrary.org/boulderreads/",
+   "BoulderReads Literacy"
+  ],
+  [
+   "https://research.boulderlibrary.org/lifelong-learning",
+   "Lifelong Learning Resources"
+  ],
+  [
+   "https://research.boulderlibrary.org/tech",
+   "Teach yourself Tech"
+  ],
+  [
+   "https://research.boulderlibrary.org/lifelong-learning/esl",
+   "ESL & Citizenship"
+  ],
+  [
+   "https://research.boulderlibrary.org/student-1",
+   "BVSD Student 1 Portal"
+  ],
+  [
+   "https://research.boulderlibrary.org/cohs",
+   "Career Online High School"
+  ],
+  [
+   "https://www.creativebug.com/lib/boulderlibrary",
+   "Creativebug"
+  ],
+  [
+   "https://boulderlibrary.org/google-career-certificates/",
+   "Google Career Certificates"
+  ],
+  [
+   "https://calendar.boulderlibrary.org/myevents/",
+   "My Events"
+  ],
+  [
+   "https://calendar.boulderlibrary.org/events/?l=Main+Library+Makerspace+BLDG+61%2CNoBo+Library+Makerspace+STUDIO+24&r=days&n=7",
+   "Makerspaces"
+  ],
+  [
+   "https://boulderlibrary.org/one-book/",
+   "One Book One Boulder"
+  ],
+  [
+   "https://calendar.boulderlibrary.org/events/?r=days&n=7",
+   "Full Calendar"
+  ],
+  [
+   "https://calendar.boulderlibrary.org/events/?r=days&n=7&t=%255B%2522Storytime%2522%255D",
+   "Storytimes"
+  ],
+  [
+   "https://boulderlibrary.org/bpld-presents/",
+   "BPLD Presents"
+  ],
+  [
+   "https://boulderlibrary.org/exhibitions/",
+   "Exhibitions"
+  ],
+  [
+   "https://boulderlibrary.org/services/",
+   "Services"
+  ],
+  [
+   "https://calendar.boulderlibrary.org/reserve/",
+   "Meeting & Study Rooms"
+  ],
+  [
+   "https://calendar.boulderlibrary.org/myreservations/",
+   "My Reservations"
+  ],
+  [
+   "https://boulderlibrary.org/services/canyon-theater/",
+   "Canyon Theater at the Boulder Public Library"
+  ],
+  [
+   "https://boulderlibrary.org/makerspaces/",
+   "Makerspaces"
+  ],
+  [
+   "https://boulderlibrary.org/services/teen-spaces/",
+   "Teen Spaces"
+  ],
+  [
+   "https://boulderlibrary.org/bike/",
+   "BCycle Library Pass"
+  ],
+  [
+   "https://boulderlibrary.org/services/class-visits/",
+   "Class Visits"
+  ],
+  [
+   "https://research.boulderlibrary.org/ReadingRoom/BookGroups",
+   "Community Groups"
+  ],
+  [
+   "https://boulderlibrary.org/services/computers-printing/",
+   "Computers, Internet & Printing"
+  ],
+  [
+   "https://research.boulderlibrary.org/youth/educators",
+   "Educator Resources"
+  ],
+  [
+   "https://research.boulderlibrary.org/youth/home",
+   "Kids & Family"
+  ],
+  [
+   "https://boulderlibrary.org/services/paper-spine-used-bookstore/",
+   "Paper & Spine Used Bookstore"
+  ],
+  [
+   "https://boulderlibrary.org/services/computers-printing/",
+   "Scanning & Copying"
+  ],
+  [
+   "https://ask.boulderlibrary.org/",
+   "Ask a Librarian"
+  ],
+  [
+   "https://boulderlibrary.org/boulderreads/",
+   "BoulderReads Literacy"
+  ],
+  [
+   "https://research.boulderlibrary.org/community-help",
+   "Community Help Guide"
+  ],
+  [
+   "https://boulderlibrary.org/services/culture-pass/",
+   "Culture Pass"
+  ],
+  [
+   "https://boulderlibrary.org/services/tech-help/",
+   "Tech Help/Apoyo Técnico Personalizado"
+  ],
+  [
+   "https://boulderlibrary.org/services/homebound-delivery/",
+   "Home Delivery Program"
+  ],
+  [
+   "https://boulderlibrary.org/services/interlibrary-loan/",
+   "Interlibrary Loan"
+  ],
+  [
+   "https://boulderlibrary.org/services/local-history/",
+   "Local History and Genealogy Research"
+  ],
+  [
+   "https://boulderlibrary.org/about/suggest-a-purchase/",
+   "Suggest a Purchase"
+  ],
+  [
+   "https://ask.boulderlibrary.org/",
+   "Ask A Librarian"
+  ],
+  [
+   "https://boulderlibrary.org/about/donate-to-the-library/",
+   "Donate to the library"
+  ],
+  [
+   "https://boulderlibrary.org/services/computers-printing/wireless-internet/",
+   "Wireless Printing"
+  ],
+  [
+   "https://boulder.marmot.org/MyAccount/CheckedOut",
+   "Renew my items"
+  ],
+  [
+   "https://boulderlibrary.org/services/meeting-rooms/",
+   "Reserve a room"
+  ],
+  [
+   "https://boulderlibrary.org/about/program-proposal-form/",
+   "Submit a program proposal"
+  ],
+  [
+   "https://boulderlibrary.org/about/donate-to-the-library/volunteer/",
+   "Volunteer"
+  ],
+  [
+   "https://boulderlibrary.org/about/",
+   "About Us"
+  ],
+  [
+   "https://boulderlibrary.org/about/board/",
+   "Board of Trustees"
+  ],
+  [
+   "http://boulderlibraryfoundation.org/",
+   "Library Foundation"
+  ],
+  [
+   "https://boulderlibrary.org/about/2018-library-master-plan/",
+   "Master Plan"
+  ],
+  [
+   "https://boulderlibrary.org/about/press-kit/",
+   "Press Kit"
+  ],
+  [
+   "https://boulderlibrary.org/about/rules/",
+   "Rules & Policies"
+  ],
+  [
+   "https://boulderlibrary.org/website-accessibility-statement/",
+   "Digital Accessibility Statement"
+  ],
+  [
+   "https://research.boulderlibrary.org/community-help",
+   "Community Help"
+  ],
+  [
+   "http://bouldercountyhelp.org/",
+   "Boulder County Help"
+  ],
+  [
+   "https://boulderodm.gov/",
+   "Boulder Disaster Management"
+  ],
+  [
+   "https://bouldercolorado.gov/",
+   "City of Boulder"
+  ],
+  [
+   "https://bouldercolorado.gov/government/departments/older-adult-services",
+   "Older Adult Services"
+  ],
+  [
+   "http://www.bouldersbdc.com/",
+   "Small Business Development Center"
+  ],
+  [
+   "http://www.wfbc.org/",
+   "Workforce Boulder County"
+  ],
+  [
+   "https://boulderlibrary.org/news/newsletters/",
+   "Newsletters Signup"
+  ],
+  [
+   "https://www.facebook.com/boulderlibrary",
+   "Facebook"
+  ],
+  [
+   "https://www.instagram.com/boulderlibrary",
+   "Instagram"
+  ]
+ ],
+ "html": "<html><body><a href=\"https://calendar.boulderlibrary.org/events?r=days&amp;n=45\">Skip to main content</a>\n<a href=\"https://calendar.boulderlibrary.org/events?r=days&amp;n=7\">Calendar</a>\n<a href=\"https://boulderlibrary.org/about/contact-us/?utm_source=header&amp;utm_medium=above-search&amp;utm_campaign=one\">Contact Us</a>\n<a href=\"https://boulderlibrary.org/\"></a>\n<a href=\"https://boulder.marmot.org/MyAccount/Home\">My Account</a>\n<a href=\"https://boulderlibrary.org/card/\">Get a Library Account</a>\n<a href=\"https://boulder.marmot.org/MyAccount/Profile\">Update My Account</a>\n<a href=\"https://boulderlibrary.org/card/text-message-notifications/\">Text Message Notifications</a>\n<a href=\"https://boulder.marmot.org/\">Catalog</a>\n<a href=\"https://localhistory.boulderlibrary.org/\">Local History Search</a>\n<a href=\"https://research.boulderlibrary.org/ReadingRoom\">Find a Great Read</a>\n<a href=\"https://research.boulderlibrary.org/articles/academic-research\">Article Databases</a>\n<a href=\"https://research.boulderlibrary.org/blogs/ReadingRoom/StaffPicks\">Staff Picks</a>\n<a href=\"https://research.boulderlibrary.org/eCollections\">Download &amp; Stream</a>\n<a href=\"https://research.boulderlibrary.org/eCollections/audiobooks\">Audiobooks</a>\n<a href=\"https://research.boulderlibrary.org/eCollections/eBooks\">eBooks</a>\n<a href=\"https://research.boulderlibrary.org/eCollections/eMag\">eMagazines &amp; News</a>\n<a href=\"https://frontrange.overdrive.com/\">Overdrive</a>\n<a href=\"https://frontrange.overdrive.com/frontrange/kids\">OverDrive for Kids</a>\n<a href=\"https://frontrange.overdrive.com/frontrange-boulder/content/collections/featured/4\">OverDrive Digital Magazines</a>\n<a href=\"https://www.hoopladigital.com/\">Hoopla</a>\n<a href=\"https://boulderlibrary.kanopystreaming.com/\">Kanopy Streaming</a>\n<a href=\"https://research.boulderlibrary.org/research\">Research</a>\n<a href=\"https://research.boulderlibrary.org/lifelong-learning\">Lifelong Learning</a>\n<a href=\"https://boulderlibrary.org/boulderreads/\">BoulderReads Literacy</a>\n<a href=\"https://research.boulderlibrary.org/tech\">Teach yourself Tech</a>\n<a href=\"https://research.boulderlibrary.org/lifelong-learning/esl\">ESL &amp; Citizenship</a>\n<a href=\"https://research.boulderlibrary.org/student-1\">BVSD Student 1 Portal</a>\n<a href=\"https://research.boulderlibrary.org/cohs\">Career Online High School</a>\n<a href=\"https://www.creativebug.com/lib/boulderlibrary\">Creativebug</a>\n<a href=\"https://boulderlibrary.org/google-career-certificates/\">Google Career Certificates</a>\n<a href=\"https://login.proxy.marmot.org/login?auth=bpl&amp;url=https://link.gale.com/apps/UDEMY?u=bpls_main\">Udemy</a>\n<a href=\"https://calendar.boulderlibrary.org/events?r=days&amp;n=30\">Events</a>\n<a href=\"https://calendar.boulderlibrary.org/myevents/\">My Events</a>\n<a href=\"https://calendar.boulderlibrary.org/events/?l=Main+Library+Makerspace+BLDG+61%2CNoBo+Library+Makerspace+STUDIO+24&amp;r=days&amp;n=7\">Makerspaces</a>\n<a href=\"https://boulderlibrary.org/one-book/\">One Book One Boulder</a>\n<a href=\"https://calendar.boulderlibrary.org/events/?r=days&amp;n=7\">Full Calendar</a>\n<a href=\"https://calendar.boulderlibrary.org/events/?r=days&amp;n=7&amp;t=%255B%2522Storytime%2522%255D\">Storytimes</a>\n<a href=\"https://calendar.boulderlibrary.org/events/?r=days&amp;n=7&amp;a=Ages+12+to+18\">Teen</a>\n<a href=\"https://boulderlibrary.org/bpld-presents/\">BPLD Presents</a>\n<a href=\"https://boulderlibrary.org/exhibitions/\">Exhibitions</a>\n<a href=\"https://boulderlibrary.org/services/\">Services</a>\n<a href=\"https://calendar.boulderlibrary.org/reserve/\">Meeting &amp; Study Rooms</a>\n<a href=\"https://calendar.boulderlibrary.org/myreservations/\">My Reservations</a>\n<a href=\"https://boulderlibrary.org/services/canyon-theater/\">Canyon Theater at the Boulder Public Library</a>\n<a href=\"https://boulderlibrary.org/makerspaces/\">Makerspaces</a>\n<a href=\"https://boulderlibrary.org/services/teen-spaces/\">Teen Spaces</a>\n<a href=\"https://boulderlibrary.org/bike/\">BCycle Library Pass</a>\n<a href=\"https://boulderlibrary.org/services/class-visits/\">Class Visits</a>\n<a href=\"https://research.boulderlibrary.org/ReadingRoom/BookGroups\">Community Groups</a>\n<a href=\"https://boulderlibrary.org/services/computers-printing/\">Computers, Internet &amp; Printing</a>\n<a href=\"https://research.boulderlibrary.org/youth/educators\">Educator Resources</a>\n<a href=\"https://research.boulderlibrary.org/youth/home\">Kids &amp; Family</a>\n<a href=\"https://boulderlibrary.org/services/paper-spine-used-bookstore/\">Paper &amp; Spine Used Bookstore</a>\n<a href=\"https://research.boulderlibrary.org/youth/teens\">Teens</a>\n<a href=\"https://ask.boulderlibrary.org/\">Ask a Librarian</a>\n<a href=\"https://research.boulderlibrary.org/community-help\">Community Help Guide</a>\n<a href=\"https://boulderlibrary.org/services/culture-pass/\">Culture Pass</a>\n<a href=\"https://boulderlibrary.org/services/tech-help/\">Tech Help/Apoyo Técnico Personalizado</a>\n<a href=\"https://boulderlibrary.org/services/homebound-delivery/\">Home Delivery Program</a>\n<a href=\"https://boulderlibrary.org/services/interlibrary-loan/\">Interlibrary Loan</a>\n<a href=\"https://boulderlibrary.org/services/local-history/\">Local History and Genealogy Research</a>\n<a href=\"https://boulderlibrary.org/about/suggest-a-purchase/\">Suggest a Purchase</a>\n<a href=\"https://boulderlibrary.org/locations/\">Hours</a>\n<a href=\"https://boulderlibrary.org/about/donate-to-the-library/\">Donate to the library</a>\n<a href=\"https://boulderlibrary.org/services/computers-printing/wireless-internet/\">Wireless Printing</a>\n<a href=\"https://boulder.marmot.org/MyAccount/CheckedOut\">Renew my items</a>\n<a href=\"https://boulderlibrary.org/services/meeting-rooms/\">Reserve a room</a>\n<a href=\"https://boulderlibrary.org/about/program-proposal-form/\">Submit a program proposal</a>\n<a href=\"https://boulderlibrary.org/about/donate-to-the-library/volunteer/\">Volunteer</a>\n<a href=\"https://boulderlibrary.org/about/\">About Us</a>\n<a href=\"https://boulderlibrary.org/about/board/\">Board of Trustees</a>\n<a href=\"http://boulderlibraryfoundation.org/\">Library Foundation</a>\n<a href=\"https://recruiting.paylocity.com/recruiting/jobs/All/0375fc45-a6d4-4826-afdb-7848906bd766/Boulder-Public-Library-District\">Jobs</a>\n<a href=\"https://boulderlibrary.org/about/2018-library-master-plan/\">Master Plan</a>\n<a href=\"https://boulderlibrary.org/about/press-kit/\">Press Kit</a>\n<a href=\"https://boulderlibrary.org/about/rules/\">Rules &amp; Policies</a>\n<a href=\"https://boulderlibrary.org/website-accessibility-statement/\">Digital Accessibility Statement</a>\n<a href=\"http://bouldercountyhelp.org/\">Boulder County Help</a>\n<a href=\"https://boulderodm.gov/\">Boulder Disaster Management</a>\n<a href=\"https://bouldercolorado.gov/\">City of Boulder</a>\n<a href=\"https://bouldercolorado.gov/government/departments/older-adult-services\">Older Adult Services</a>\n<a href=\"http://www.bouldersbdc.com/\">Small Business Development Center</a>\n<a href=\"http://www.wfbc.org/\">Workforce Boulder County</a>\n<a href=\"https://boulderlibrary.org/news/newsletters/\">Newsletters Signup</a>\n<a href=\"https://www.facebook.com/boulderlibrary\">Facebook</a>\n<a href=\"https://www.instagram.com/boulderlibrary\">Instagram</a>\n<a href=\"https://www.youtube.com/user/boulderlibrary\">YouTube</a>\n<div>Skip to main content\nCalendar\n|\nContact Us\nMy Account\nCatalog\nDownload &amp; Stream\nResearch\nLifelong Learning\nEvents\nServices\nHours\nI’d like to…\nAbout\nCommunity\nConnect\nAsk A Librarian\nDonate to the library\nWireless Printing\nRenew my items\nReserve a room\nSubmit a program proposal\nVolunteer\n\nBoulder Public Library\n1001 Arapahoe Avenue\nBoulder, Colorado 80302\n303-441-3100\n\n© 2026 Boulder Public Library\n\nAbout Us\nBoard of Trustees\nLibrary Foundation\nJobs\nMaster Plan\nPress Kit\nRules &amp; Policies\nDigital Accessibility Statement\nCommunity Help\nBoulder County Help\nBoulder Disaster Management\nCity of Boulder\nOlder Adult Services\nSmall Business Development Center\nWorkforce Boulder County\n\nNewsletters Signup\n\nFollow Us\nTranslate this page\nSelect Language\nSelect Language\n简体中文\n繁體中文\nEnglish\nFrançais\nDeutsch\n한국어\nनेपाली\nРусский\nEspañol\n\nThe Boulder Public Library respects all aspects of people including race, ethnicity, immigration status, gender expression and identity, sexual orientation, socio-economic background, age, religion, national origin, body shape, size and ability.</div></body></html>"
+}
