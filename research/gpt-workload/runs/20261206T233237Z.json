@@ -1,0 +1,666 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "started_at_utc": "2026-12-06T23:32:37.598Z",
+  "finished_at_utc": "2026-12-06T23:35:52.925Z",
+  "search_requests": 41,
+  "queries": [
+    "Colorado 2027 free public hands on fish hatchery open house dam tour water treatment plant Denver summer",
+    "Colorado 2027 public observatory open house telescope night summer free Denver Boulder",
+    "Colorado 2027 junior ranger adventure day free kids state park registration summer",
+    "Colorado 2027 national championship spectators free kayak whitewater Vail Salida Buena Vista",
+    "Colorado 2027 model railroad steam locomotive special excursion roundhouse tour open house",
+    "Colorado 2027 free kids aviation flight rally EAA Young Eagles dates Colorado",
+    "Colorado December 2026 free public special tour holiday train fire station open house Denver",
+    "Colorado 2027 public open house research lab engineering science festival kids Colorado",
+    "Colorado 2027 free youth outdoor skills fishing archery safety day registration summer",
+    "Colorado 2027 free public school student robotics competition Denver Colorado dates",
+    "Colorado 2027 free summer ski resort mountain bike demo youth event Colorado",
+    "Colorado 2027 national park special permit lottery dinosaur fossil quarry ranger tour reservations",
+    "2027 Colorado river festival Salida FIBArk dates 2027 free competitions",
+    "2027 Colorado whitewater festival Buena Vista Paddlefest dates",
+    "2027 Colorado airshow airport open house Colorado Springs Pueblo Greeley",
+    "2027 Colorado FIRST robotics regional Denver public spectators free",
+    "2027 Colorado school of mines engineering design showcase public",
+    "2027 Colorado free fishing clinic kids Colorado parks wildlife",
+    "2027 Colorado steam engine show threshing days dates Colorado",
+    "2027 Colorado railroad museum special event steam train roundhouse",
+    "2027 Colorado \"2027\" \"free\" \"spectators\" \"July\" competition colorado state fair unusual",
+    "2027 Colorado \"2027\" \"open house\" \"airport\" Colorado airshow",
+    "2027 Colorado \"2027\" \"free\" \"hands-on\" \"August\" festival science kids Colorado",
+    "2027 Colorado \"2027\" \"free\" \"July\" \"train\" festival museum",
+    "2027 Colorado \"2027\" \"free\" \"August\" \"demonstrations\" heritage festival mining",
+    "2027 Colorado \"2027\" \"registration\" \"free\" youth summer camp Colorado university",
+    "2027 Colorado national park lottery permits 2027 dinosaur rafting wilderness recreation.gov Colorado",
+    "2027 Colorado \"2027\" \"rocket\" launch spectators Colorado rocketry schedule",
+    "site:recreation.gov \"Dinosaur Green & Yampa\" \"2027\" permit lottery",
+    "Colorado 2027 \"free admission\" \"air show\" airport Colorado 2027",
+    "Colorado 2027 \"free\" \"spectators\" \"championship\" bicycle BMX dog agility",
+    "Colorado 2027 \"free\" \"open to the public\" \"July\" tractor show",
+    "site:weldcountyfair.com special events 2027 kids tractor pedal livestock free Weld County Fair",
+    "Colorado 2027 \"free\" \"public\" \"July\" \"aircraft\" event Colorado",
+    "Colorado 2027 \"free\" \"public\" \"August\" \"competition\" \"rodeo\" Colorado",
+    "Colorado 2027 free public youth camp hands on aviation space camp registration Colorado",
+    "Colorado 2027 free public \"open house\" \"December\" fire station airport facility",
+    "Dinosaur Green Yampa river permit 2027 lottery recreation.gov fee $ trip leader experience December 1 January 31",
+    "2027 Colorado \"free\" \"public\" \"open house\" \"2027\" research laboratory tours NREL NOAA",
+    "2027 Colorado \"free\" \"public\" \"2027\" mountain bike kids clinic festival",
+    "Colorado 2027 \"free\" \"public\" \"2027\" \"fly-in\" airport Colorado EAA"
+  ],
+  "url_read_attempts": 25,
+  "successful_page_reads": 22,
+  "failed_page_reads": 3,
+  "official_detail_verified": 22,
+  "official_detail_urls": [
+    "https://frc-events.firstinspires.org/2027/code",
+    "https://www.recreation.gov/permits/250014",
+    "https://www.nps.gov/dino/planyourvisit/boating-and-rafting.htm",
+    "https://www.weldcountyfair.com/About/Frequently-Asked-Questions",
+    "https://www.upontherock.com/end-of-summer-family-camp",
+    "https://www.eaa301.org/young-eagles",
+    "https://www.lsop.colostate.edu/open-house/",
+    "https://redwhiteandvroom.com/",
+    "https://csuspur.org/camps/",
+    "https://capecolorado.org/breaking-news/",
+    "https://www.flydenver.com/business-and-community/ceea/career-pathways/getting-your-wings/",
+    "https://coloradorailroadmuseum.org/timetable/train-rides/",
+    "https://www.fibark.com/vendors",
+    "https://roundupriverranch.org/camp-programs/onsite-programs/summer-camp/",
+    "https://www.colorado.edu/music/2027-cu-boulder-guitar-summer-academy",
+    "https://www.colorado.edu/sbo/open-houses",
+    "https://www.denverastro.org/events/open-house-saturn-uranus-neptune/",
+    "https://www.denverastro.org/events/open-house-01-16-27/?occurrence=2027-01-16",
+    "https://www.weldcountyfair.com/About/General-Information",
+    "https://www.weldcountyfair.com/Jr.-Livestock/Weld-County-Fair-Forms",
+    "https://boulderjuniorcycling.org/bike-swap/",
+    "https://www.eaa.org/eaa/youth/free-ye-flights"
+  ],
+  "official_verified_details": [
+    {
+      "url": "https://frc-events.firstinspires.org/2027/code",
+      "detail": "Denver dates Apr 7–10 conflict with local organizer indexed dates Apr 9–12; public agenda pending"
+    },
+    {
+      "url": "https://www.recreation.gov/permits/250014",
+      "detail": "$15 application + $185 permit, age 18+, comparable Class III+ experience mandatory"
+    },
+    {
+      "url": "https://www.nps.gov/dino/planyourvisit/boating-and-rafting.htm",
+      "detail": "Dec 1–Jan 31 annual lottery; park entrance extra"
+    },
+    {
+      "url": "https://www.weldcountyfair.com/About/Frequently-Asked-Questions",
+      "detail": "free admission and parking, open class no residency requirement; special activities not finalized"
+    },
+    {
+      "url": "https://www.upontherock.com/end-of-summer-family-camp",
+      "detail": "Sept 3–6 2027; free; bring food/gear; worship; registration banner Jan 1; event details via email"
+    },
+    {
+      "url": "https://www.eaa301.org/young-eagles",
+      "detail": "free first-time youth flights; 2027 local rally dates pending"
+    },
+    {
+      "url": "https://www.lsop.colostate.edu/open-house/",
+      "detail": "Mar 7 2027 10–4 free all ages; prior submission"
+    },
+    {
+      "url": "https://redwhiteandvroom.com/",
+      "detail": "July 2 2027 6–10 PM free; static car show/concert, ordinary value"
+    },
+    {
+      "url": "https://csuspur.org/camps/",
+      "detail": "2027 January enrollment, scholarships, exact dates and prices pending"
+    },
+    {
+      "url": "https://capecolorado.org/breaking-news/",
+      "detail": "LDRS in Colorado near Alamosa, spectator details not verified"
+    },
+    {
+      "url": "https://www.flydenver.com/business-and-community/ceea/career-pathways/getting-your-wings/",
+      "detail": "Project Takeoff 2026 date past; 2027 not published"
+    },
+    {
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/",
+      "detail": "2027 Wild West, Harvest Haunt, free day dates TBA"
+    },
+    {
+      "url": "https://www.fibark.com/vendors",
+      "detail": "2027 vendor info March; festival date still 2026 on page"
+    },
+    {
+      "url": "https://roundupriverranch.org/camp-programs/onsite-programs/summer-camp/",
+      "detail": "free camp restricted to children with qualifying diagnoses"
+    },
+    {
+      "url": "https://www.colorado.edu/music/2027-cu-boulder-guitar-summer-academy",
+      "detail": "June 8–12 2027 tuition-free high school classical guitarists, 12 places; specialized eligibility"
+    },
+    {
+      "url": "https://www.colorado.edu/sbo/open-houses",
+      "detail": "fall 2026 final date Dec 4; recurring Friday telescope sessions"
+    },
+    {
+      "url": "https://www.denverastro.org/events/open-house-saturn-uranus-neptune/",
+      "detail": "Dec 4 2027 free monthly observing"
+    },
+    {
+      "url": "https://www.denverastro.org/events/open-house-01-16-27/?occurrence=2027-01-16",
+      "detail": "monthly observing; body has mismatched July date"
+    },
+    {
+      "url": "https://www.weldcountyfair.com/About/General-Information",
+      "detail": "July 24–Aug 2 2027 free all-public fair, special programming pending"
+    },
+    {
+      "url": "https://www.weldcountyfair.com/Jr.-Livestock/Weld-County-Fair-Forms",
+      "detail": "Rocket Fly Day, Bucket Calf Show, Horse Lead Line Show 2027 details pending"
+    },
+    {
+      "url": "https://boulderjuniorcycling.org/bike-swap/",
+      "detail": "2027 date pending; ordinary consignment swap"
+    },
+    {
+      "url": "https://www.eaa.org/eaa/youth/free-ye-flights",
+      "detail": "national Young Eagles day June 12 2027 and June 10 2028; local participation not confirmed"
+    }
+  ],
+  "url_reads": [
+    {
+      "url": "https://coloradofirst.org/programs/frc/frc-regional-event-information/",
+      "success": false,
+      "detail": "access error"
+    },
+    {
+      "url": "https://frc-events.firstinspires.org/2027/code",
+      "success": true,
+      "detail": "Denver dates Apr 7–10 conflict with local organizer indexed dates Apr 9–12; public agenda pending"
+    },
+    {
+      "url": "https://www.recreation.gov/permits/250014",
+      "success": true,
+      "detail": "$15 application + $185 permit, age 18+, comparable Class III+ experience mandatory"
+    },
+    {
+      "url": "https://www.nps.gov/dino/planyourvisit/boating-and-rafting.htm",
+      "success": true,
+      "detail": "Dec 1–Jan 31 annual lottery; park entrance extra"
+    },
+    {
+      "url": "https://www.weldcountyfair.com/About/Frequently-Asked-Questions",
+      "success": true,
+      "detail": "free admission and parking, open class no residency requirement; special activities not finalized"
+    },
+    {
+      "url": "https://www.weldcountyfair.com/Home",
+      "success": false,
+      "detail": "access error; indexed text available"
+    },
+    {
+      "url": "https://www.upontherock.com/end-of-summer-family-camp",
+      "success": true,
+      "detail": "Sept 3–6 2027; free; bring food/gear; worship; registration banner Jan 1; event details via email"
+    },
+    {
+      "url": "https://www.eaa301.org/young-eagles",
+      "success": true,
+      "detail": "free first-time youth flights; 2027 local rally dates pending"
+    },
+    {
+      "url": "https://www.lsop.colostate.edu/open-house/",
+      "success": true,
+      "detail": "Mar 7 2027 10–4 free all ages; prior submission"
+    },
+    {
+      "url": "https://redwhiteandvroom.com/",
+      "success": true,
+      "detail": "July 2 2027 6–10 PM free; static car show/concert, ordinary value"
+    },
+    {
+      "url": "https://csuspur.org/camps/",
+      "success": true,
+      "detail": "2027 January enrollment, scholarships, exact dates and prices pending"
+    },
+    {
+      "url": "https://capecolorado.org/breaking-news/",
+      "success": true,
+      "detail": "LDRS in Colorado near Alamosa, spectator details not verified"
+    },
+    {
+      "url": "https://www.flydenver.com/business-and-community/ceea/career-pathways/getting-your-wings/",
+      "success": true,
+      "detail": "Project Takeoff 2026 date past; 2027 not published"
+    },
+    {
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/",
+      "success": true,
+      "detail": "2027 Wild West, Harvest Haunt, free day dates TBA"
+    },
+    {
+      "url": "https://www.fibark.com/vendors",
+      "success": true,
+      "detail": "2027 vendor info March; festival date still 2026 on page"
+    },
+    {
+      "url": "https://roundupriverranch.org/camp-programs/onsite-programs/summer-camp/",
+      "success": true,
+      "detail": "free camp restricted to children with qualifying diagnoses"
+    },
+    {
+      "url": "https://www.colorado.edu/music/2027-cu-boulder-guitar-summer-academy",
+      "success": true,
+      "detail": "June 8–12 2027 tuition-free high school classical guitarists, 12 places; specialized eligibility"
+    },
+    {
+      "url": "https://www.colorado.edu/sbo/open-houses",
+      "success": true,
+      "detail": "fall 2026 final date Dec 4; recurring Friday telescope sessions"
+    },
+    {
+      "url": "https://www.denverastro.org/events/open-house-saturn-uranus-neptune/",
+      "success": true,
+      "detail": "Dec 4 2027 free monthly observing"
+    },
+    {
+      "url": "https://www.denverastro.org/events/open-house-01-16-27/?occurrence=2027-01-16",
+      "success": true,
+      "detail": "monthly observing; body has mismatched July date"
+    },
+    {
+      "url": "https://www.denverastro.org/events/open-house-02-13-27/?occurrence=2027-02-13",
+      "success": false,
+      "detail": "access error"
+    },
+    {
+      "url": "https://www.weldcountyfair.com/About/General-Information",
+      "success": true,
+      "detail": "July 24–Aug 2 2027 free all-public fair, special programming pending"
+    },
+    {
+      "url": "https://www.weldcountyfair.com/Jr.-Livestock/Weld-County-Fair-Forms",
+      "success": true,
+      "detail": "Rocket Fly Day, Bucket Calf Show, Horse Lead Line Show 2027 details pending"
+    },
+    {
+      "url": "https://boulderjuniorcycling.org/bike-swap/",
+      "success": true,
+      "detail": "2027 date pending; ordinary consignment swap"
+    },
+    {
+      "url": "https://www.eaa.org/eaa/youth/free-ye-flights",
+      "success": true,
+      "detail": "national Young Eagles day June 12 2027 and June 10 2028; local participation not confirmed"
+    }
+  ],
+  "candidate_events": 61,
+  "duplicate_candidates": 1,
+  "rejected_events": 34,
+  "held_events": 26,
+  "qualified_events": 0,
+  "known_by_collector": "unknown",
+  "verified_collector_misses": 0,
+  "submitted_events": 0,
+  "delivered_events": 0,
+  "failed_searches": 0,
+  "account_remaining_usage": "unknown",
+  "notes": "Counts are actual individual web search query records (six batches), explicit web open requests, and distinct screened candidates listed below (recurring observation sessions grouped as series). Official detail verification counts opened official pages including those confirming missing dates or eligibility; not all fields confirmed. No actual delivery evidence, no submission. Collector DB and current run artifacts not obtained, so true known/missed/rejected counts unknown; zero verified misses. No distance verified for held/rejected candidates. No code/settings changes. No notification for zero qualified new events.",
+  "qualified_urls": [],
+  "candidates": [
+    {
+      "title": "Little Shop of Physics Open House 2027",
+      "status": "duplicate",
+      "reason": "Exact March 7 2027 event already submitted; external-inbox/chatgpt/20261117T234645Z.json reread"
+    },
+    {
+      "title": "Dinosaur Green & Yampa high-use river lottery 2027",
+      "status": "held",
+      "reason": "Application Dec 1 2026–Jan 31 2027; $15 + $185, separate entrance/gear/camping. Comparable Class III+ experience mandatory; no evidence of eligible leader or group; not a beginner family rafting trip"
+    },
+    {
+      "title": "Weld County Fair 2027",
+      "status": "held",
+      "reason": "July 24–Aug 2, free admission and parking; open-class nonresident eligibility; special program not finalized"
+    },
+    {
+      "title": "Weld County Fair Rocket Fly Day 2027",
+      "status": "held",
+      "reason": "Specific date, participation and cost pending"
+    },
+    {
+      "title": "Weld County Fair Bucket Calf Show 2027",
+      "status": "held",
+      "reason": "Forms and eligibility pending"
+    },
+    {
+      "title": "Weld County Fair Horse Lead Line Show 2027",
+      "status": "held",
+      "reason": "Forms and eligibility pending"
+    },
+    {
+      "title": "Weld County Fair Royalty for a Day 2027",
+      "status": "held",
+      "reason": "Forms and eligibility pending"
+    },
+    {
+      "title": "Weld County Fair Royalty Contest 2027",
+      "status": "rejected",
+      "reason": "Ages 12–18 by year-end; specialized pageant rather than target experience"
+    },
+    {
+      "title": "Red, White & Vroom 2027",
+      "status": "rejected",
+      "reason": "July 2 6–10 PM free public; standard static car display and concert, special access or activity not established"
+    },
+    {
+      "title": "Upon The Rock End-of-Summer Family Camp 2027",
+      "status": "held",
+      "reason": "Sept 3–6 free, own gear and food, worship-based program; registration specifics, daily activity and full costs unverified; not assuming family interest"
+    },
+    {
+      "title": "EAA Chapter 301 Young Eagles 2027",
+      "status": "held",
+      "reason": "8–17 free flight; local dates and registration pending"
+    },
+    {
+      "title": "International Young Eagles Day 2027",
+      "status": "held",
+      "reason": "June 12 nationwide date; Colorado chapter participation not established; before family stay"
+    },
+    {
+      "title": "International Young Eagles Day 2028",
+      "status": "held",
+      "reason": "June 10 nationwide date; Colorado chapter participation not established"
+    },
+    {
+      "title": "EAA Chapter 810 Young Eagles 2027",
+      "status": "rejected",
+      "reason": "Payson outside Colorado"
+    },
+    {
+      "title": "EAA Chapter 129 Young Eagles 2027",
+      "status": "rejected",
+      "reason": "Illinois outside Colorado"
+    },
+    {
+      "title": "CSU Spur Summer Camps 2027",
+      "status": "held",
+      "reason": "Jan registration; ages 5–18, tuition/dates not yet published"
+    },
+    {
+      "title": "LDRS 45 2027",
+      "status": "held",
+      "reason": "Prior research hold; spectator terms, price, lease finalization unconfirmed"
+    },
+    {
+      "title": "DEN Project Takeoff 2027",
+      "status": "held",
+      "reason": "Only 2026 past date verified; 2027 unpublished"
+    },
+    {
+      "title": "Colorado Railroad Museum Wild West Days 2027",
+      "status": "held",
+      "reason": "Date pending"
+    },
+    {
+      "title": "Colorado Railroad Museum Harvest Haunt Express 2027",
+      "status": "held",
+      "reason": "Date pending, regular pricing"
+    },
+    {
+      "title": "Colorado Railroad Museum SCFD Free Days 2027",
+      "status": "held",
+      "reason": "Dates pending; optional ride costs extra"
+    },
+    {
+      "title": "Colorado Railroad Museum Spring Break 2027",
+      "status": "held",
+      "reason": "Dates pending; regular-priced admission/ride"
+    },
+    {
+      "title": "Colorado Railroad Museum summer youth rail themes",
+      "status": "held",
+      "reason": "Listed dates not established as 2027; no special discount"
+    },
+    {
+      "title": "FIBArk Whitewater Festival 2027",
+      "status": "held",
+      "reason": "Official site 2026 dates only; vendor information March 2027"
+    },
+    {
+      "title": "CKS Paddlefest 2027",
+      "status": "held",
+      "reason": "Date and hands-on public registration not verified"
+    },
+    {
+      "title": "FIRST Denver Regional 2027",
+      "status": "held",
+      "reason": "Official national Apr 7–10 vs local indexed Apr 9–12; public agenda and admission pending"
+    },
+    {
+      "title": "FIRST Pikes Peak Regional 2027",
+      "status": "held",
+      "reason": "Local indexed Mar 5–7; local page access failure; public schedule and admission pending"
+    },
+    {
+      "title": "Mines Capstone Design Showcase Dec 3 2026",
+      "status": "rejected",
+      "reason": "Already ended"
+    },
+    {
+      "title": "Mines Capstone Design Project Expo Aug 27 2026",
+      "status": "rejected",
+      "reason": "Already ended"
+    },
+    {
+      "title": "CPW Lory State Park Fishing Clinic Sept 27 2026",
+      "status": "rejected",
+      "reason": "Already ended"
+    },
+    {
+      "title": "CPW Ridgway Hooked on Fishing June 6 2026",
+      "status": "rejected",
+      "reason": "Already ended"
+    },
+    {
+      "title": "Superior Kids Fishing Clinic June 20 2026",
+      "status": "rejected",
+      "reason": "Already ended; no 2027 date established"
+    },
+    {
+      "title": "Grand Canyon 2027 noncommercial river lottery",
+      "status": "rejected",
+      "reason": "Arizona, application closed Feb 24 2026"
+    },
+    {
+      "title": "Roundup River Ranch Summer Camp 2027",
+      "status": "rejected",
+      "reason": "Restricted medical eligibility; general public not eligible"
+    },
+    {
+      "title": "CU Boulder Guitar Summer Academy 2027",
+      "status": "held",
+      "reason": "June 8–12 tuition-free for high school classical guitarists only, limited 12; audition/application details and total costs not verified; before family stay"
+    },
+    {
+      "title": "CSU Young Writers Workshops 2027",
+      "status": "rejected",
+      "reason": "English writing-intensive; registration paused and before stay"
+    },
+    {
+      "title": "Earth Day Fort Collins 2027",
+      "status": "held",
+      "reason": "CSU Bug Zoo hands-on feature; precise day and full schedule not established from opened official page"
+    },
+    {
+      "title": "Sommers-Bausch Observatory Friday open houses",
+      "status": "rejected",
+      "reason": "Routine weekly free observation, fall 2026 schedule ended"
+    },
+    {
+      "title": "Chamberlin Observatory monthly open houses 2027",
+      "status": "rejected",
+      "reason": "Recurring regular public observation; individual date pages have inconsistent template body"
+    },
+    {
+      "title": "Chamberlin Observatory Astronomy Night 2027",
+      "status": "rejected",
+      "reason": "Recurring presentation-first format, ticket price not verified"
+    },
+    {
+      "title": "Santa at the Station Dec 2026",
+      "status": "rejected",
+      "reason": "Routine seasonal photo opportunity"
+    },
+    {
+      "title": "Western Wonderland 2026",
+      "status": "rejected",
+      "reason": "Ordinary holiday market/lights; special experiences separately paid"
+    },
+    {
+      "title": "Santa’s Factory 2026",
+      "status": "rejected",
+      "reason": "Routine holiday decorations and commercial activity"
+    },
+    {
+      "title": "Hudson Holidays 2026",
+      "status": "rejected",
+      "reason": "Ordinary light display"
+    },
+    {
+      "title": "Magical Winter Nights 2026",
+      "status": "rejected",
+      "reason": "Ordinary ticketed holiday light display"
+    },
+    {
+      "title": "Larimer Lights 2026",
+      "status": "rejected",
+      "reason": "Ordinary free holiday lights"
+    },
+    {
+      "title": "Elitch Holidays 2026",
+      "status": "rejected",
+      "reason": "Commercial regular holiday attraction"
+    },
+    {
+      "title": "Rocky Mountain Coral Show 2027",
+      "status": "rejected",
+      "reason": "Commercial sales expo; no special hands-on opportunity established"
+    },
+    {
+      "title": "Orange Spectacular tractor show 2027",
+      "status": "rejected",
+      "reason": "Minnesota outside Colorado"
+    },
+    {
+      "title": "USDDN World Finals 2027",
+      "status": "rejected",
+      "reason": "Connecticut outside Colorado"
+    },
+    {
+      "title": "Cynosport Dog Agility 2026",
+      "status": "rejected",
+      "reason": "Past Nov 11–15; 2027 Colorado location not established"
+    },
+    {
+      "title": "Eagle BMX State Championship 2026",
+      "status": "rejected",
+      "reason": "2026 event past; 2027 date not established"
+    },
+    {
+      "title": "Bombs on the Rockies 2026",
+      "status": "rejected",
+      "reason": "Past July 25, 2026"
+    },
+    {
+      "title": "Aspen Ready Together Dec 16 2026",
+      "status": "rejected",
+      "reason": "Airport construction information meeting, not facility access"
+    },
+    {
+      "title": "Beacon Friday Night Flights",
+      "status": "rejected",
+      "reason": "Billings Montana, not Colorado; outdated date"
+    },
+    {
+      "title": "CAF Mile High Wing member rides 2026",
+      "status": "rejected",
+      "reason": "Past and members-only"
+    },
+    {
+      "title": "CAF RMMA Fall Festival 2026",
+      "status": "rejected",
+      "reason": "Past Oct 24"
+    },
+    {
+      "title": "CAF Rocky Mountain Wing Hangar Dance 2026",
+      "status": "rejected",
+      "reason": "Past Oct 9–11"
+    },
+    {
+      "title": "Colorado State Fair 2027",
+      "status": "held",
+      "reason": "Aug 27–Sept 6, unusual program or substantial discount pending"
+    },
+    {
+      "title": "Boulder Junior Cycling Bike Swap 2027",
+      "status": "rejected",
+      "reason": "Ordinary shopping/consignment event; date pending"
+    },
+    {
+      "title": "PSD STEM-X 2027",
+      "status": "held",
+      "reason": "Expected June grades 4–8; dates, fees and eligibility unconfirmed"
+    }
+  ],
+  "collector_comparison": {
+    "sources_total": 79,
+    "sources_enabled": 70,
+    "sources_sha": "3b2b2274eb69bf6c7cc1bdcb75bfad7b956b0b7a",
+    "queries_sha": "107e43181f5667fcec91d79d8ff4f5293d87bd5c",
+    "metrics_spec_sha": "f6a954ff4bfab29fd2263193933e5154f3321f2b",
+    "workflow": ".github/workflows/external-inbox.yml",
+    "workflow_sha": "a6d496638630a3bd620413ab585a1b46287f4c20",
+    "prior_submission_verified": [
+      "external-inbox/chatgpt/20261117T234645Z.json"
+    ],
+    "repository_search_queries": [
+      "Little Shop of Physics",
+      "Dinosaur Green",
+      "Weld County Fair",
+      "Red White Vroom",
+      "Pikes Peak Regional",
+      "Upon The Rock",
+      "Young Eagles",
+      "FIBArk"
+    ],
+    "evidence_notes": "Prior GPT log 20261205T234534Z reread; exact LSOP submission confirmed. Search hits for previous independent research on Dinosaur and FIRST do not prove collection. Weld County source evaluation files surfaced, but event-level ingestion not demonstrated. Upon The Rock matches unrelated/unverified snippets; no claim of duplicate. No results for FIBArk or Red White Vroom do not prove a miss.",
+    "collector_rejected_events": "unknown",
+    "actual_delivery_count": "unknown",
+    "improvement_suggestions": [
+      {
+        "url": "https://www.weldcountyfair.com/Jr.-Livestock/Weld-County-Fair-Forms",
+        "reason": "Monitor Rocket Fly Day and junior hands-on shows separately, not generic fair."
+      },
+      {
+        "url": "https://www.fibark.com/vendors",
+        "reason": "Monitor 2027 official release, spectator river competition and youth activity schedule."
+      },
+      {
+        "url": "https://www.eaa301.org/young-eagles",
+        "reason": "Monitor actual local free flight dates and registration opening."
+      },
+      {
+        "url": "https://coloradofirst.org/programs/frc/frc-regional-event-information/",
+        "reason": "Cross-check national FIRST event dates, public schedule and admission before forwarding."
+      }
+    ],
+    "query_suggestions": [
+      "Rocket Fly Day",
+      "Bucket Calf Show",
+      "Horse Lead Line Show",
+      "free youth flight rally",
+      "whitewater festival hooligan race",
+      "public FRC spectator schedule"
+    ]
+  }
+}
