@@ -20,10 +20,15 @@
 -105.09149
 ],
 "apex ice arena|fort collins": null,
+"ball arena|denver": [
+39.74868,
+-105.00754
+],
 "blue arena|loveland": [
 40.44412,
 -104.98941
 ],
+"blue federal credit union arena|": null,
 "bmp blessed miguel pro, 3050 w 76th ave, westminster|westminster": [
 39.83384,
 -105.02624
@@ -65,9 +70,17 @@
 39.32321,
 -82.10568
 ],
+"coors field|denver": [
+39.75603,
+-104.99293
+],
 "cu events center|boulder": [
 40.00469,
 -105.26061
+],
+"empower field at mile high|denver": [
+39.74395,
+-105.01922
 ],
 "falcon stadium, 4900 stadium blvd|air force academy": [
 38.98622,
