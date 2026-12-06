@@ -11,7 +11,7 @@ const GRADE = {
   "middle": /middle.?school|junior.?high|중학/i,
   "high": /high.?school|prep.?school|고등|varsity|jv\b/i
 };
-const SCHOOL_LABEL = { elementary: "초등", middle: "중등", high: "고등", university: "대학", unknown: "학교급 미확인" };
+const SCHOOL_LABEL = { elementary: "초등", middle: "중등", high: "고등", university: "대학", minor: "프로 2군", pro: "프로 1군", unknown: "학교급 미확인" };
 const MONTH_RE = /^\d{4}-(0[1-9]|1[0-2])$/;
 const CORS = { "X-Robots-Tag": "noindex, nofollow, noarchive", "Cache-Control": "private, max-age=300", "Content-Type": "application/json; charset=utf-8", "X-Content-Type-Options": "nosniff" };
 function monthShift(m, by) {
@@ -106,6 +106,11 @@ function rowAsCalendar(e, r) {
   };
 }
 export const VENUES_URL = "https://raw.githubusercontent.com/hyuckkk/us-alert-collector/main/sports-feed/venues.json";
+export const FAR_URL = "https://raw.githubusercontent.com/hyuckkk/us-alert-collector/main/sports-feed/far.json";
+// 집에서 차로 약 1시간(직선 75km) 밖 경기장 목록. 집 위치는 공개 저장소에 두지 않고 맥북이 계산해 장소 이름만 올린다.
+async function farVenues(env, fetcher = fetch) {
+  try { const r = await fetcher(env.FAR_URL || FAR_URL, { cf: { cacheTtl: 900, cacheEverything: true } }); if (!r.ok) return new Set(); const d = await r.json(); return new Set(Array.isArray(d.far) ? d.far : []); } catch { return new Set(); }
+}
 export const venueKey = (loc, city) => `${loc || ""}|${city || ""}`.trim().toLowerCase().replace(/\s+/g, " ");
 async function venues(env, fetcher = fetch) {
   try { const r = await fetcher(env.VENUES_URL || VENUES_URL, { cf: { cacheTtl: 900, cacheEverything: true } }); return r.ok ? await r.json() : {}; } catch { return {}; }
@@ -166,14 +171,14 @@ export async function schoolFeed(env, fetcher = fetch) {
   }
 }
 export function feedAsCalendar(g) {
-  const level = /^(elementary|middle|high)$/.test(g.level) ? g.level : "high";
+  const level = /^(elementary|middle|high|minor|pro)$/.test(g.level) ? g.level : "high";
   const team = s(g.team_level, 60);
   const sportRaw = s(g.sport, 60);
   const e = { title: sportRaw, tags: [] };
   const home = s(g.home, 80), away = s(g.away, 80);
   const url = /^https:\/\//.test(String(g.url || "")) ? s(g.url, 500) : "";
   return {
-    id: "gofan:" + [g.date, home, away, sportRaw, team].join("|").toLowerCase().replace(/\s+/g, "-").slice(0, 180),
+    id: (s(g.source, 20) || "gofan") + ":" + [g.date, home, away, sportRaw, team].join("|").toLowerCase().replace(/\s+/g, "-").slice(0, 180),
     date: g.date,
     end_date: DATE_RE.test(String(g.end_date || "")) ? g.end_date : g.date,
     grade: level,
@@ -188,7 +193,7 @@ export function feedAsCalendar(g) {
     url,
     org: s(g.school, 120),
     source: s(g.source, 30) || "gofan",
-    verification: ({ gofan: "GoFan 학교 페이지", "school-calendar": "학교 공식 달력", csal: "CSAL 가톨릭 학교 리그 일정" })[g.source] || "학교 공식 일정",
+    verification: ({ gofan: "GoFan 학교 페이지", "school-calendar": "학교 공식 달력", csal: "CSAL 가톨릭 학교 리그 일정", espn: "ESPN 공식 일정(프로 1군)", team: "구단 공식 일정(프로 2군)" })[g.source] || "학교 공식 일정",
     special: false
   };
 }
@@ -225,13 +230,16 @@ export async function sportsEvents(env, url) {
     seen.add(key); seen.add(pair);
     events.push(rec);
   }
+  const far = await farVenues(env);
+  const near = far.size ? events.filter((e) => !far.has(venueKey(e.location, e.city))) : events;
+  events.length = 0; events.push(...near);
   events.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
   const geo = await venues(env);
   for (const e of events) { const c = geo[venueKey(e.location, e.city)]; if (Array.isArray(c) && c.length === 2) { e.lat = c[0]; e.lng = c[1]; } }
   return new Response(JSON.stringify({ ok: true, month: start, through: monthShift(start, 1), generated_at: new Date().toISOString(), events, inspected: rows.length, latest_record_changed: rows.map((x) => x.last_changed).filter(Boolean).sort().pop() || null,
     limit_reached: rows.length >= 3500, coverage: "현재 수집된 공식 일정 중 날짜·학교·종목·경기로 식별되는 항목만 표시됩니다. 전체 초·중·고 경기 수집을 보장하지 않습니다." }), { headers: CORS });
 }
-const PAGE = String.raw`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><meta name="robots" content="noindex,nofollow,noarchive"><title>Colorado | 학교·대학 스포츠 경기 달력</title><style>
+const PAGE = String.raw`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><meta name="robots" content="noindex,nofollow,noarchive"><title>Colorado | 학교·대학·프로 스포츠 경기 달력</title><style>
 :root{font-family:system-ui,-apple-system,Segoe UI,Apple SD Gothic Neo,sans-serif;color:#172234;background:#f4f6fa}*{box-sizing:border-box}body{margin:0}.wrap{max-width:1170px;margin:0 auto;padding:26px 18px 50px}
 h1{font-size:27px;letter-spacing:-.9px;margin:5px 0}p{margin:5px 0;line-height:1.6}.top{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;margin-bottom:18px}
 .eyebrow{font-size:12px;letter-spacing:1.5px;font-weight:800;color:#275899}.subtitle{color:#66738a;font-size:13px}.share{background:#fff;border:1px solid #d9e2ef;padding:10px 15px;border-radius:11px;font-size:13px;cursor:pointer}
@@ -244,16 +252,16 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-size:12px;font-weig
 .notice{color:#697991;font-size:12px;line-height:1.65;margin-top:12px}.empty{color:#78879c;background:#f7f9fc;padding:25px;text-align:center;border-radius:10px;font-size:13px}
 .map{width:100%;height:240px;border:0;border-radius:12px;margin-top:16px;background:#eef2f7}.pop-act{display:flex;gap:6px;margin:8px 0 6px;flex-wrap:wrap}.pop-act a{padding:7px 10px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none}.btn1{background:#e8f0fe;color:#1a56b8}.btn2{background:#1a73e8;color:#fff}.pop li a{color:#172234;text-decoration:none}.pop li a:hover{text-decoration:underline}.maplink{display:inline-block;margin-top:8px;font-size:13px;color:#246eac;font-weight:700}.map-panel{background:#fff;border:1px solid #dce4ef;border-radius:16px;margin-top:15px;padding:15px}.map-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px}.map-head button{border:1px solid #d7e0ed;background:#f8fafc;border-radius:9px;padding:7px 10px;cursor:pointer;font-size:13px}#gmap{height:420px;border-radius:12px;z-index:0}.map-note{color:#697991;font-size:12px;margin:8px 0 0}.pin{display:flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-weight:800;font-size:12px;border:2px solid #fff;box-shadow:0 1px 4px #0006}.pop b{display:block;margin-bottom:4px}.pop li{margin:2px 0}.pop ul{padding-left:16px;margin:4px 0}@media(max-width:730px){#gmap{height:320px}}dialog{border:0;border-radius:18px;width:min(520px,94vw);padding:24px;box-shadow:0 24px 80px #142a4b55}dialog::backdrop{background:#15284690}dialog h3{margin:8px 0 18px;font-size:21px}dialog dl{display:grid;grid-template-columns:80px 1fr;gap:11px 10px;font-size:14px}dt{color:#718096}dd{margin:0;overflow-wrap:anywhere}.actions{display:flex;justify-content:flex-end;gap:9px;margin-top:22px}.actions button,.actions a{background:#eaf0f7;color:#254666;border:0;text-decoration:none;padding:10px 12px;border-radius:9px;font-weight:700;font-size:13px;cursor:pointer}.actions a{background:#246eac;color:white}
 @media(max-width:730px){.top{flex-direction:column}.filters{grid-template-columns:1fr}.months{grid-template-columns:1fr}.month{padding:13px}.day{min-height:64px}.day .events{font-size:9px}.wrap{padding:18px 12px}}
-</style></head><body><main class="wrap"><div class="top"><div><div class="eyebrow">COLORADO · COMMUNITY SPORTS</div><h1>학교·대학 스포츠 경기 달력</h1><p class="subtitle">초·중·고·대학 경기 | 이번 달·다음 달 | 미국 콜로라도 현지시간</p></div><span class="share" id="share" style="cursor:default">🔒 개인 링크 · 다른 사람에게 보내지 마세요</span></div>
-<section class="filters" aria-label="경기 필터"><fieldset><legend>학교급</legend><div class="chips" id="grades"></div></fieldset><fieldset><legend>종목</legend><div class="chips" id="sports"></div></fieldset><fieldset><legend>입장료</legend><div class="chips" id="prices"></div></fieldset></section>
+</style></head><body><main class="wrap"><div class="top"><div><div class="eyebrow">COLORADO · COMMUNITY SPORTS</div><h1>학교·대학·프로 스포츠 경기 달력</h1><p class="subtitle">초·중·고·대학·프로 2군·1군 경기 | 집에서 차로 약 1시간 안 | 이번 달·다음 달 | 미국 콜로라도 현지시간</p></div><span class="share" id="share" style="cursor:default">🔒 개인 링크 · 다른 사람에게 보내지 마세요</span></div>
+<section class="filters" aria-label="경기 필터"><fieldset><legend>구분</legend><div class="chips" id="grades"></div></fieldset><fieldset><legend>종목</legend><div class="chips" id="sports"></div></fieldset><fieldset><legend>입장료</legend><div class="chips" id="prices"></div></fieldset></section>
 <div class="toolbar"><div><strong id="status">경기 자료 불러오는 중…</strong><div class="muted" id="source-note"></div></div><div class="nav"><button id="prev" aria-label="이전 달">‹</button><span id="period"></span><button id="next" aria-label="다음 달">›</button><button id="reset">이번 달</button></div></div>
 <div id="months" class="months"></div><section class="map-panel"><div class="map-head"><strong id="map-title">경기 장소 지도</strong><button id="locate" type="button">📍 내 위치 표시</button></div><div id="gmap"></div><p class="map-note" id="map-note"></p></section><section class="day-panel" id="details"><h3>날짜를 선택해 주세요</h3><p class="subtitle">달력의 날짜를 누르면 해당 경기의 팀·시각·장소를 볼 수 있습니다.</p></section>
-<p class="notice">* 공개된 공식 일정 중 경기로 식별할 수 있는 자료만 보여줍니다. 초·중·고 경기는 북쪽 Westminster 근처 학교의 홈경기입니다: 고교 GoFan, 중학 Adams 12 학교 달력, 초등(3~6학년)·중학 CSAL 가톨릭 학교 리그(매일 갱신). 수집되지 않은 학교·종목은 빈 날짜로 보일 수 있습니다. 무료/유료가 확인되지 않은 경기는 ‘요금 미확인’으로 구분합니다. 경기 시간·장소·입장료는 변경될 수 있으므로 방문 전에 공식 링크를 확인해 주세요.</p>
+<p class="notice">* 공개된 공식 일정 중 경기로 식별할 수 있는 자료만 보여줍니다. 집에서 차로 약 1시간(직선 75km) 밖 경기장은 뺍니다. 프로 1군(브롱코스·너기츠·애벌랜치·로키스·래피즈·Denver Summit·매머드)은 ESPN 공식 일정, 프로 2군(Colorado Eagles 하키·Rapids 2 축구·Northern Colorado Owlz 야구)은 구단 공식 일정의 홈경기입니다. 초·중·고 경기는 북쪽 Westminster 근처 학교의 홈경기입니다: 고교 GoFan, 중학 Adams 12 학교 달력, 초등(3~6학년)·중학 CSAL 가톨릭 학교 리그(매일 갱신). 수집되지 않은 학교·종목은 빈 날짜로 보일 수 있습니다. 무료/유료가 확인되지 않은 경기는 ‘요금 미확인’으로 구분합니다. 경기 시간·장소·입장료는 변경될 수 있으므로 방문 전에 공식 링크를 확인해 주세요.</p>
 </main><dialog id="modal"><div id="modal-body"></div><div class="actions"><button id="close">닫기</button><a id="official" target="_blank" rel="noopener noreferrer" href="#">공식 일정 확인 ↗</a></div></dialog><script>
 (function(){
 "use strict";
 var state={month:"",data:[],grade:"all",sports:[],price:"all",selected:"",loading:false};
-var grades=[["all","전체"],["elementary","초등"],["middle","중등"],["high","고등"],["university","대학"],["unknown","미분류"]];
+var grades=[["all","전체"],["elementary","초등"],["middle","중등"],["high","고등"],["university","대학"],["minor","2군"],["pro","1군"],["unknown","미분류"]];
 var prices=[["all","전체"],["free","무료"],["paid","유료"],["unknown","요금 미확인"]];
 var names=["일","월","화","수","목","금","토"];
 function el(tag,cls,text){var x=document.createElement(tag);if(cls)x.className=cls;if(text!=null)x.textContent=String(text);return x}
@@ -283,14 +291,14 @@ function paintList(items){var root=node("details");root.replaceChildren();var x=
  root.appendChild(el("h3","",state.selected?state.selected+" · "+x.length+"경기":"다가오는 경기 · "+items.length+"건"));
  if(!x.length){root.appendChild(el("div","empty",state.selected?"이 날짜에 등록된 경기 정보가 없습니다.":"현재 필터에 해당하는 경기 자료가 없습니다."));return}
  x.forEach(function(v){var card=el("div","item");card.tabIndex=0;card.setAttribute("role","button");
- var body=el("div");body.appendChild(el("span","tag",({elementary:"초등",middle:"중등",high:"고등",university:"대학",unknown:"미분류"})[v.grade]||"학교"));body.appendChild(el("span","tag",v.sport||"경기"));
+ var body=el("div");body.appendChild(el("span","tag",({elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",unknown:"미분류"})[v.grade]||"학교"));body.appendChild(el("span","tag",v.sport||"경기"));
  body.appendChild(el("strong","",v.title));body.appendChild(el("p","",v.date+" · "+v.time+" · "+v.location));card.appendChild(body);
  card.appendChild(el("span","tag "+v.price,({free:"무료",paid:"유료",unknown:"요금 미확인"})[v.price]));card.onclick=function(){show(v)};card.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();show(v)}};root.appendChild(card)})}
 function show(v){var body=node("modal-body");body.replaceChildren();body.appendChild(el("div","eyebrow",v.sport));body.appendChild(el("h3","",v.title));
- var dl=el("dl");[["대진",v.home&&v.away?v.home+" vs "+v.away:"공식 제목에서 상대팀 미확인"],["날짜",v.date],["시간",v.time],["장소",v.location],["학교급",({elementary:"초등",middle:"중등",high:"고등",university:"대학",unknown:"미분류"})[v.grade]],["입장료",v.cost],["주최",v.org||"미확인"],["검증",v.verification]].forEach(function(a){dl.appendChild(el("dt","",a[0]));dl.appendChild(el("dd","",a[1]))});body.appendChild(dl);
+ var dl=el("dl");[["대진",v.home&&v.away?v.home+" vs "+v.away:"공식 제목에서 상대팀 미확인"],["날짜",v.date],["시간",v.time],["장소",v.location],["구분",({elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",unknown:"미분류"})[v.grade]],["입장료",v.cost],["주최",v.org||"미확인"],["검증",v.verification]].forEach(function(a){dl.appendChild(el("dt","",a[0]));dl.appendChild(el("dd","",a[1]))});body.appendChild(dl);
  var place=(v.location&&!/미확인/.test(v.location))?v.location:(v.home||v.org||"");if(place){var q=place+(/,\s*(CO|Colorado)\b/i.test(place)?"":", Colorado");var f=el("iframe","map");f.src="https://maps.google.com/maps?q="+encodeURIComponent(q)+"&z=14&output=embed";f.loading="lazy";f.title="경기 장소 지도";f.setAttribute("referrerpolicy","no-referrer-when-downgrade");body.appendChild(f);var act=el("div","pop-act");var g1=el("a","to-place btn1","📍 구글지도에서 보기");var g2=el("a","to-dir btn2","🚗 길찾기");[g1,g2].forEach(function(a){a.target="_blank";a.rel="noopener noreferrer";act.appendChild(a)});body.appendChild(act);linkPlace(body,{location:place,lat:v.lat,lng:v.lng})}
  var link=node("official");link.href=v.url||"#";link.hidden=!v.url;node("modal").showModal()}
-var gmap=null,glayer=null,COLORS={elementary:"#e8833a",middle:"#8e44ad",high:"#2c6fd1",university:"#2e9e5b",unknown:"#7f8c8d"},GL={elementary:"초등",middle:"중등",high:"고등",university:"대학",unknown:"미분류"};
+var gmap=null,glayer=null,COLORS={elementary:"#e8833a",middle:"#8e44ad",high:"#2c6fd1",university:"#2e9e5b",minor:"#d4a017",pro:"#c0392b",unknown:"#7f8c8d"},GL={elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",unknown:"미분류"};
 function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 var KEYK=__SPORTS_K__,GKEY=__GMAPS_KEY__,GUSE=__GMAPS_USE__,gm=null,gmMarks=[],gmInfo=null,gmState="none",lastItems=[],gmWhy="";
 var GSAFE=GUSE.limit-5;if(GKEY&&GUSE.map>=GSAFE){gmState="failed";gmWhy="오늘 구글지도 사용량("+GUSE.map+"/"+GUSE.limit+")이 한도에 가까워 기본 지도로 표시합니다."}
@@ -397,7 +405,7 @@ export async function sportsWeekly(env, origin) {
     if (env.DELIVERY_MODE === "owner-only" && !isOwner(env, p.chat_id)) { skipped++; continue; }
     if (p.available_from && p.available_from > monthShift(month,2)+"-01") { skipped++; continue; }
     if (!(await claimNotice(env, "sports-calendar-weekly:" + stamp + ":" + p.chat_id))) { skipped++; continue; }
-    const text = "🏒⚽ 학교·대학 스포츠 정기경기 달력\n\n이번 달·다음 달 경기 " + events.length + "건이 등록돼 있습니다.\n초·중·고·대학, 종목, 무료·유료를 골라 확인하세요.\n\n📅 내 경기 달력(개인 링크): " + (await sportsLink(env, origin, p.chat_id)) + "\n\n일반 정기경기는 개별 알림으로 보내지 않습니다.";
+    const text = "🏒⚽ 학교·대학·프로 스포츠 경기 달력\n\n이번 달·다음 달 경기 " + events.length + "건이 등록돼 있습니다.\n초·중·고·대학·프로 2군·1군, 종목, 무료·유료를 골라 확인하세요.\n\n📅 내 경기 달력(개인 링크): " + (await sportsLink(env, origin, p.chat_id)) + "\n\n일반 정기경기는 개별 알림으로 보내지 않습니다.";
     const response = await tg(env, "family", "sendMessage", { chat_id: p.chat_id, text, disable_web_page_preview: true });
     if (response.ok) sent++; else failed++;
   }

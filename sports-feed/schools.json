@@ -2,24 +2,188 @@
  "version": 2,
  "note": "집(북쪽 Westminster, 120th Ave 근처, Adams 12 학군) 가까운 학교 경기. 맥북 ~/work/scripts/aside_sports.py 가 매일 읽어 games.json 을 만든다. 2026-11-23 기준.",
  "gofan_high": [
-  {"id": "mountain-range", "name": "Mountain Range High School", "level": "high", "city": "Westminster", "url": "https://gofan.co/app/school/CO68951"},
-  {"id": "legacy", "name": "Legacy High School", "level": "high", "city": "Broomfield", "url": "https://gofan.co/app/school/CO68954"},
-  {"id": "northglenn", "name": "Northglenn High School", "level": "high", "city": "Northglenn", "url": "https://gofan.co/app/school/CO11707"},
-  {"id": "thornton", "name": "Thornton High School", "level": "high", "city": "Thornton", "url": "https://gofan.co/app/school/CO5346"},
-  {"id": "standley-lake", "name": "Standley Lake High School", "level": "high", "city": "Westminster", "url": "https://gofan.co/app/school/CO16384"},
-  {"id": "horizon", "name": "Horizon High School", "level": "high", "city": "Thornton", "url": "https://gofan.co/app/school/CO16331"}
+  {
+   "id": "mountain-range",
+   "name": "Mountain Range High School",
+   "level": "high",
+   "city": "Westminster",
+   "url": "https://gofan.co/app/school/CO68951"
+  },
+  {
+   "id": "legacy",
+   "name": "Legacy High School",
+   "level": "high",
+   "city": "Broomfield",
+   "url": "https://gofan.co/app/school/CO68954"
+  },
+  {
+   "id": "northglenn",
+   "name": "Northglenn High School",
+   "level": "high",
+   "city": "Northglenn",
+   "url": "https://gofan.co/app/school/CO11707"
+  },
+  {
+   "id": "thornton",
+   "name": "Thornton High School",
+   "level": "high",
+   "city": "Thornton",
+   "url": "https://gofan.co/app/school/CO5346"
+  },
+  {
+   "id": "standley-lake",
+   "name": "Standley Lake High School",
+   "level": "high",
+   "city": "Westminster",
+   "url": "https://gofan.co/app/school/CO16384"
+  },
+  {
+   "id": "horizon",
+   "name": "Horizon High School",
+   "level": "high",
+   "city": "Thornton",
+   "url": "https://gofan.co/app/school/CO16331"
+  }
  ],
  "calendar_middle": [
-  {"id": "silver-hills-ms", "name": "Silver Hills Middle School", "level": "middle", "city": "Northglenn", "url": "https://silverhills.adams12.org/our-school/calendar"},
-  {"id": "westlake-ms", "name": "Westlake Middle School", "level": "middle", "city": "Broomfield", "url": "https://westlake.adams12.org/our-school/calendar"},
-  {"id": "northglenn-ms", "name": "Northglenn Middle School", "level": "middle", "city": "Northglenn", "url": "https://northglennm.adams12.org/our-school/calendar"},
-  {"id": "stem-lab", "name": "STEM Lab", "level": "middle", "city": "Northglenn", "url": "https://stem.adams12.org/our-school/calendar"},
-  {"id": "shadow-ridge-ms", "name": "Shadow Ridge Middle School", "level": "middle", "city": "Thornton", "url": "https://shadowridge.adams12.org/our-school/calendar"}
+  {
+   "id": "silver-hills-ms",
+   "name": "Silver Hills Middle School",
+   "level": "middle",
+   "city": "Northglenn",
+   "url": "https://silverhills.adams12.org/our-school/calendar"
+  },
+  {
+   "id": "westlake-ms",
+   "name": "Westlake Middle School",
+   "level": "middle",
+   "city": "Broomfield",
+   "url": "https://westlake.adams12.org/our-school/calendar"
+  },
+  {
+   "id": "northglenn-ms",
+   "name": "Northglenn Middle School",
+   "level": "middle",
+   "city": "Northglenn",
+   "url": "https://northglennm.adams12.org/our-school/calendar"
+  },
+  {
+   "id": "stem-lab",
+   "name": "STEM Lab",
+   "level": "middle",
+   "city": "Northglenn",
+   "url": "https://stem.adams12.org/our-school/calendar"
+  },
+  {
+   "id": "shadow-ridge-ms",
+   "name": "Shadow Ridge Middle School",
+   "level": "middle",
+   "city": "Thornton",
+   "url": "https://shadowridge.adams12.org/our-school/calendar"
+  }
  ],
  "csal": {
   "note": "가톨릭 학교 리그(3~8학년). Widget=3·4학년, JV=5·6학년, Varsity=7·8학년. 서버에서 바로 받는 JSON.",
   "page": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
   "feed": "https://doodlio.com/Home/GetLeagueGamesOptimized?leagueID=8&masterSportID=1495&conferenceID=0&divisionID=0&teamID=0&start=0&end=2483895000&placeID=0&visibility=2&mySchoolTeamsOnly=false&bracketGames=false&communityGroupID=71b627f7-a2a4-4fe1-b169-4a14137b7438&bracketID=0&scoreReports=false",
-  "near_addresses": ["900 W Midway Blvd", "3952 Cottonwood Lakes Blvd", "3050 W 76th Ave", "7320 Grant Pl"]
- }
+  "near_addresses": [
+   "900 W Midway Blvd",
+   "3952 Cottonwood Lakes Blvd",
+   "3050 W 76th Ave",
+   "7320 Grant Pl"
+  ]
+ },
+ "pro_note": "프로 1군은 ESPN 공개 일정(서버에서 바로), 2군은 구단 공식 일정(Aside)에서 홈경기만. 집에서 차로 약 1시간(직선 75km) 밖 경기장은 맥북이 far.json 으로 빼게 한다. 2026-12-06.",
+ "pro_espn": [
+  {
+   "id": "broncos",
+   "name": "Denver Broncos",
+   "league": "football/nfl",
+   "team": "den",
+   "sport": "Football",
+   "team_level": "NFL"
+  },
+  {
+   "id": "nuggets",
+   "name": "Denver Nuggets",
+   "league": "basketball/nba",
+   "team": "den",
+   "sport": "Basketball",
+   "team_level": "NBA"
+  },
+  {
+   "id": "avalanche",
+   "name": "Colorado Avalanche",
+   "league": "hockey/nhl",
+   "team": "col",
+   "sport": "Hockey",
+   "team_level": "NHL"
+  },
+  {
+   "id": "rockies",
+   "name": "Colorado Rockies",
+   "league": "baseball/mlb",
+   "team": "col",
+   "sport": "Baseball",
+   "team_level": "MLB"
+  },
+  {
+   "id": "rapids",
+   "name": "Colorado Rapids",
+   "league": "soccer/usa.1",
+   "team": "184",
+   "sport": "Soccer",
+   "team_level": "MLS"
+  },
+  {
+   "id": "summit",
+   "name": "Denver Summit FC",
+   "league": "soccer/usa.nwsl",
+   "team": "131563",
+   "sport": "Soccer",
+   "team_level": "NWSL(여자)"
+  },
+  {
+   "id": "mammoth",
+   "name": "Colorado Mammoth",
+   "league": "lacrosse/nll",
+   "team": "125422",
+   "sport": "Lacrosse",
+   "team_level": "NLL(실내 라크로스)",
+   "venue": "Ball Arena",
+   "city": "Denver"
+  }
+ ],
+ "pro_minor": [
+  {
+   "id": "eagles",
+   "name": "Colorado Eagles",
+   "league": "AHL(애벌랜치 2군)",
+   "sport": "Hockey",
+   "url": "https://www.coloradoeagles.com/schedule",
+   "venue": "Blue Arena",
+   "city": "Loveland",
+   "level": "minor"
+  },
+  {
+   "id": "rapids2",
+   "name": "Colorado Rapids 2",
+   "league": "MLS Next Pro(래피즈 2군)",
+   "sport": "Soccer",
+   "url": "https://www.mlssoccer.com/clubs/colorado-rapids-2/schedule/",
+   "venue": "",
+   "city": "",
+   "level": "minor"
+  },
+  {
+   "id": "owlz",
+   "name": "Northern Colorado Owlz",
+   "league": "Pioneer League(독립 마이너)",
+   "sport": "Baseball",
+   "url": "https://www.nocoowlz.com/",
+   "venue": "Future Legends Complex",
+   "city": "Windsor",
+   "level": "minor"
+  }
+ ]
 }
