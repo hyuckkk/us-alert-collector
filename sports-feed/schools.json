@@ -163,7 +163,9 @@
    "url": "https://www.coloradoeagles.com/schedule",
    "venue": "Blue Arena",
    "city": "Loveland",
-   "level": "minor"
+   "level": "minor",
+   "time_tz": "browser",
+   "note": "일정 위젯이 보는 컴퓨터 시간대(한국)로 표시 → 맥북이 콜로라도 시각으로 바꿈"
   },
   {
    "id": "rapids2",
