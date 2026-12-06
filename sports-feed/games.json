@@ -1,6 +1,6 @@
 {
  "schema": "school-sports-feed/1",
- "updated": "2026-12-06T07:49:30Z",
+ "updated": "2026-12-06T21:38:01Z",
  "sources_read": [
   "csal",
   "eagles",
@@ -8,7 +8,6 @@
   "legacy",
   "mountain-range",
   "northglenn",
-  "northglenn-ms",
   "pro-avalanche",
   "pro-broncos",
   "pro-mammoth",
@@ -17,8 +16,8 @@
   "pro-rockies",
   "pro-summit",
   "rapids2",
+  "shadow-ridge-ms",
   "standley-lake",
-  "stem-lab",
   "thornton"
  ],
  "errors": [
@@ -26,25 +25,31 @@
    "ids": [
     "silver-hills-ms"
    ],
-   "error": "Cloudflare 차단: 지정 URL 직접 확인 실패; r.jina.ai 텍스트 프록시로 월간 화면 확인"
+   "error": "Cloudflare 차단(직접 브라우저); 공식 페이지 텍스트 프록시로 월별 본문 확인"
   },
   {
    "ids": [
     "westlake-ms"
    ],
-   "error": "Cloudflare 차단: 지정 URL 직접 확인 실패; r.jina.ai 텍스트 프록시로 월간 화면 확인"
+   "error": "Cloudflare 차단(직접 브라우저); 공식 페이지 텍스트 프록시로 월별 본문 확인"
   },
   {
    "ids": [
-    "shadow-ridge-ms"
+    "northglenn-ms"
    ],
-   "error": "Cloudflare blocked the requested URL in the actual browser; the same calendar was checked via alternate rendering."
+   "error": "Cloudflare 403 차단; Jina 텍스트 프록시로 월별 본문 확인"
+  },
+  {
+   "ids": [
+    "stem-lab"
+   ],
+   "error": "Cloudflare 403 차단; Jina 텍스트 프록시로 월별 본문 확인"
   },
   {
    "ids": [
     "owlz"
    ],
-   "error": "공식 사이트가 유지보수 페이지로 리디렉션되어 Schedule 메뉴와 일정을 확인할 수 없음"
+   "error": "답 JSON 아님: 확인했습니다. Owlz 결과는 기존 JSON대로 유지합니다."
   }
  ],
  "count": {
@@ -70,7 +75,7 @@
    "team_level": "NFL",
    "location": "Empower Field at Mile High",
    "cost": "",
-   "url": "https://www.espn.com/nfl/game/_/gameId/401873103/dolphins-broncos",
+   "url": "https://www.espn.com/nfl/game?gameId=401873103",
    "evidence": "Miami Dolphins at Denver Broncos"
   },
   {
@@ -215,7 +220,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011600?schoolId=CO16331",
-   "evidence": "Home Tue Dec  8 7:00 PM Horizon Hawks vs Mountain Range Mustangs Basketball Boys Varsity"
+   "evidence": "Home Tue Dec 8 7:00 PM Horizon Hawks vs Mountain Range Mustangs Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -305,7 +310,7 @@
    "location": "Mountain Range High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/7090449?schoolId=CO68951",
-   "evidence": "Home Wed Dec 9 7:00 PM Mountain Range Mustangs vs Arvada West Wildcats Wrestling Boys Varsity"
+   "evidence": "Home Wed Dec  9 7:00 PM Mountain Range Mustangs vs Arvada West Wildcats Wrestling Boys Varsity"
   },
   {
    "source": "csal",
@@ -413,7 +418,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011601?schoolId=CO16331",
-   "evidence": "Home Thu Dec  10 6:00 PM Horizon Hawks vs Holy Family Tigers Basketball Boys Varsity"
+   "evidence": "Home Thu Dec 10 6:00 PM Horizon Hawks vs Holy Family Tigers Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -485,7 +490,7 @@
    "location": "Mountain Range High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6989546?schoolId=CO68951",
-   "evidence": "Home Thu Dec 10 7:00 PM Mountain Range Mustangs vs Castle View Sabercats Basketball Boys Varsity"
+   "evidence": "Home Thu Dec  10 7:00 PM Mountain Range Mustangs vs Castle View Sabercats Basketball Boys Varsity"
   },
   {
    "source": "csal",
@@ -504,6 +509,24 @@
    "cost": "",
    "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
    "evidence": "CSAL Varsity FCA Barnes vs SJB Lynch"
+  },
+  {
+   "source": "team",
+   "school_id": "eagles",
+   "school": "Colorado Eagles",
+   "level": "minor",
+   "city": "Loveland",
+   "date": "2026-12-11",
+   "end_date": "",
+   "time": "3:05 AM",
+   "home": "Colorado Eagles",
+   "away": "San Jose Barracuda",
+   "sport": "Hockey",
+   "team_level": "AHL(애벌랜치 2군)",
+   "location": "Blue Arena",
+   "cost": "",
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Fri, Dec 11 7:05PM Home VS San Jose Barracuda; venue=Blue Arena"
   },
   {
    "source": "csal",
@@ -558,24 +581,6 @@
    "cost": "",
    "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
    "evidence": "CSAL 4th Grade Boys SJB Medearis vs OLF WB4 Handler"
-  },
-  {
-   "source": "team",
-   "school_id": "eagles",
-   "school": "Colorado Eagles",
-   "level": "minor",
-   "city": "Loveland",
-   "date": "2026-12-11",
-   "end_date": "",
-   "time": "7:05 PM",
-   "home": "Colorado Eagles",
-   "away": "San Jose Barracuda",
-   "sport": "Hockey",
-   "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
-   "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "San Jose Barracuda @ Colorado Eagles 11:05 - 13:05; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "csal",
@@ -704,6 +709,24 @@
    "evidence": "CSAL 3rd/4th Mixed Boys SA Meyer vs SPP Shepherd"
   },
   {
+   "source": "team",
+   "school_id": "eagles",
+   "school": "Colorado Eagles",
+   "level": "minor",
+   "city": "Loveland",
+   "date": "2026-12-12",
+   "end_date": "",
+   "time": "2:05 AM",
+   "home": "Colorado Eagles",
+   "away": "San Jose Barracuda",
+   "sport": "Hockey",
+   "team_level": "AHL(애벌랜치 2군)",
+   "location": "Blue Arena",
+   "cost": "",
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Sat, Dec 12 6:05PM Home VS San Jose Barracuda; venue=Blue Arena"
+  },
+  {
    "source": "csal",
    "school_id": "csal",
    "school": "St. John the Baptist",
@@ -738,24 +761,6 @@
    "cost": "",
    "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
    "evidence": "CSAL 3rd Grade Boys GS Alexandrov vs SJB Gallagher"
-  },
-  {
-   "source": "team",
-   "school_id": "eagles",
-   "school": "Colorado Eagles",
-   "level": "minor",
-   "city": "Loveland",
-   "date": "2026-12-12",
-   "end_date": "",
-   "time": "6:05 PM",
-   "home": "Colorado Eagles",
-   "away": "San Jose Barracuda",
-   "sport": "Hockey",
-   "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
-   "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "San Jose Barracuda @ Colorado Eagles 10:05 - 12:05; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "espn",
@@ -917,7 +922,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7004316?schoolId=CO68954",
-   "evidence": "Home Mon Dec 14 7:00 PM Legacy Lightning vs Prairie View Thunderhawks Basketball Girls Varsity"
+   "evidence": "Home Mon Dec  14 7:00 PM Legacy Lightning vs Prairie View Thunderhawks Basketball Girls Varsity"
   },
   {
    "source": "espn",
@@ -974,6 +979,24 @@
    "evidence": "CSAL Varsity Girls Group 2 SA Kelly vs ND Duran"
   },
   {
+   "source": "team",
+   "school_id": "eagles",
+   "school": "Colorado Eagles",
+   "level": "minor",
+   "city": "Loveland",
+   "date": "2026-12-15",
+   "end_date": "",
+   "time": "3:05 AM",
+   "home": "Colorado Eagles",
+   "away": "San Diego Gulls",
+   "sport": "Hockey",
+   "team_level": "AHL(애벌랜치 2군)",
+   "location": "Blue Arena",
+   "cost": "",
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Tue, Dec 15 7:05PM Home VS San Diego Gulls; venue=Blue Arena"
+  },
+  {
    "source": "csal",
    "school_id": "csal",
    "school": "Frassati Catholic Academy",
@@ -1025,7 +1048,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011620?schoolId=CO16331",
-   "evidence": "Home Tue Dec  15 6:00 PM Horizon Hawks vs Thunderridge Grizzlies Basketball Girls Varsity"
+   "evidence": "Home Tue Dec 15 6:00 PM Horizon Hawks vs Thunderridge Grizzlies Basketball Girls Varsity"
   },
   {
    "source": "csal",
@@ -1061,7 +1084,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101776?schoolId=CO68954",
-   "evidence": "Home Tue Dec 15 7:00 PM Legacy Lightning vs Castle View Sabercats Basketball Boys Varsity"
+   "evidence": "Home Tue Dec  15 7:00 PM Legacy Lightning vs Castle View Sabercats Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -1082,24 +1105,6 @@
    "evidence": "Home Tue Dec  15 7:00 PM Thornton Trojans vs Greeley West Spartans Basketball Boys Varsity & Girls"
   },
   {
-   "source": "team",
-   "school_id": "eagles",
-   "school": "Colorado Eagles",
-   "level": "minor",
-   "city": "Loveland",
-   "date": "2026-12-15",
-   "end_date": "",
-   "time": "7:05 PM",
-   "home": "Colorado Eagles",
-   "away": "San Diego Gulls",
-   "sport": "Hockey",
-   "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
-   "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "San Diego Gulls @ Colorado Eagles 11:05 - 13:05; venue=Blue Federal Credit Union Arena"
-  },
-  {
    "source": "csal",
    "school_id": "csal",
    "school": "Frassati Catholic Academy",
@@ -1118,6 +1123,24 @@
    "evidence": "CSAL Varsity Girls Group 2 FCA Larizza vs ST Robertson"
   },
   {
+   "source": "team",
+   "school_id": "eagles",
+   "school": "Colorado Eagles",
+   "level": "minor",
+   "city": "Loveland",
+   "date": "2026-12-16",
+   "end_date": "",
+   "time": "3:05 AM",
+   "home": "Colorado Eagles",
+   "away": "San Diego Gulls",
+   "sport": "Hockey",
+   "team_level": "AHL(애벌랜치 2군)",
+   "location": "Blue Arena",
+   "cost": "",
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Wed, Dec 16 7:05PM Home VS San Diego Gulls; venue=Blue Arena"
+  },
+  {
    "source": "gofan",
    "school_id": "horizon",
    "school": "Horizon High School",
@@ -1133,7 +1156,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7007829?schoolId=CO16331",
-   "evidence": "Home Wed Dec  16 4:00 PM Horizon Hawks vs Rocky Mountain Lobos Swimming and Diving Girls Varsity"
+   "evidence": "Home Wed Dec 16 4:00 PM Horizon Hawks vs Rocky Mountain Lobos Swimming and Diving Girls Varsity"
   },
   {
    "source": "csal",
@@ -1277,7 +1300,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101854?schoolId=CO68954",
-   "evidence": "Home Wed Dec 16 7:00 PM Legacy Lightning vs Montview High School Basketball Girls Varsity"
+   "evidence": "Home Wed Dec  16 7:00 PM Legacy Lightning vs Montview High School Basketball Girls Varsity"
   },
   {
    "source": "espn",
@@ -1296,24 +1319,6 @@
    "cost": "",
    "url": "https://www.espn.com/nhl/game/_/gameId/401892943/islanders-avalanche",
    "evidence": "New York Islanders at Colorado Avalanche"
-  },
-  {
-   "source": "team",
-   "school_id": "eagles",
-   "school": "Colorado Eagles",
-   "level": "minor",
-   "city": "Loveland",
-   "date": "2026-12-16",
-   "end_date": "",
-   "time": "7:05 PM",
-   "home": "Colorado Eagles",
-   "away": "San Diego Gulls",
-   "sport": "Hockey",
-   "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
-   "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "San Diego Gulls @ Colorado Eagles 11:05 - 13:05; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "csal",
@@ -1529,7 +1534,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101777?schoolId=CO68954",
-   "evidence": "Home Fri Dec 18 7:00 PM Legacy Lightning vs Mountain Range Mustangs Basketball Boys Varsity"
+   "evidence": "Home Fri Dec  18 7:00 PM Legacy Lightning vs Mountain Range Mustangs Basketball Boys Varsity"
   },
   {
    "source": "espn",
@@ -1586,6 +1591,24 @@
    "evidence": "Home Dec 18 Dec 19 Multiday Standley Lake Gators vs Ralston Valley Senior Mustangs Hockey Boys Varsity Starts at 8:00 PM"
   },
   {
+   "source": "team",
+   "school_id": "eagles",
+   "school": "Colorado Eagles",
+   "level": "minor",
+   "city": "Loveland",
+   "date": "2026-12-19",
+   "end_date": "",
+   "time": "10:05 PM",
+   "home": "Colorado Eagles",
+   "away": "Tucson Roadrunners",
+   "sport": "Hockey",
+   "team_level": "AHL(애벌랜치 2군)",
+   "location": "Blue Arena",
+   "cost": "",
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Sun, Dec 20 2:05PM Home VS Tucson Roadrunners; venue=Blue Arena"
+  },
+  {
    "source": "gofan",
    "school_id": "northglenn",
    "school": "Northglenn High School",
@@ -1601,7 +1624,7 @@
    "location": "Northglenn High School, Northglenn",
    "cost": "",
    "url": "https://gofan.co/event/7035638?schoolId=CO11707",
-   "evidence": "Home Dec 19 Dec 20 Multiday Northglenn Norse vs Niwot Cougars Basketball Girls Varsity Starts at 11:30 PM"
+   "evidence": "Home Dec 19 Dec 20 Multiday Northglenn Norse vs Niwot Cougars Basketball Girls Varsity; Starts at 11:30 PM"
   },
   {
    "source": "team",
@@ -1611,15 +1634,15 @@
    "city": "Loveland",
    "date": "2026-12-19",
    "end_date": "",
-   "time": "6:05 PM",
+   "time": "2:05 AM",
    "home": "Colorado Eagles",
    "away": "Tucson Roadrunners",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
+   "location": "Blue Arena",
    "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Tucson Roadrunners @ Colorado Eagles 10:05 - 12:05; venue=Blue Federal Credit Union Arena"
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Sat, Dec 19 6:05PM Home VS Tucson Roadrunners; venue=Blue Arena"
   },
   {
    "source": "espn",
@@ -1638,24 +1661,6 @@
    "cost": "",
    "url": "https://www.espn.com/nba/game/_/gameId/401910148/lakers-nuggets",
    "evidence": "Los Angeles Lakers at Denver Nuggets"
-  },
-  {
-   "source": "team",
-   "school_id": "eagles",
-   "school": "Colorado Eagles",
-   "level": "minor",
-   "city": "Loveland",
-   "date": "2026-12-20",
-   "end_date": "",
-   "time": "2:05 PM",
-   "home": "Colorado Eagles",
-   "away": "Tucson Roadrunners",
-   "sport": "Hockey",
-   "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
-   "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Tucson Roadrunners @ Colorado Eagles 06:05 - 08:05; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "espn",
@@ -1799,7 +1804,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011602?schoolId=CO16331",
-   "evidence": "Home Sat Jan  2 2027 7:00 PM Horizon Hawks vs Chaparral Wolverines Basketball Boys Varsity"
+   "evidence": "Home Sat Jan 2 2027 7:00 PM Horizon Hawks vs Chaparral Wolverines Basketball Boys Varsity"
   },
   {
    "source": "espn",
@@ -1889,7 +1894,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011621?schoolId=CO16331",
-   "evidence": "Home Tue Jan  5 2027 5:30 PM Horizon Hawks vs Fort Collins Lambkins Basketball Girls Varsity"
+   "evidence": "Home Tue Jan 5 2027 5:30 PM Horizon Hawks vs Fort Collins Lambkins Basketball Girls Varsity"
   },
   {
    "source": "gofan",
@@ -1907,7 +1912,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7004317?schoolId=CO68954",
-   "evidence": "Home Tue Jan 5 2027 5:30 PM Legacy Lightning vs Rocky Mountain Lobos Basketball Girls Varsity"
+   "evidence": "Home Tue Jan  5 2027 5:30 PM Legacy Lightning vs Rocky Mountain Lobos Basketball Girls Varsity"
   },
   {
    "source": "csal",
@@ -1979,7 +1984,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011603?schoolId=CO16331",
-   "evidence": "Home Tue Jan  5 2027 7:00 PM Horizon Hawks vs Fort Collins Lambkins Basketball Boys Varsity"
+   "evidence": "Home Tue Jan 5 2027 7:00 PM Horizon Hawks vs Fort Collins Lambkins Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -1997,7 +2002,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101778?schoolId=CO68954",
-   "evidence": "Home Tue Jan 5 2027 7:00 PM Legacy Lightning vs Rocky Mountain Lobos Basketball Boys Varsity"
+   "evidence": "Home Tue Jan  5 2027 7:00 PM Legacy Lightning vs Rocky Mountain Lobos Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -2069,7 +2074,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7007926?schoolId=CO68954",
-   "evidence": "Home Wed Jan 6 2027 4:00 PM Legacy Lightning vs Rocky Mountain Lobos Swimming and Diving Girls Varsity"
+   "evidence": "Home Wed Jan  6 2027 4:00 PM Legacy Lightning vs Rocky Mountain Lobos Swimming and Diving Girls Varsity"
   },
   {
    "source": "gofan",
@@ -2141,7 +2146,7 @@
    "location": "Mountain Range High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6989547?schoolId=CO68951",
-   "evidence": "Home Thu Jan 7 2027 7:00 PM Mountain Range Mustangs vs Brighton Bulldogs Basketball Boys Varsity"
+   "evidence": "Home Thu Jan  7 2027 7:00 PM Mountain Range Mustangs vs Brighton Bulldogs Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -2160,6 +2165,24 @@
    "cost": "",
    "url": "https://gofan.co/event/7116240?schoolId=CO5346",
    "evidence": "Home Thu Jan  7 2027 7:00 PM Thornton Trojans vs Riverdale Ridge High School Basketball Girls Varsity & Boys"
+  },
+  {
+   "source": "team",
+   "school_id": "eagles",
+   "school": "Colorado Eagles",
+   "level": "minor",
+   "city": "Loveland",
+   "date": "2027-01-08",
+   "end_date": "",
+   "time": "3:05 AM",
+   "home": "Colorado Eagles",
+   "away": "Tucson Roadrunners",
+   "sport": "Hockey",
+   "team_level": "AHL(애벌랜치 2군)",
+   "location": "Blue Arena",
+   "cost": "",
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Fri, Jan 8 7:05PM Home VS Tucson Roadrunners; venue=Blue Arena"
   },
   {
    "source": "csal",
@@ -2340,24 +2363,6 @@
    "cost": "",
    "url": "https://www.espn.com/nhl/game/_/gameId/401893098/kraken-avalanche",
    "evidence": "Seattle Kraken at Colorado Avalanche"
-  },
-  {
-   "source": "team",
-   "school_id": "eagles",
-   "school": "Colorado Eagles",
-   "level": "minor",
-   "city": "Loveland",
-   "date": "2027-01-08",
-   "end_date": "",
-   "time": "7:05 PM",
-   "home": "Colorado Eagles",
-   "away": "Tucson Roadrunners",
-   "sport": "Hockey",
-   "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
-   "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Tucson Roadrunners @ Colorado Eagles 11:05 - 13:05; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "csal",
@@ -2576,6 +2581,24 @@
    "evidence": "CSAL 3rd Grade Girls GS Johnston vs NAT Wagner"
   },
   {
+   "source": "team",
+   "school_id": "eagles",
+   "school": "Colorado Eagles",
+   "level": "minor",
+   "city": "Loveland",
+   "date": "2027-01-09",
+   "end_date": "",
+   "time": "2:05 AM",
+   "home": "Colorado Eagles",
+   "away": "Tucson Roadrunners",
+   "sport": "Hockey",
+   "team_level": "AHL(애벌랜치 2군)",
+   "location": "Blue Arena",
+   "cost": "",
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Sat, Jan 9 6:05PM Home VS Tucson Roadrunners; venue=Blue Arena"
+  },
+  {
    "source": "csal",
    "school_id": "csal",
    "school": "St Vincent de Paul",
@@ -2646,24 +2669,6 @@
    "cost": "",
    "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
    "evidence": "CSAL 3rd/4th Mixed Girls ANNUN REGIS U vs OLF WG3/4 Hernandez/Konecny"
-  },
-  {
-   "source": "team",
-   "school_id": "eagles",
-   "school": "Colorado Eagles",
-   "level": "minor",
-   "city": "Loveland",
-   "date": "2027-01-09",
-   "end_date": "",
-   "time": "6:05 PM",
-   "home": "Colorado Eagles",
-   "away": "Tucson Roadrunners",
-   "sport": "Hockey",
-   "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
-   "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Tucson Roadrunners @ Colorado Eagles 10:05 - 12:05; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "csal",
@@ -2789,7 +2794,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7115659?schoolId=CO68954",
-   "evidence": "Home Mon Jan 11 2027 7:00 PM Legacy Lightning vs Aurora Science & Tech Basketball Girls Varsity"
+   "evidence": "Home Mon Jan  11 2027 7:00 PM Legacy Lightning vs Aurora Science & Tech Basketball Girls Varsity"
   },
   {
    "source": "csal",
@@ -2808,6 +2813,24 @@
    "cost": "",
    "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
    "evidence": "CSAL JV Boys Group 3 NAT Aksamit vs GS Turman"
+  },
+  {
+   "source": "team",
+   "school_id": "eagles",
+   "school": "Colorado Eagles",
+   "level": "minor",
+   "city": "Loveland",
+   "date": "2027-01-12",
+   "end_date": "",
+   "time": "3:05 AM",
+   "home": "Colorado Eagles",
+   "away": "Milwaukee Admirals",
+   "sport": "Hockey",
+   "team_level": "AHL(애벌랜치 2군)",
+   "location": "Blue Arena",
+   "cost": "",
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Tue, Jan 12 7:05PM Home VS Milwaukee Admirals; venue=Blue Arena"
   },
   {
    "source": "csal",
@@ -2954,24 +2977,6 @@
    "evidence": "Home Tue Jan  12 2027 7:00 PM Thornton Trojans vs Prairie View Thunderhawks Basketball Boys Varsity & Girls"
   },
   {
-   "source": "team",
-   "school_id": "eagles",
-   "school": "Colorado Eagles",
-   "level": "minor",
-   "city": "Loveland",
-   "date": "2027-01-12",
-   "end_date": "",
-   "time": "7:05 PM",
-   "home": "Colorado Eagles",
-   "away": "Milwaukee Admirals",
-   "sport": "Hockey",
-   "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
-   "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Milwaukee Admirals @ Colorado Eagles 11:05 - 13:05; venue=Blue Federal Credit Union Arena"
-  },
-  {
    "source": "csal",
    "school_id": "csal",
    "school": "Shrine of St. Anne",
@@ -3008,6 +3013,24 @@
    "evidence": "CSAL Varsity Boys Group 1 FCA Barnes vs CK Smith/Murphy"
   },
   {
+   "source": "team",
+   "school_id": "eagles",
+   "school": "Colorado Eagles",
+   "level": "minor",
+   "city": "Loveland",
+   "date": "2027-01-13",
+   "end_date": "",
+   "time": "3:05 AM",
+   "home": "Colorado Eagles",
+   "away": "Milwaukee Admirals",
+   "sport": "Hockey",
+   "team_level": "AHL(애벌랜치 2군)",
+   "location": "Blue Arena",
+   "cost": "",
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Wed, Jan 13 7:05PM Home VS Milwaukee Admirals; venue=Blue Arena"
+  },
+  {
    "source": "gofan",
    "school_id": "horizon",
    "school": "Horizon High School",
@@ -3023,7 +3046,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7008139?schoolId=CO16331",
-   "evidence": "Home Wed Jan  13 2027 4:00 PM Horizon Hawks vs Broomfield Senior Eagles Swimming and Diving Girls Varsity"
+   "evidence": "Home Wed Jan 13 2027 4:00 PM Horizon Hawks vs Broomfield Senior Eagles Swimming and Diving Girls Varsity"
   },
   {
    "source": "csal",
@@ -3077,7 +3100,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011632?schoolId=CO16331",
-   "evidence": "Home Wed Jan  13 2027 6:30 PM Horizon Hawks vs Fort Collins Lambkins Wrestling Boys Varsity"
+   "evidence": "Home Wed Jan 13 2027 6:30 PM Horizon Hawks vs Fort Collins Lambkins Wrestling Boys Varsity"
   },
   {
    "source": "csal",
@@ -3113,25 +3136,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101878?schoolId=CO68954",
-   "evidence": "Home Wed Jan 13 2027 7:00 PM Legacy Lightning vs Centaurus Warriors Wrestling Boys Varsity"
-  },
-  {
-   "source": "team",
-   "school_id": "eagles",
-   "school": "Colorado Eagles",
-   "level": "minor",
-   "city": "Loveland",
-   "date": "2027-01-13",
-   "end_date": "",
-   "time": "7:05 PM",
-   "home": "Colorado Eagles",
-   "away": "Milwaukee Admirals",
-   "sport": "Hockey",
-   "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
-   "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Milwaukee Admirals @ Colorado Eagles 11:05 - 13:05; venue=Blue Federal Credit Union Arena"
+   "evidence": "Home Wed Jan  13 2027 7:00 PM Legacy Lightning vs Centaurus Warriors Wrestling Boys Varsity"
   },
   {
    "source": "csal",
@@ -3185,7 +3190,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011633?schoolId=CO16331",
-   "evidence": "Home Thu Jan  14 2027 6:00 PM Horizon Hawks vs Broomfield Senior Eagles Wrestling Boys Varsity"
+   "evidence": "Home Thu Jan 14 2027 6:00 PM Horizon Hawks vs Broomfield Senior Eagles Wrestling Boys Varsity"
   },
   {
    "source": "csal",
@@ -3221,7 +3226,7 @@
    "location": "Mountain Range High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6989548?schoolId=CO68951",
-   "evidence": "Home Thu Jan 14 2027 7:00 PM Mountain Range Mustangs vs Boulder Panthers Basketball Boys Varsity"
+   "evidence": "Home Thu Jan  14 2027 7:00 PM Mountain Range Mustangs vs Boulder Panthers Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -3311,7 +3316,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011622?schoolId=CO16331",
-   "evidence": "Home Fri Jan  15 2027 5:30 PM Horizon Hawks vs Erie Tigers Basketball Girls Varsity"
+   "evidence": "Home Fri Jan 15 2027 5:30 PM Horizon Hawks vs Erie Tigers Basketball Girls Varsity"
   },
   {
    "source": "gofan",
@@ -3329,7 +3334,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7004318?schoolId=CO68954",
-   "evidence": "Home Fri Jan 15 2027 5:30 PM Legacy Lightning vs Fossil Ridge Sabercats Basketball Girls Varsity"
+   "evidence": "Home Fri Jan  15 2027 5:30 PM Legacy Lightning vs Fossil Ridge Sabercats Basketball Girls Varsity"
   },
   {
    "source": "csal",
@@ -3419,7 +3424,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011604?schoolId=CO16331",
-   "evidence": "Home Fri Jan  15 2027 7:00 PM Horizon Hawks vs Erie Tigers Basketball Boys Varsity"
+   "evidence": "Home Fri Jan 15 2027 7:00 PM Horizon Hawks vs Erie Tigers Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -3437,7 +3442,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101779?schoolId=CO68954",
-   "evidence": "Home Fri Jan 15 2027 7:00 PM Legacy Lightning vs Fossil Ridge Sabercats Basketball Boys Varsity"
+   "evidence": "Home Fri Jan  15 2027 7:00 PM Legacy Lightning vs Fossil Ridge Sabercats Basketball Boys Varsity"
   },
   {
    "source": "espn",
@@ -3548,6 +3553,24 @@
    "evidence": "CSAL 3rd Grade Boys SJB Gallagher vs SJB Hundelt"
   },
   {
+   "source": "team",
+   "school_id": "eagles",
+   "school": "Colorado Eagles",
+   "level": "minor",
+   "city": "Loveland",
+   "date": "2027-01-16",
+   "end_date": "",
+   "time": "11:05 PM",
+   "home": "Colorado Eagles",
+   "away": "Abbotsford Canucks",
+   "sport": "Hockey",
+   "team_level": "AHL(애벌랜치 2군)",
+   "location": "Blue Arena",
+   "cost": "",
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Sun, Jan 17 3:05PM Home VS Abbotsford Canucks; venue=Blue Arena"
+  },
+  {
    "source": "csal",
    "school_id": "csal",
    "school": "Annunciation",
@@ -3656,6 +3679,24 @@
    "evidence": "CSAL 4th Grade Girls CK McCarthy vs GS Burke"
   },
   {
+   "source": "team",
+   "school_id": "eagles",
+   "school": "Colorado Eagles",
+   "level": "minor",
+   "city": "Loveland",
+   "date": "2027-01-16",
+   "end_date": "",
+   "time": "2:05 AM",
+   "home": "Colorado Eagles",
+   "away": "Abbotsford Canucks",
+   "sport": "Hockey",
+   "team_level": "AHL(애벌랜치 2군)",
+   "location": "Blue Arena",
+   "cost": "",
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Sat, Jan 16 6:05PM Home VS Abbotsford Canucks; venue=Blue Arena"
+  },
+  {
    "source": "csal",
    "school_id": "csal",
    "school": "Sts Peter & Paul",
@@ -3708,24 +3749,6 @@
    "cost": "",
    "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
    "evidence": "CSAL 4th Grade Girls SVDP JOHNSON vs FCA  Ramiro"
-  },
-  {
-   "source": "team",
-   "school_id": "eagles",
-   "school": "Colorado Eagles",
-   "level": "minor",
-   "city": "Loveland",
-   "date": "2027-01-16",
-   "end_date": "",
-   "time": "6:05 PM",
-   "home": "Colorado Eagles",
-   "away": "Abbotsford Canucks",
-   "sport": "Hockey",
-   "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
-   "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Abbotsford Canucks @ Colorado Eagles 10:05 - 12:05; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "espn",
@@ -3800,24 +3823,6 @@
    "evidence": "CSAL 3rd/4th Mixed Boys SA Ford vs SA Meyer"
   },
   {
-   "source": "team",
-   "school_id": "eagles",
-   "school": "Colorado Eagles",
-   "level": "minor",
-   "city": "Loveland",
-   "date": "2027-01-17",
-   "end_date": "",
-   "time": "3:05 PM",
-   "home": "Colorado Eagles",
-   "away": "Abbotsford Canucks",
-   "sport": "Hockey",
-   "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
-   "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Abbotsford Canucks @ Colorado Eagles 07:05 - 09:05; venue=Blue Federal Credit Union Arena"
-  },
-  {
    "source": "espn",
    "school_id": "pro-nuggets",
    "school": "Denver Nuggets",
@@ -3887,7 +3892,7 @@
    "location": "Mountain Range High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6989549?schoolId=CO68951",
-   "evidence": "Home Tue Jan 19 2027 7:00 PM Mountain Range Mustangs vs Northglenn Norse Basketball Boys Varsity"
+   "evidence": "Home Tue Jan  19 2027 7:00 PM Mountain Range Mustangs vs Northglenn Norse Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -4031,7 +4036,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011634?schoolId=CO16331",
-   "evidence": "Home Thu Jan  21 2027 6:30 PM Horizon Hawks vs Mountain Range Mustangs Wrestling Boys Varsity"
+   "evidence": "Home Thu Jan 21 2027 6:30 PM Horizon Hawks vs Mountain Range Mustangs Wrestling Boys Varsity"
   },
   {
    "source": "gofan",
@@ -4103,7 +4108,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011623?schoolId=CO16331",
-   "evidence": "Home Fri Jan  22 2027 5:30 PM Horizon Hawks vs Fairview Knights Basketball Girls Varsity"
+   "evidence": "Home Fri Jan 22 2027 5:30 PM Horizon Hawks vs Fairview Knights Basketball Girls Varsity"
   },
   {
    "source": "gofan",
@@ -4121,7 +4126,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7004319?schoolId=CO68954",
-   "evidence": "Home Fri Jan 22 2027 5:30 PM Legacy Lightning vs Broomfield Senior Eagles Basketball Girls Varsity"
+   "evidence": "Home Fri Jan  22 2027 5:30 PM Legacy Lightning vs Broomfield Senior Eagles Basketball Girls Varsity"
   },
   {
    "source": "gofan",
@@ -4139,7 +4144,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011605?schoolId=CO16331",
-   "evidence": "Home Fri Jan  22 2027 7:00 PM Horizon Hawks vs Fairview Knights Basketball Boys Varsity"
+   "evidence": "Home Fri Jan 22 2027 7:00 PM Horizon Hawks vs Fairview Knights Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -4157,7 +4162,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101780?schoolId=CO68954",
-   "evidence": "Home Fri Jan 22 2027 7:00 PM Legacy Lightning vs Broomfield Senior Eagles Basketball Boys Varsity"
+   "evidence": "Home Fri Jan  22 2027 7:00 PM Legacy Lightning vs Broomfield Senior Eagles Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -4175,7 +4180,7 @@
    "location": "Standley Lake High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6966280?schoolId=CO16384",
-   "evidence": "Home Fri Jan  22 2027 7:45 PM Standley Lake Gators vs Pine Creek Eagles Hockey Boys Varsity"
+   "evidence": "Home Fri Jan 22 2027 7:45 PM Standley Lake Gators vs Pine Creek Eagles Hockey Boys Varsity"
   },
   {
    "source": "gofan",
@@ -4193,7 +4198,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011606?schoolId=CO16331",
-   "evidence": "Home Sat Jan  23 2027 1:00 PM Horizon Hawks vs Denver East Angels Basketball Boys Varsity"
+   "evidence": "Home Sat Jan 23 2027 1:00 PM Horizon Hawks vs Denver East Angels Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -4211,7 +4216,7 @@
    "location": "Mountain Range High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6989550?schoolId=CO68951",
-   "evidence": "Home Sat Jan 23 2027 3:00 PM Mountain Range Mustangs vs Monarch Coyotes Basketball Boys Varsity"
+   "evidence": "Home Sat Jan  23 2027 3:00 PM Mountain Range Mustangs vs Monarch Coyotes Basketball Boys Varsity"
   },
   {
    "source": "espn",
@@ -4283,7 +4288,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7004320?schoolId=CO68954",
-   "evidence": "Home Tue Jan 26 2027 5:30 PM Legacy Lightning vs Horizon Hawks Basketball Girls Varsity"
+   "evidence": "Home Tue Jan  26 2027 5:30 PM Legacy Lightning vs Horizon Hawks Basketball Girls Varsity"
   },
   {
    "source": "gofan",
@@ -4301,7 +4306,7 @@
    "location": "Standley Lake High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6973325?schoolId=CO16384",
-   "evidence": "Home Tue Jan  26 2027 5:30 PM Standley Lake Gators vs Arvada West Wildcats Basketball Girls Varsity"
+   "evidence": "Home Tue Jan 26 2027 5:30 PM Standley Lake Gators vs Arvada West Wildcats Basketball Girls Varsity"
   },
   {
    "source": "gofan",
@@ -4319,7 +4324,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101781?schoolId=CO68954",
-   "evidence": "Home Tue Jan 26 2027 7:00 PM Legacy Lightning vs Horizon Hawks Basketball Boys Varsity"
+   "evidence": "Home Tue Jan  26 2027 7:00 PM Legacy Lightning vs Horizon Hawks Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -4337,7 +4342,7 @@
    "location": "Mountain Range High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6989551?schoolId=CO68951",
-   "evidence": "Home Tue Jan 26 2027 7:00 PM Mountain Range Mustangs vs Riverdale Ridge High School Basketball Boys Varsity"
+   "evidence": "Home Tue Jan  26 2027 7:00 PM Mountain Range Mustangs vs Riverdale Ridge High School Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -4445,7 +4450,7 @@
    "location": "Mountain Range High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6989552?schoolId=CO68951",
-   "evidence": "Home Thu Jan 28 2027 7:00 PM Mountain Range Mustangs vs Prairie View Thunderhawks Basketball Boys Varsity"
+   "evidence": "Home Thu Jan  28 2027 7:00 PM Mountain Range Mustangs vs Prairie View Thunderhawks Basketball Boys Varsity"
   },
   {
    "source": "espn",
@@ -4499,7 +4504,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7073295?schoolId=CO16331",
-   "evidence": "Home Sat Jan  30 2027 1:00 PM Horizon Hawks vs Thornton Trojans Basketball Boys Varsity"
+   "evidence": "Home Sat Jan 30 2027 1:00 PM Horizon Hawks vs Thornton Trojans Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -4517,7 +4522,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7012505?schoolId=CO16331",
-   "evidence": "Home Sat Jan  30 2027 1:00 PM Horizon Hawks vs Thornton Unlabeled Boys Varsity"
+   "evidence": "Home Sat Jan 30 2027 1:00 PM Horizon Hawks vs Thornton Unlabeled Boys Varsity"
   },
   {
    "source": "espn",
@@ -4571,7 +4576,7 @@
    "location": "Standley Lake High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6973576?schoolId=CO16384",
-   "evidence": "Home Tue Feb  2 2027 4:00 PM Standley Lake Gators vs Evergreen Cougars Basketball Boys JV/Varsity"
+   "evidence": "Home Tue Feb 2 2027 4:00 PM Standley Lake Gators vs Evergreen Cougars Basketball Boys JV/Varsity"
   },
   {
    "source": "gofan",
@@ -4589,7 +4594,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011624?schoolId=CO16331",
-   "evidence": "Home Tue Feb  2 2027 5:30 PM Horizon Hawks vs Rocky Mountain Lobos Basketball Girls Varsity"
+   "evidence": "Home Tue Feb 2 2027 5:30 PM Horizon Hawks vs Rocky Mountain Lobos Basketball Girls Varsity"
   },
   {
    "source": "gofan",
@@ -4607,7 +4612,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7004321?schoolId=CO68954",
-   "evidence": "Home Tue Feb 2 2027 5:30 PM Legacy Lightning vs Fort Collins Lambkins Basketball Girls Varsity"
+   "evidence": "Home Tue Feb  2 2027 5:30 PM Legacy Lightning vs Fort Collins Lambkins Basketball Girls Varsity"
   },
   {
    "source": "gofan",
@@ -4625,7 +4630,7 @@
    "location": "Horizon High School, Thornton",
    "cost": "",
    "url": "https://gofan.co/event/7011607?schoolId=CO16331",
-   "evidence": "Home Tue Feb  2 2027 7:00 PM Horizon Hawks vs Rocky Mountain Lobos Basketball Boys Varsity"
+   "evidence": "Home Tue Feb 2 2027 7:00 PM Horizon Hawks vs Rocky Mountain Lobos Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -4643,7 +4648,7 @@
    "location": "Legacy High School, Broomfield",
    "cost": "",
    "url": "https://gofan.co/event/7101782?schoolId=CO68954",
-   "evidence": "Home Tue Feb 2 2027 7:00 PM Legacy Lightning vs Fort Collins Lambkins Basketball Boys Varsity"
+   "evidence": "Home Tue Feb  2 2027 7:00 PM Legacy Lightning vs Fort Collins Lambkins Basketball Boys Varsity"
   },
   {
    "source": "gofan",
@@ -4769,7 +4774,7 @@
    "location": "Mountain Range High School, Westminster",
    "cost": "",
    "url": "https://gofan.co/event/6989553?schoolId=CO68951",
-   "evidence": "Home Thu Feb 4 2027 7:00 PM Mountain Range Mustangs vs Westminster Wolves Basketball Boys Varsity"
+   "evidence": "Home Thu Feb  4 2027 7:00 PM Mountain Range Mustangs vs Westminster Wolves Basketball Boys Varsity"
   },
   {
    "source": "espn",
@@ -4788,6 +4793,24 @@
    "cost": "",
    "url": "https://www.espn.com/nba/game/_/gameId/401910495/mavericks-nuggets",
    "evidence": "Dallas Mavericks at Denver Nuggets"
+  },
+  {
+   "source": "team",
+   "school_id": "eagles",
+   "school": "Colorado Eagles",
+   "level": "minor",
+   "city": "Loveland",
+   "date": "2027-02-05",
+   "end_date": "",
+   "time": "3:05 AM",
+   "home": "Colorado Eagles",
+   "away": "Coachella Valley Firebirds",
+   "sport": "Hockey",
+   "team_level": "AHL(애벌랜치 2군)",
+   "location": "Blue Arena",
+   "cost": "",
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Fri, Feb 5 7:05PM Home VS Coachella Valley Firebirds; venue=Blue Arena"
   },
   {
    "source": "espn",
@@ -4813,35 +4836,17 @@
    "school": "Colorado Eagles",
    "level": "minor",
    "city": "Loveland",
-   "date": "2027-02-05",
-   "end_date": "",
-   "time": "7:05 PM",
-   "home": "Colorado Eagles",
-   "away": "Coachella Valley Firebirds",
-   "sport": "Hockey",
-   "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
-   "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Coachella Valley Firebirds @ Colorado Eagles 11:05 - 13:05; venue=Blue Federal Credit Union Arena"
-  },
-  {
-   "source": "team",
-   "school_id": "eagles",
-   "school": "Colorado Eagles",
-   "level": "minor",
-   "city": "Loveland",
    "date": "2027-02-06",
    "end_date": "",
-   "time": "6:05 PM",
+   "time": "2:05 AM",
    "home": "Colorado Eagles",
    "away": "Coachella Valley Firebirds",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
+   "location": "Blue Arena",
    "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Coachella Valley Firebirds @ Colorado Eagles 10:05 - 12:05; venue=Blue Federal Credit Union Arena"
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Sat, Feb 6 6:05PM Home VS Coachella Valley Firebirds; venue=Blue Arena"
   },
   {
    "source": "espn",
@@ -4941,15 +4946,15 @@
    "city": "Loveland",
    "date": "2027-02-23",
    "end_date": "",
-   "time": "7:05 PM",
+   "time": "3:05 AM",
    "home": "Colorado Eagles",
    "away": "Coachella Valley Firebirds",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
+   "location": "Blue Arena",
    "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Coachella Valley Firebirds @ Colorado Eagles 11:05 - 13:05; venue=Blue Federal Credit Union Arena"
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Tue, Feb 23 7:05PM Home VS Coachella Valley Firebirds; venue=Blue Arena"
   },
   {
    "source": "team",
@@ -4959,15 +4964,15 @@
    "city": "Loveland",
    "date": "2027-02-24",
    "end_date": "",
-   "time": "7:05 PM",
+   "time": "3:05 AM",
    "home": "Colorado Eagles",
    "away": "Coachella Valley Firebirds",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
+   "location": "Blue Arena",
    "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Coachella Valley Firebirds @ Colorado Eagles 11:05 - 13:05; venue=Blue Federal Credit Union Arena"
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Wed, Feb 24 7:05PM Home VS Coachella Valley Firebirds; venue=Blue Arena"
   },
   {
    "source": "espn",
@@ -5067,15 +5072,15 @@
    "city": "Loveland",
    "date": "2027-03-05",
    "end_date": "",
-   "time": "7:05 PM",
+   "time": "3:05 AM",
    "home": "Colorado Eagles",
    "away": "San Jose Barracuda",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
+   "location": "Blue Arena",
    "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "San Jose Barracuda @ Colorado Eagles 11:05 - 13:05; venue=Blue Federal Credit Union Arena"
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Fri, Mar 5 7:05PM Home VS San Jose Barracuda; venue=Blue Arena"
   },
   {
    "source": "team",
@@ -5085,15 +5090,15 @@
    "city": "Loveland",
    "date": "2027-03-06",
    "end_date": "",
-   "time": "6:05 PM",
+   "time": "2:05 AM",
    "home": "Colorado Eagles",
    "away": "San Jose Barracuda",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
+   "location": "Blue Arena",
    "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "San Jose Barracuda @ Colorado Eagles 10:05 - 12:05; venue=Blue Federal Credit Union Arena"
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Sat, Mar 6 6:05PM Home VS San Jose Barracuda; venue=Blue Arena"
   },
   {
    "source": "espn",
@@ -5132,6 +5137,24 @@
    "evidence": "Minnesota Timberwolves at Denver Nuggets"
   },
   {
+   "source": "team",
+   "school_id": "eagles",
+   "school": "Colorado Eagles",
+   "level": "minor",
+   "city": "Loveland",
+   "date": "2027-03-09",
+   "end_date": "",
+   "time": "3:05 AM",
+   "home": "Colorado Eagles",
+   "away": "Henderson Silver Knights",
+   "sport": "Hockey",
+   "team_level": "AHL(애벌랜치 2군)",
+   "location": "Blue Arena",
+   "cost": "",
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Tue, Mar 9 7:05PM Home VS Henderson Silver Knights; venue=Blue Arena"
+  },
+  {
    "source": "espn",
    "school_id": "pro-avalanche",
    "school": "Colorado Avalanche",
@@ -5155,35 +5178,17 @@
    "school": "Colorado Eagles",
    "level": "minor",
    "city": "Loveland",
-   "date": "2027-03-09",
-   "end_date": "",
-   "time": "7:05 PM",
-   "home": "Colorado Eagles",
-   "away": "Henderson Silver Knights",
-   "sport": "Hockey",
-   "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
-   "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Henderson Silver Knights @ Colorado Eagles 11:05 - 13:05; venue=Blue Federal Credit Union Arena"
-  },
-  {
-   "source": "team",
-   "school_id": "eagles",
-   "school": "Colorado Eagles",
-   "level": "minor",
-   "city": "Loveland",
    "date": "2027-03-10",
    "end_date": "",
-   "time": "7:05 PM",
+   "time": "3:05 AM",
    "home": "Colorado Eagles",
    "away": "Henderson Silver Knights",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
+   "location": "Blue Arena",
    "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Henderson Silver Knights @ Colorado Eagles 11:05 - 13:05; venue=Blue Federal Credit Union Arena"
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Wed, Mar 10 7:05PM Home VS Henderson Silver Knights; venue=Blue Arena"
   },
   {
    "source": "espn",
@@ -5319,15 +5324,15 @@
    "city": "Loveland",
    "date": "2027-03-19",
    "end_date": "",
-   "time": "7:05 PM",
+   "time": "4:05 AM",
    "home": "Colorado Eagles",
    "away": "Ontario Reign",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
+   "location": "Blue Arena",
    "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Ontario Reign @ Colorado Eagles 10:05 - 12:05; venue=Blue Federal Credit Union Arena"
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Fri, Mar 19 7:05PM Home VS Ontario Reign; venue=Blue Arena"
   },
   {
    "source": "team",
@@ -5337,15 +5342,15 @@
    "city": "Loveland",
    "date": "2027-03-20",
    "end_date": "",
-   "time": "6:05 PM",
+   "time": "3:05 AM",
    "home": "Colorado Eagles",
    "away": "Ontario Reign",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Federal Credit Union Arena",
+   "location": "Blue Arena",
    "cost": "",
-   "url": "https://www.coloradoeagles.com/schedule",
-   "evidence": "Ontario Reign @ Colorado Eagles 09:05 - 11:05; venue=Blue Federal Credit Union Arena"
+   "url": "https://www.coloradoeagles.com/games",
+   "evidence": "Sat, Mar 20 6:05PM Home VS Ontario Reign; venue=Blue Arena"
   },
   {
    "source": "espn",
