@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "created_at_utc": "2026-12-07T23:12:58.508Z",
+  "test": false,
+  "events": [
+    {
+      "title": "Children's Museum of Denver — Holiday $2 Tuesday Night",
+      "url": "https://www.mychildsmuseum.org/events/EventDetail/holiday-special---2-tuesday-night-jan",
+      "start_date": "2027-01-05",
+      "end_date": "2027-01-05",
+      "time": "4:00–7:00 PM MST",
+      "location": "Children's Museum of Denver at Marsico Campus, 2121 Children's Museum Drive, Denver, CO 80211",
+      "cost": "$2 per person age 1+, under 1 and members free; five paying visitors $10 vs regular Tuesday evening $60; tickets not available online",
+      "age": "Adults must accompany children; children must accompany an adult; age 1+ price, public",
+      "audience": "family",
+      "description": "One remaining holiday special: 83.3% off the usual $12 Tuesday evening admission. Climb Altitude, play in Fire Station No. 1 and create in the Art Studio. The museum's live detail page and homepage confirm Tuesday January 5, 2027; Joy Park closes 5 PM. No online ticket purchase; capacity not verified. Local families before summer 2027."
+    }
+  ]
+}
