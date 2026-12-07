@@ -37,7 +37,10 @@
 37.83384,
 -122.26142
 ],
-"alamosa, colo. , asu high altitude training center|": null,
+"alamosa, colo. , asu high altitude training center|": [
+37.5781,
+-105.78905
+],
 "alamosa, colorado|": [
 37.5781,
 -105.78905
@@ -79,7 +82,10 @@
 39.81058,
 -105.12607
 ],
-"arvada, co, apex ice arena|": null,
+"arvada, co, apex ice arena|": [
+39.80055,
+-105.08116
+],
 "aurora central high school|": [
 39.73213,
 -104.85031
@@ -104,8 +110,14 @@
 44.03658,
 -121.33131
 ],
-"birkie trails|denver": null,
-"birmingham, al, birmingham alabama indoor crossplex|": null,
+"birkie trails|denver": [
+39.73924,
+-104.98486
+],
+"birmingham, al, birmingham alabama indoor crossplex|": [
+33.52068,
+-86.80243
+],
 "birmingham, ala., birmingham crossplex|": [
 33.49627,
 -86.87317
@@ -126,12 +138,18 @@
 39.83384,
 -105.02624
 ],
-"boise, idaho , idaho central credit union arena|": null,
+"boise, idaho , idaho central credit union arena|": [
+43.61662,
+-116.20089
+],
 "boise, id|": [
 43.59355,
 -116.18978
 ],
-"boston, mass., bu track & tennis center|": null,
+"boston, mass., bu track & tennis center|": [
+42.35883,
+-71.05783
+],
 "boston, mass.|": [
 42.27444,
 -71.10262
@@ -140,8 +158,14 @@
 40.0134,
 -105.2751
 ],
-"boulder, co, ford practice facility|": null,
-"boulder, colo., cu boulder ipf|": null,
+"boulder, co, ford practice facility|": [
+40.01499,
+-105.27054
+],
+"boulder, colo., cu boulder ipf|": [
+40.01499,
+-105.27054
+],
 "boulder, colo., cu events center|": [
 40.00469,
 -105.26061
@@ -203,7 +227,10 @@
 -104.85883
 ],
 "campus sites|": null,
-"campus sites|denver": null,
+"campus sites|denver": [
+39.73924,
+-104.98486
+],
 "campus site|": [
 39.74115,
 -105.00727
@@ -261,7 +288,10 @@
 39.71236,
 -105.10599
 ],
-"colorado springs, colo., cadet field house|": null,
+"colorado springs, colo., cadet field house|": [
+38.83396,
+-104.82535
+],
 "colorado springs, colo., mountain lion fieldhouse|": [
 38.90876,
 -104.81263
@@ -298,7 +328,10 @@
 39.32321,
 -82.10568
 ],
-"cooltoday park | venice, fl|": null,
+"cooltoday park | venice, fl|": [
+27.09983,
+-82.44428
+],
 "coors field|denver": [
 39.75603,
 -104.99293
@@ -347,7 +380,10 @@
 39.68304,
 -104.91358
 ],
-"denver, colo., el pomar natatorium|": null,
+"denver, colo., el pomar natatorium|": [
+39.73924,
+-104.98486
+],
 "denver, colo., hamilton gymnasium|": [
 39.6812,
 -104.96234
@@ -356,12 +392,18 @@
 39.68227,
 -104.96169
 ],
-"denver, colo., regis baseball field|": null,
+"denver, colo., regis baseball field|": [
+39.73924,
+-104.98486
+],
 "denver, colo., regis field house|": [
 39.7893,
 -105.03072
 ],
-"denver, colo., regis softball field|": null,
+"denver, colo., regis softball field|": [
+39.73924,
+-104.98486
+],
 "denver, colo.|": [
 39.73924,
 -104.98486
@@ -405,7 +447,10 @@
 39.62199,
 -105.33304
 ],
-"fairbanks, ak / competition trails at uaf|": null,
+"fairbanks, ak / competition trails at uaf|": [
+64.83785,
+-147.71668
+],
 "fairbanks, alaska|": [
 64.94821,
 -146.58087
@@ -455,12 +500,18 @@
 40.54142,
 -105.03564
 ],
-"fort collins, co , apex ice arena|": null,
+"fort collins, co , apex ice arena|": [
+40.58718,
+-105.07701
+],
 "fort collins, co, moby arena|": [
 40.57568,
 -105.09322
 ],
-"fort collins, co, moby pool|": null,
+"fort collins, co, moby pool|": [
+40.58718,
+-105.07701
+],
 "fort collins, colo.|": [
 40.58718,
 -105.07701
@@ -473,7 +524,10 @@
 40.26233,
 -103.79278
 ],
-"fort wayne, in, allen county war memorial coliseum arena|": null,
+"fort wayne, in, allen county war memorial coliseum arena|": [
+41.07999,
+-85.1386
+],
 "fort worth, tx|": [
 32.61958,
 -97.37974
@@ -523,14 +577,26 @@
 39.75183,
 -105.23074
 ],
-"golden, colo., joe coors, jr. softball field|": null,
+"golden, colo., joe coors, jr. softball field|": [
+39.75463,
+-105.22058
+],
 "golden, colo., lockridge arena|": [
 39.74906,
 -105.22275
 ],
-"golden, colo., natatorium|": null,
-"golden, colo., russell h. volk gymnasium|": null,
-"golden, colo., steinhauer fieldhouse|": null,
+"golden, colo., natatorium|": [
+39.75463,
+-105.22058
+],
+"golden, colo., russell h. volk gymnasium|": [
+39.75463,
+-105.22058
+],
+"golden, colo., steinhauer fieldhouse|": [
+39.75463,
+-105.22058
+],
 "granby, co / snow mountain ranch|": [
 39.98381,
 -105.92734
@@ -547,8 +613,14 @@
 40.40135,
 -104.73803
 ],
-"greeley, colo., bank of colorado arena|": null,
-"greeley, colo., butler-hancock pool|": null,
+"greeley, colo., bank of colorado arena|": [
+40.42331,
+-104.70913
+],
+"greeley, colo., butler-hancock pool|": [
+40.42331,
+-104.70913
+],
 "greeley, colo., gloria rodriguez field|": [
 40.40103,
 -104.70545
@@ -593,7 +665,10 @@
 39.9442,
 -104.92621
 ],
-"hosted by mines (bear creek gc - lakewood, colo.)|": null,
+"hosted by mines (bear creek gc - lakewood, colo.)|": [
+39.67302,
+-105.11287
+],
 "houston, tx|": [
 29.77411,
 -95.37476
@@ -658,7 +733,10 @@
 33.86913,
 -118.12564
 ],
-"lakewood, co, ccu event center|": null,
+"lakewood, co, ccu event center|": [
+39.70857,
+-105.08467
+],
 "las cruces, nm|": [
 32.30547,
 -106.76299
@@ -667,7 +745,10 @@
 35.61673,
 -105.23104
 ],
-"las vegas, nev. (the orleans arena)|": null,
+"las vegas, nev. (the orleans arena)|": [
+36.16743,
+-115.14841
+],
 "las vegas, nev.|": [
 36.15625,
 -115.15643
@@ -800,7 +881,10 @@
 39.65168,
 -105.03668
 ],
-"napa, ca / silverado cc & resort|": null,
+"napa, ca / silverado cc & resort|": [
+38.48987,
+-122.32184
+],
 "napa, calif.|": [
 38.48987,
 -122.32184
@@ -925,8 +1009,14 @@
 39.916,
 -104.84096
 ],
-"pueblo, colo. , csup thunderbowl|": null,
-"pueblo, colo., csup thunderbowl|": null,
+"pueblo, colo. , csup thunderbowl|": [
+38.264,
+-104.61419
+],
+"pueblo, colo., csup thunderbowl|": [
+38.264,
+-104.61419
+],
 "pueblo, colo.|": [
 38.264,
 -104.61419
@@ -948,7 +1038,10 @@
 39.78817,
 -104.77805
 ],
-"reno, nev. / mount rose-ski tahoe|": null,
+"reno, nev. / mount rose-ski tahoe|": [
+39.52618,
+-119.81266
+],
 "reno, nev.|": [
 39.50826,
 -119.79786
@@ -1171,18 +1264,30 @@
 38.81479,
 -104.75877
 ],
-"usafa, co, cadet natatorium|": null,
+"usafa, co, cadet natatorium|": [
+39.00942,
+-104.88564
+],
 "usafa, co, clune arena - basketball|": [
 38.99124,
 -104.85883
 ],
-"usafa, co, erdle field - baseball|": null,
-"usafa, co, tennis courts|": null,
+"usafa, co, erdle field - baseball|": [
+39.00942,
+-104.88564
+],
+"usafa, co, tennis courts|": [
+39.00942,
+-104.88564
+],
 "usafa, colo., cadet west gym - gymnastics|": [
 38.99124,
 -104.85883
 ],
-"usafa, colo., tennis courts|": null,
+"usafa, colo., tennis courts|": [
+39.00942,
+-104.88564
+],
 "usafa, colo.|": [
 39.00942,
 -104.88564
