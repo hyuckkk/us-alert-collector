@@ -86,7 +86,7 @@
   "high": 637,
   "university": 859,
   "minor": 22,
-  "pro": 74
+  "pro": 103
  },
  "games": [
   {
@@ -8514,6 +8514,24 @@
    "evidence": "Air Force Academy Women's Swimming and Diving vs Colorado Mesa University"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-09",
+   "end_date": "",
+   "time": "11:00 AM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Team Colorado Vs Team World: CINCH World Team Semi-Final",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-0e33dcc9-716b-4fc7-8177-4ce72fb080f5",
+   "evidence": "JAN 9 TICKETED EVENT RODEOS Team Colorado Vs Team World: CINCH World Team Semi-Final 11:00 AM - 1:00 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "gofan",
    "school_id": "thornton",
    "school": "Thornton High School",
@@ -8892,6 +8910,24 @@
    "evidence": "Regis University Men's Basketball vs Colorado Mesa"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-09",
+   "end_date": "",
+   "time": "3:30 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Team Colorado Vs Team CINCH World: Colorado Team Semi-Final",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-58694989-1bb6-4dc4-89f4-4fa7a52df3ed",
+   "evidence": "JAN 9 TICKETED EVENT RODEOS Team Colorado Vs Team CINCH World: Colorado Team Semi-Final 3:30 PM - 5:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "csal",
    "school_id": "csal",
    "school": "Nativity: Faith & Reason",
@@ -9108,6 +9144,24 @@
    "evidence": "Varsity Girls Swimming at Mountain Range High School"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-09",
+   "end_date": "",
+   "time": "8:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Team Colorado Vs Team World FINALS",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-9437a234-0a39-4cb3-a23d-1a814dfef8da",
+   "evidence": "JAN 9 TICKETED EVENT RODEOS Team Colorado Vs Team World FINALS 8:00 PM - 10:00 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "arbiter",
    "school_id": "arb-mountain-range",
    "school": "Mountain Range High School",
@@ -9144,6 +9198,24 @@
    "evidence": "University of Denver Gymnastics vs Boise State, Texas Woman's - Colorado Club Day & Camp Reunion, Judges Cup Recognition, Girl Scout Day"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-10",
+   "end_date": "",
+   "time": "2:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Mexican Rodeo Extravaganza",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-8007422d-0374-4d7d-87c9-daa78c068612",
+   "evidence": "JAN 10 TICKETED EVENT RODEOS Mexican Rodeo Extravaganza 2:00 PM - 4:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "espn",
    "school_id": "pro-avalanche",
    "school": "Colorado Avalanche",
@@ -9160,6 +9232,24 @@
    "cost": "",
    "url": "https://www.espn.com/nhl/game/_/gameId/401893115/predators-avalanche",
    "evidence": "Nashville Predators at Colorado Avalanche"
+  },
+  {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-10",
+   "end_date": "",
+   "time": "6:30 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Mexican Rodeo Extravaganza",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-c7bd9d7f-c4d8-4eec-b063-e97216dd28f6",
+   "evidence": "JAN 10 TICKETED EVENT RODEOS Mexican Rodeo Extravaganza 6:30 PM - 9:00 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
   },
   {
    "source": "csal",
@@ -9250,6 +9340,24 @@
    "cost": "",
    "url": "https://gofan.co/event/7115659?schoolId=CO68954",
    "evidence": "Home Mon Jan  11 2027 7:00 PM Legacy Lightning vs Aurora Science & Tech Basketball Girls Varsity"
+  },
+  {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-11",
+   "end_date": "",
+   "time": "7:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "PBR Bull Riding: Semi-Final 1",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-1cb243ab-1592-4b35-990c-7c879401e797",
+   "evidence": "JAN 11 TICKETED EVENT RODEOS PBR Bull Riding: Semi-Final 1 7:00 PM - 9:00 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
   },
   {
    "source": "csal",
@@ -9720,6 +9828,24 @@
    "evidence": "CSAL Varsity Boys Group 3 FCA  Imming vs CK McCarthy"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-12",
+   "end_date": "",
+   "time": "7:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "PBR Bull Riding: Semi-Final 2",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-40c26f92-1dc6-4b48-bd16-a2d640f37e8f",
+   "evidence": "JAN 12 TICKETED EVENT RODEOS PBR Bull Riding: Semi-Final 2 7:00 PM - 9:00 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "gofan",
    "school_id": "thornton",
    "school": "Thornton High School",
@@ -10078,6 +10204,24 @@
    "cost": "",
    "url": "https://gofan.co/event/7101878?schoolId=CO68954",
    "evidence": "Home Wed Jan  13 2027 7:00 PM Legacy Lightning vs Centaurus Warriors Wrestling Boys Varsity"
+  },
+  {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-13",
+   "end_date": "",
+   "time": "7:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "PBR Bull Riding FINALS",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-cf4d82d6-f9c8-4540-bc9b-6e1c5b66e739",
+   "evidence": "JAN 13 TICKETED EVENT RODEOS PBR Bull Riding FINALS 7:00 PM - 9:00 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
   },
   {
    "source": "arbiter",
@@ -10512,6 +10656,24 @@
    "evidence": "Home Thu Jan  14 2027 7:00 PM Northglenn Norse vs Westminster Wolves Basketball Boys Varsity"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-14",
+   "end_date": "",
+   "time": "7:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-218b2d56-a525-4b97-a312-6fba82a0beab",
+   "evidence": "JAN 14 TICKETED EVENT RODEOS Pro Rodeo 7:00 PM - 9:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "espn",
    "school_id": "pro-nuggets",
    "school": "Denver Nuggets",
@@ -10726,6 +10888,24 @@
    "cost": "",
    "url": "https://arbiterlive.com/Teams/Game/105175566/22440/11356592/93",
    "evidence": "Varsity Girls Swimming at Green Mountain High School"
+  },
+  {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-15",
+   "end_date": "",
+   "time": "1:30 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-c9b8aaa1-28d1-4f49-8dff-8bbd21457bc2",
+   "evidence": "JAN 15 TICKETED EVENT RODEOS Pro Rodeo 1:30 PM - 4:00 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
   },
   {
    "source": "sidearm",
@@ -11304,6 +11484,24 @@
    "evidence": "CSAL JV Boys Group 1 FCA  Lombardi vs OLL Beckman"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-15",
+   "end_date": "",
+   "time": "8:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-af067e30-0653-4fea-91c3-67df0621e57e",
+   "evidence": "JAN 15 TICKETED EVENT RODEOS Pro Rodeo 8:00 PM - 10:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "sidearm",
    "school_id": "ncaa-csu",
    "school": "Colorado State",
@@ -11500,6 +11698,24 @@
    "cost": "",
    "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
    "evidence": "CSAL 3rd Grade Boys SJB Gallagher vs SJB Hundelt"
+  },
+  {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-16",
+   "end_date": "",
+   "time": "11:00 AM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-ba1b6d1e-2b90-4968-a21c-b9a36c76addf",
+   "evidence": "JAN 16 TICKETED EVENT RODEOS Pro Rodeo 11:00 AM - 1:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
   },
   {
    "source": "team",
@@ -11826,6 +12042,24 @@
    "evidence": "CSAL 4th Grade Girls SVDP LYSAUGHT vs BSCS Bartholomew"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-16",
+   "end_date": "",
+   "time": "3:30 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-13098ae7-3bd8-4252-a0df-3b27a75f712b",
+   "evidence": "JAN 16 TICKETED EVENT RODEOS Pro Rodeo 3:30 PM - 6:00 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "csal",
    "school_id": "csal",
    "school": "St Vincent de Paul",
@@ -12022,6 +12256,24 @@
    "cost": "",
    "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
    "evidence": "CSAL 3rd/4th Mixed Girls BMP Case vs SR Keller"
+  },
+  {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-16",
+   "end_date": "",
+   "time": "8:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-021c4ed0-2edc-45e9-80bf-eb52f034db36",
+   "evidence": "JAN 16 TICKETED EVENT RODEOS Pro Rodeo 8:00 PM - 10:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
   },
   {
    "source": "arbiter",
@@ -12258,6 +12510,24 @@
    "evidence": "Colorado State University Men's Basketball vs Fresno State"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-17",
+   "end_date": "",
+   "time": "2:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Hunger Action Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-9fc26495-d60a-4132-9b8c-08378ea300a5",
+   "evidence": "JAN 17 TICKETED EVENT RODEOS Hunger Action Pro Rodeo 2:00 PM - 4:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "sidearm",
    "school_id": "ncaa-afa",
    "school": "Air Force Academy",
@@ -12274,6 +12544,24 @@
    "cost": "",
    "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27150&sport_id=13",
    "evidence": "Air Force Academy Men's Tennis vs Army"
+  },
+  {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-17",
+   "end_date": "",
+   "time": "6:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-d0ceb55f-ae6f-444c-9a93-04072a8dd40b",
+   "evidence": "JAN 17 TICKETED EVENT RODEOS Pro Rodeo 6:00 PM - 8:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
   },
   {
    "source": "espn",
@@ -12366,6 +12654,24 @@
    "evidence": "University of Denver Women's Tennis vs Harvard"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-18",
+   "end_date": "",
+   "time": "1:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-b1e23990-7f32-44d2-b209-a95cd4c8b126",
+   "evidence": "JAN 18 TICKETED EVENT RODEOS Pro Rodeo 1:00 PM - 3:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "espn",
    "school_id": "pro-avalanche",
    "school": "Colorado Avalanche",
@@ -12382,6 +12688,24 @@
    "cost": "",
    "url": "https://www.espn.com/nhl/game/_/gameId/401893171/canucks-avalanche",
    "evidence": "Vancouver Canucks at Colorado Avalanche"
+  },
+  {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-18",
+   "end_date": "",
+   "time": "6:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "MLK Jr. African-American Heritage Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-391dcd4c-b13a-4d90-a6cb-499b32bf3f48",
+   "evidence": "JAN 18 TICKETED EVENT RODEOS MLK Jr. African-American Heritage Rodeo 6:00 PM - 8:00 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
   },
   {
    "source": "arbiter",
@@ -12636,6 +12960,24 @@
    "evidence": "Home Tue Jan  19 2027 7:00 PM Mountain Range Mustangs vs Northglenn Norse Basketball Boys Varsity"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-19",
+   "end_date": "",
+   "time": "7:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Military Appreciation Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-ce027a36-0257-462b-acec-f728cea4116f",
+   "evidence": "JAN 19 TICKETED EVENT RODEOS Military Appreciation Pro Rodeo 7:00 PM - 9:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "gofan",
    "school_id": "thornton",
    "school": "Thornton High School",
@@ -12688,6 +13030,24 @@
    "cost": "",
    "url": "https://www.espn.com/nba/game/_/gameId/401910373/jazz-nuggets",
    "evidence": "Utah Jazz at Denver Nuggets"
+  },
+  {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-20",
+   "end_date": "",
+   "time": "1:30 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-76af97a3-69b7-4754-a03f-fb86edacd301",
+   "evidence": "JAN 20 TICKETED EVENT RODEOS Pro Rodeo 1:30 PM - 4:00 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
   },
   {
    "source": "arbiter",
@@ -12960,6 +13320,24 @@
    "evidence": "University of Denver Men's Basketball vs Portland - Presented by Huntington Bank | Wear Crimson Wednesday | Faculty, Staff and Retiree Appreciation"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-20",
+   "end_date": "",
+   "time": "7:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "First Responders Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-1fb49bbf-488c-4abf-a32e-31e219ff8dff",
+   "evidence": "JAN 20 TICKETED EVENT RODEOS First Responders Pro Rodeo 7:00 PM - 9:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "espn",
    "school_id": "pro-avalanche",
    "school": "Colorado Avalanche",
@@ -13102,6 +13480,24 @@
    "cost": "",
    "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27326&sport_id=16",
    "evidence": "Air Force Academy Track and Field vs Ralph Lindeman Classic & Multis"
+  },
+  {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-21",
+   "end_date": "",
+   "time": "1:30 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-349f11c1-4c54-446a-b2ba-d88dbdcdeac2",
+   "evidence": "JAN 21 TICKETED EVENT RODEOS Pro Rodeo 1:30 PM - 4:00 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
   },
   {
    "source": "arbiter",
@@ -13428,6 +13824,24 @@
    "evidence": "Home Thu Jan  21 2027 7:00 PM Northglenn Norse vs Boulder Panthers Basketball Boys Varsity"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-21",
+   "end_date": "",
+   "time": "7:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-cbad5670-c2a3-4a3f-954a-35524b653d28",
+   "evidence": "JAN 21 TICKETED EVENT RODEOS Pro Rodeo 7:00 PM - 9:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "espn",
    "school_id": "pro-nuggets",
    "school": "Denver Nuggets",
@@ -13588,6 +14002,24 @@
    "cost": "",
    "url": "https://arbiterlive.com/Teams/Game/104972681/22440/11356592/93",
    "evidence": "Varsity Girls Swimming at Golden Senior High School"
+  },
+  {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-22",
+   "end_date": "",
+   "time": "1:30 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-5e9adfc8-0056-4e92-ac0e-94a5a388afc8",
+   "evidence": "JAN 22 TICKETED EVENT RODEOS Pro Rodeo 1:30 PM - 4:00 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
   },
   {
    "source": "arbiter",
@@ -13914,6 +14346,24 @@
    "evidence": "Home Fri Jan 22 2027 7:45 PM Standley Lake Gators vs Pine Creek Eagles Hockey Boys Varsity"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-22",
+   "end_date": "",
+   "time": "8:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-044870df-7cf0-4a0e-a02e-56ad9b1d77d7",
+   "evidence": "JAN 22 TICKETED EVENT RODEOS Pro Rodeo 8:00 PM - 10:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "sidearm",
    "school_id": "ncaa-afa",
    "school": "Air Force Academy",
@@ -14074,6 +14524,24 @@
    "cost": "",
    "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27151&sport_id=13",
    "evidence": "Air Force Academy Men's Tennis vs Gonzaga"
+  },
+  {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-23",
+   "end_date": "",
+   "time": "11:00 AM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo: Semi-Final 1",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-f642f805-4b2e-4f9f-aceb-c36a46693769",
+   "evidence": "JAN 23 TICKETED EVENT RODEOS Pro Rodeo: Semi-Final 1 11:00 AM - 1:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
   },
   {
    "source": "sidearm",
@@ -14328,6 +14796,24 @@
    "evidence": "Regis University Men's Basketball vs University of Colorado Colorado Springs"
   },
   {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-23",
+   "end_date": "",
+   "time": "3:30 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo: Semi-Final 2",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-4b710a43-2447-4588-9838-87669753bac2",
+   "evidence": "JAN 23 TICKETED EVENT RODEOS Pro Rodeo: Semi-Final 2 3:30 PM - 6:00 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
+  },
+  {
    "source": "sidearm",
    "school_id": "ncaa-afa",
    "school": "Air Force Academy",
@@ -14434,6 +14920,24 @@
    "cost": "",
    "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27328&sport_id=16",
    "evidence": "Air Force Academy Track and Field vs Ralph Lindeman Classic & Multis"
+  },
+  {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-23",
+   "end_date": "",
+   "time": "8:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo: Semi-Final 3",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-635fd3bf-60c3-4884-896b-0038b32adae7",
+   "evidence": "JAN 23 TICKETED EVENT RODEOS Pro Rodeo: Semi-Final 3 8:00 PM - 10:30 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
   },
   {
    "source": "arbiter",
@@ -14614,6 +15118,24 @@
    "cost": "",
    "url": "https://cubuffs.com/calendar.aspx?game_id=18254&sport_id=12",
    "evidence": "Colorado Women's Basketball vs Kansas - National Girls and Women in Sports Day / Little Words Project Bracelet Giveaway"
+  },
+  {
+   "source": "team",
+   "school_id": "nwss-rodeo",
+   "school": "National Western Stock Show Rodeo",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-01-24",
+   "end_date": "",
+   "time": "2:00 PM",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo FINALS",
+   "sport": "Rodeo",
+   "team_level": "프로 로데오(PRCA)",
+   "location": "Denver Coliseum",
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-9d85b2e1-17c3-4469-9c24-716cdb70b29d",
+   "evidence": "JAN 24 TICKETED EVENT RODEOS Pro Rodeo FINALS 2:00 PM - 4:00 PM UTC-7 Denver Coliseum Buy Tickets Ticketmaster"
   },
   {
    "source": "espn",

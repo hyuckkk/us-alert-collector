@@ -149,10 +149,11 @@
    "league": "프로 로데오(PRCA)",
    "sport": "Rodeo",
    "url": "https://nationalwestern.com/",
-   "venue": "",
+   "venue": "Denver Coliseum",
    "city": "Denver",
    "level": "minor",
-   "grade": "pro"
+   "grade": "pro",
+   "accept_any": true
   },
   {
    "id": "outlaws",
