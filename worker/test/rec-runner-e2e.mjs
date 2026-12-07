@@ -38,7 +38,10 @@ try {
 
   await step("판정기 키는 /rec/ 의 허용된 일만: 관리 경로·다른 대기열 작업·다른 상태 보고는 거부", async () => {
     assert.equal((await rec("/admin/queue", { op: "stats" })).status, 401);
-    assert.equal((await rec("/rec/queue", { op: "add", items: [it("x")] })).status, 400);
+    // 2026-12-07부터 맥북 Codex 발굴이 새 항목을 대기열에 넣으므로 add·check 는 허용(새 대기 항목만 만들 뿐 상태는 못 바꿈)
+    assert.equal((await rec("/rec/queue", { op: "add", items: [it("x")] })).status, 200);
+    assert.equal((await rec("/rec/queue", { op: "mark", items: [] })).status, 400);
+    sql("DELETE FROM pending WHERE key = 'x'");
     assert.equal((await rec("/rec/queue", { op: "take_rec" }, "wrong-key".repeat(5))).status, 401);
     const g = await rec("/rec/queue", { op: "take_rec", limit: 5 });
     const a2 = g.items.find((x) => x.key === "a2");
