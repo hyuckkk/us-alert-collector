@@ -26,7 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import annual  # noqa: E402
 import identity  # noqa: E402
 import rules  # noqa: E402
-from fetch import Entry, fetch_detail, fetch_source, fingerprint, new_client, normalize_url, page_text  # noqa: E402
+from fetch import Entry, aside_enabled, fetch_detail, fetch_source, fingerprint, new_client, normalize_url, page_text  # noqa: E402
 from worker_api import WorkerAPI  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -295,6 +295,10 @@ class Run:
         self.api.watch_update(updates)
         return {"checked": self.m["watch_checked"], "changed": self.m["watch_changed"]}
 
+    def _mac_extracts(self) -> bool:
+        c = (getattr(self, "models", None) or {}).get("recommend_codex", {})
+        return bool(c.get("enabled") and c.get("mac_extract"))
+
     @staticmethod
     def _needs_detail(e: Entry) -> bool:
         return bool(e.extra.get("needs_detail")) and (not e.text or (bool(e.extra.get("feed_short")) and not e.extra.get("detail_ok")))
@@ -409,12 +413,16 @@ class Run:
                         self.m["details_ok"] += 1
                     elif not e.extra.get("feed_short"):  # 피드 본문이 있는 항목은 그 본문으로 계속 진행
                         no_detail[i] = f"detail-unavailable: {e.extra.get('detail_error', '?')}"
+                        # 봇 확인(403)으로 막힌 페이지는 맥북 판정기가 Aside 로 다시 읽는다. Aside 가 없는 실행(GitHub)은
+                        # 시도 횟수를 쓰지 않고 돌려놓는다(6번 넘으면 보류로 빠져 맥북도 못 가져감, 12-07 보류 261건 중 238건).
+                        if e.extra.get("detail_error") == "HTTP 403" and not aside_enabled() and self._mac_extracts():
+                            no_detail[i] = "not-attempted: detail-blocked HTTP 403 (맥북 Aside 대기)"
         self.m["detail_missing"] = len(no_detail)
         if todo:
             if not ready:
                 # 처리하지 않은 항목은 임대만 풀고 대기열에 그대로 둔다(시도 횟수도 늘리지 않음)
                 self.report["ai_skipped"] = "no key / --no-ai / budget"
-                results += [{"key": r["key"], "status": "retry", "error": no_detail[i]} if i in no_detail else {"key": r["key"], "status": "release"}
+                results += [{"key": r["key"], "status": "release" if no_detail[i].startswith("not-attempted: ") else "retry", "error": no_detail[i]} if i in no_detail else {"key": r["key"], "status": "release"}
                             for i, r in enumerate(todo)]
             else:
                 import ai

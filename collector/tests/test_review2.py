@@ -197,3 +197,33 @@ def test_H_stated_year_is_kept_as_is():
     e = Entry("butterfly-pavilion", "https://b.org/x", "Camp", published="Mon, 02 Oct 2023 10:00:00 GMT")
     out, _ = rules.finalize([ai.EntryResult(index=0, relevant=True, reason="", events=[ev(start_date="2027-07-10", year_basis="stated", url=e.url)])], [e], today)
     assert len(out) == 1 and not out[0].get("date_uncertain")
+
+
+# ---------------------------------------------------------------- B2. 봇 확인(403)으로 막힌 상세 페이지(2026-12-07 보류 261건)
+@pytest.mark.parametrize("mac_extract, attempts", [(True, 0), (False, 1)])
+def test_B2_bot_blocked_detail_waits_for_mac_aside_without_using_attempts(world, monkeypatch, mac_extract, attempts):
+    """Aside 가 없는 실행(GitHub)이 403 상세 페이지를 시도 횟수로 세면 6번 만에 보류로 빠져 맥북 Aside 도 못 읽는다."""
+    import fetch
+    monkeypatch.setattr(fetch, "ASIDE_BIN", "")
+    real = run.load
+
+    def load(name):
+        d = real(name)
+        if name == "models.json":
+            d["recommend_codex"] = {**d.get("recommend_codex", {}), "enabled": mac_extract, "mac_extract": mac_extract}
+        return d
+    monkeypatch.setattr(run, "load", load)
+
+    def fake_detail(entry, client, chars=3000):
+        if entry.url.endswith("/bad"):
+            entry.extra["detail_error"] = "HTTP 403"
+            return False
+        entry.text = f"DETAIL {entry.title}. July 10, 2027. $20."
+        return True
+    monkeypatch.setattr(run, "fetch_detail", fake_detail)
+    world["items"] = [Entry("butterfly-pavilion", "https://butterflies.org/events/ok", "Exhibit tour ok"),
+                      Entry("butterfly-pavilion", "https://butterflies.org/events/bad", "Exhibit tour bad")]
+    api = FakeAPI()
+    run.main([], client=FakeClient([echo_reply]), api=api)
+    bad = next(r for r in api._mem.values() if r["url"].endswith("/bad"))
+    assert bad["status"] == "queued" and bad["attempts"] == attempts

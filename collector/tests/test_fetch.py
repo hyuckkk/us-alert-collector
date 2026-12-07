@@ -124,3 +124,47 @@ def test_timeout_is_retried_once():
         return httpx.Response(200, text="<rss><channel><item><title>Ok event</title><link>https://x.org/a</link></item></channel></rss>")
     r = fetch_source({"id": "x", "type": "rss", "url": "https://x.org/f"}, client=_client(h))
     assert r.ok and calls["n"] == 2 and r.entries[0].title == "Ok event"
+
+
+import json  # noqa: E402
+
+# ---------------------------------------------------------------- 맥북 Aside 로 다시 읽기(Cloudflare 403)
+def _resp_403(request):
+    return httpx.Response(403, text="Just a moment...")
+
+
+def test_detail_403_falls_back_to_aside_only_when_enabled(monkeypatch):
+    import fetch
+    client = httpx.Client(transport=httpx.MockTransport(_resp_403))
+    body = "Holiday Lights Walk. December 12, 2026 5-8 pm at Clear Creek. Free, registration required. " * 5
+    calls = []
+
+    class Done:
+        stdout = "[system] opened\n" + fetch._ASIDE_MARK + json.dumps(body) + "\n[ok | 9000ms]"
+
+    monkeypatch.setattr(fetch.subprocess, "run", lambda args, **k: calls.append(args) or Done())
+    monkeypatch.setattr(fetch, "ASIDE_BIN", "")
+    e = fetch.Entry("jeffco-rss", "https://www.jeffco.us/Calendar.aspx?EID=1", "Holiday Lights Walk")
+    assert fetch.fetch_detail(e, client) is False and e.extra["detail_error"] == "HTTP 403" and not calls
+
+    monkeypatch.setattr(fetch, "ASIDE_BIN", "/x/aside")
+    monkeypatch.setattr(fetch, "_ASIDE_USED", [0])
+    e = fetch.Entry("jeffco-rss", "https://www.jeffco.us/Calendar.aspx?EID=1", "Holiday Lights Walk")
+    assert fetch.fetch_detail(e, client) is True
+    assert "December 12, 2026" in e.text and e.extra["detail_via"] == "aside"
+    assert calls[0][:2] == ["/x/aside", "repl"] and "Calendar.aspx?EID=1" in calls[0][2]
+
+
+def test_aside_challenge_page_or_cap_gives_nothing(monkeypatch):
+    import fetch
+
+    class Challenge:
+        stdout = fetch._ASIDE_MARK + json.dumps("Just a moment... Verify you are human " * 20)
+
+    monkeypatch.setattr(fetch, "ASIDE_BIN", "/x/aside")
+    monkeypatch.setattr(fetch, "_ASIDE_USED", [0])
+    monkeypatch.setattr(fetch.subprocess, "run", lambda args, **k: Challenge())
+    assert fetch.aside_page_text("https://cpw.state.co.us/events") == ""
+    monkeypatch.setattr(fetch, "_ASIDE_USED", [fetch.ASIDE_MAX])
+    monkeypatch.setattr(fetch.subprocess, "run", lambda args, **k: (_ for _ in ()).throw(AssertionError("한도 넘어서 호출")))
+    assert fetch.aside_page_text("https://cpw.state.co.us/events") == ""

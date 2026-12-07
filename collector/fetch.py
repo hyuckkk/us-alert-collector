@@ -17,6 +17,9 @@ from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 
 import httpx
+import os
+import subprocess
+import threading
 
 USER_AGENT = "Mozilla/5.0 (compatible; us-alert-collector/1.0; +https://github.com/hyuckkk/us-alert-collector)"
 TIMEOUT = 25.0
@@ -269,10 +272,57 @@ def event_body_start(text: str, title: str) -> int:
     return max(hits, key=lambda h: (len(RELEVANT.findall(text[h:h + 1500])), -h))
 
 
+# ---------------------------------------------------------------- 맥북 Aside 로 다시 읽기
+# Cloudflare 봇 확인(403)이 걸린 사이트(jeffco.us·visitgolden·cpw 등)는 프로그램 조회는 막히지만 실제 브라우저(Aside)로는 열린다(2026-12-07 확인).
+# 맥북 판정기만 US_ASIDE_DETAIL 에 aside CLI 경로를 넣어 켠다. GitHub 실행에는 Aside 가 없으므로 꺼져 있다.
+ASIDE_BIN = os.environ.get("US_ASIDE_DETAIL", "")
+ASIDE_MAX = int(os.environ.get("US_ASIDE_DETAIL_MAX", "30"))   # 실행 한 번에 Aside 로 여는 페이지 수(한 장에 10~20초)
+_ASIDE_LOCK = threading.Lock()                                  # Aside repl 은 동시에 여러 개 돌리면 연결이 끊긴다 → 한 장씩
+_ASIDE_USED = [0]
+_ASIDE_MARK = "@@ASIDE_TEXT@@"
+_ASIDE_JS = """const p=await openTab(%s); let t=""; for (let i=0;i<12;i++) { await new Promise(r=>setTimeout(r,2500));
+try { const ti=await p.title(); t=await p.evaluate(()=>document.body?document.body.innerText:"");
+if (!/just a moment|잠시만|attention required|verify you are human|checking your browser/i.test(ti) && t.length>300) break; } catch(e) {} }
+try { await p.close(); } catch(e) {} console.log(%s+JSON.stringify(t.slice(0,20000)));"""
+
+
+def aside_enabled() -> bool:
+    return bool(ASIDE_BIN)
+
+
+def aside_page_text(url: str) -> str:
+    """Aside 브라우저로 페이지를 열어 본문 글자를 가져온다. 꺼져 있거나 한도를 넘었거나 실패하면 빈 문자열."""
+    if not ASIDE_BIN:
+        return ""
+    with _ASIDE_LOCK:
+        if _ASIDE_USED[0] >= ASIDE_MAX:
+            return ""
+        _ASIDE_USED[0] += 1
+        try:
+            out = subprocess.run([ASIDE_BIN, "repl", _ASIDE_JS % (json.dumps(url), json.dumps(_ASIDE_MARK))],
+                                 capture_output=True, text=True, timeout=110).stdout
+        except (OSError, subprocess.SubprocessError):
+            return ""
+    for line in out.splitlines():
+        if line.startswith(_ASIDE_MARK):
+            try:
+                text = json.loads(line[len(_ASIDE_MARK):])
+            except ValueError:
+                return ""
+            if re.search(r"just a moment|verify you are human|attention required", text[:500], re.I):
+                return ""
+            return clean_text(text, 20000) if len(text) > 300 else ""
+    return ""
+
+
 def fetch_detail(entry: Entry, client: httpx.Client, chars: int = 4500) -> bool:
     """html 정보원의 새 링크는 링크 글자만 있으므로, 상세 페이지 본문을 가져와 AI 가 날짜·가격·연령을 볼 수 있게 한다(토큰 0)."""
     try:
         status, text = page_text(client, entry.url)
+        if not text and status == 403 and ASIDE_BIN:
+            text = aside_page_text(entry.url)
+            if text:
+                entry.extra["detail_via"] = "aside"
         if not text:
             entry.extra["detail_error"] = f"HTTP {status}"
             return False
