@@ -545,6 +545,33 @@
      0
     ]
    }
-  ]
+  ],
+  "tiab": {
+   "url": "https://www.tournamentinabox.com/?eventfilter=0&showclosed=0",
+   "note": "USA Karate 대회 등록 사이트(High Caliber Denver·Rocky Mountain Championships·Spirit of Denver·Team Trials 등)"
+  },
+  "kihapp": {
+   "url": "https://www.kihapp.com/tournaments?country=United+States",
+   "note": "태권도·무술 오픈 대회 등록(Rocky Mountain National Open Martial Arts Championship 등)"
+  },
+  "usawkf": {
+   "url": "https://usawkf.org",
+   "note": "USA Shaolin Open & Denver National Chinese Martial Arts Championship(보통 10월)"
+  },
+  "costa": {
+   "url": "https://cotkd.org",
+   "note": "USA Taekwondo 콜로라도 주 대회(보통 3~4월). 달력 REST + 공지 글"
+  },
+  "comanews": {
+   "url": "https://www.coloradomanews.com",
+   "note": "AAU 태권도·그래플링 주 대회·Open Colorado Cup 공지"
+  },
+  "sabaki": {
+   "url": "https://enshin.com/",
+   "venue_city": {
+    "stampede": "Aurora"
+   },
+   "note": "World Sabaki Challenge(엔신 가라테, 보통 5월)"
+  }
  }
 }

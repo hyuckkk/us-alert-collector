@@ -396,6 +396,10 @@
 44.63611,
 -72.3733
 ],
+"cu denver student wellness center 1355 12th st denver, co|denver": [
+39.73924,
+-104.98486
+],
 "cu events center|boulder": [
 40.00469,
 -105.26061
@@ -1493,5 +1497,6 @@
 "windsor high school|": [
 40.48235,
 -104.91495
-]
+],
+"장소 미발표|": null
 }

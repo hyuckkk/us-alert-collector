@@ -1,6 +1,6 @@
 {
  "schema": "school-sports-feed/1",
- "updated": "2026-12-07T03:25:54Z",
+ "updated": "2026-12-07T04:52:06Z",
  "sources_read": [
   "arb-broomfield-hs",
   "arb-century-ms-arb",
@@ -20,12 +20,16 @@
   "arb-westminster-hs",
   "cb-ball-arena",
   "cb-coliseum-nw",
+  "cb-comanews-0",
   "cb-golden-gloves",
   "cb-tapology-co",
   "cb-tkd-karate",
+  "comanews",
+  "costa",
   "csal",
   "eagles",
   "ibjjf",
+  "kihapp-co",
   "ncaa-afa",
   "ncaa-ccu",
   "ncaa-csu",
@@ -44,10 +48,13 @@
   "pro-rockies",
   "pro-summit",
   "rapids2",
+  "sabaki",
   "silver-hills-ms",
   "smoothcomp",
+  "tiab-co",
   "usafencing-co",
   "usaw-co",
+  "usawkf-co",
   "westlake-ms"
  ],
  "replaces": [
@@ -103,7 +110,7 @@
   "minor": 24,
   "pro": 74,
   "event": 29,
-  "combat": 31
+  "combat": 33
  },
  "games": [
   {
@@ -14859,6 +14866,27 @@
    "cost": "",
    "url": "https://uncbears.com/calendar.aspx?game_id=15138&sport_id=26",
    "evidence": "University of Northern Colorado Women's Indoor Track & Field  Day Three"
+  },
+  {
+   "source": "tiab",
+   "school_id": "tiab-co",
+   "school": "Tournament in a Box(USA Karate)",
+   "level": "combat",
+   "city": "Denver",
+   "date": "2027-01-23",
+   "end_date": "2027-01-24",
+   "time": "",
+   "home": "Tournament in a Box(USA Karate)",
+   "away": "2027 Senior and U21 Team Trials",
+   "event_name": "2027 Senior and U21 Team Trials",
+   "sport": "Karate",
+   "team_level": "",
+   "location": "CU Denver Student Wellness Center 1355 12th St Denver, CO",
+   "cost": "",
+   "ages": "",
+   "entry_age": "",
+   "url": "https://www.tournamentinabox.com/files/php/article_view.php?articleid=582",
+   "evidence": "2027 Senior and U21 Team Trials | Denver, CO | 📅 01/23/2027 - 01/24/2027"
   },
   {
    "source": "usaw",
@@ -32331,6 +32359,27 @@
    "entry_age": "",
    "url": "https://member.usafencing.org/details/tournaments/12291",
    "evidence": "Apr 9 - 11, 2027 | RYC/RCC of the Rockies | Denver Fencing Center Denver, CO"
+  },
+  {
+   "source": "combat",
+   "school_id": "cb-comanews-0",
+   "school": "Colorado Martial Arts News 대회 공지",
+   "level": "combat",
+   "city": "",
+   "date": "2027-05-01",
+   "end_date": "",
+   "time": "",
+   "home": "Colorado Martial Arts News 대회 공지",
+   "away": "AAU Colorado Grappling State Championship - National Qualifier for AAU Nationals",
+   "event_name": "AAU Colorado Grappling State Championship - National Qualifier for AAU Nationals",
+   "sport": "Jiu-Jitsu",
+   "team_level": "",
+   "location": "장소 미발표",
+   "cost": "",
+   "ages": "",
+   "entry_age": "",
+   "url": "https://www.coloradomanews.com/kamil-latipov-appointed-aau-colorado-district-director-of-aau-grappling/",
+   "evidence": "AAU Colorado Grappling State Championship - National Qualifier for AAU Nationals May 1st, 2027"
   },
   {
    "source": "smoothcomp",
