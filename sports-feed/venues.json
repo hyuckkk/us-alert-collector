@@ -1,4 +1,30 @@
 {
+"(chsaa) colorado high school activities assoc.|": null,
+", bank of colorado arena|": null,
+"05 ski run rd, red lodge, mt|": [
+39.69222,
+-105.35395
+],
+"1 skier pl, durango, co|": [
+37.27695,
+-107.8766
+],
+"12 snowmass rd, crested butte, co|": [
+38.86982,
+-106.98404
+],
+"18338 powderhorn rd, mesa, co|": [
+39.11816,
+-108.68574
+],
+"85 parsenn rd, winter park, co|": [
+39.91804,
+-105.78556
+],
+"abraham lincoln high school|": [
+39.67695,
+-105.02651
+],
 "air force academy (usafa)|colorado springs": [
 38.99124,
 -104.85883
@@ -7,9 +33,34 @@
 38.99124,
 -104.85883
 ],
+"alameda international high school|": [
+37.83384,
+-122.26142
+],
+"alamosa, colo. , asu high altitude training center|": null,
+"alamosa, colorado|": [
+37.5781,
+-105.78905
+],
+"alamosa, co|": [
+37.5781,
+-105.78905
+],
+"albuquerque, nm|": [
+35.01072,
+-106.87429
+],
 "alumni field at marv kay stadium|golden": [
 39.75129,
 -105.22431
+],
+"anchorage, ak / kincaid park|": [
+61.15534,
+-150.0402
+],
+"anchorage, alaska|": [
+61.21631,
+-149.89485
 ],
 "angelo state university, san angelo, texas|san angelo": [
 31.43893,
@@ -20,9 +71,44 @@
 -105.09149
 ],
 "apex ice arena|fort collins": null,
+"arvada high school|": [
+39.81627,
+-105.08525
+],
+"arvada west high school|": [
+39.81058,
+-105.12607
+],
+"arvada, co, apex ice arena|": null,
+"aurora central high school|": [
+39.73213,
+-104.85031
+],
+"austin, texas|": [
+30.25451,
+-97.66971
+],
+"austin, tx|": [
+30.25451,
+-97.66971
+],
 "ball arena|denver": [
 39.74868,
 -105.00754
+],
+"bear creek high school|": [
+39.65874,
+-105.10869
+],
+"bend, or - mt. bachelor|": [
+44.03658,
+-121.33131
+],
+"birkie trails|denver": null,
+"birmingham, al, birmingham alabama indoor crossplex|": null,
+"birmingham, ala., birmingham crossplex|": [
+33.49627,
+-86.87317
 ],
 "blue arena|loveland": [
 40.44412,
@@ -40,6 +126,74 @@
 39.83384,
 -105.02624
 ],
+"boise, idaho , idaho central credit union arena|": null,
+"boise, id|": [
+43.59355,
+-116.18978
+],
+"boston, mass., bu track & tennis center|": null,
+"boston, mass.|": [
+42.27444,
+-71.10262
+],
+"boulder high school|": [
+40.0134,
+-105.2751
+],
+"boulder, co, ford practice facility|": null,
+"boulder, colo., cu boulder ipf|": null,
+"boulder, colo., cu events center|": [
+40.00469,
+-105.26061
+],
+"boulder, colo., meadows club|": [
+40.00446,
+-105.22338
+],
+"boulder, colo., potts field|": [
+40.01064,
+-105.24857
+],
+"boulder, colo.|": [
+40.01499,
+-105.27054
+],
+"boulder, colo|": [
+40.01499,
+-105.27054
+],
+"boulder, co|": [
+40.01499,
+-105.27054
+],
+"boulder|boulder": [
+40.01499,
+-105.27054
+],
+"bozeman, mont.|": [
+45.67943,
+-111.04405
+],
+"brighton high school|": [
+39.9818,
+-104.81044
+],
+"broomfield high school, 1 eagle way|broomfield": [
+39.92988,
+-105.0754
+],
+"broomfield high school|": [
+39.93078,
+-105.07433
+],
+"buies creek, nc|": [
+35.41233,
+-78.73665
+],
+"cable, wis.|": [
+46.20801,
+-91.29213
+],
 "cadet west gym, usafa|colorado springs": [
 38.99124,
 -104.85883
@@ -49,9 +203,39 @@
 -104.85883
 ],
 "campus sites|": null,
+"campus sites|denver": null,
 "campus site|": [
 39.74115,
 -105.00727
+],
+"campus site|denver": [
+39.74115,
+-105.00727
+],
+"canyon, tx|": [
+34.97898,
+-101.92819
+],
+"centaurus high school|": [
+39.98534,
+-105.11158
+],
+"central high school - grand junction|": [
+39.08686,
+-108.47191
+],
+"chapel hill, nc|": [
+39.98977,
+-104.77317
+],
+"charleston, s.c. (the citadel)|": [
+32.7964,
+-79.96118
+],
+"chatfield senior high school|": null,
+"cheyenne east high school|": [
+41.14754,
+-104.777
 ],
 "clune arena, usafa|colorado springs": [
 38.99124,
@@ -73,21 +257,162 @@
 39.01407,
 -104.88361
 ],
+"colorado christian|lakewood": [
+39.71236,
+-105.10599
+],
+"colorado springs, colo., cadet field house|": null,
+"colorado springs, colo., mountain lion fieldhouse|": [
+38.90876,
+-104.81263
+],
+"colorado springs, colo., mountain lion stadium|": [
+38.90367,
+-104.81354
+],
+"colorado springs, colo.|": [
+38.83396,
+-104.82535
+],
+"colorado springs, co|": [
+38.83396,
+-104.82535
+],
+"colorado state|fort collins": [
+40.57066,
+-105.0854
+],
+"columbia, mo / the club at old hawthorne|": [
+38.92839,
+-92.24638
+],
+"columbine high school|": [
+39.60421,
+-105.07549
+],
+"conifer high school|": [
+39.52815,
+-105.31427
+],
 "convocation center|san antonio": [
 39.32321,
 -82.10568
 ],
+"cooltoday park | venice, fl|": null,
 "coors field|denver": [
 39.75603,
 -104.99293
+],
+"craftsbury common, vt / craftsbury outdoor center|": [
+44.68032,
+-72.36349
+],
+"craftsbury, vt.|": [
+44.63611,
+-72.3733
 ],
 "cu events center|boulder": [
 40.00469,
 -105.26061
 ],
+"dakota ridge high school|": [
+39.60444,
+-105.14949
+],
+"dayspring christian schools|": [
+40.40541,
+-104.7391
+],
+"denver east high school|": [
+39.74162,
+-104.9558
+],
+"denver north high school|": [
+39.76038,
+-105.02182
+],
+"denver south high school|": [
+39.69212,
+-104.96595
+],
+"denver west high school|": [
+39.73227,
+-104.99527
+],
+"denver, colo. , regis field house|": [
+39.7893,
+-105.03072
+],
+"denver, colo., denver tennis park|": [
+39.68304,
+-104.91358
+],
+"denver, colo., el pomar natatorium|": null,
+"denver, colo., hamilton gymnasium|": [
+39.6812,
+-104.96234
+],
+"denver, colo., magness arena|": [
+39.68227,
+-104.96169
+],
+"denver, colo., regis baseball field|": null,
+"denver, colo., regis field house|": [
+39.7893,
+-105.03072
+],
+"denver, colo., regis softball field|": null,
+"denver, colo.|": [
+39.73924,
+-104.98486
+],
+"douglas county high school|": [
+39.38967,
+-104.85687
+],
+"dr. martin luther king jr. early college|": null,
+"dsst: cedar high school|": [
+39.71362,
+-104.97972
+],
+"dsst: elevate northeast high school|": null,
+"dsst: green valley ranch high school|": [
+39.78508,
+-104.78039
+],
+"dsst: montview high school|": null,
+"durham, nc|": [
+35.93883,
+-78.96831
+],
+"eaglecrest high school|": [
+39.62408,
+-104.73554
+],
 "empower field at mile high|denver": [
 39.74395,
 -105.01922
+],
+"erie high school|": [
+40.04659,
+-105.01578
+],
+"evanston, il|": [
+42.047,
+-87.68461
+],
+"evergreen high school|": [
+39.62199,
+-105.33304
+],
+"fairbanks, ak / competition trails at uaf|": null,
+"fairbanks, alaska|": [
+64.94821,
+-146.58087
+],
+"fairview high school|": [
+39.97257,
+-105.2462
 ],
 "falcon stadium, 4900 stadium blvd|air force academy": [
 38.98622,
@@ -101,17 +426,140 @@
 38.99706,
 -104.84365
 ],
+"fayetteville, ark.|": [
+36.08036,
+-94.20644
+],
+"fayetteville, ar|": [
+36.08036,
+-94.20644
+],
 "fca frassati catholic academy, 3952 cottonwood lakes blvd, thornton|thornton": [
 39.93393,
 -104.94122
+],
+"flagstaff, ariz.|": [
+35.19312,
+-111.64458
+],
+"flagstaff, az|": [
+35.19312,
+-111.64458
 ],
 "folsom field|boulder": [
 40.00934,
 -105.26607
 ],
+"forge christian high school|": null,
+"fort collins high school|": [
+40.54142,
+-105.03564
+],
+"fort collins, co , apex ice arena|": null,
+"fort collins, co, moby arena|": [
+40.57568,
+-105.09322
+],
+"fort collins, co, moby pool|": null,
+"fort collins, colo.|": [
+40.58718,
+-105.07701
+],
+"fort collins, co|": [
+40.58718,
+-105.07701
+],
+"fort morgan high school|": [
+40.26233,
+-103.79278
+],
+"fort wayne, in, allen county war memorial coliseum arena|": null,
+"fort worth, tx|": [
+32.61958,
+-97.37974
+],
+"fossil ridge high school|": [
+40.51431,
+-105.01522
+],
+"frederick high school|": [
+40.10045,
+-104.94628
+],
+"frisco, tx|": [
+33.17997,
+-96.74018
+],
 "frisco, tx|frisco": [
 33.17997,
 -96.74018
+],
+"galveston, tx|": [
+29.51291,
+-95.0914
+],
+"george washington high school|": [
+39.70568,
+-104.91529
+],
+"girdwood, ak / alyeska resort|": [
+60.97027,
+-149.09866
+],
+"girdwood, alaska|": [
+60.96325,
+-149.1337
+],
+"globe life field | arlington, tx|": [
+32.74764,
+-97.0841
+],
+"golden senior high school|": null,
+"golden, co, jim darden field|": [
+39.75183,
+-105.23074
+],
+"golden, colo., jim darden field|": [
+39.75183,
+-105.23074
+],
+"golden, colo., joe coors, jr. softball field|": null,
+"golden, colo., lockridge arena|": [
+39.74906,
+-105.22275
+],
+"golden, colo., natatorium|": null,
+"golden, colo., russell h. volk gymnasium|": null,
+"golden, colo., steinhauer fieldhouse|": null,
+"granby, co / snow mountain ranch|": [
+39.98381,
+-105.92734
+],
+"granby, colo.|": [
+40.0861,
+-105.93946
+],
+"greeley central high school|": [
+40.41495,
+-104.70342
+],
+"greeley west high school|": [
+40.40135,
+-104.73803
+],
+"greeley, colo., bank of colorado arena|": null,
+"greeley, colo., butler-hancock pool|": null,
+"greeley, colo., gloria rodriguez field|": [
+40.40103,
+-104.70545
+],
+"greeley, colo., jackson field|": [
+40.40285,
+-104.70172
+],
+"green mountain high school|": [
+39.69491,
+-105.14491
 ],
 "hamilton gymnasium, university of denver|denver": [
 39.6812,
@@ -121,96 +569,629 @@
 39.68242,
 -104.96239
 ],
+"holy family high school, 5195 w 144th ave|broomfield": [
+39.95994,
+-105.04772
+],
+"holy family high school|": [
+39.95994,
+-105.04772
+],
+"honolulu, hi|": [
+21.30455,
+-157.85568
+],
+"horizon high school, 5321 e 136th ave|thornton": [
+39.9442,
+-104.92621
+],
 "horizon high school, thornton|thornton": [
 39.9442,
 -104.92621
+],
+"horizon high school|": [
+39.9442,
+-104.92621
+],
+"hosted by mines (bear creek gc - lakewood, colo.)|": null,
+"houston, tx|": [
+29.77411,
+-95.37476
+],
+"indianapolis, ind.|": [
+39.80738,
+-86.09472
+],
+"irvine, ca, orange county great park- stadium|": [
+33.67456,
+-117.73934
+],
+"irvine, calif.|": [
+33.71351,
+-117.79117
+],
+"irvine, ca|": [
+33.71351,
+-117.79117
+],
+"jefferson junior/senior high school|": [
+41.73075,
+-80.7815
+],
+"kansas city, mo.|": [
+39.25571,
+-94.51672
 ],
 "kansas city, mo.|kansas city": [
 39.25571,
 -94.51672
 ],
+"la alma, denver|denver": [
+39.73529,
+-105.00405
+],
+"la jolla, ca|": [
+39.04949,
+-104.82376
+],
+"la quinta, ca / pga west norman course|": [
+33.64583,
+-116.23803
+],
+"la quinta, calif.|": [
+33.67747,
+-116.29588
+],
+"lake elsinore, calif., rosetta canyon sports park|": [
+33.70057,
+-117.32414
+],
+"lake elsinore, calif.|": [
+33.66808,
+-117.32726
+],
+"lakewood high school|": [
+39.72837,
+-105.10652
+],
+"lakewood, co, all star park|": [
+33.86913,
+-118.12564
+],
+"lakewood, co, ccu event center|": null,
+"las cruces, nm|": [
+32.30547,
+-106.76299
+],
+"las vegas, n.m.|": [
+35.61673,
+-105.23104
+],
+"las vegas, nev. (the orleans arena)|": null,
+"las vegas, nev.|": [
+36.15625,
+-115.15643
+],
+"las vegas, nv - thomas & mack center|": [
+36.10492,
+-115.14427
+],
+"las vegas, nv / las vegas cc|": [
+36.15625,
+-115.15643
+],
+"legacy high school, 2701 w 136th ave|broomfield": [
+39.94428,
+-105.02007
+],
 "legacy high school, broomfield|broomfield": [
 39.94551,
 -105.02181
+],
+"legacy high school|": [
+39.94551,
+-105.02181
+],
+"lewis-palmer high school|": [
+39.08019,
+-104.85449
+],
+"lincoln, ne, bowlin stadium|": [
+40.82413,
+-96.7144
+],
+"lincoln, ne|": [
+40.87349,
+-96.6925
+],
+"little rock, ar|": [
+38.76947,
+-104.74304
+],
+"littleton high school|": [
+39.61387,
+-104.98459
 ],
 "lockridge arena|golden": [
 39.74906,
 -105.22275
 ],
+"long beach, ca|": [
+33.77169,
+-118.13551
+],
+"longmont high school|": [
+40.17627,
+-105.11894
+],
+"los angeles, calif.|": [
+34.14492,
+-118.14369
+],
+"loveland high school|": [
+40.41928,
+-105.09045
+],
+"loveland, colo. / blue arena|": [
+40.44412,
+-104.98941
+],
+"lubbock, texas.|": [
+33.6358,
+-102.09346
+],
+"lutheran high school - parker|": [
+39.51346,
+-104.80833
+],
 "magness arena|denver": [
 39.68227,
 -104.96169
+],
+"malibu, ca|": [
+38.21347,
+-104.67442
+],
+"manhattan, kan.|": [
+39.17677,
+-96.56634
+],
+"mansfield, texas, fields at station 63|": [
+32.55445,
+-97.08236
+],
+"mead high school|": [
+40.18414,
+-104.99369
 ],
 "moby arena|fort collins": [
 40.57568,
 -105.09322
 ],
+"monarch high school|": [
+39.95192,
+-105.14182
+],
+"moraga, calif.|": [
+37.8349,
+-122.12883
+],
+"mountain range high school, 12500 huron st|westminster": [
+39.92491,
+-104.99494
+],
 "mountain range high school, westminster|westminster": [
 39.92608,
 -104.99411
+],
+"mountain range high school|": [
+39.92608,
+-104.99411
+],
+"mountain vista high school|": [
+39.52228,
+-104.96564
 ],
 "msu denver|denver": [
 39.73924,
 -104.98486
 ],
+"mullen high school|": [
+39.65168,
+-105.03668
+],
+"napa, ca / silverado cc & resort|": null,
+"napa, calif.|": [
+38.48987,
+-122.32184
+],
 "nat nativity: faith & reason, 900 w midway blvd, broomfield|broomfield": [
 39.92328,
 -105.0788
+],
+"nelson w. wolff municipal stadium | san antonio, tx|": [
+29.40922,
+-98.60118
+],
+"niwot high school|": [
+40.10359,
+-105.14432
+],
+"norman, okla.|": [
+35.22257,
+-97.43948
+],
+"norman, ok|": [
+39.66847,
+-104.90909
+],
+"norman, ou|": [
+35.19599,
+-97.44571
+],
+"north kansas city high school|": [
+39.14703,
+-94.57283
+],
+"northglenn high school, 601 w 100th pl|northglenn": [
+39.88013,
+-104.99371
 ],
 "northglenn high school, northglenn|northglenn": [
 39.88051,
 -104.99439
 ],
+"northglenn high school|": [
+39.88051,
+-104.99439
+],
+"northglenn middle school, 1123 muriel dr|northglenn": [
+39.89694,
+-104.97261
+],
 "northglenn middle school, northglenn|northglenn": [
 39.89694,
 -104.97261
+],
+"ocala, fla.|": [
+29.1872,
+-82.14009
+],
+"ocala, fl|": [
+29.1872,
+-82.14009
+],
+"oklahoma city, ok|": [
+35.41987,
+-99.40326
+],
+"olympic training center/colo. springs, co|": [
+38.83942,
+-104.79576
+],
+"orlando, fl|": [
+28.54212,
+-81.37905
+],
+"overland high school|": [
+39.68091,
+-104.84338
+],
+"palm beach gardens, fla.|": [
+26.82339,
+-80.13865
 ],
 "palm desert, calif.|palm desert": [
 33.73507,
 -116.32006
 ],
+"palo alto, calif.|": [
+37.43528,
+-122.12456
+],
+"park city, utah / olympic park|": [
+40.66406,
+-111.51229
+],
+"park city, utah|": [
+40.79363,
+-111.9302
+],
+"peak to peak charter school|": [
+39.99245,
+-105.07899
+],
+"peoria, az / westbrook village gc|": [
+33.65995,
+-112.25518
+],
+"phoenix, ariz.|": [
+33.45977,
+-112.13477
+],
+"phoenix, az|": [
+33.45977,
+-112.13477
+],
+"portland, or|": [
+45.52025,
+-122.67419
+],
+"poudre high school|": [
+40.58594,
+-105.12201
+],
+"prairie view high school|": [
+39.916,
+-104.84096
+],
+"pueblo, colo. , csup thunderbowl|": null,
+"pueblo, colo., csup thunderbowl|": null,
+"pueblo, colo.|": [
+38.264,
+-104.61419
+],
+"puerto vallarta, mexico / el tigre golf and country club|": null,
+"ralston valley high school|": [
+39.84431,
+-105.15079
+],
+"rancho christian high school|": [
+37.91324,
+-122.03219
+],
+"rangeview high school|": [
+39.67518,
+-104.78125
+],
+"regis groff campus|": [
+39.78817,
+-104.77805
+],
+"reno, nev. / mount rose-ski tahoe|": null,
+"reno, nev.|": [
+39.50826,
+-119.79786
+],
+"riverdale ridge high school|": [
+39.93943,
+-104.88191
+],
+"riverside, ca|": [
+33.50447,
+-117.29615
+],
+"rocky mountain high school|": [
+40.54858,
+-105.09923
+],
+"roosevelt high school|": [
+40.32635,
+-104.94791
+],
+"rosetta canyon park, ca|": [
+33.70057,
+-117.32414
+],
 "sa shrine of st. anne main, 7320 grant pl, arvada|arvada": [
 39.80079,
 -105.07889
+],
+"sabrecats stadium - houston, tx|": null,
+"sacramento, calif.|": [
+38.62122,
+-121.33047
+],
+"san diego, ca / the grand golf course|": [
+32.93893,
+-117.19402
 ],
 "san diego, calif.|san diego": [
 32.91968,
 -117.06582
 ],
+"san diego, ca|": [
+32.91968,
+-117.06582
+],
+"san francisco, calif.|": [
+37.78794,
+-122.40752
+],
+"san luis obispo, ca|": [
+35.45299,
+-120.64922
+],
+"san marcos, texas|": [
+29.8912,
+-97.93913
+],
+"seattle, wa|": [
+47.57869,
+-122.33669
+],
+"severance high school|": [
+40.50281,
+-104.85566
+],
 "shadow ridge middle school, thornton|thornton": [
 39.92244,
 -104.92425
+],
+"shipyard park | charleston, sc|": [
+32.88087,
+-79.97105
+],
+"silver creek high school|": [
+37.30432,
+-121.80563
+],
+"silver hills middle school, 12400 huron st|northglenn": [
+39.92276,
+-104.99491
 ],
 "silver hills middle school, northglenn|northglenn": [
 39.92276,
 -104.99491
 ],
+"silver hills middle school|": [
+39.92276,
+-104.99491
+],
+"smoky hill high school|": [
+39.62774,
+-104.79951
+],
+"spokane, wash.|": [
+47.62925,
+-117.66627
+],
+"st. george, utah|": [
+37.12669,
+-113.53835
+],
+"st. louis, mo|": [
+38.56352,
+-90.25319
+],
 "st. thomas, u.s. virgin islands|st. thomas": [
 18.34291,
 -64.9189
+],
+"staley high school|": [
+39.2916,
+-94.5421
+],
+"standley lake high school, 9300 w 104th ave|westminster": [
+39.88466,
+-105.10098
 ],
 "standley lake high school, westminster|westminster": [
 39.88466,
 -105.10098
 ],
+"standley lake high school|": [
+39.88466,
+-105.10098
+],
+"stanford, calif.|": [
+34.03382,
+-118.46714
+],
+"stargate school|": [
+39.95984,
+-104.97574
+],
+"statesboro, ga|": [
+32.44901,
+-81.78329
+],
+"steamboat springs high school|": [
+40.48555,
+-106.82242
+],
+"steamboat springs, colo. / howelsen hill ski area|": [
+40.48302,
+-106.83844
+],
+"steamboat springs, colo.|": [
+40.4848,
+-106.83173
+],
+"stem lab, 11700 irma dr|northglenn": [
+39.90843,
+-104.96741
+],
 "stem lab, northglenn|northglenn": [
 39.90848,
 -104.96727
+],
+"stem lab|": [
+37.3411,
+-108.59732
+],
+"stowe, vt / stowe mountain resort|": [
+44.52977,
+-72.79368
+],
+"stowe, vt.|": [
+44.46438,
+-72.68562
 ],
 "student recreation center, ice rink|boulder": [
 40.01013,
 -105.26903
 ],
+"tba|usafa": [
+33.81192,
+-117.92281
+],
+"the academy of charter schools - westminster|": [
+39.91204,
+-105.03304
+],
+"the classical academy|": [
+38.99355,
+-104.79184
+],
 "the orleans arena|las vegas": null,
+"the woodlands, texas|": [
+30.17342,
+-95.50469
+],
+"thornton high school, 9351 washington st|thornton": [
+39.8664,
+-104.98052
+],
 "thornton high school, thornton|thornton": [
 39.8664,
 -104.98052
 ],
+"thornton high school|": [
+39.8664,
+-104.98052
+],
+"thunderridge high school|": [
+39.5349,
+-105.01133
+],
+"tucson, az / tucson cc|": [
+32.19758,
+-110.82206
+],
+"tucson, az / tucson country club|": [
+32.23173,
+-110.92638
+],
+"usaf academy, colo.|": [
+38.81479,
+-104.75877
+],
+"usaf academy, co|": [
+38.81479,
+-104.75877
+],
+"usafa, co, cadet natatorium|": null,
+"usafa, co, clune arena - basketball|": [
+38.99124,
+-104.85883
+],
+"usafa, co, erdle field - baseball|": null,
+"usafa, co, tennis courts|": null,
+"usafa, colo., cadet west gym - gymnastics|": [
+38.99124,
+-104.85883
+],
+"usafa, colo., tennis courts|": null,
 "usafa, colo.|": [
 39.00942,
 -104.88564
 ],
 "usafa, colo.|usafa": [
+39.00942,
+-104.88564
+],
+"usafa, co|": [
 39.00942,
 -104.88564
 ],
@@ -222,9 +1203,38 @@
 39.00942,
 -104.88564
 ],
+"vail, colo. / vail resort|": [
+39.59953,
+-106.33946
+],
+"vail, colo.|": [
+39.6438,
+-106.38882
+],
+"valencia, ca / valencia country club|": [
+34.41585,
+-118.56398
+],
+"valley high school|": [
+40.28541,
+-104.77881
+],
+"valor christian high school|": null,
+"vestal, n.y., events center|": [
+42.09339,
+-75.97193
+],
+"vista peak|": [
+39.72214,
+-104.7003
+],
 "west - st. thomas|charlotte amalie": [
 39.47429,
 -100.7486
+],
+"west valley city, utah|": [
+40.69679,
+-111.9867
 ],
 "west valley city, utah|west valley city": [
 40.69679,
@@ -233,5 +1243,25 @@
 "westlake middle school, broomfield|broomfield": [
 39.9409,
 -105.02025
+],
+"westlake middle school|": [
+39.9409,
+-105.02025
+],
+"westminster high school, 6933 raleigh st|westminster": [
+39.82206,
+-105.04185
+],
+"westminster high school|": [
+39.82206,
+-105.04185
+],
+"wheat ridge high school|": [
+39.76415,
+-105.10354
+],
+"windsor high school|": [
+40.48235,
+-104.91495
 ]
 }
