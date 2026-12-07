@@ -290,6 +290,11 @@ def aside_enabled() -> bool:
     return bool(ASIDE_BIN)
 
 
+def aside_exhausted() -> bool:
+    """이번 실행의 Aside 한도를 다 썼는지. 한도 때문에 못 읽은 페이지는 항목 탓이 아니므로 시도 횟수를 쓰지 않는다."""
+    return bool(ASIDE_BIN) and _ASIDE_USED[0] >= ASIDE_MAX
+
+
 def aside_page_text(url: str) -> str:
     """Aside 브라우저로 페이지를 열어 본문 글자를 가져온다. 꺼져 있거나 한도를 넘었거나 실패하면 빈 문자열."""
     if not ASIDE_BIN:
@@ -320,6 +325,9 @@ def fetch_detail(entry: Entry, client: httpx.Client, chars: int = 4500) -> bool:
     try:
         status, text = page_text(client, entry.url)
         if not text and status == 403 and ASIDE_BIN:
+            if aside_exhausted():
+                entry.extra["detail_error"] = "HTTP 403 (aside-cap)"
+                return False
             text = aside_page_text(entry.url)
             if text:
                 entry.extra["detail_via"] = "aside"

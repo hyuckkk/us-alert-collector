@@ -415,7 +415,9 @@ class Run:
                         no_detail[i] = f"detail-unavailable: {e.extra.get('detail_error', '?')}"
                         # 봇 확인(403)으로 막힌 페이지는 맥북 판정기가 Aside 로 다시 읽는다. Aside 가 없는 실행(GitHub)은
                         # 시도 횟수를 쓰지 않고 돌려놓는다(6번 넘으면 보류로 빠져 맥북도 못 가져감, 12-07 보류 261건 중 238건).
-                        if e.extra.get("detail_error") == "HTTP 403" and not aside_enabled() and self._mac_extracts():
+                        # 맥북에서 Aside 한도(실행당 30장)를 넘어 못 읽은 것도 다음 실행으로 그냥 넘긴다.
+                        err = e.extra.get("detail_error")
+                        if err == "HTTP 403 (aside-cap)" or (err == "HTTP 403" and not aside_enabled() and self._mac_extracts()):
                             no_detail[i] = "not-attempted: detail-blocked HTTP 403 (맥북 Aside 대기)"
         self.m["detail_missing"] = len(no_detail)
         if todo:

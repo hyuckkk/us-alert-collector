@@ -168,3 +168,12 @@ def test_aside_challenge_page_or_cap_gives_nothing(monkeypatch):
     monkeypatch.setattr(fetch, "_ASIDE_USED", [fetch.ASIDE_MAX])
     monkeypatch.setattr(fetch.subprocess, "run", lambda args, **k: (_ for _ in ()).throw(AssertionError("한도 넘어서 호출")))
     assert fetch.aside_page_text("https://cpw.state.co.us/events") == ""
+
+
+def test_aside_cap_marks_item_for_next_run(monkeypatch):
+    import fetch
+    client = httpx.Client(transport=httpx.MockTransport(_resp_403))
+    monkeypatch.setattr(fetch, "ASIDE_BIN", "/x/aside")
+    monkeypatch.setattr(fetch, "_ASIDE_USED", [fetch.ASIDE_MAX])
+    e = fetch.Entry("jeffco-rss", "https://www.jeffco.us/Calendar.aspx?EID=2", "x")
+    assert fetch.fetch_detail(e, client) is False and e.extra["detail_error"] == "HTTP 403 (aside-cap)"
