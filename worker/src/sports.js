@@ -2,7 +2,7 @@ import { tg, claimNotice, isOwner, kvGet, kvSet } from "./common.js";
 
 // Read-only public school/club sports calendar. Do NOT export people, chat ids, or admin data.
 const ZONE = "America/Denver";
-const SPORTS = /\b(beach volleyball|field hockey|water polo|cross.country|track\s*(?:&|and)\s*field|indoor track|hockey|soccer|football|baseball|basketball|volleyball|softball|tennis|wrestling|lacrosse|rugby|gymnastics|swimming|diving|futsal|badminton|skiing|ski|golf|rifle|fencing|boxing|rodeo|bull riding|ultimate|cheer\w*|pom pon|spirit|triathlon|rowing|bowling|archery|equestrian|figure skating|speed skating|curling|track)\b|농구|배구|야구|축구|아이스하키|하키|풋볼|미식축구|레슬링|테니스|수영|체조|육상|스키|골프|사격|펜싱|복싱|로데오|라크로스/i;
+const SPORTS = /\b(beach volleyball|field hockey|water polo|cross.country|track\s*(?:&|and)\s*field|indoor track|hockey|soccer|football|baseball|basketball|volleyball|softball|tennis|wrestling|lacrosse|rugby|gymnastics|swimming|diving|futsal|badminton|skiing|ski|golf|rifle|fencing|boxing|rodeo|bull riding|ultimate|cheer\w*|pom pon|spirit|triathlon|rowing|bowling|archery|equestrian|figure skating|speed skating|curling|mma|mixed martial arts|jiu.?jitsu|bjj|grappling|judo|taekwondo|karate|kickboxing|muay thai|sambo|sumo|track)\b|농구|배구|야구|축구|아이스하키|하키|풋볼|미식축구|레슬링|테니스|수영|체조|육상|스키|골프|사격|펜싱|복싱|로데오|라크로스|주짓수|유도|태권도|가라테|킥복싱/i;
 const VS = /\b(?:vs\.?|v\.|versus|against)\b|(?:\s+@\s+)|\s+대\s+|대항전/i;
 const ATHLETIC_SOURCE = /athlet|sport.?club|club.?sports|soccer|hockey|high.?school.?sport|school.?athlet|varsity|^cu-.*club/i;
 const UNIVERSITY = /cu-|boulder|university.of.denver|du-athlet|csu-|colorado.state|mines-|air.force|afa-|university|college|sport.?club/i;
@@ -11,7 +11,7 @@ const GRADE = {
   "middle": /middle.?school|junior.?high|중학/i,
   "high": /high.?school|prep.?school|고등|varsity|jv\b/i
 };
-const SCHOOL_LABEL = { elementary: "초등", middle: "중등", high: "고등", university: "대학", minor: "프로 2군", pro: "프로 1군", event: "축제·로데오", unknown: "학교급 미확인" };
+const SCHOOL_LABEL = { elementary: "초등", middle: "중등", high: "고등", university: "대학", minor: "프로 2군", pro: "프로 1군", event: "축제·로데오", combat: "격투기 대회", unknown: "학교급 미확인" };
 const MONTH_RE = /^\d{4}-(0[1-9]|1[0-2])$/;
 const CORS = { "X-Robots-Tag": "noindex, nofollow, noarchive", "Cache-Control": "private, max-age=300", "Content-Type": "application/json; charset=utf-8", "X-Content-Type-Options": "nosniff" };
 function monthShift(m, by) {
@@ -47,7 +47,9 @@ function sportName(e) {
     skiing: "스키", ski: "스키", golf: "골프", rifle: "사격", fencing: "펜싱", boxing: "복싱", rodeo: "로데오", "bull riding": "로데오",
     ultimate: "얼티밋", "pom pon": "치어리딩", spirit: "치어리딩", triathlon: "철인3종", rowing: "조정", bowling: "볼링",
     archery: "양궁", equestrian: "승마", "figure skating": "피겨스케이팅", "speed skating": "스피드스케이팅", curling: "컬링",
-    "track & field": "육상", "track and field": "육상", "indoor track": "육상", track: "육상"
+    "track & field": "육상", "track and field": "육상", "indoor track": "육상", track: "육상",
+    mma: "MMA", "mixed martial arts": "MMA", "jiu jitsu": "주짓수", jiujitsu: "주짓수", bjj: "주짓수", grappling: "주짓수", judo: "유도",
+    taekwondo: "태권도", karate: "가라테", kickboxing: "킥복싱", "muay thai": "킥복싱", sambo: "삼보", sumo: "스모"
   };
   if (/^cheer/.test(word)) return "치어리딩";
   return names[word] || names[word.replace(/\s*&\s*/, " & ")] || (m ? m[0] : (e.raw_sport || "종목 미확인"));
@@ -185,7 +187,7 @@ function trackKind(raw, level, date) {
   return level === "university" && (m === 12 || m <= 2 || (m === 3 && d < 15)) ? "육상(실내)" : "육상(실외)";
 }
 export function feedAsCalendar(g) {
-  const level = /^(elementary|middle|high|university|minor|pro|event)$/.test(g.level) ? g.level : "high";
+  const level = /^(elementary|middle|high|university|minor|pro|event|combat)$/.test(g.level) ? g.level : "high";
   const team = s(g.team_level, 60);
   const sportRaw = s(g.sport, 60);
   const e = { title: sportRaw, tags: [], raw_sport: sportRaw };
@@ -198,6 +200,8 @@ export function feedAsCalendar(g) {
     grade: level,
     ...(() => {
       let sport = sportName(e);
+      // 격투기 대회·이벤트(맥북 combat 출처): 'vs' 없이 대회 이름 한 줄. 같은 날·같은 대회는 한 줄로 합친다.
+      if (g.event_name) { const meet = s(g.event_name, 120); return { sport, title: `🏟️ ${meet} · ${sport}`, meet }; }
       if (sport === "육상") sport = trackKind(sportRaw + " " + team, level, String(g.date));
       if (!MEET.test(sport)) return { sport, title: `${home} vs ${away}${sportRaw ? " · " + sportRaw : ""}${team ? " " + team : ""}`, meet: "" };
       const generic = !away || /^(대회|day \w+|tbd.*)$/i.test(away) || /high school|middle school|^stem/i.test(away) && g.source === "arbiter";
@@ -206,6 +210,8 @@ export function feedAsCalendar(g) {
       return { sport, title: `🏟️ ${meet} · ${sport}`, meet };
     })(),
     home, away,
+    ages: s(g.ages, 120),
+    entry_age: s(g.entry_age, 120),
     timetable: /^https:\/\//.test(String(g.timetable || "")) ? s(g.timetable, 500) : "",
     time: s(g.time, 40) || "시간 미확인",
     location: s(g.location) || s(g.school) || "장소 미확인",
@@ -215,7 +221,7 @@ export function feedAsCalendar(g) {
     url,
     org: s(g.school, 120),
     source: s(g.source, 30) || "gofan",
-    verification: ({ gofan: "GoFan 학교 페이지", "school-calendar": "학교 공식 달력", csal: "CSAL 가톨릭 학교 리그 일정", espn: "ESPN 공식 일정(프로 1군)", team: "구단 공식 일정", arbiter: "ArbiterLive 학교 공식 일정", sidearm: "대학 공식 체육 달력" })[g.source] || "학교 공식 일정",
+    verification: ({ gofan: "GoFan 학교 페이지", "school-calendar": "학교 공식 달력", csal: "CSAL 가톨릭 학교 리그 일정", espn: "ESPN 공식 일정(프로 1군)", team: "구단 공식 일정", arbiter: "ArbiterLive 학교 공식 일정", sidearm: "대학 공식 체육 달력", smoothcomp: "Smoothcomp 대회 등록 페이지", ibjjf: "IBJJF 공식 대회 달력", usaw: "USA Wrestling 공식 대회 목록", usafencing: "USA Fencing 공식 대회 목록", combat: "주최·경기장 공식 일정(맥북 확인)" })[g.source] || "학교 공식 일정",
     special: false
   };
 }
@@ -285,16 +291,17 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-size:12px;font-weig
 .notice{color:#697991;font-size:12px;line-height:1.65;margin-top:12px}.empty{color:#78879c;background:#f7f9fc;padding:25px;text-align:center;border-radius:10px;font-size:13px}
 .map{width:100%;height:240px;border:0;border-radius:12px;margin-top:16px;background:#eef2f7}.pop-act{display:flex;gap:6px;margin:8px 0 6px;flex-wrap:wrap}.pop-act a{padding:7px 10px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none}.btn1{background:#e8f0fe;color:#1a56b8}.btn2{background:#1a73e8;color:#fff}.pop li a{color:#172234;text-decoration:none}.pop li a:hover{text-decoration:underline}.maplink{display:inline-block;margin-top:8px;font-size:13px;color:#246eac;font-weight:700}.map-panel{background:#fff;border:1px solid #dce4ef;border-radius:16px;margin-top:15px;padding:15px}.map-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px}.map-head button{border:1px solid #d7e0ed;background:#f8fafc;border-radius:9px;padding:7px 10px;cursor:pointer;font-size:13px}#gmap{height:420px;border-radius:12px;z-index:0}.map-note{color:#697991;font-size:12px;margin:8px 0 0}.pin{display:flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-weight:800;font-size:12px;border:2px solid #fff;box-shadow:0 1px 4px #0006}.pop b{display:block;margin-bottom:4px}.pop li{margin:2px 0}.pop ul{padding-left:16px;margin:4px 0}@media(max-width:730px){#gmap{height:320px}}dialog{border:0;border-radius:18px;width:min(520px,94vw);padding:24px;box-shadow:0 24px 80px #142a4b55}dialog::backdrop{background:#15284690}dialog h3{margin:8px 0 18px;font-size:21px}dialog dl{display:grid;grid-template-columns:80px 1fr;gap:11px 10px;font-size:14px}dt{color:#718096}dd{margin:0;overflow-wrap:anywhere}.actions{display:flex;justify-content:flex-end;gap:9px;margin-top:22px}.actions button,.actions a{background:#eaf0f7;color:#254666;border:0;text-decoration:none;padding:10px 12px;border-radius:9px;font-weight:700;font-size:13px;cursor:pointer}.actions a{background:#246eac;color:white}
 @media(max-width:730px){.top{flex-direction:column}.filters{grid-template-columns:1fr}.months{grid-template-columns:1fr}.month{padding:13px}.day{min-height:64px}.day .events{font-size:9px}.wrap{padding:18px 12px}}
-</style></head><body><main class="wrap"><div class="top"><div><div class="eyebrow">COLORADO · COMMUNITY SPORTS</div><h1>학교·대학·프로 스포츠 경기 달력</h1><p class="subtitle">초·중·고·대학·프로 2군·1군 경기 | 집에서 차로 약 1시간(남쪽은 공군사관학교까지) | 이번 달·다음 달 | 미국 콜로라도 현지시간</p></div><span class="share" id="share" style="cursor:default">🔒 개인 링크 · 다른 사람에게 보내지 마세요</span></div>
+</style></head><body><main class="wrap"><div class="top"><div><div class="eyebrow">COLORADO · COMMUNITY SPORTS</div><h1>학교·대학·프로 스포츠 경기 달력</h1><p class="subtitle">초·중·고·대학·프로 2군·1군 경기·격투기 대회 | 집에서 차로 약 1시간(남쪽은 공군사관학교까지) | 이번 달·다음 달 | 미국 콜로라도 현지시간</p></div><span class="share" id="share" style="cursor:default">🔒 개인 링크 · 다른 사람에게 보내지 마세요</span></div>
 <section class="filters" aria-label="경기 필터"><fieldset><legend>구분</legend><div class="chips" id="grades"></div></fieldset><fieldset><legend>종목</legend><div class="chips" id="sports"></div></fieldset><fieldset><legend>입장료</legend><div class="chips" id="prices"></div></fieldset></section>
 <div class="toolbar"><div><strong id="status">경기 자료 불러오는 중…</strong><div class="muted" id="source-note"></div></div><div class="nav"><button id="prev" aria-label="이전 달">‹</button><span id="period"></span><button id="next" aria-label="다음 달">›</button><button id="reset">이번 달</button></div></div>
 <div id="months" class="months"></div><section class="map-panel"><div class="map-head"><strong id="map-title">경기 장소 지도</strong><button id="locate" type="button">📍 내 위치 표시</button></div><div id="gmap"></div><p class="map-note" id="map-note"></p></section><section class="day-panel" id="details"><h3>날짜를 선택해 주세요</h3><p class="subtitle">달력의 날짜를 누르면 해당 경기의 팀·시각·장소를 볼 수 있습니다.</p></section>
-<p class="notice">* 공식 일정에 올라온 경기·대회를 전 종목으로 보여줍니다(농구·배구·야구·소프트볼·축구·하키·레슬링·수영·육상·테니스·골프·스키·체조·라크로스·사격·펜싱·복싱·치어리딩·로데오 등). 집에서 차로 약 1시간(북쪽 Fort Collins까지)·남쪽은 공군사관학교(1시간 20분)까지만 넣고, 그보다 먼 경기장은 뺍니다. 고교(대표팀 Varsity)·중학은 ArbiterLive 학교 공식 일정(홈·원정 장소 모두), 초등(3~6학년)·중학 일부는 CSAL 가톨릭 학교 리그와 Adams 12 학교 달력, 대학은 CU·DU·CSU·Mines·공군사관학교·UNC·Regis·CCU 공식 체육 달력, 프로 1군은 ESPN 공식 일정, 프로 2군·로데오 등은 구단·대회 공식 일정입니다(매일 갱신). 일정이 아직 안 올라온 종목·시즌은 빈 날짜로 보일 수 있습니다. 경기 시간·장소·입장료는 바뀔 수 있으니 방문 전에 공식 링크를 확인해 주세요.</p>
+<p class="notice">* 공식 일정에 올라온 경기·대회를 전 종목으로 보여줍니다(농구·배구·야구·소프트볼·축구·하키·레슬링·수영·육상·테니스·골프·스키·체조·라크로스·사격·펜싱·복싱·치어리딩·로데오 등, 격투기: 레슬링·복싱·MMA·주짓수·유도·태권도·가라테·킥복싱·펜싱). 집에서 차로 약 1시간(북쪽 Fort Collins까지)·남쪽은 공군사관학교(1시간 20분)까지만 넣고, 그보다 먼 경기장은 뺍니다. 고교(대표팀 Varsity)·중학은 ArbiterLive 학교 공식 일정(홈·원정 장소 모두), 초등(3~6학년)·중학 일부는 CSAL 가톨릭 학교 리그와 Adams 12 학교 달력, 대학은 CU·DU·CSU·Mines·공군사관학교·UNC·Regis·CCU 공식 체육 달력, 프로 1군은 ESPN 공식 일정, 프로 2군·로데오 등은 구단·대회 공식 일정, 격투기 대회는 Smoothcomp(주짓수·NAGA·유도)·IBJJF·USA Wrestling·USA Fencing 공식 대회 목록과 경기장·Tapology 일정(UFC 등 전국 단체 카드는 1군, 지역 프로모션은 2군 줄)입니다(매일 갱신). 관람 나이 제한은 공식 페이지에 적힌 경우만 상세에 보입니다. 일정이 아직 안 올라온 종목·시즌은 빈 날짜로 보일 수 있습니다. 경기 시간·장소·입장료는 바뀔 수 있으니 방문 전에 공식 링크를 확인해 주세요.</p>
 </main><dialog id="modal"><div id="modal-body"></div><div class="actions"><button id="close">닫기</button><a id="official" target="_blank" rel="noopener noreferrer" href="#">공식 일정 확인 ↗</a></div></dialog><script>
 (function(){
 "use strict";
 var state={month:"",data:[],grade:"all",sports:[],price:"all",selected:"",loading:false};
-var grades=[["all","전체"],["elementary","초등"],["middle","중등"],["high","고등"],["university","대학"],["minor","2군"],["pro","1군"],["event","축제·로데오"],["unknown","미분류"]];
+var grades=[["all","전체"],["elementary","초등"],["middle","중등"],["high","고등"],["university","대학"],["minor","2군"],["pro","1군"],["event","축제·로데오"],["combat","격투기 대회"],["unknown","미분류"]];
+var COMBAT=["레슬링","복싱","MMA","주짓수","유도","태권도","가라테","킥복싱","펜싱","삼보","스모"];
 var prices=[["all","전체"],["free","무료"],["paid","유료"],["unknown","요금 미확인"]];
 var names=["일","월","화","수","목","금","토"];
 function el(tag,cls,text){var x=document.createElement(tag);if(cls)x.className=cls;if(text!=null)x.textContent=String(text);return x}
@@ -324,15 +331,15 @@ function paintList(items){var root=node("details");root.replaceChildren();var x=
  root.appendChild(el("h3","",state.selected?state.selected+" · "+x.length+"경기":"다가오는 경기 · "+items.length+"건"));
  if(!x.length){root.appendChild(el("div","empty",state.selected?"이 날짜에 등록된 경기 정보가 없습니다.":"현재 필터에 해당하는 경기 자료가 없습니다."));return}
  x.forEach(function(v){var card=el("div","item");card.tabIndex=0;card.setAttribute("role","button");
- var body=el("div");body.appendChild(el("span","tag",({elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",event:"축제·로데오",unknown:"미분류"})[v.grade]||"학교"));body.appendChild(el("span","tag",v.sport||"경기"));
+ var body=el("div");body.appendChild(el("span","tag",({elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",event:"축제·로데오",combat:"격투기 대회",unknown:"미분류"})[v.grade]||"학교"));body.appendChild(el("span","tag",v.sport||"경기"));
  body.appendChild(el("strong","",v.title));body.appendChild(el("p","",v.date+" · "+v.time+" · "+v.location));card.appendChild(body);
  card.appendChild(el("span","tag "+v.price,({free:"무료",paid:"유료",unknown:"요금 미확인"})[v.price]));card.onclick=function(){show(v)};card.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();show(v)}};root.appendChild(card)})}
 function show(v){var body=node("modal-body");body.replaceChildren();body.appendChild(el("div","eyebrow",v.sport));body.appendChild(el("h3","",v.title));
- var dl=el("dl");[v.meet?["대회",v.meet+(v.teams&&v.teams.length?" (참가: "+v.teams.join(", ")+")":"")]:["대진",v.home&&v.away?v.home+" vs "+v.away:"공식 제목에서 상대팀 미확인"],["날짜",v.date],["시간",v.time],["장소",v.location],["구분",({elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",event:"축제·로데오",unknown:"미분류"})[v.grade]],["입장료",v.cost],["주최",v.org||"미확인"],["검증",v.verification]].forEach(function(a){dl.appendChild(el("dt","",a[0]));dl.appendChild(el("dd","",a[1]))});body.appendChild(dl);
- if(v.meet){var tt=el("p","subtitle");if(v.timetable){var ta=el("a","","⏱️ 종목별 시간표 보기");ta.href=v.timetable;ta.target="_blank";ta.rel="noopener noreferrer";tt.appendChild(ta)}else{tt.textContent="⏱️ 종목별 시간표는 보통 대회 며칠 전에 공개됩니다. 대회 1주 전부터 찾아 여기에 링크를 붙입니다."}body.appendChild(tt)}
+ var dl=el("dl");[v.meet?["대회",v.meet+(v.teams&&v.teams.length?" (참가: "+v.teams.join(", ")+")":"")]:["대진",v.home&&v.away?v.home+" vs "+v.away:"공식 제목에서 상대팀 미확인"],["날짜",v.date],["시간",v.time],["장소",v.location],["구분",({elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",event:"축제·로데오",combat:"격투기 대회",unknown:"미분류"})[v.grade]],["입장료",v.cost]].concat(v.entry_age?[["관람 나이",v.entry_age]]:[]).concat(v.ages?[["참가 부문",v.ages]]:[]).concat([["주최",v.org||"미확인"],["검증",v.verification]]).forEach(function(a){dl.appendChild(el("dt","",a[0]));dl.appendChild(el("dd","",a[1]))});body.appendChild(dl);
+ if(v.meet&&!/^(레슬링|복싱|MMA|주짓수|유도|태권도|가라테|킥복싱|펜싱|삼보|스모)$/.test(v.sport)){var tt=el("p","subtitle");if(v.timetable){var ta=el("a","","⏱️ 종목별 시간표 보기");ta.href=v.timetable;ta.target="_blank";ta.rel="noopener noreferrer";tt.appendChild(ta)}else{tt.textContent="⏱️ 종목별 시간표는 보통 대회 며칠 전에 공개됩니다. 대회 1주 전부터 찾아 여기에 링크를 붙입니다."}body.appendChild(tt)}
  var place=(v.location&&!/미확인/.test(v.location))?v.location:(v.home||v.org||"");if(place){var q=place+(/,\s*(CO|Colorado)\b/i.test(place)?"":", Colorado");var f=el("iframe","map");f.src="https://maps.google.com/maps?q="+encodeURIComponent(q)+"&z=14&output=embed";f.loading="lazy";f.title="경기 장소 지도";f.setAttribute("referrerpolicy","no-referrer-when-downgrade");body.appendChild(f);var act=el("div","pop-act");var g1=el("a","to-place btn1","📍 구글지도에서 보기");var g2=el("a","to-dir btn2","🚗 길찾기");[g1,g2].forEach(function(a){a.target="_blank";a.rel="noopener noreferrer";act.appendChild(a)});body.appendChild(act);linkPlace(body,{location:place,lat:v.lat,lng:v.lng})}
  var link=node("official");link.href=v.url||"#";link.hidden=!v.url;node("modal").showModal()}
-var gmap=null,glayer=null,COLORS={elementary:"#e8833a",middle:"#8e44ad",high:"#2c6fd1",university:"#2e9e5b",minor:"#d4a017",pro:"#c0392b",event:"#8b5a2b",unknown:"#7f8c8d"},GL={elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",event:"축제·로데오",unknown:"미분류"};
+var gmap=null,glayer=null,COLORS={elementary:"#e8833a",middle:"#8e44ad",high:"#2c6fd1",university:"#2e9e5b",minor:"#d4a017",pro:"#c0392b",event:"#8b5a2b",combat:"#5b2c83",unknown:"#7f8c8d"},GL={elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",event:"축제·로데오",combat:"격투기 대회",unknown:"미분류"};
 function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 var KEYK=__SPORTS_K__,GKEY=__GMAPS_KEY__,GUSE=__GMAPS_USE__,gm=null,gmMarks=[],gmInfo=null,gmState="none",lastItems=[],gmWhy="";
 var GSAFE=GUSE.limit-5;if(GKEY&&GUSE.map>=GSAFE){gmState="failed";gmWhy="오늘 구글지도 사용량("+GUSE.map+"/"+GUSE.limit+")이 한도에 가까워 기본 지도로 표시합니다."}
@@ -385,7 +392,7 @@ async function load(){state.loading=true;render();try{
  state.data=payload.events||[];state.kinds=Array.from(new Set(state.data.map(a=>a.sport).filter(Boolean))).sort();state.sports=state.sports.filter(function(x){return state.kinds.indexOf(x)>=0});paintSports();
  node("source-note").textContent=payload.limit_reached?"자료가 많아 일부만 표시됨 · 업데이트 "+payload.generated_at.slice(0,10):"수집된 경기 "+state.data.length+"건 · "+payload.generated_at.slice(0,10)+" 조회";
  }catch(e){state.data=[];node("source-note").textContent="자료 불러오기 실패: "+e.message+" · 새로고침 후 다시 시도해 주세요";}finally{state.loading=false;render()}}
-function paintSports(){var root=node("sports");root.replaceChildren();var all=el("button","chip"+(state.sports.length?"":" selected"),"전체");all.type="button";all.onclick=function(){state.sports=[];paintSports();render()};root.appendChild(all);(state.kinds||[]).forEach(function(k){var on=state.sports.indexOf(k)>=0,b=el("button","chip"+(on?" selected":""),k);b.type="button";b.setAttribute("aria-pressed",on);b.onclick=function(){var i=state.sports.indexOf(k);if(i>=0)state.sports.splice(i,1);else state.sports.push(k);paintSports();render()};root.appendChild(b)})}
+function paintSports(){var root=node("sports");root.replaceChildren();var all=el("button","chip"+(state.sports.length?"":" selected"),"전체");all.type="button";all.onclick=function(){state.sports=[];paintSports();render()};root.appendChild(all);var ck=(state.kinds||[]).filter(function(k){return COMBAT.indexOf(k)>=0});if(ck.length){var allOn=ck.every(function(k){return state.sports.indexOf(k)>=0});var cb=el("button","chip"+(allOn?" selected":""),"🥋 격투기 묶음("+ck.length+")");cb.type="button";cb.title=ck.join("·");cb.setAttribute("aria-pressed",allOn);cb.onclick=function(){if(allOn)state.sports=state.sports.filter(function(k){return ck.indexOf(k)<0});else ck.forEach(function(k){if(state.sports.indexOf(k)<0)state.sports.push(k)});paintSports();render()};root.appendChild(cb)}(state.kinds||[]).forEach(function(k){var on=state.sports.indexOf(k)>=0,b=el("button","chip"+(on?" selected":""),k);b.type="button";b.setAttribute("aria-pressed",on);b.onclick=function(){var i=state.sports.indexOf(k);if(i>=0)state.sports.splice(i,1);else state.sports.push(k);paintSports();render()};root.appendChild(b)})}
 node("prev").onclick=function(){state.month=monthAdd(state.month,-1);state.selected="";history.replaceState(null,"","?k="+encodeURIComponent(KEYK)+"&month="+state.month);load()};
 node("next").onclick=function(){state.month=monthAdd(state.month,1);state.selected="";history.replaceState(null,"","?k="+encodeURIComponent(KEYK)+"&month="+state.month);load()};
 node("reset").onclick=function(){state.month=currentMonth();state.selected="";history.replaceState(null,"","?k="+encodeURIComponent(KEYK));load()};

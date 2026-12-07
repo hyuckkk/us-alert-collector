@@ -460,5 +460,91 @@
    "url": "https://ccucougars.com/calendar.ashx/calendar.ics",
    "city": "Lakewood"
   }
- ]
+ ],
+ "combat_note": "격투기(2026-12-07): 서버에서 바로 = Smoothcomp(주짓수·NAGA·Grappling Industries·유도 등, 좌표로 집 근처만)·IBJJF 달력 JSON·USA Wrestling 콜로라도 대회·USA Fencing 대회(', CO'). Aside = 서버에서 막힌 곳(Tapology 403, 경기장 달력, 지역 프로모션·골든글러브·AGF·태권도/가라테), weekdays(0=월)에만. kind pro_major→1군 줄, pro_regional→2군 줄, 아마 대회→'격투기 대회' 줄. 12-07 제외: 1stBank Center 공식 도메인 없음(엉뚱한 사이트로 리디렉션), spartacombatleague.com 접속 불가(Sparta 카드는 Tapology로 들어옴), AGF 사이트 접속 불가·대체 사이트에 콜로라도 대회 없음. Tapology 시각은 동부시간 → 덴버로 바꿈(12:00 AM ET=시각 미정).",
+ "combat": {
+  "smoothcomp": {
+   "url": "https://smoothcomp.com/en/events/upcoming"
+  },
+  "ibjjf": {
+   "url": "https://ibjjf.com/api/v1/events/calendar.json",
+   "cities": [
+    "Denver",
+    "Aurora",
+    "Boulder",
+    "Westminster",
+    "Broomfield",
+    "Colorado Springs",
+    "Fort Collins",
+    "Loveland",
+    "Greeley",
+    "Lakewood",
+    "Arvada",
+    "Thornton",
+    "Englewood",
+    "Littleton"
+   ]
+  },
+  "usaw": {
+   "url": "https://usawrestlingevents.com/events?state_id=6"
+  },
+  "usafencing": {
+   "url": "https://member.usafencing.org/search/tournaments"
+  },
+  "aside": [
+   {
+    "id": "tapology-co",
+    "name": "Tapology FightCenter 콜로라도",
+    "look": "Tapology 지역(Colorado) 예정 MMA·복싱·킥복싱·무에타이 행사 목록 전부",
+    "url": "https://www.tapology.com/fightcenter?group=regional&region=colorado",
+    "sport": "MMA",
+    "weekdays": [
+     0,
+     3
+    ]
+   },
+   {
+    "id": "ball-arena",
+    "name": "Ball Arena 행사 달력",
+    "look": "UFC·PFL·복싱·레슬링(WWE 제외 아님: WWE는 프로레슬링 쇼로 Wrestling) 등 격투기 행사",
+    "url": "https://www.ballarena.com/events-tickets/",
+    "sport": "MMA",
+    "weekdays": [
+     0,
+     3
+    ]
+   },
+   {
+    "id": "coliseum-nw",
+    "name": "Denver Coliseum·National Western Complex 행사 달력",
+    "look": "격투기 행사(복싱·골든글러브·MMA·레슬링 대회·무술 대회)",
+    "url": "https://www.denvercoliseum.com/events",
+    "sport": "Boxing",
+    "weekdays": [
+     0,
+     3
+    ]
+   },
+   {
+    "id": "golden-gloves",
+    "name": "Colorado-New Mexico Golden Gloves / 콜로라도 아마 복싱",
+    "look": "콜로라도 골든글러브 주 대회·USA Boxing 콜로라도 대회 날짜·장소",
+    "url": "https://www.goldenglovesusa.org/",
+    "sport": "Boxing",
+    "weekdays": [
+     0
+    ]
+   },
+   {
+    "id": "tkd-karate",
+    "name": "콜로라도 태권도·가라테 대회",
+    "look": "USA Taekwondo 콜로라도 주 대회·AAU 태권도·콜로라도 가라테 오픈 등 관람 가능한 대회",
+    "url": "https://www.usatkd.org/",
+    "sport": "Taekwondo",
+    "weekdays": [
+     0
+    ]
+   }
+  ]
+ }
 }

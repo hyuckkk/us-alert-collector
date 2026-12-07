@@ -25,6 +25,14 @@
 39.67695,
 -105.02651
 ],
+"adams state, 97 stadium dr, alamosa, co 81101|alamosa": [
+37.48075,
+-105.88026
+],
+"af academy cadet gym, 2169 field house dr, usafa, co 80640|usafa": [
+39.04173,
+-104.8433
+],
 "air force academy (usafa)|colorado springs": [
 38.99124,
 -104.85883
@@ -78,6 +86,10 @@
 39.81627,
 -105.08525
 ],
+"arvada west high school, 11595 allendale drive, arvada, co 80004|arvada": [
+39.81058,
+-105.12607
+],
 "arvada west high school|": [
 39.81058,
 -105.12607
@@ -85,6 +97,10 @@
 "arvada, co, apex ice arena|": [
 39.80055,
 -105.08116
+],
+"arvada, co|arvada": [
+39.79909,
+-105.11796
 ],
 "aurora central high school|": [
 39.73213,
@@ -101,6 +117,10 @@
 "ball arena|denver": [
 39.74868,
 -105.00754
+],
+"bear creek high school, 9800 w dartmouth pl, lakewood, co 80227|lakewood": [
+39.65874,
+-105.10869
 ],
 "bear creek high school|": [
 39.65874,
@@ -198,6 +218,10 @@
 45.67943,
 -111.04405
 ],
+"brighton high school, 270 s 8th ave, brighton, co 80601|brighton": [
+39.9818,
+-104.81044
+],
 "brighton high school|": [
 39.9818,
 -104.81044
@@ -243,6 +267,10 @@
 34.97898,
 -101.92819
 ],
+"castle rock, colorado|castle rock": [
+39.36548,
+-104.85495
+],
 "centaurus high school|": [
 39.98534,
 -105.11158
@@ -250,6 +278,10 @@
 "central high school - grand junction|": [
 39.08686,
 -108.47191
+],
+"chaparral hs, 15655 brookstone dr, parker, co 80134|parker": [
+39.54119,
+-104.80759
 ],
 "chapel hill, nc|": [
 39.98977,
@@ -259,10 +291,22 @@
 32.7964,
 -79.96118
 ],
+"chatfield senior high school, 7227 s simms st, littleton, co 80127|littleton": [
+39.61332,
+-105.01665
+],
 "chatfield senior high school|": null,
+"cherokee trails hs, 25901 e arapahoe rd, aurora, co 80016|aurora": [
+39.59233,
+-104.6826
+],
 "cheyenne east high school|": [
 41.14754,
 -104.777
+],
+"cheyenne mt hs, 1200 cresta rd, colorado springs, co 80906|colorado springs": [
+38.80294,
+-104.85717
 ],
 "clune arena, usafa|colorado springs": [
 38.99124,
@@ -283,6 +327,10 @@
 "clune arena|usafa, co": [
 39.01407,
 -104.88361
+],
+"cobank arena, denver|denver": [
+39.73924,
+-104.98486
 ],
 "colorado christian|lakewood": [
 39.71236,
@@ -321,6 +369,10 @@
 -105.07549
 ],
 "conifer high school|": [
+39.52815,
+-105.31427
+],
+"conifer hs, 10441 county hwy 73, conifer, co 80433|conifer": [
 39.52815,
 -105.31427
 ],
@@ -364,6 +416,11 @@
 39.74162,
 -104.9558
 ],
+"denver fencing center denver, co|denver": [
+39.73924,
+-104.98486
+],
+"denver fencing center denver, co|denver fencing center denver": null,
 "denver north high school|": [
 39.76038,
 -105.02182
@@ -412,6 +469,14 @@
 39.73924,
 -104.98486
 ],
+"denver, co|denver": [
+39.78807,
+-104.9656
+],
+"douglas county event center, 500 fairgrounds rd, castle rock, co 80104|castle rock": [
+39.36324,
+-104.85643
+],
 "douglas county high school|": [
 39.38967,
 -104.85687
@@ -427,6 +492,14 @@
 -104.78039
 ],
 "dsst: montview high school|": null,
+"dumont, co 80436|dumont": [
+39.76472,
+-105.59981
+],
+"durango, co|durango": [
+37.27695,
+-107.8766
+],
 "durham, nc|": [
 35.93883,
 -78.96831
@@ -609,6 +682,10 @@
 40.0861,
 -105.93946
 ],
+"grandview high school, 20500 e arapahoe rd., aurora, co 80016|aurora": [
+39.59155,
+-104.74733
+],
 "greeley central high school|": [
 40.41495,
 -104.70342
@@ -777,6 +854,14 @@
 39.94551,
 -105.02181
 ],
+"legend high school, 22219 hilltop rd, parker, co 80138|parker": [
+39.48998,
+-104.72859
+],
+"lewis palmer hs, 1300 higby rd, monument, co 80132|monument": [
+39.08019,
+-104.85449
+],
 "lewis-palmer high school|": [
 39.08019,
 -104.85449
@@ -854,6 +939,10 @@
 -105.09322
 ],
 "monarch high school|": [
+39.95192,
+-105.14182
+],
+"monarch hs, 329 campus dr, louisville, co 80027|louisville": [
 39.95192,
 -105.14182
 ],
@@ -1013,6 +1102,18 @@
 39.916,
 -104.84096
 ],
+"pueblo central hs, 216 e orman ave, pueblo, co 81004|pueblo": [
+38.25342,
+-104.62377
+],
+"pueblo east high school, 1521 constitution rd, pueblo, co 81001|pueblo": [
+38.28808,
+-104.5793
+],
+"pueblo east hs, 1521 constitution rd, pueblo, co 81001|pueblo": [
+38.28808,
+-104.5793
+],
 "pueblo, colo. , csup thunderbowl|": [
 38.264,
 -104.61419
@@ -1050,6 +1151,10 @@
 39.50826,
 -119.79786
 ],
+"riverdale ridge high school, 13380 yosemite street, thornton, co 80602|thornton": [
+39.94026,
+-104.8825
+],
 "riverdale ridge high school|": [
 39.93943,
 -104.88191
@@ -1061,6 +1166,10 @@
 "rocky mountain high school|": [
 40.54858,
 -105.09923
+],
+"rodeo convention center, westminster|westminster": [
+39.83665,
+-105.0372
 ],
 "roosevelt high school|": [
 40.32635,
@@ -1110,6 +1219,10 @@
 "severance high school|": [
 40.50281,
 -104.85566
+],
+"severance hs, 1200 hidden valley pkwy, severance, co 80550|severance": [
+40.50307,
+-104.85313
 ],
 "shadow ridge middle school, thornton|thornton": [
 39.92244,
@@ -1357,6 +1470,10 @@
 39.9409,
 -105.02025
 ],
+"westminster high school, 6933 raleigh st, westminster, co 80030|westminster": [
+39.824,
+-105.04155
+],
 "westminster high school, 6933 raleigh st|westminster": [
 39.82206,
 -105.04185
@@ -1364,6 +1481,10 @@
 "westminster high school|": [
 39.82206,
 -105.04185
+],
+"westminster, co|westminster": [
+39.85887,
+-105.07529
 ],
 "wheat ridge high school|": [
 39.76415,
