@@ -175,6 +175,15 @@ export async function schoolFeed(env, fetcher = fetch) {
     return { games: [], error: String(e && e.message || e).slice(0, 120) };
   }
 }
+// 대회형 종목: 여러 학교가 한 대회에 같이 나온다 → 제목은 대회 이름, 같은 날·같은 대회는 한 줄로 합친다.
+const MEET = /^(육상|크로스컨트리|스키|골프)/;
+function trackKind(raw, level, date) {
+  // 실내/실외가 원문에 있으면 그대로. 없으면 대학은 NCAA 실내 시즌(12월~3월 중순), 고교 육상은 봄 실외(CHSAA)로 본다.
+  if (/indoor/i.test(raw)) return "육상(실내)";
+  if (/outdoor/i.test(raw)) return "육상(실외)";
+  const m = Number(date.slice(5, 7)), d = Number(date.slice(8, 10));
+  return level === "university" && (m === 12 || m <= 2 || (m === 3 && d < 15)) ? "육상(실내)" : "육상(실외)";
+}
 export function feedAsCalendar(g) {
   const level = /^(elementary|middle|high|university|minor|pro)$/.test(g.level) ? g.level : "high";
   const team = s(g.team_level, 60);
@@ -187,9 +196,17 @@ export function feedAsCalendar(g) {
     date: g.date,
     end_date: DATE_RE.test(String(g.end_date || "")) ? g.end_date : g.date,
     grade: level,
-    sport: sportName(e),
-    title: `${home} vs ${away}${sportRaw ? " · " + sportRaw : ""}${team ? " " + team : ""}`,
+    ...(() => {
+      let sport = sportName(e);
+      if (sport === "육상") sport = trackKind(sportRaw + " " + team, level, String(g.date));
+      if (!MEET.test(sport)) return { sport, title: `${home} vs ${away}${sportRaw ? " · " + sportRaw : ""}${team ? " " + team : ""}`, meet: "" };
+      const generic = !away || /^(대회|day \w+|tbd.*)$/i.test(away) || /high school|middle school|^stem/i.test(away) && g.source === "arbiter";
+      const place = g.source === "arbiter" ? home : (s(g.location, 120) || home);
+      const meet = generic ? `${place} ${sport} 대회${/^day/i.test(away) ? " (" + away.replace(/day one/i, "1일차").replace(/day two/i, "2일차").replace(/day three/i, "3일차") + ")" : ""}` : away;
+      return { sport, title: `🏟️ ${meet} · ${sport}`, meet };
+    })(),
     home, away,
+    timetable: /^https:\/\//.test(String(g.timetable || "")) ? s(g.timetable, 500) : "",
     time: s(g.time, 40) || "시간 미확인",
     location: s(g.location) || s(g.school) || "장소 미확인",
     city: s(g.city, 60),
@@ -229,9 +246,18 @@ export async function sportsEvents(env, url) {
     events.push(rec);
   }
   // 초·중·고 경기: 맥북이 매일 GoFan(고교)·Adams 12 학교 달력(중학)·CSAL 가톨릭 리그(3~8학년)를 읽어 sports-feed/games.json 에 올린다.
+  const meets = new Map();
   for (const g of feed.games) {
     if (!g.date || g.date < start + "-01" || g.date >= end) continue;
     const rec = feedAsCalendar(g);
+    if (rec.meet) {
+      const mk = [rec.date, rec.sport, rec.meet.toLowerCase().replace(/\([^)]*\)/g, " ").replace(/[^a-z0-9가-힣]+/g, " ").trim()].join("|");
+      const team = s(g.school, 60);
+      if (meets.has(mk)) { const m = meets.get(mk); if (team && !m.teams.includes(team)) m.teams.push(team); if (!m.timetable && rec.timetable) m.timetable = rec.timetable; continue; }
+      rec.teams = team ? [team] : [];
+      meets.set(mk, rec); events.push(rec);
+      continue;
+    }
     const key = [rec.date, rec.title.toLowerCase(), rec.location.toLowerCase()].join("|");
     const pair = [rec.date, ...[rec.home, rec.away].map((x) => x.toLowerCase()).sort(), rec.sport].join("|");
     if (seen.has(key) || seen.has(pair)) continue;
@@ -239,8 +265,7 @@ export async function sportsEvents(env, url) {
     events.push(rec);
   }
   const far = await farVenues(env);
-  const near = far.size ? events.filter((e) => !far.has(venueKey(e.location, e.city))) : events;
-  events.length = 0; events.push(...near);
+  if (far.size) { const near = events.filter((e) => !far.has(venueKey(e.location, e.city))); events.length = 0; events.push(...near); }
   events.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
   const geo = await venues(env);
   for (const e of events) { const c = geo[venueKey(e.location, e.city)]; if (Array.isArray(c) && c.length === 2) { e.lat = c[0]; e.lng = c[1]; } }
@@ -303,7 +328,8 @@ function paintList(items){var root=node("details");root.replaceChildren();var x=
  body.appendChild(el("strong","",v.title));body.appendChild(el("p","",v.date+" · "+v.time+" · "+v.location));card.appendChild(body);
  card.appendChild(el("span","tag "+v.price,({free:"무료",paid:"유료",unknown:"요금 미확인"})[v.price]));card.onclick=function(){show(v)};card.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();show(v)}};root.appendChild(card)})}
 function show(v){var body=node("modal-body");body.replaceChildren();body.appendChild(el("div","eyebrow",v.sport));body.appendChild(el("h3","",v.title));
- var dl=el("dl");[["대진",v.home&&v.away?v.home+" vs "+v.away:"공식 제목에서 상대팀 미확인"],["날짜",v.date],["시간",v.time],["장소",v.location],["구분",({elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",unknown:"미분류"})[v.grade]],["입장료",v.cost],["주최",v.org||"미확인"],["검증",v.verification]].forEach(function(a){dl.appendChild(el("dt","",a[0]));dl.appendChild(el("dd","",a[1]))});body.appendChild(dl);
+ var dl=el("dl");[v.meet?["대회",v.meet+(v.teams&&v.teams.length?" (참가: "+v.teams.join(", ")+")":"")]:["대진",v.home&&v.away?v.home+" vs "+v.away:"공식 제목에서 상대팀 미확인"],["날짜",v.date],["시간",v.time],["장소",v.location],["구분",({elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",unknown:"미분류"})[v.grade]],["입장료",v.cost],["주최",v.org||"미확인"],["검증",v.verification]].forEach(function(a){dl.appendChild(el("dt","",a[0]));dl.appendChild(el("dd","",a[1]))});body.appendChild(dl);
+ if(v.meet){var tt=el("p","subtitle");if(v.timetable){var ta=el("a","","⏱️ 종목별 시간표 보기");ta.href=v.timetable;ta.target="_blank";ta.rel="noopener noreferrer";tt.appendChild(ta)}else{tt.textContent="⏱️ 종목별 시간표는 보통 대회 며칠 전에 공개됩니다. 대회 1주 전부터 찾아 여기에 링크를 붙입니다."}body.appendChild(tt)}
  var place=(v.location&&!/미확인/.test(v.location))?v.location:(v.home||v.org||"");if(place){var q=place+(/,\s*(CO|Colorado)\b/i.test(place)?"":", Colorado");var f=el("iframe","map");f.src="https://maps.google.com/maps?q="+encodeURIComponent(q)+"&z=14&output=embed";f.loading="lazy";f.title="경기 장소 지도";f.setAttribute("referrerpolicy","no-referrer-when-downgrade");body.appendChild(f);var act=el("div","pop-act");var g1=el("a","to-place btn1","📍 구글지도에서 보기");var g2=el("a","to-dir btn2","🚗 길찾기");[g1,g2].forEach(function(a){a.target="_blank";a.rel="noopener noreferrer";act.appendChild(a)});body.appendChild(act);linkPlace(body,{location:place,lat:v.lat,lng:v.lng})}
  var link=node("official");link.href=v.url||"#";link.hidden=!v.url;node("modal").showModal()}
 var gmap=null,glayer=null,COLORS={elementary:"#e8833a",middle:"#8e44ad",high:"#2c6fd1",university:"#2e9e5b",minor:"#d4a017",pro:"#c0392b",unknown:"#7f8c8d"},GL={elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",unknown:"미분류"};
