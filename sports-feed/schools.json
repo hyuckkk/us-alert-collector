@@ -1,50 +1,6 @@
 {
  "version": 2,
  "note": "집(북쪽 Westminster, 120th Ave 근처, Adams 12 학군) 가까운 학교 경기. 맥북 ~/work/scripts/aside_sports.py 가 매일 읽어 games.json 을 만든다. 2026-11-23 기준.",
- "gofan_high": [
-  {
-   "id": "mountain-range",
-   "name": "Mountain Range High School",
-   "level": "high",
-   "city": "Westminster",
-   "url": "https://gofan.co/app/school/CO68951"
-  },
-  {
-   "id": "legacy",
-   "name": "Legacy High School",
-   "level": "high",
-   "city": "Broomfield",
-   "url": "https://gofan.co/app/school/CO68954"
-  },
-  {
-   "id": "northglenn",
-   "name": "Northglenn High School",
-   "level": "high",
-   "city": "Northglenn",
-   "url": "https://gofan.co/app/school/CO11707"
-  },
-  {
-   "id": "thornton",
-   "name": "Thornton High School",
-   "level": "high",
-   "city": "Thornton",
-   "url": "https://gofan.co/app/school/CO5346"
-  },
-  {
-   "id": "standley-lake",
-   "name": "Standley Lake High School",
-   "level": "high",
-   "city": "Westminster",
-   "url": "https://gofan.co/app/school/CO16384"
-  },
-  {
-   "id": "horizon",
-   "name": "Horizon High School",
-   "level": "high",
-   "city": "Thornton",
-   "url": "https://gofan.co/app/school/CO16331"
-  }
- ],
  "calendar_middle": [
   {
    "id": "silver-hills-ms",
@@ -186,6 +142,270 @@
    "venue": "Future Legends Complex",
    "city": "Windsor",
    "level": "minor"
+  },
+  {
+   "id": "nwss-rodeo",
+   "name": "National Western Stock Show Rodeo",
+   "league": "프로 로데오(PRCA)",
+   "sport": "Rodeo",
+   "url": "https://nationalwestern.com/",
+   "venue": "",
+   "city": "Denver",
+   "level": "minor",
+   "grade": "pro"
+  },
+  {
+   "id": "outlaws",
+   "name": "Denver Outlaws",
+   "league": "PLL(야외 라크로스)",
+   "sport": "Lacrosse",
+   "url": "https://premierlacrosseleague.com/teams/outlaws",
+   "venue": "",
+   "city": "",
+   "level": "minor",
+   "grade": "pro"
+  },
+  {
+   "id": "colorado-summit",
+   "name": "Colorado Summit",
+   "league": "UFA(프로 얼티밋)",
+   "sport": "Ultimate",
+   "url": "https://watchufa.com/summit/schedule",
+   "venue": "",
+   "city": "",
+   "level": "minor",
+   "grade": "pro"
+  }
+ ],
+ "gofan_high_disabled": [
+  {
+   "id": "mountain-range",
+   "name": "Mountain Range High School",
+   "level": "high",
+   "city": "Westminster",
+   "url": "https://gofan.co/app/school/CO68951"
+  },
+  {
+   "id": "legacy",
+   "name": "Legacy High School",
+   "level": "high",
+   "city": "Broomfield",
+   "url": "https://gofan.co/app/school/CO68954"
+  },
+  {
+   "id": "northglenn",
+   "name": "Northglenn High School",
+   "level": "high",
+   "city": "Northglenn",
+   "url": "https://gofan.co/app/school/CO11707"
+  },
+  {
+   "id": "thornton",
+   "name": "Thornton High School",
+   "level": "high",
+   "city": "Thornton",
+   "url": "https://gofan.co/app/school/CO5346"
+  },
+  {
+   "id": "standley-lake",
+   "name": "Standley Lake High School",
+   "level": "high",
+   "city": "Westminster",
+   "url": "https://gofan.co/app/school/CO16384"
+  },
+  {
+   "id": "horizon",
+   "name": "Horizon High School",
+   "level": "high",
+   "city": "Thornton",
+   "url": "https://gofan.co/app/school/CO16331"
+  }
+ ],
+ "arbiter_note": "ArbiterLive 학교 일정(전 종목·육상 대회 포함). POST https://arbiterlive.com/School/GetEventsByEntity/ entityId·startDate·endDate. 고교는 Varsity만(달력이 넘치지 않게), 중학교는 전부. 2026-12-07.",
+ "arbiter": [
+  {
+   "id": "mountain-range",
+   "name": "Mountain Range High School",
+   "level": "high",
+   "entity": 32438,
+   "address": "12500 Huron St",
+   "city": "Westminster"
+  },
+  {
+   "id": "legacy",
+   "name": "Legacy High School",
+   "level": "high",
+   "entity": 12619,
+   "address": "2701 W 136th Ave",
+   "city": "Broomfield"
+  },
+  {
+   "id": "northglenn",
+   "name": "Northglenn High School",
+   "level": "high",
+   "entity": 16506,
+   "address": "601 W 100th Pl",
+   "city": "Northglenn"
+  },
+  {
+   "id": "thornton",
+   "name": "Thornton High School",
+   "level": "high",
+   "entity": 23393,
+   "address": "9351 Washington St",
+   "city": "Thornton"
+  },
+  {
+   "id": "standley-lake",
+   "name": "Standley Lake High School",
+   "level": "high",
+   "entity": 22440,
+   "address": "9300 W 104th Ave",
+   "city": "Westminster"
+  },
+  {
+   "id": "horizon",
+   "name": "Horizon High School",
+   "level": "high",
+   "entity": 10478,
+   "address": "5321 E 136th Ave",
+   "city": "Thornton"
+  },
+  {
+   "id": "westminster-hs",
+   "name": "Westminster High School",
+   "level": "high",
+   "entity": 25530,
+   "address": "6933 Raleigh St",
+   "city": "Westminster"
+  },
+  {
+   "id": "broomfield-hs",
+   "name": "Broomfield High School",
+   "level": "high",
+   "entity": 2571,
+   "address": "1 Eagle Way",
+   "city": "Broomfield"
+  },
+  {
+   "id": "holy-family",
+   "name": "Holy Family High School",
+   "level": "high",
+   "entity": 10313,
+   "address": "5195 W 144th Ave",
+   "city": "Broomfield"
+  },
+  {
+   "id": "silver-hills-ms-arb",
+   "name": "Silver Hills Middle School",
+   "level": "middle",
+   "entity": 47482,
+   "address": "12400 Huron St",
+   "city": "Northglenn"
+  },
+  {
+   "id": "westlake-ms-arb",
+   "name": "Westlake Middle School",
+   "level": "middle",
+   "entity": 32324,
+   "address": "2800 W 135th Ave",
+   "city": "Broomfield"
+  },
+  {
+   "id": "shadow-ridge-ms-arb",
+   "name": "Shadow Ridge Middle School",
+   "level": "middle",
+   "entity": 47481,
+   "address": "12551 Holly St",
+   "city": "Thornton"
+  },
+  {
+   "id": "rocky-top-ms-arb",
+   "name": "Rocky Top Middle School",
+   "level": "middle",
+   "entity": 47480,
+   "address": "14150 York St",
+   "city": "Thornton"
+  },
+  {
+   "id": "century-ms-arb",
+   "name": "Century Middle School",
+   "level": "middle",
+   "entity": 47478,
+   "address": "13000 Lafayette St",
+   "city": "Thornton"
+  },
+  {
+   "id": "northglenn-ms-arb",
+   "name": "Northglenn Middle School",
+   "level": "middle",
+   "entity": 47479,
+   "address": "1123 Muriel Dr",
+   "city": "Northglenn"
+  },
+  {
+   "id": "stem-lab-arb",
+   "name": "STEM Lab",
+   "level": "middle",
+   "entity": 47488,
+   "address": "11700 Irma Dr",
+   "city": "Northglenn"
+  }
+ ],
+ "sidearm_note": "대학 공식 체육 달력(Sidearm ICS) 전 종목. 원정([A]·at·@)은 빼고, 거리는 far.json 으로 거른다. DB(collector)의 같은 학교 출처는 worker 가 replaces 로 건너뛴다.",
+ "sidearm": [
+  {
+   "id": "cu",
+   "name": "CU Boulder",
+   "url": "https://cubuffs.com/calendar.ashx/calendar.ics",
+   "city": "Boulder",
+   "replaces": "cu-athletics-ics"
+  },
+  {
+   "id": "du",
+   "name": "University of Denver",
+   "url": "https://denverpioneers.com/calendar.ashx/calendar.ics",
+   "city": "Denver",
+   "replaces": "du-athletics-ics"
+  },
+  {
+   "id": "csu",
+   "name": "Colorado State",
+   "url": "https://csurams.com/calendar.ashx/calendar.ics",
+   "city": "Fort Collins",
+   "replaces": "csu-athletics-ics"
+  },
+  {
+   "id": "mines",
+   "name": "Colorado School of Mines",
+   "url": "https://minesathletics.com/calendar.ashx/calendar.ics",
+   "city": "Golden",
+   "replaces": "mines-athletics-ics"
+  },
+  {
+   "id": "afa",
+   "name": "Air Force Academy",
+   "url": "https://goairforcefalcons.com/calendar.ashx/calendar.ics",
+   "city": "USAFA",
+   "replaces": "afa-athletics-ics"
+  },
+  {
+   "id": "unc",
+   "name": "Northern Colorado",
+   "url": "https://uncbears.com/calendar.ashx/calendar.ics",
+   "city": "Greeley"
+  },
+  {
+   "id": "regis",
+   "name": "Regis University",
+   "url": "https://regisrangers.com/calendar.ashx/calendar.ics",
+   "city": "Denver"
+  },
+  {
+   "id": "ccu",
+   "name": "Colorado Christian",
+   "url": "https://ccucougars.com/calendar.ashx/calendar.ics",
+   "city": "Lakewood"
   }
  ]
 }

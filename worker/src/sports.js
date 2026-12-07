@@ -2,7 +2,7 @@ import { tg, claimNotice, isOwner, kvGet, kvSet } from "./common.js";
 
 // Read-only public school/club sports calendar. Do NOT export people, chat ids, or admin data.
 const ZONE = "America/Denver";
-const SPORTS = /\b(hockey|soccer|football|baseball|basketball|volleyball|softball|tennis|wrestling|lacrosse|rugby|gymnastics|swimming|water polo|field hockey|cross.country|track.and.field|futsal|badminton)\b|농구|배구|야구|축구|아이스하키|하키|풋볼|미식축구|레슬링|테니스|수영|체조|육상/i;
+const SPORTS = /\b(beach volleyball|field hockey|water polo|cross.country|track\s*(?:&|and)\s*field|indoor track|hockey|soccer|football|baseball|basketball|volleyball|softball|tennis|wrestling|lacrosse|rugby|gymnastics|swimming|diving|futsal|badminton|skiing|ski|golf|rifle|fencing|boxing|rodeo|bull riding|ultimate|cheer\w*|pom pon|spirit|triathlon|rowing|bowling|archery|equestrian|figure skating|speed skating|curling|track)\b|농구|배구|야구|축구|아이스하키|하키|풋볼|미식축구|레슬링|테니스|수영|체조|육상|스키|골프|사격|펜싱|복싱|로데오|라크로스/i;
 const VS = /\b(?:vs\.?|v\.|versus|against)\b|(?:\s+@\s+)|\s+대\s+|대항전/i;
 const ATHLETIC_SOURCE = /athlet|sport.?club|club.?sports|soccer|hockey|high.?school.?sport|school.?athlet|varsity|^cu-.*club/i;
 const UNIVERSITY = /cu-|boulder|university.of.denver|du-athlet|csu-|colorado.state|mines-|air.force|afa-|university|college|sport.?club/i;
@@ -43,9 +43,14 @@ function sportName(e) {
     rugby: "럭비", gymnastics: "체조", swimming: "수영",
     "water polo": "수구", "field hockey": "필드하키",
     "cross country": "크로스컨트리", "track and field": "육상",
-    futsal: "풋살", badminton: "배드민턴"
+    futsal: "풋살", badminton: "배드민턴", "beach volleyball": "비치발리볼", diving: "다이빙",
+    skiing: "스키", ski: "스키", golf: "골프", rifle: "사격", fencing: "펜싱", boxing: "복싱", rodeo: "로데오", "bull riding": "로데오",
+    ultimate: "얼티밋", "pom pon": "치어리딩", spirit: "치어리딩", triathlon: "철인3종", rowing: "조정", bowling: "볼링",
+    archery: "양궁", equestrian: "승마", "figure skating": "피겨스케이팅", "speed skating": "스피드스케이팅", curling: "컬링",
+    "track & field": "육상", "track and field": "육상", "indoor track": "육상", track: "육상"
   };
-  return names[word] || (m ? m[0] : "종목 미확인");
+  if (/^cheer/.test(word)) return "치어리딩";
+  return names[word] || names[word.replace(/\s*&\s*/, " & ")] || (m ? m[0] : (e.raw_sport || "종목 미확인"));
 }
 function costClass(raw) {
   const s = String(raw || "").trim();
@@ -164,17 +169,17 @@ export async function schoolFeed(env, fetcher = fetch) {
     const r = await fetcher(env.SCHOOL_FEED_URL || SCHOOL_FEED_URL, { cf: { cacheTtl: 900, cacheEverything: true } });
     if (!r.ok) return { games: [], error: `HTTP ${r.status}` };
     const d = await r.json();
-    const games = (Array.isArray(d.games) ? d.games : []).filter((g) => g && DATE_RE.test(String(g.date)) && g.home && g.away).slice(0, 3000);
-    return { games, updated: d.updated || null };
+    const games = (Array.isArray(d.games) ? d.games : []).filter((g) => g && DATE_RE.test(String(g.date)) && g.home && g.away).slice(0, 8000);
+    return { games, updated: d.updated || null, replaces: Array.isArray(d.replaces) ? d.replaces.map(String) : [] };
   } catch (e) {
     return { games: [], error: String(e && e.message || e).slice(0, 120) };
   }
 }
 export function feedAsCalendar(g) {
-  const level = /^(elementary|middle|high|minor|pro)$/.test(g.level) ? g.level : "high";
+  const level = /^(elementary|middle|high|university|minor|pro)$/.test(g.level) ? g.level : "high";
   const team = s(g.team_level, 60);
   const sportRaw = s(g.sport, 60);
-  const e = { title: sportRaw, tags: [] };
+  const e = { title: sportRaw, tags: [], raw_sport: sportRaw };
   const home = s(g.home, 80), away = s(g.away, 80);
   const url = /^https:\/\//.test(String(g.url || "")) ? s(g.url, 500) : "";
   return {
@@ -193,7 +198,7 @@ export function feedAsCalendar(g) {
     url,
     org: s(g.school, 120),
     source: s(g.source, 30) || "gofan",
-    verification: ({ gofan: "GoFan 학교 페이지", "school-calendar": "학교 공식 달력", csal: "CSAL 가톨릭 학교 리그 일정", espn: "ESPN 공식 일정(프로 1군)", team: "구단 공식 일정(프로 2군)" })[g.source] || "학교 공식 일정",
+    verification: ({ gofan: "GoFan 학교 페이지", "school-calendar": "학교 공식 달력", csal: "CSAL 가톨릭 학교 리그 일정", espn: "ESPN 공식 일정(프로 1군)", team: "구단 공식 일정", arbiter: "ArbiterLive 학교 공식 일정", sidearm: "대학 공식 체육 달력" })[g.source] || "학교 공식 일정",
     special: false
   };
 }
@@ -207,8 +212,12 @@ export async function sportsEvents(env, url) {
   const rows = (await env.DB.prepare(
     "SELECT event_key, data, source_id, url, start_date, last_changed FROM events WHERE start_date >= ? AND start_date < ? ORDER BY start_date, event_key LIMIT 3500"
   ).bind(start + "-01", end).all()).results || [];
+  // 학교·대학 전 종목은 맥북이 공식 달력(ArbiterLive·대학 ICS)에서 직접 받아 feed 에 넣는다 → 같은 출처의 DB 행은 건너뛴다.
+  const feed = await schoolFeed(env);
+  const replaced = new Set(feed.replaces || []);
   const events = [], seen = new Set();
   for (const r of rows) {
+    if (replaced.has(String(r.source_id || ""))) continue;
     let e;
     try { e = JSON.parse(r.data || "{}"); } catch { continue; }
     if (!isCalendarMatch(e, r.source_id)) continue;
@@ -220,7 +229,6 @@ export async function sportsEvents(env, url) {
     events.push(rec);
   }
   // 초·중·고 경기: 맥북이 매일 GoFan(고교)·Adams 12 학교 달력(중학)·CSAL 가톨릭 리그(3~8학년)를 읽어 sports-feed/games.json 에 올린다.
-  const feed = await schoolFeed(env);
   for (const g of feed.games) {
     if (!g.date || g.date < start + "-01" || g.date >= end) continue;
     const rec = feedAsCalendar(g);
@@ -256,7 +264,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-size:12px;font-weig
 <section class="filters" aria-label="경기 필터"><fieldset><legend>구분</legend><div class="chips" id="grades"></div></fieldset><fieldset><legend>종목</legend><div class="chips" id="sports"></div></fieldset><fieldset><legend>입장료</legend><div class="chips" id="prices"></div></fieldset></section>
 <div class="toolbar"><div><strong id="status">경기 자료 불러오는 중…</strong><div class="muted" id="source-note"></div></div><div class="nav"><button id="prev" aria-label="이전 달">‹</button><span id="period"></span><button id="next" aria-label="다음 달">›</button><button id="reset">이번 달</button></div></div>
 <div id="months" class="months"></div><section class="map-panel"><div class="map-head"><strong id="map-title">경기 장소 지도</strong><button id="locate" type="button">📍 내 위치 표시</button></div><div id="gmap"></div><p class="map-note" id="map-note"></p></section><section class="day-panel" id="details"><h3>날짜를 선택해 주세요</h3><p class="subtitle">달력의 날짜를 누르면 해당 경기의 팀·시각·장소를 볼 수 있습니다.</p></section>
-<p class="notice">* 공개된 공식 일정 중 경기로 식별할 수 있는 자료만 보여줍니다. 집에서 차로 약 1시간(북쪽 Fort Collins까지)·남쪽은 공군사관학교(1시간 20분)까지만 넣고, 그보다 먼 경기장은 뺍니다. 프로 1군(브롱코스·너기츠·애벌랜치·로키스·래피즈·Denver Summit·매머드)은 ESPN 공식 일정, 프로 2군(Colorado Eagles 하키·Rapids 2 축구·Northern Colorado Owlz 야구)은 구단 공식 일정의 홈경기입니다. 초·중·고 경기는 북쪽 Westminster 근처 학교의 홈경기입니다: 고교 GoFan, 중학 Adams 12 학교 달력, 초등(3~6학년)·중학 CSAL 가톨릭 학교 리그(매일 갱신). 수집되지 않은 학교·종목은 빈 날짜로 보일 수 있습니다. 무료/유료가 확인되지 않은 경기는 ‘요금 미확인’으로 구분합니다. 경기 시간·장소·입장료는 변경될 수 있으므로 방문 전에 공식 링크를 확인해 주세요.</p>
+<p class="notice">* 공식 일정에 올라온 경기·대회를 전 종목으로 보여줍니다(농구·배구·야구·소프트볼·축구·하키·레슬링·수영·육상·테니스·골프·스키·체조·라크로스·사격·펜싱·복싱·치어리딩·로데오 등). 집에서 차로 약 1시간(북쪽 Fort Collins까지)·남쪽은 공군사관학교(1시간 20분)까지만 넣고, 그보다 먼 경기장은 뺍니다. 고교(대표팀 Varsity)·중학은 ArbiterLive 학교 공식 일정(홈·원정 장소 모두), 초등(3~6학년)·중학 일부는 CSAL 가톨릭 학교 리그와 Adams 12 학교 달력, 대학은 CU·DU·CSU·Mines·공군사관학교·UNC·Regis·CCU 공식 체육 달력, 프로 1군은 ESPN 공식 일정, 프로 2군·로데오 등은 구단·대회 공식 일정입니다(매일 갱신). 일정이 아직 안 올라온 종목·시즌은 빈 날짜로 보일 수 있습니다. 경기 시간·장소·입장료는 바뀔 수 있으니 방문 전에 공식 링크를 확인해 주세요.</p>
 </main><dialog id="modal"><div id="modal-body"></div><div class="actions"><button id="close">닫기</button><a id="official" target="_blank" rel="noopener noreferrer" href="#">공식 일정 확인 ↗</a></div></dialog><script>
 (function(){
 "use strict";
