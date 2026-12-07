@@ -1,63 +1,42 @@
 {
- "at": "2026-12-07T01:43:43+00:00",
+ "at": "2026-12-07T02:10:07+00:00",
  "user_agent": "Mozilla/5.0 (compatible; us-alert-collector/1.0; +https://github.com/hyuckkk/us-alert-collector)",
  "sources": [
   {
    "id": "westminster-calendar",
    "type": "rss",
    "url": "https://www.westminsterco.gov/RSSFeed.aspx?ModID=58&CID=All-calendar.xml",
-   "ok": true,
-   "status": 200,
-   "content_type": "text/xml",
-   "bytes": 10725,
-   "items": 12,
+   "ok": false,
+   "status": 429,
+   "content_type": "text/html",
+   "bytes": 8228,
+   "items": 0,
    "filtered": 0,
-   "error": null,
-   "seconds": 0.5,
+   "error": "HTTP 429",
+   "seconds": 0.1,
    "enabled": true,
    "retest": false,
-   "sample_titles": [
-    "Downtown Westminster Elf Search Scavenger Hunt",
-    "City Council Meeting and Post Meeting",
-    "CANCELED- Planning Commission Meeting"
-   ],
-   "sample_urls": [
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1785",
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1305",
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1461",
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1748",
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1570",
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1691",
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1786",
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1281"
-   ],
-   "snippet": "Westminster, CO - Calendar https://www.westminsterco.gov/Calendar.aspx Sun, 06 Dec 2026 18:43:43 -0700 Westminster, CO - Get the latest events en-us Downtown Westminster Elf Search Scavenger Hunt https://www.westminsterco.gov/Calendar.aspx?EID=1785 Tue, 24 Nov 2026 13:20:10 -0700 <strong>Event dates:</strong> December 7, 2026 - December 20, 2026<br><strong>Event Time: </strong>12:01 AM - 11:59 PM<br><strong>Location:</strong> <br>Westminster, CO 80031 December 7, 2026 - December 20, 2026 12:01 AM - 11:59 PM Westminster, CO 80031 https://www.westminsterco.gov/Calendar.aspx?EID=1785/639311268100"
+   "sample_titles": [],
+   "sample_urls": [],
+   "snippet": "Access denied | www.westminsterco.gov used Cloudflare to restrict access | www.westminsterco.gov | Cloudflare (function(){if(document.addEventListener&&window.XMLHttpRequest&&JSON&&JSON.stringify){var e=function(a){var c=document.getElementById(\"error-feedback-survey\"),d=document.getElementById(\"error-feedback-success\"),b=new XMLHttpRequest;a={event:\"feedback clicked\",properties:{errorCode: 1015 },helpful:a,version: 1 };b.open(\"POST\",\"https://sparrow.cloudflare.com/api/v1/event\");b.setRequestHeader(\"Content-Type\",\"application/json\");b.setRequestHeader(\"Sparrow-Source-Key\",\"c771f0e4b54944bebf42"
   },
   {
    "id": "westminster-news",
    "type": "rss",
    "url": "https://www.westminsterco.gov/RSSFeed.aspx?ModID=1&CID=All-newsflash.xml",
-   "ok": true,
-   "status": 200,
-   "content_type": "text/xml",
-   "bytes": 2434,
-   "items": 3,
+   "ok": false,
+   "status": 429,
+   "content_type": "text/html",
+   "bytes": 8228,
+   "items": 0,
    "filtered": 0,
-   "error": null,
-   "seconds": 0.4,
+   "error": "HTTP 429",
+   "seconds": 0.0,
    "enabled": true,
    "retest": false,
-   "sample_titles": [
-    "Snow Removal Guide",
-    "How to Support Neighbors During the Holidays",
-    "The Missing Piece: Exploring a Puzzle Paradise in Historic Westminster"
-   ],
-   "sample_urls": [
-    "https://westy.news/snow-removal-guide/",
-    "https://westy.news/hungree-app/",
-    "https://westy.news/missing-piece/"
-   ],
-   "snippet": "Westminster, CO - News Flash https://www.westminsterco.gov/CivicAlerts.aspx Sun, 06 Dec 2026 18:43:43 -0700 Westminster, CO - Get the latest news en-us Snow Removal Guide https://westy.news/snow-removal-guide/ Wed, 02 Dec 2026 17:00:10 -0700 Westminster prepares for winter storms by pre-treating and plowing more than 1,100 lane miles, prioritizing major roads, emergency facilities, schools, transit routes, and difficult areas. Residential streets receive service after accumulations exceed eig https://westy.news/snow-removal-guide//639318312100000000 How to Support Neighbors During the Holidays"
+   "sample_titles": [],
+   "sample_urls": [],
+   "snippet": "Access denied | www.westminsterco.gov used Cloudflare to restrict access | www.westminsterco.gov | Cloudflare (function(){if(document.addEventListener&&window.XMLHttpRequest&&JSON&&JSON.stringify){var e=function(a){var c=document.getElementById(\"error-feedback-survey\"),d=document.getElementById(\"error-feedback-success\"),b=new XMLHttpRequest;a={event:\"feedback clicked\",properties:{errorCode: 1015 },helpful:a,version: 1 };b.open(\"POST\",\"https://sparrow.cloudflare.com/api/v1/event\");b.setRequestHeader(\"Content-Type\",\"application/json\");b.setRequestHeader(\"Sparrow-Source-Key\",\"c771f0e4b54944bebf42"
   },
   {
    "id": "westminster-camps",
@@ -70,7 +49,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -92,7 +71,7 @@
    "items": 4,
    "filtered": 0,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 0.6,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -119,7 +98,7 @@
    "items": 51,
    "filtered": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -328,7 +307,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -372,7 +351,7 @@
    "items": 0,
    "filtered": 0,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [],
@@ -390,7 +369,7 @@
    "items": 18,
    "filtered": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -507,7 +486,7 @@
    "items": 67,
    "filtered": 212,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -525,7 +504,7 @@
     "https://admin.denverpioneers.com/calendar.aspx?game_id=16269&sport_id=2",
     "https://admin.denverpioneers.com/calendar.aspx?game_id=16092&sport_id=18"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:University of Denver Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_16218-admin.denverpioneers.com DTSTAMP:20261207T014350Z DTSTART;VALUE=DATE:20261106 DTEND;VALUE=DATE:20261108 LOCATION:Phoenix\\, Ariz. SUMMARY:[N] University of Denver Men's Tennis at Grand Canyon Hidden Duals DESCRIPTION:[N] University of Denver Men's Tennis at Grand Canyon Hidden Duals\\n\\n URL:https://admin.denverpioneers.com/calendar.aspx?game_id=16218&sport_id=9 PRIORITY:3 END:VEVENT BEGIN:VEVENT UID:vcal_16230-admin.denverpionee"
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:University of Denver Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_16218-admin.denverpioneers.com DTSTAMP:20261207T021012Z DTSTART;VALUE=DATE:20261106 DTEND;VALUE=DATE:20261108 LOCATION:Phoenix\\, Ariz. SUMMARY:[N] University of Denver Men's Tennis at Grand Canyon Hidden Duals DESCRIPTION:[N] University of Denver Men's Tennis at Grand Canyon Hidden Duals\\n\\n URL:https://admin.denverpioneers.com/calendar.aspx?game_id=16218&sport_id=9 PRIORITY:3 END:VEVENT BEGIN:VEVENT UID:vcal_16230-admin.denverpionee"
   },
   {
    "id": "space-launches",
@@ -538,7 +517,7 @@
    "items": 20,
    "filtered": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.1,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -569,7 +548,7 @@
    "items": 37,
    "filtered": 0,
    "error": null,
-   "seconds": 0.9,
+   "seconds": 0.8,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -600,7 +579,7 @@
    "items": 151,
    "filtered": 0,
    "error": null,
-   "seconds": 4.0,
+   "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -631,7 +610,7 @@
    "items": 29,
    "filtered": 0,
    "error": null,
-   "seconds": 0.8,
+   "seconds": 1.1,
    "enabled": false,
    "retest": true,
    "sample_titles": [
@@ -658,11 +637,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 138107,
+   "bytes": 138103,
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -684,7 +663,7 @@
    "items": 15,
    "filtered": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.1,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -715,7 +694,7 @@
    "items": 0,
    "filtered": 0,
    "error": "HTTP 404",
-   "seconds": 0.4,
+   "seconds": 0.1,
    "enabled": false,
    "retest": true,
    "sample_titles": [],
@@ -729,11 +708,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 912476,
+   "bytes": 912478,
    "items": 69,
    "filtered": 0,
    "error": null,
-   "seconds": 1.4,
+   "seconds": 1.8,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -751,7 +730,7 @@
     "https://jeffcolibrary.bibliocommons.com/events/search/index",
     "https://jeffcolibrary.bibliocommons.com/v2/events/69f3e7fd66c3387a9d087786"
    ],
-   "snippet": "dataLayer = [{\"bc.localBranch\":null,\"bc.product\":\"core\",\"bc.gaCrossDomainEnabled\":true,\"bc.cmsEnabled\":true,\"bc.language\":\"en-US\",\"bc.externalEventsGAId\":null,\"bc.libraryId\":132,\"bc.ga4MeasurementId\":\"G-TLER9C9ELE\",\"bc.version\":\"nerf18 Version 9.40.0@341eb776 Last updated 2026/12/03 14:50 Built 2026/12/02 22:10\",\"bc.gaCrossDomainNames\":[],\"bc.externalCoreGAId\":\"UA-104075346-2\",\"bc.externalGaId\":\"UA-104075346-2\",\"bc.siteId\":\"CO-JEFFERSON\",\"context\":{},\"bc.domain\":\"jeffcolibrary\",\"bc.cmsUrl\":\"https://jeffcolibrary.org\",\"bc.longName\":\"Jefferson County Public Library\",\"bc.allowGoogleAdFeatures\":fa"
+   "snippet": "dataLayer = [{\"bc.localBranch\":null,\"bc.product\":\"core\",\"bc.gaCrossDomainEnabled\":true,\"bc.cmsEnabled\":true,\"bc.language\":\"en-US\",\"bc.externalEventsGAId\":null,\"bc.libraryId\":132,\"bc.ga4MeasurementId\":\"G-TLER9C9ELE\",\"bc.version\":\"nerf15 Version 9.40.0@341eb776 Last updated 2026/12/03 14:42 Built 2026/12/02 22:10\",\"bc.gaCrossDomainNames\":[],\"bc.externalCoreGAId\":\"UA-104075346-2\",\"bc.externalGaId\":\"UA-104075346-2\",\"bc.siteId\":\"CO-JEFFERSON\",\"context\":{},\"bc.domain\":\"jeffcolibrary\",\"bc.cmsUrl\":\"https://jeffcolibrary.org\",\"bc.longName\":\"Jefferson County Public Library\",\"bc.allowGoogleAdFeatures\":fa"
   },
   {
    "id": "denver-library-html",
@@ -764,7 +743,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -786,7 +765,7 @@
    "items": 327,
    "filtered": 0,
    "error": null,
-   "seconds": 20.1,
+   "seconds": 6.7,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -817,7 +796,7 @@
    "items": 10,
    "filtered": 0,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 0.8,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -835,7 +814,7 @@
     "https://www.broomfield.org/Calendar.aspx?EID=11429",
     "https://www.broomfield.org/Calendar.aspx?EID=11192"
    ],
-   "snippet": "City and County of Broomfield, CO - Calendar https://www.broomfield.org/Calendar.aspx Sun, 06 Dec 2026 18:44:20 -0700 City and County of Broomfield, CO - Get the latest events en-us Council Meeting - 6 p.m. https://www.broomfield.org/Calendar.aspx?EID=11107 Thu, 03 Dec 2026 07:53:04 -0700 <strong>Event date:</strong> December 8, 2026 <br><strong>Event Time: </strong>06:00 PM - 10:00 PM<br><strong>Location:</strong> <br>One DesCombes Drive<br>Broomfield, CO 80020 December 8, 2026 06:00 PM - 10:00 PM One DesCombes DriveBroomfield, CO 80020 https://www.broomfield.org/Calendar.aspx?EID=11107/63931"
+   "snippet": "City and County of Broomfield, CO - Calendar https://www.broomfield.org/Calendar.aspx Sun, 06 Dec 2026 19:10:24 -0700 City and County of Broomfield, CO - Get the latest events en-us Council Meeting - 6 p.m. https://www.broomfield.org/Calendar.aspx?EID=11107 Thu, 03 Dec 2026 07:53:04 -0700 <strong>Event date:</strong> December 8, 2026 <br><strong>Event Time: </strong>06:00 PM - 10:00 PM<br><strong>Location:</strong> <br>One DesCombes Drive<br>Broomfield, CO 80020 December 8, 2026 06:00 PM - 10:00 PM One DesCombes DriveBroomfield, CO 80020 https://www.broomfield.org/Calendar.aspx?EID=11107/63931"
   },
   {
    "id": "arvada-calendar",
@@ -848,12 +827,12 @@
    "items": 0,
    "filtered": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [],
    "sample_urls": [],
-   "snippet": "Arvada, CO - Calendar https://www.arvadaco.gov/Calendar.aspx Sun, 06 Dec 2026 18:44:20 -0700 Arvada, CO - Get the latest events en-us"
+   "snippet": "Arvada, CO - Calendar https://www.arvadaco.gov/Calendar.aspx Sun, 06 Dec 2026 19:10:25 -0700 Arvada, CO - Get the latest events en-us"
   },
   {
    "id": "thornton-calendar",
@@ -866,7 +845,7 @@
    "items": 0,
    "filtered": 0,
    "error": "HTTP 404",
-   "seconds": 0.5,
+   "seconds": 0.3,
    "enabled": false,
    "retest": true,
    "sample_titles": [],
@@ -884,7 +863,7 @@
    "items": 46,
    "filtered": 196,
    "error": null,
-   "seconds": 1.2,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -902,7 +881,7 @@
     "https://admin.cubuffs.com/calendar.aspx?game_id=18026&sport_id=20",
     "https://admin.cubuffs.com/calendar.aspx?game_id=18138&sport_id=5"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_18183-admin.cubuffs.com DTSTAMP:20261207T014422Z DTSTART;VALUE=DATE:20261106 DTEND;VALUE=DATE:20261107 LOCATION:San Diego\\, Calif. SUMMARY:[N] Colorado Tennis vs Day 1 DESCRIPTION:[N] Colorado Tennis vs Day 1\\n NTS\\nStreaming Video: https://web.track.tennis/#/@814e3bdb-6c00-4add-989d-6ffebe247e07/@814e3bdb-6c00-4add-989d-6ffebe247e07/evt-uvcNc_2nNLg\\n URL:https://admin.cubuffs.com/calendar.aspx?game_id=18183&sport_id=10 PRIORITY:3 END:VEVENT BEG"
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_18183-admin.cubuffs.com DTSTAMP:20261207T021026Z DTSTART;VALUE=DATE:20261106 DTEND;VALUE=DATE:20261107 LOCATION:San Diego\\, Calif. SUMMARY:[N] Colorado Tennis vs Day 1 DESCRIPTION:[N] Colorado Tennis vs Day 1\\n NTS\\nStreaming Video: https://web.track.tennis/#/@814e3bdb-6c00-4add-989d-6ffebe247e07/@814e3bdb-6c00-4add-989d-6ffebe247e07/evt-uvcNc_2nNLg\\n URL:https://admin.cubuffs.com/calendar.aspx?game_id=18183&sport_id=10 PRIORITY:3 END:VEVENT BEG"
   },
   {
    "id": "csu-athletics-ics",
@@ -915,7 +894,7 @@
    "items": 60,
    "filtered": 146,
    "error": null,
-   "seconds": 1.1,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -933,7 +912,7 @@
     "https://admin.csurams.com/calendar.aspx?game_id=22217&sport_id=3",
     "https://admin.csurams.com/calendar.aspx?game_id=22101&sport_id=14"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado State University Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_22203-admin.csurams.com DTSTAMP:20261207T014423Z DTSTART;VALUE=DATE:20261106 DTEND;VALUE=DATE:20261107 LOCATION:San Diego\\, CA SUMMARY:Colorado State University Women's Tennis at San Diego State Fall Classic DESCRIPTION:Colorado State University Women's Tennis at San Diego State Fall Classic\\nStreaming Video: https://web.track.tennis/#/@814e3bdb-6c00-4add-989d-6ffebe247e07/@814e3bdb-6c00-4add-989d-6ffebe247e07/evt-uvcNc_2nNLg\\n "
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado State University Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_22203-admin.csurams.com DTSTAMP:20261207T021026Z DTSTART;VALUE=DATE:20261106 DTEND;VALUE=DATE:20261107 LOCATION:San Diego\\, CA SUMMARY:Colorado State University Women's Tennis at San Diego State Fall Classic DESCRIPTION:Colorado State University Women's Tennis at San Diego State Fall Classic\\nStreaming Video: https://web.track.tennis/#/@814e3bdb-6c00-4add-989d-6ffebe247e07/@814e3bdb-6c00-4add-989d-6ffebe247e07/evt-uvcNc_2nNLg\\n "
   },
   {
    "id": "mines-athletics-ics",
@@ -964,7 +943,7 @@
     "https://minesathletics.com/calendar.aspx?game_id=27581&sport_id=41",
     "https://minesathletics.com/calendar.aspx?game_id=27582&sport_id=41"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado School of Mines Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_26900-minesathletics.com DTSTAMP:20261207T014424Z DTSTART:20261107T010000Z DTEND:20261107T030000Z LOCATION:Golden\\, Colo., Lockridge Arena SUMMARY:[W] Colorado School of Mines Women's Volleyball vs Chadron State - Mines Volleyball Parent Night DESCRIPTION:[W] Colorado School of Mines Women's Volleyball vs Chadron State - Mines Volleyball Parent Night\\nW 3-0\\nStreaming Video: https://www.rmacnetwork.com/coschoolmines/\\nTickets: ht"
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado School of Mines Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_26900-minesathletics.com DTSTAMP:20261207T021026Z DTSTART:20261107T010000Z DTEND:20261107T030000Z LOCATION:Golden\\, Colo., Lockridge Arena SUMMARY:[W] Colorado School of Mines Women's Volleyball vs Chadron State - Mines Volleyball Parent Night DESCRIPTION:[W] Colorado School of Mines Women's Volleyball vs Chadron State - Mines Volleyball Parent Night\\nW 3-0\\nStreaming Video: https://www.rmacnetwork.com/coschoolmines/\\nTickets: ht"
   },
   {
    "id": "afa-athletics-ics",
@@ -977,7 +956,7 @@
    "items": 74,
    "filtered": 368,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -995,7 +974,7 @@
     "https://admin.goairforcefalcons.com/calendar.aspx?game_id=27174&sport_id=17",
     "https://admin.goairforcefalcons.com/calendar.aspx?game_id=24342&sport_id=9"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Air Force Academy Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_26466-admin.goairforcefalcons.com DTSTAMP:20261207T014424Z DTSTART:20261106T200000Z DTEND:20261106T213000Z LOCATION:San Jose\\, CA - SRAC Pool SUMMARY:[L] Air Force Academy Men's Water Polo at San Jose State DESCRIPTION:[L] Air Force Academy Men's Water Polo at San Jose State \\nL 14-18\\nTV: ESPN+\\nStreaming Video: https://www.espn.com/watch/catalog/a698f0a3-dcfc-4684-9ca2-3082a28111cc\\n URL:https://admin.goairforcefalcons.com/calendar.as"
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Air Force Academy Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_26466-admin.goairforcefalcons.com DTSTAMP:20261207T021027Z DTSTART:20261106T200000Z DTEND:20261106T213000Z LOCATION:San Jose\\, CA - SRAC Pool SUMMARY:[L] Air Force Academy Men's Water Polo at San Jose State DESCRIPTION:[L] Air Force Academy Men's Water Polo at San Jose State \\nL 14-18\\nTV: ESPN+\\nStreaming Video: https://www.espn.com/watch/catalog/a698f0a3-dcfc-4684-9ca2-3082a28111cc\\n URL:https://admin.goairforcefalcons.com/calendar.as"
   },
   {
    "id": "botanic-gardens",
@@ -1008,7 +987,7 @@
    "items": 8,
    "filtered": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1035,11 +1014,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 132929,
+   "bytes": 132911,
    "items": 16,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1070,7 +1049,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "enabled": false,
    "retest": true,
    "sample_titles": [
@@ -1123,7 +1102,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1145,7 +1124,7 @@
    "items": 8,
    "filtered": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.0,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1176,7 +1155,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 1.0,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1198,7 +1177,7 @@
    "items": 15,
    "filtered": 4,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1216,7 +1195,7 @@
     "https://www.brightonco.gov/Calendar.aspx?EID=6802",
     "https://www.brightonco.gov/1834/Breakfast-with-Santa"
    ],
-   "snippet": "Brighton, CO - Calendar https://www.brightonco.gov/Calendar.aspx Sun, 06 Dec 2026 18:44:27 -0700 Brighton, CO - Get the latest events en-us Narcan Training https://www.brightonco.gov/Calendar.aspx?EID=6740 Tue, 18 Aug 2026 11:40:02 -0700 <strong>Event date:</strong> December 6, 2026 <br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Location:</strong> <br>555 N.11th Avenue<br>Brighton, CO 80601<br><strong>Description:</strong><br>Be a part of this session and you will leave with an understanding of how to use Narcan when faced with someone who has experienced an opioid overdose. A"
+   "snippet": "Brighton, CO - Calendar https://www.brightonco.gov/Calendar.aspx Sun, 06 Dec 2026 19:10:29 -0700 Brighton, CO - Get the latest events en-us Narcan Training https://www.brightonco.gov/Calendar.aspx?EID=6740 Tue, 18 Aug 2026 11:40:02 -0700 <strong>Event date:</strong> December 6, 2026 <br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Location:</strong> <br>555 N.11th Avenue<br>Brighton, CO 80601<br><strong>Description:</strong><br>Be a part of this session and you will leave with an understanding of how to use Narcan when faced with someone who has experienced an opioid overdose. A"
   },
   {
    "id": "lafayette-rss",
@@ -1229,7 +1208,7 @@
    "items": 12,
    "filtered": 9,
    "error": null,
-   "seconds": 4.1,
+   "seconds": 0.8,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1247,7 +1226,7 @@
     "https://www.lafayetteco.gov/Calendar.aspx?EID=12278",
     "https://engage.lafayetteco.gov/ActivityRegistration/b155cd1e-745c-47a2-a92f-f4fa807d5ce1"
    ],
-   "snippet": "Lafayette, CO - Calendar https://www.lafayetteco.gov/Calendar.aspx Sun, 06 Dec 2026 18:44:29 -0700 Lafayette, CO - Get the latest events en-us Fall City-wide Street Sweeping https://www.lafayetteco.gov/Calendar.aspx?EID=11812 Wed, 04 Feb 2026 10:12:19 -0700 <strong>Event dates:</strong> October 19, 2026 - December 31, 2026<br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Location:</strong> <br>Lafayette, CO 80026 October 19, 2026 - December 31, 2026 12:00 AM - 11:59 PM Lafayette, CO 80026 https://www.lafayetteco.gov/Calendar.aspx?EID=11812/639058003390000000 Gathered by Open Stud"
+   "snippet": "Lafayette, CO - Calendar https://www.lafayetteco.gov/Calendar.aspx Sun, 06 Dec 2026 19:10:30 -0700 Lafayette, CO - Get the latest events en-us Fall City-wide Street Sweeping https://www.lafayetteco.gov/Calendar.aspx?EID=11812 Wed, 04 Feb 2026 10:12:19 -0700 <strong>Event dates:</strong> October 19, 2026 - December 31, 2026<br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Location:</strong> <br>Lafayette, CO 80026 October 19, 2026 - December 31, 2026 12:00 AM - 11:59 PM Lafayette, CO 80026 https://www.lafayetteco.gov/Calendar.aspx?EID=11812/639058003390000000 Gathered by Open Stud"
   },
   {
    "id": "erie-rss",
@@ -1271,7 +1250,7 @@
     "https://www.erieco.gov/Calendar.aspx?EID=5473",
     "https://www.erieco.gov/Calendar.aspx?EID=5530"
    ],
-   "snippet": "Erie, CO - Calendar https://www.erieco.gov/Calendar.aspx Sun, 06 Dec 2026 18:44:31 -0700 Erie, CO - Get the latest events en-us Neighborhood Meeting: Pedestrian Improvements Around Black Rock Elementary https://www.erieco.gov/Calendar.aspx?EID=5602 Mon, 30 Nov 2026 06:24:00 -0700 <strong>Event date:</strong> December 7, 2026 <br><strong>Event Time: </strong>06:00 PM - 08:00 PM<br><strong>Location:</strong> <br>Vista Ridge Community Center<br>2750 Vista Pkwy.,<br>Erie, CO 80516 December 7, 2026 06:00 PM - 08:00 PM Vista Ridge Community Center<br>2750 Vista Pkwy.,Erie, CO 80516 https://www.eriec"
+   "snippet": "Erie, CO - Calendar https://www.erieco.gov/Calendar.aspx Sun, 06 Dec 2026 19:10:30 -0700 Erie, CO - Get the latest events en-us Neighborhood Meeting: Pedestrian Improvements Around Black Rock Elementary https://www.erieco.gov/Calendar.aspx?EID=5602 Mon, 30 Nov 2026 06:24:00 -0700 <strong>Event date:</strong> December 7, 2026 <br><strong>Event Time: </strong>06:00 PM - 08:00 PM<br><strong>Location:</strong> <br>Vista Ridge Community Center<br>2750 Vista Pkwy.,<br>Erie, CO 80516 December 7, 2026 06:00 PM - 08:00 PM Vista Ridge Community Center<br>2750 Vista Pkwy.,Erie, CO 80516 https://www.eriec"
   },
   {
    "id": "firestone-rss",
@@ -1295,7 +1274,7 @@
     "https://www.firestoneco.gov/Calendar.aspx?EID=2664",
     "https://www.firestoneco.gov/Calendar.aspx?EID=2663"
    ],
-   "snippet": "Firestone, CO - Calendar https://www.firestoneco.gov/Calendar.aspx Sun, 06 Dec 2026 18:44:32 -0700 Firestone, CO - Get the latest events en-us Board of Trustees Special Meeting https://www.firestoneco.gov/Calendar.aspx?EID=2772 Fri, 04 Dec 2026 17:28:55 -0700 <strong>Event date:</strong> December 9, 2026 <br><strong>Event Time: </strong>05:30 PM - 11:59 PM<br><strong>Location:</strong> <br>9950 Park Ave<br>Firestone, CO 80504 December 9, 2026 05:30 PM - 11:59 PM 9950 Park AveFirestone, CO 80504 https://www.firestoneco.gov/Calendar.aspx?EID=2772/639320057350000000 Board of Trustees Work Session"
+   "snippet": "Firestone, CO - Calendar https://www.firestoneco.gov/Calendar.aspx Sun, 06 Dec 2026 19:10:31 -0700 Firestone, CO - Get the latest events en-us Board of Trustees Special Meeting https://www.firestoneco.gov/Calendar.aspx?EID=2772 Fri, 04 Dec 2026 17:28:55 -0700 <strong>Event date:</strong> December 9, 2026 <br><strong>Event Time: </strong>05:30 PM - 11:59 PM<br><strong>Location:</strong> <br>9950 Park Ave<br>Firestone, CO 80504 December 9, 2026 05:30 PM - 11:59 PM 9950 Park AveFirestone, CO 80504 https://www.firestoneco.gov/Calendar.aspx?EID=2772/639320057350000000 Board of Trustees Work Session"
   },
   {
    "id": "frederick-rss",
@@ -1308,12 +1287,12 @@
    "items": 0,
    "filtered": 8,
    "error": null,
-   "seconds": 0.9,
+   "seconds": 0.7,
    "enabled": true,
    "retest": false,
    "sample_titles": [],
    "sample_urls": [],
-   "snippet": "Frederick, CO - Calendar https://www.frederickco.gov/Calendar.aspx Sun, 06 Dec 2026 18:44:32 -0700 Frederick, CO - Get the latest events en-us Historic Preservation Committee Meeting https://www.frederickco.gov/Calendar.aspx?EID=4247 Fri, 30 Oct 2026 10:09:31 -0700 <strong>Event date:</strong> December 8, 2026 <br><strong>Event Time: </strong>02:30 PM - 03:30 PM December 8, 2026 02:30 PM - 03:30 PM https://www.frederickco.gov/Calendar.aspx?EID=4247/639289589710000000 Frederick Arts Committee https://www.frederickco.gov/Calendar.aspx?EID=4163 Fri, 04 Dec 2026 13:12:54 -0700 <strong>Event date:<"
+   "snippet": "Frederick, CO - Calendar https://www.frederickco.gov/Calendar.aspx Sun, 06 Dec 2026 19:10:31 -0700 Frederick, CO - Get the latest events en-us Historic Preservation Committee Meeting https://www.frederickco.gov/Calendar.aspx?EID=4247 Fri, 30 Oct 2026 10:09:31 -0700 <strong>Event date:</strong> December 8, 2026 <br><strong>Event Time: </strong>02:30 PM - 03:30 PM December 8, 2026 02:30 PM - 03:30 PM https://www.frederickco.gov/Calendar.aspx?EID=4247/639289589710000000 Frederick Arts Committee https://www.frederickco.gov/Calendar.aspx?EID=4163 Fri, 04 Dec 2026 13:12:54 -0700 <strong>Event date:<"
   },
   {
    "id": "dacono-rss",
@@ -1326,12 +1305,12 @@
    "items": 0,
    "filtered": 2,
    "error": null,
-   "seconds": 0.9,
+   "seconds": 0.6,
    "enabled": true,
    "retest": false,
    "sample_titles": [],
    "sample_urls": [],
-   "snippet": "City of Dacono - Calendar https://www.daconoco.gov/Calendar.aspx Sun, 06 Dec 2026 18:44:34 -0700 City of Dacono - Get the latest events en-us Planning and Zoning Commission Meeting https://www.daconoco.gov/Calendar.aspx?EID=2259 Thu, 03 Dec 2026 14:03:46 -0700 <strong>Event date:</strong> December 8, 2026 <br><strong>Event Time: </strong>06:00 PM - 11:59 PM<br><strong>Location:</strong> <br>512 Cherry Ave.<br>Bldg C<br>Dacono, CO 80514 December 8, 2026 06:00 PM - 11:59 PM 512 Cherry Ave.<br>Bldg CDacono, CO 80514 https://www.daconoco.gov/Calendar.aspx?EID=2259/639319070260000000 City Council M"
+   "snippet": "City of Dacono - Calendar https://www.daconoco.gov/Calendar.aspx Sun, 06 Dec 2026 19:10:32 -0700 City of Dacono - Get the latest events en-us Planning and Zoning Commission Meeting https://www.daconoco.gov/Calendar.aspx?EID=2259 Thu, 03 Dec 2026 14:03:46 -0700 <strong>Event date:</strong> December 8, 2026 <br><strong>Event Time: </strong>06:00 PM - 11:59 PM<br><strong>Location:</strong> <br>512 Cherry Ave.<br>Bldg C<br>Dacono, CO 80514 December 8, 2026 06:00 PM - 11:59 PM 512 Cherry Ave.<br>Bldg CDacono, CO 80514 https://www.daconoco.gov/Calendar.aspx?EID=2259/639319070260000000 City Council M"
   },
   {
    "id": "jeffco-rss",
@@ -1344,7 +1323,7 @@
    "items": 19,
    "filtered": 1,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 0.6,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1362,7 +1341,7 @@
     "https://www.jeffco.us/Calendar.aspx?EID=17017",
     "https://www.jeffco.us/Calendar.aspx?EID=17191"
    ],
-   "snippet": "Jefferson County, CO - Calendar https://www.jeffco.us/Calendar.aspx Sun, 06 Dec 2026 18:44:34 -0700 Jefferson County, CO - Get the latest events en-us Open for Visitors https://www.jeffco.us/Calendar.aspx?EID=17012 Mon, 09 Nov 2026 05:44:35 -0700 <strong>Event date:</strong> December 7, 2026 <br><strong>Event Time: </strong>08:00 AM - 04:00 PM<br><strong>Location:</strong> <br>Jefferson County, CO 80419<br><strong>Description:</strong><br>8:00 a.m. - 4:00 p.m. | Open for visitors and self-guided tours December 7, 2026 08:00 AM - 04:00 PM Jefferson County, CO 80419 https://www.jeffco.us/Calenda"
+   "snippet": "Jefferson County, CO - Calendar https://www.jeffco.us/Calendar.aspx Sun, 06 Dec 2026 19:10:33 -0700 Jefferson County, CO - Get the latest events en-us Open for Visitors https://www.jeffco.us/Calendar.aspx?EID=17012 Mon, 09 Nov 2026 05:44:35 -0700 <strong>Event date:</strong> December 7, 2026 <br><strong>Event Time: </strong>08:00 AM - 04:00 PM<br><strong>Location:</strong> <br>Jefferson County, CO 80419<br><strong>Description:</strong><br>8:00 a.m. - 4:00 p.m. | Open for visitors and self-guided tours December 7, 2026 08:00 AM - 04:00 PM Jefferson County, CO 80419 https://www.jeffco.us/Calenda"
   },
   {
    "id": "foothills-prd",
@@ -1375,7 +1354,7 @@
    "items": 4,
    "filtered": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1402,7 +1381,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1424,7 +1403,7 @@
    "items": 4,
    "filtered": 0,
    "error": null,
-   "seconds": 0.9,
+   "seconds": 0.8,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1451,7 +1430,7 @@
    "items": 6,
    "filtered": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1480,7 +1459,7 @@
    "items": 31,
    "filtered": 0,
    "error": null,
-   "seconds": 2.6,
+   "seconds": 2.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1507,11 +1486,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 233485,
+   "bytes": 192058,
    "items": 27,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1538,11 +1517,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 402399,
+   "bytes": 402431,
    "items": 91,
    "filtered": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 1.0,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1573,7 +1552,7 @@
    "items": 3,
    "filtered": 0,
    "error": null,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1615,7 +1594,7 @@
     "https://www.parkerco.gov/Calendar.aspx?EID=7177",
     "https://www.parkerco.gov/Calendar.aspx?EID=7178"
    ],
-   "snippet": "Town of Parker - Calendar https://www.parkerco.gov/Calendar.aspx Sun, 06 Dec 2026 18:44:40 -0700 Town of Parker - Get the latest events en-us Hometown Holiday Experience Weekend https://www.parkerco.gov/Calendar.aspx?EID=7168 Fri, 16 Oct 2026 15:32:09 -0700 <strong>Event dates:</strong> December 5, 2026 - December 6, 2026<br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Description:</strong><br>Celebrate the season during the Town of Parker's Hometown Holiday Experience, held weekends, Nov. 28 through Dec. 20 (Saturdays and Sundays) in Downtown Parker. December 5, 2026 - December"
+   "snippet": "Town of Parker - Calendar https://www.parkerco.gov/Calendar.aspx Sun, 06 Dec 2026 19:10:39 -0700 Town of Parker - Get the latest events en-us Hometown Holiday Experience Weekend https://www.parkerco.gov/Calendar.aspx?EID=7168 Fri, 16 Oct 2026 15:32:09 -0700 <strong>Event dates:</strong> December 5, 2026 - December 6, 2026<br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Description:</strong><br>Celebrate the season during the Town of Parker's Hometown Holiday Experience, held weekends, Nov. 28 through Dec. 20 (Saturdays and Sundays) in Downtown Parker. December 5, 2026 - December"
   },
   {
    "id": "greenwood-village-rss",
@@ -1628,7 +1607,7 @@
    "items": 3,
    "filtered": 4,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1641,7 +1620,7 @@
     "https://greenwoodvillage.com/Calendar.aspx?EID=6336",
     "https://greenwoodvillage.com/Calendar.aspx?EID=6274"
    ],
-   "snippet": "Greenwood Village - Calendar https://greenwoodvillage.com/Calendar.aspx Sun, 06 Dec 2026 18:44:41 -0700 Greenwood Village - Get the latest events en-us City Council Study Session and Regular Meeting https://greenwoodvillage.com/Calendar.aspx?EID=6038 Tue, 01 Apr 2025 09:14:34 -0700 <strong>Event date:</strong> December 7, 2026 <br><strong>Event Time: </strong>06:00 PM - 10:30 PM<br><strong>Location:</strong> <br>6060 S Quebec St<br>Greenwood Village, CO 80111 December 7, 2026 06:00 PM - 10:30 PM 6060 S Quebec StGreenwood Village, CO 80111 https://greenwoodvillage.com/Calendar.aspx?EID=6038/638"
+   "snippet": "Greenwood Village - Calendar https://greenwoodvillage.com/Calendar.aspx Sun, 06 Dec 2026 19:10:39 -0700 Greenwood Village - Get the latest events en-us City Council Study Session and Regular Meeting https://greenwoodvillage.com/Calendar.aspx?EID=6038 Tue, 01 Apr 2025 09:14:34 -0700 <strong>Event date:</strong> December 7, 2026 <br><strong>Event Time: </strong>06:00 PM - 10:30 PM<br><strong>Location:</strong> <br>6060 S Quebec St<br>Greenwood Village, CO 80111 December 7, 2026 06:00 PM - 10:30 PM 6060 S Quebec StGreenwood Village, CO 80111 https://greenwoodvillage.com/Calendar.aspx?EID=6038/638"
   },
   {
    "id": "windsor-rss",
@@ -1654,7 +1633,7 @@
    "items": 2,
    "filtered": 10,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 0.6,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1665,7 +1644,7 @@
     "https://www.windsorco.gov/Calendar.aspx?EID=8039",
     "https://www.windsorco.gov/Calendar.aspx?EID=7785"
    ],
-   "snippet": "Town of Windsor - Calendar https://www.windsorco.gov/Calendar.aspx Sun, 06 Dec 2026 18:44:41 -0700 Town of Windsor - Get the latest events en-us Water and Sewer Board https://www.windsorco.gov/Calendar.aspx?EID=7477 Thu, 16 Oct 2025 10:50:42 -0700 <strong>Event date:</strong> December 9, 2026 <br><strong>Event Time: </strong>07:30 AM - 08:30 AM December 9, 2026 07:30 AM - 08:30 AM https://www.windsorco.gov/Calendar.aspx?EID=7477/638962086420000000 Historic Preservation Commission https://www.windsorco.gov/Calendar.aspx?EID=7453 Wed, 15 Oct 2025 12:09:46 -0700 <strong>Event date:</strong> Decem"
+   "snippet": "Town of Windsor - Calendar https://www.windsorco.gov/Calendar.aspx Sun, 06 Dec 2026 19:10:40 -0700 Town of Windsor - Get the latest events en-us Water and Sewer Board https://www.windsorco.gov/Calendar.aspx?EID=7477 Thu, 16 Oct 2025 10:50:42 -0700 <strong>Event date:</strong> December 9, 2026 <br><strong>Event Time: </strong>07:30 AM - 08:30 AM December 9, 2026 07:30 AM - 08:30 AM https://www.windsorco.gov/Calendar.aspx?EID=7477/638962086420000000 Historic Preservation Commission https://www.windsorco.gov/Calendar.aspx?EID=7453 Wed, 15 Oct 2025 12:09:46 -0700 <strong>Event date:</strong> Decem"
   },
   {
    "id": "wings-museum-api",
@@ -1678,7 +1657,7 @@
    "items": 10,
    "filtered": 0,
    "error": null,
-   "seconds": 2.0,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1709,7 +1688,7 @@
    "items": 20,
    "filtered": 0,
    "error": null,
-   "seconds": 2.1,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1786,7 +1765,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
