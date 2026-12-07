@@ -152,7 +152,7 @@
    "venue": "Denver Coliseum",
    "city": "Denver",
    "level": "minor",
-   "grade": "pro",
+   "grade": "event",
    "accept_any": true
   },
   {
@@ -176,6 +176,58 @@
    "city": "",
    "level": "minor",
    "grade": "pro"
+  },
+  {
+   "id": "greeley-stampede",
+   "name": "Greeley Stampede",
+   "league": "여름 로데오 축제(PRCA)",
+   "sport": "Rodeo",
+   "url": "https://www.greeleystampede.org/",
+   "venue": "Island Grove Regional Park",
+   "city": "Greeley",
+   "level": "minor",
+   "grade": "event",
+   "accept_any": true,
+   "weekday": 0
+  },
+  {
+   "id": "larimer-fair",
+   "name": "Larimer County Fair & Rodeo",
+   "league": "카운티 축제·로데오",
+   "sport": "Rodeo",
+   "url": "https://www.larimercountyfair.org/",
+   "venue": "The Ranch Events Complex",
+   "city": "Loveland",
+   "level": "minor",
+   "grade": "event",
+   "accept_any": true,
+   "weekday": 0
+  },
+  {
+   "id": "adams-fair",
+   "name": "Adams County Fair",
+   "league": "카운티 축제(로데오·데몰리션 더비 등)",
+   "sport": "Rodeo",
+   "url": "https://www.adamscountyfair.com/",
+   "venue": "Adams County Regional Park",
+   "city": "Brighton",
+   "level": "minor",
+   "grade": "event",
+   "accept_any": true,
+   "weekday": 0
+  },
+  {
+   "id": "boulder-fair",
+   "name": "Boulder County Fair",
+   "league": "카운티 축제(로데오 등)",
+   "sport": "Rodeo",
+   "url": "https://www.bouldercountyfair.org/",
+   "venue": "Boulder County Fairgrounds",
+   "city": "Longmont",
+   "level": "minor",
+   "grade": "event",
+   "accept_any": true,
+   "weekday": 0
   }
  ],
  "gofan_high_disabled": [
