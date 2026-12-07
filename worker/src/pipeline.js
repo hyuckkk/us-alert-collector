@@ -665,8 +665,11 @@ export function eventNoticeGroup(d) {
   const park = /golden[\s-]*gate[\s-]*canyon|골든\s*게이트\s*캐(?:니언|년)/i.test(text);
   const tree = /christmas[\s-]*tree|크리스마스\s*트리/i.test(text);
   const permit = /cut(?:ting)?|draw|lotter|permit|벌목|벌채|추첨|허가/i.test(text);
-  const year = [d.start_date, d.end_date, d.deadline, d.registration_opens]
-    .find(x => /^20\d\d-/.test(String(x || "")))?.slice(0, 4);
+  // 시즌 연도: 크리스마스 트리 벌목은 11~12월 시즌이라 1~2월 날짜는 전년 시즌으로 본다
+  // (12월 말 시작 · 1월 초 마감처럼 해를 넘는 같은 모집이 둘로 갈리지 않게).
+  const date = [d.start_date, d.end_date, d.deadline, d.registration_opens]
+    .find(x => /^20\d\d-\d\d/.test(String(x || "")));
+  const year = date ? String(Number(date.slice(0, 4)) - (Number(date.slice(5, 7)) <= 2 ? 1 : 0)) : null;
   return park && tree && permit && year ? `cpw:golden-gate:christmas-tree:${year}` : null;
 }
 function noticeGroupClaimKey(chatId, d) {
