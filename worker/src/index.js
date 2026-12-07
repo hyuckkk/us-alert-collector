@@ -597,6 +597,8 @@ export default {
     if (p.startsWith("/rec/")) {
       if (!isRecRunner(env, request) && !isAdmin(env, request)) return json({ ok: false, error: "unauthorized" }, 401);
       if (p === "/rec/event-index" && request.method === "GET") return json(await pipeline.eventIndex(env));
+      // 맥북에서 소유자 본인의 경기 달력 개인 링크만 받아 오기(텔레그램을 못 열 때, 2026-12-07)
+      if (p === "/rec/sports-link" && request.method === "GET") return json({ ok: true, link: await sportsLink(env, url.origin, env.OWNER_CHAT_ID) });
       if (p === "/rec/candidates" && request.method === "GET") return json(await pipeline.reviewCandidates(env, "GET"));
       if (request.method !== "POST") return json({ ok: false, error: "not found" }, 404);
       let body = {};
