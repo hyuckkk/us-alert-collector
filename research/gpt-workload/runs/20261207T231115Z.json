@@ -1,0 +1,434 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "started_at_utc": "2026-12-07T23:11:15.209Z",
+  "finished_at_utc": "2026-12-07T23:14:35.919Z",
+  "search_requests": 41,
+  "queries": [
+    "Colorado 2027 airport open house airshow fly in free aircraft tours 2027 dates",
+    "Colorado 2027 free kids hands on engineering science festival summer 2027 registration",
+    "Colorado 2027 public military base open house air force academy special event summer 2027",
+    "Colorado 2027 national park special tour permit lottery summer 2027 reservation dates",
+    "Colorado 2027 family free outdoor skills festival fishing archery kids summer event",
+    "Colorado December 2026 free special facility tour open house Denver kids hands on December 2026",
+    "Colorado 2027 school university robot competition public free student festival July August 2027",
+    "Colorado 2027 steam train special shop tours railroad roundhouse open house summer 2027",
+    "Colorado 2027 mine rescue competition public tour dam power plant open house",
+    "Colorado 2027 model rocket launch public spectators Colorado summer 2027",
+    "Colorado 2027 \"free\" \"hands-on\" festival July August September 2027 Colorado",
+    "Colorado 2027 \"free\" \"open house\" airport railroad fire department July August September 2027",
+    "Colorado 2027 \"free\" \"kids\" \"July\" \"August\" festival hands on Colorado official",
+    "Colorado 2027 \"free\" \"tours\" historic mine festival July August Colorado",
+    "Colorado 2027 \"free\" \"demonstrations\" steam engine festival July August Colorado",
+    "Colorado 2027 \"free\" \"kids\" airshow fly-in balloon festival dates Colorado 2027",
+    "Colorado 2027 \"registration\" \"free\" kids camp summer Colorado nonprofit aviation STEM",
+    "Colorado 2027 \"free\" \"family\" outdoor festival July August Colorado parks recreation",
+    "Colorado 2027 \"free\" \"touch a truck\" July August Colorado city",
+    "Colorado 2027 \"free\" \"behind the scenes\" tour special public Denver Colorado",
+    "Colorado 2027 \"July\" \"August\" \"steam\" railroad special event museum 2027 Colorado",
+    "Colorado 2027 \"air show\" \"2027\" airport Colorado schedule airshow",
+    "Colorado 2027 \"Young Eagles\" flights registration Colorado 2027",
+    "Colorado 2027 \"family\" \"free\" \"camp\" Colorado summer 2027 scholarship outdoor",
+    "Colorado 2027 \"open house\" \"2027\" science lab public tour Colorado NIST NOAA NREL",
+    "Colorado 2027 \"festival\" \"July\" \"2027\" blacksmith mining burro Colorado official",
+    "Colorado 2027 \"kids\" \"free\" \"rodeo\" July August 2027 Colorado official",
+    "Denver Zoo December 2026 kids free admission adult price 2026 December",
+    "Denver International Sportsmen's Expo 2027 Denver youth fishing tank free coupon 2027",
+    "Westminster Colorado Denver Colorado Convention Center driving distance 80234 Denver zoo",
+    "EAA chapter 810 Colorado Young Eagles March 27 2027 airport",
+    "Westminster CO to Denver Zoo road distance miles",
+    "Westminster CO to Colorado Convention Center driving distance miles",
+    "Pueblo Wings and Wheels April 17 2027 museum official price",
+    "Colorado 2027 \"free\" \"hands-on\" \"December\" 2026 special event family public Denver discount",
+    "site:mychildsmuseum.org \"$2\" \"January\" 2027 Tuesday night Denver Children's Museum holiday special",
+    "site:mychildsmuseum.org discounts \"$2 Tuesday\" January 5 2027",
+    "Westminster Colorado Children's Museum Denver driving distance",
+    "distance Westminster CO 80234 to Children's Museum of Denver 2121 Children's Museum Drive",
+    "Westminster CO to downtown Denver distance 104th avenue 80234 driving",
+    "Denver Children's Museum $2 Tuesday January 5 2027 discount museum"
+  ],
+  "url_read_attempts": 27,
+  "url_read_successes": 25,
+  "official_detail_verified": 21,
+  "official_detail_verified_urls": [
+    "https://cpw.state.co.us/event/events-and-festivals/2027/01/international-sportsmens-expo",
+    "https://denverzoo.org/events/winter-at-dzca/",
+    "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/special-events/",
+    "https://www.usafa.edu/admissions/summer-seminar/",
+    "https://www.colorado.edu/center/spacegrant/statewide-programs/cosgc-design-challenges/colorado-robotics-challenge",
+    "https://www.crgov.com/3339/Touch-A-Truck",
+    "https://www.douglasco.gov/open-space-natural-resources/open-space-fall-festival/",
+    "https://www.sportsexpos.com/attend/denver/",
+    "https://chapters.eaa.org/eaa810/coming-events",
+    "https://www.eaa301.org/young-eagles",
+    "https://coloradorailroadmuseum.org/timetable/train-rides/",
+    "https://www.fourmilepark.org/event/scfd-free-admission-day/2026-12-18/",
+    "https://www.cortezco.gov/1011/The-Cortez-Outdoor-Discovery-Expo",
+    "https://www.coloradoyo.org/events/",
+    "https://ncrocketry.club/about-us/launch-schedule/",
+    "https://www.lsop.colostate.edu/open-house/",
+    "https://www.mychildsmuseum.org/whats-happening",
+    "https://pwam.org/plan-your-visit-copy/wings-wheels-car-show/",
+    "https://chapters.eaa.org/eaa810/young-eagles-flights",
+    "https://chapters.eaa.org/eaa515/young-eagles",
+    "https://www.mychildsmuseum.org/events/EventDetail/holiday-special---2-tuesday-night-jan"
+  ],
+  "supporting_page_reads": [
+    "https://www.usafa.edu/visitors/",
+    "https://denverzoo.org/hours-admission/",
+    "https://www.mychildsmuseum.org/",
+    "https://www.axs.com/events/1722471/international-sportsmen-s-expo-2027-tickets"
+  ],
+  "failed_page_read_urls": [
+    "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/Park-Programs-and-Events",
+    "https://coloradofirst.org/event/stem-school-highlands-ranch-first-lego-league-explore-festival-2027/"
+  ],
+  "candidate_events": 50,
+  "duplicate_candidates": 3,
+  "rejected_events": 16,
+  "held_events": 30,
+  "qualified_events": 1,
+  "known_by_collector": 1,
+  "verified_collector_misses": 0,
+  "submitted_events": 1,
+  "delivered_events": 0,
+  "failed_searches": 0,
+  "failed_page_reads": 2,
+  "account_remaining_usage": "unknown",
+  "notes": "Count search requests as individual web query records, not batches. Explicitly opened URLs only; official event/program detail pages include negative verifications (expired dates or outside Colorado), supporting pages separately. Candidate count counts explicitly assessed distinct opportunities or recurring series, not every incidental result or individual series date. Full automatic collector DB, current collect.yml reports and individual Claude verdicts not accessed; 1 confirmed collector-side captured source listing (Sportsmen Expo) is not proof of final extraction or delivery. Prior ChatGPT submissions are duplicates separately, not proof of automated collector capture. Source registry 79 total/70 enabled (sha 3b2b2274eb69bf6c7cc1bdcb75bfad7b956b0b7a), queries sha 107e43181f5667fcec91d79d8ff4f5293d87bd5c, metrics doc sha f6a954ff4bfab29fd2263193933e5154f3321f2b. Existing external-inbox.yml confirmed (old chatgpt-inbox merged); no code or delivery settings changed. Submitted museum because strong 83.3% holiday price reduction and live official detail/home/calendar agree; no matching submission found by URL/title search; not verified absent from entire DB. Exact route distances for museum and other candidates not established; no guessed distances. No delivery evidence. Actual remaining usage unknown.",
+  "qualified_urls": [
+    "https://www.mychildsmuseum.org/events/EventDetail/holiday-special---2-tuesday-night-jan"
+  ],
+  "candidate_dispositions": [
+    {
+      "title": "Children's Museum holiday $2 Tuesday Jan 5",
+      "status": "qualified",
+      "reason": "Official detail, live home and calendar agree Jan 5 4–7 PM; $10 for five, 83.3% off normal Tuesday evening; local families before summer 2027; exact road distance from 80234 unknown. Older search cache shows Jan 6 but live original confirms Jan 5.",
+      "url": "https://www.mychildsmuseum.org/events/EventDetail/holiday-special---2-tuesday-night-jan"
+    },
+    {
+      "title": "Denver Zoo Kids Free December 2026",
+      "status": "duplicate",
+      "reason": "Prior research 20261112T234227Z and 20261205T234534Z explicitly identify known duplicate; $54 for two adults and three eligible children.",
+      "url": "https://denverzoo.org/events/winter-at-dzca/"
+    },
+    {
+      "title": "International Sportsmen's Expo Jan 7–10 2027",
+      "status": "held",
+      "reason": "Prior independent record 20261203T233821Z held; existing collector-side Aside CPW snapshot aside/pages/detail/f094bfe8c41d42dc.txt explicitly lists event. Now adult $18, <=15 free, two adults $36 or $30 with CPW coupon, free pond/RC track; newness and final recommendation/delivery not established; commercial expo with valuable youth activities. Westminster city to convention center 8.3–8.4 mi per Rome2Rio; exact 80234 route unknown.",
+      "url": "https://www.sportsexpos.com/attend/denver/"
+    },
+    {
+      "title": "Little Shop of Physics Open House March 7",
+      "status": "duplicate",
+      "reason": "Exact prior submission external-inbox/chatgpt/20261117T234645Z.json.",
+      "url": "https://www.lsop.colostate.edu/open-house/"
+    },
+    {
+      "title": "CYO Family Fishing Derby June 19",
+      "status": "duplicate",
+      "reason": "Exact prior submission external-inbox/chatgpt/20261203T233637Z.json.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO 3D Archery Shoot August 2027",
+      "status": "held",
+      "reason": "Exact date and price TBD.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO Maverick April 30–May 1",
+      "status": "rejected",
+      "reason": "Sold out, $4000–5000 team fundraiser; not family value.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO Camo Cup June 29",
+      "status": "rejected",
+      "reason": "$1500 golf fundraiser.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO Scoot September 24",
+      "status": "rejected",
+      "reason": "Fundraising dinner/dance, no exceptional experiential value.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO Pick Your Own Pumpkin October 17",
+      "status": "rejected",
+      "reason": "Ordinary seasonal pumpkin outing.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "Cortez Outdoor Discovery Expo June 5 2027",
+      "status": "held",
+      "reason": "Official date and activities confirmed, visitor cost/age not stated; before family stay.",
+      "url": "https://www.cortezco.gov/1011/The-Cortez-Outdoor-Discovery-Expo"
+    },
+    {
+      "title": "Colorado Robotics Challenge April 10",
+      "status": "held",
+      "reason": "Rover challenge at Great Sand Dunes; institutional teams only, public viewing conditions not stated.",
+      "url": "https://www.colorado.edu/center/spacegrant/statewide-programs/cosgc-design-challenges/colorado-robotics-challenge"
+    },
+    {
+      "title": "USAFA Summer Seminar 2027",
+      "status": "rejected",
+      "reason": "High school juniors only; not family target ages; sessions before family stay.",
+      "url": "https://www.usafa.edu/admissions/summer-seminar/"
+    },
+    {
+      "title": "USAFA monthly base access December",
+      "status": "rejected",
+      "reason": "Ordinary monthly access process; no specific rare event, entry eligibility not fully checked.",
+      "url": "https://www.usafa.edu/visitors/"
+    },
+    {
+      "title": "USAFA graduation flyover 2027",
+      "status": "held",
+      "reason": "Third party dates May 27 vs June 3 conflict; official public access not verified.",
+      "url": null
+    },
+    {
+      "title": "USAFA graduation flyover 2028",
+      "status": "held",
+      "reason": "Third party June 1 date only; official public access not verified.",
+      "url": null
+    },
+    {
+      "title": "EAA 810 Young Eagles 2027 series",
+      "status": "rejected",
+      "reason": "Official chapter is in Payson, Arizona, not Colorado.",
+      "url": "https://chapters.eaa.org/eaa810/young-eagles-flights"
+    },
+    {
+      "title": "EAA 301 Young Eagles 2027",
+      "status": "held",
+      "reason": "Free ages 8–17, Centennial/Watkins; no 2027 dates yet.",
+      "url": "https://www.eaa301.org/young-eagles"
+    },
+    {
+      "title": "EAA 515 Young Eagles 2027",
+      "status": "held",
+      "reason": "Loveland chapter, no upcoming dates on page.",
+      "url": "https://chapters.eaa.org/eaa515/young-eagles"
+    },
+    {
+      "title": "Pueblo Wings & Wheels April 17",
+      "status": "held",
+      "reason": "Organizer confirms date only; price and registration details early 2027; no verified flight program.",
+      "url": "https://pwam.org/plan-your-visit-copy/wings-wheels-car-show/"
+    },
+    {
+      "title": "Castle Rock Touch-A-Truck 2027",
+      "status": "held",
+      "reason": "2026 August 22 expired; 2027 date unannounced.",
+      "url": "https://www.crgov.com/3339/Touch-A-Truck"
+    },
+    {
+      "title": "Douglas County Fall Festival 2027",
+      "status": "held",
+      "reason": "2026 September 26 expired; 2027 date unannounced.",
+      "url": "https://www.douglasco.gov/open-space-natural-resources/open-space-fall-festival/"
+    },
+    {
+      "title": "Adams County Fair Aug 4–8 2027",
+      "status": "held",
+      "reason": "Free grounds/shuttle verified; specific exceptional activities/competitions for 2027 not announced. Existing sports-feed source record not event-level proof.",
+      "url": "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/special-events/"
+    },
+    {
+      "title": "Four Mile Historic Park December 18 free day",
+      "status": "held",
+      "reason": "Free blacksmith demonstrations and historic house tours; routine monthly SCFD free day; prior collection/duplicate status not resolved.",
+      "url": "https://www.fourmilepark.org/event/scfd-free-admission-day/2026-12-18/"
+    },
+    {
+      "title": "Colorado Railroad Museum Power Days 2027",
+      "status": "held",
+      "reason": "Dates TBA, regular admission and ride pricing.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Colorado Railroad Museum Wild West Days 2027",
+      "status": "held",
+      "reason": "Dates TBA, turntable and gold panning demonstrations.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Colorado Railroad Museum Harvest Haunt Express 2027",
+      "status": "held",
+      "reason": "Dates TBA, normal pricing.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Northern Colorado Rocketry launches 2027",
+      "status": "held",
+      "reason": "2026 schedule only, next annual meeting TBD.",
+      "url": "https://ncrocketry.club/about-us/launch-schedule/"
+    },
+    {
+      "title": "Longmont model rocket registration",
+      "status": "rejected",
+      "reason": "Routine free park permit on user-selected date; no limited event.",
+      "url": "https://rec.longmontcolorado.gov/webtrac/web/iteminfo.html?FMID=254117967&Module=AR"
+    },
+    {
+      "title": "Lakewood Let's Go Fishing June 5",
+      "status": "held",
+      "reason": "Search snippet says free children's fishing; page open failed.",
+      "url": "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/Park-Programs-and-Events"
+    },
+    {
+      "title": "Lakewood Let's Go Camping June 11",
+      "status": "held",
+      "reason": "Beginner family camping; page open failed, fee/registration unknown.",
+      "url": "https://www.lakewoodco.gov/Local-Government/Departments/Community-Resources/Parks-Forestry-and-Open-Space/Park-Programs-and-Events"
+    },
+    {
+      "title": "Lakewood Trout Fishing Tournament May 1",
+      "status": "held",
+      "reason": "Limited space but entry requirements not verified; page open failed.",
+      "url": null
+    },
+    {
+      "title": "Lakewood Migratory Bird Day May 8",
+      "status": "held",
+      "reason": "Specific activities and terms unknown; page open failed.",
+      "url": null
+    },
+    {
+      "title": "Lakewood National Trails Day June 12",
+      "status": "rejected",
+      "reason": "Routine volunteer manual work, not family experience.",
+      "url": null
+    },
+    {
+      "title": "Highlands Ranch FIRST LEGO League Explore April 17",
+      "status": "held",
+      "reason": "Snippet spectators free subject to local rules; official detail open failed.",
+      "url": "https://coloradofirst.org/event/stem-school-highlands-ranch-first-lego-league-explore-festival-2027/"
+    },
+    {
+      "title": "Pikes Peak FIRST Robotics Regional March 5–7",
+      "status": "held",
+      "reason": "Public schedule coming soon; spectator cost/conditions unverified.",
+      "url": "https://coloradofirst.org/programs/frc/frc-regional-event-information/"
+    },
+    {
+      "title": "Denver FIRST Robotics Regional April",
+      "status": "held",
+      "reason": "Prior schedule discrepancy, not resolved in today's search.",
+      "url": "https://coloradofirst.org/programs/frc/frc-regional-event-information/"
+    },
+    {
+      "title": "Upon the Rock family camp Sept 3–6",
+      "status": "held",
+      "reason": "Free site but own food/gear and worship programming; registration conditions not checked.",
+      "url": "https://www.upontherock.com/end-of-summer-family-camp"
+    },
+    {
+      "title": "Art in the Park Steamboat July 10–11",
+      "status": "rejected",
+      "reason": "Ordinary free art/vendor festival, special hands-on activity unspecified.",
+      "url": "https://www.steamboatcreates.org/depot-art-center/art-in-the-park/"
+    },
+    {
+      "title": "Colorado Dashiki Festival Aug 28",
+      "status": "rejected",
+      "reason": "Ordinary cultural performance and marketplace, no special hands-on opportunity.",
+      "url": "https://www.caccenter.org/events"
+    },
+    {
+      "title": "Northern Colorado Home Show September 17–19",
+      "status": "rejected",
+      "reason": "Commercial product/vendor expo, not rare hands-on experience.",
+      "url": null
+    },
+    {
+      "title": "Yesteryear Farm Show",
+      "status": "held",
+      "reason": "Potential steam/tractor demonstration, 2027 date not established.",
+      "url": null
+    },
+    {
+      "title": "Colorado Dragon Boat Festival 2027",
+      "status": "held",
+      "reason": "Third party date unreliable, official event date not verified.",
+      "url": null
+    },
+    {
+      "title": "Get Outdoors Day Colorado Springs 2027",
+      "status": "held",
+      "reason": "2026 report of free gear/activities only, no 2027 official date.",
+      "url": null
+    },
+    {
+      "title": "Children's Museum regular $12 Tuesday evenings",
+      "status": "rejected",
+      "reason": "Recurring ordinary discounted evening; not equivalent to exceptional $2 holiday special.",
+      "url": "https://www.mychildsmuseum.org/whats-happening"
+    },
+    {
+      "title": "Children's Museum Sparkly Nights December 22/23/29",
+      "status": "rejected",
+      "reason": "Normal special $12 activity pricing; not verified unusually discounted.",
+      "url": "https://www.mychildsmuseum.org/whats-happening"
+    },
+    {
+      "title": "Children's Museum Snow Days Nov–Jan",
+      "status": "rejected",
+      "reason": "Regular seasonal activity, not a one-off significant discount.",
+      "url": "https://www.mychildsmuseum.org/"
+    },
+    {
+      "title": "Joy Park Free Nights 2027 series",
+      "status": "held",
+      "reason": "Official search snippet confirms five limited dates including July 16 and Aug 20; outdoor-only, free first come; not opened or prior event status verified.",
+      "url": "https://www.mychildsmuseum.org/visit/discounts-coupons"
+    },
+    {
+      "title": "Children's Museum member-only evenings",
+      "status": "rejected",
+      "reason": "Member restricted; not general public.",
+      "url": "https://www.mychildsmuseum.org/whats-happening"
+    },
+    {
+      "title": "Dinosaur Green & Yampa high use permit lottery",
+      "status": "held",
+      "reason": "Listed in Recreation.gov lottery; prior run noted advanced whitewater skill requirement; not revalidated today.",
+      "url": "https://www.recreation.gov/lottery/available"
+    }
+  ],
+  "collector_comparison": {
+    "known_source_capture": [
+      "aside/pages/detail/f094bfe8c41d42dc.txt"
+    ],
+    "previous_submissions": [
+      "external-inbox/chatgpt/20261117T234645Z.json",
+      "external-inbox/chatgpt/20261203T233637Z.json"
+    ],
+    "prior_research": [
+      "research/gpt-workload/runs/20261203T233821Z.json",
+      "research/gpt-workload/runs/20261112T234227Z.json",
+      "research/gpt-workload/runs/20261205T234534Z.json"
+    ],
+    "verified_recommendation_rejections": "unknown",
+    "full_db": "unknown",
+    "confirmed_misses": 0,
+    "search_improvements": [
+      "Monitor actual Children's Museum /whats-happening and EventDetail URLs, not only /events; distinguish holiday $2 special from regular $12 evening and use current live event date over cached metadata.",
+      "Add EAA local chapter 301 and 515 event pages and Pueblo museum Wings & Wheels official event page for rare flight/aircraft opportunities.",
+      "Add Lakewood parks events and Douglas County Fall Festival pages; page failures require alternative official URLs. Monitor Colorado Railroad Museum timetable special event dates, not merely general calendar."
+    ]
+  },
+  "submission": {
+    "path": "external-inbox/chatgpt/20261207T231258Z.json",
+    "commit": "1771e18aae92229aca2e2f2545cf3e584f520d2b",
+    "reread_match": true,
+    "workflow_run_id": 47942129351,
+    "workflow_status": "in_progress",
+    "delivery": "unknown"
+  }
+}
