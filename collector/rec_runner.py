@@ -2,9 +2,11 @@
 
 소유자 결정(2026-11-25):
 - 추천 판정: 수집 실행(GitHub)이 넘긴 '추천 대기(await_rec)' 행사를 Codex 로 판정해 Worker 에 등록한다.
-- 추출·정밀 판정: API 크레딧이 없는 동안(12/7 무렵까지) 아직 추출 안 된 대기 항목(queued)도 맥북이 맡는다.
+- 추출·정밀 판정: 아직 추출 안 된 대기 항목(queued)도 맥북이 맡는다(처음엔 크레딧 소진 대비, 2026-12-07부터 평소 운영).
   수집 코드(run.py process_queue)를 그대로 쓰고, AI 호출만 Codex 대역(ai.CodexClient)으로 바꿔 끼운다.
-  크레딧이 돌아오면 config models.json 의 recommend_codex.mac_extract 를 false 로 바꿔 추출은 GitHub(Claude Haiku)로 되돌린다.
+  GitHub(Claude API)은 fallback_minutes 넘게 밀린 항목만 가져간다. 되돌리려면 recommend_codex.mac_extract 를 false.
+- 발굴: 하루 한 번(덴버 날짜) Codex 웹 검색으로(discover_mac). 끝나면 Worker 에 표시 → GitHub 정규 실행이 Claude 발굴을 건너뛴다.
+  되돌리려면 discover.engine 을 "claude".
 - 맥북이 꺼져 오래(fallback_minutes) 남은 추천 대기는 GitHub 실행이 Claude 로 대신 판정한다(run.py rec_fallback).
 
 필요한 환경 변수(맥북 실행 스크립트가 키체인에서 넣는다): US_WORKER_URL, REC_RUNNER_KEY(/rec/ 경로 전용 키). 관리 키는 쓰지 않는다.
@@ -55,10 +57,50 @@ def extract_queued(cfg: dict, api: WorkerAPI, client, limit: int) -> dict:
             "metrics": {k: r.m.get(k, 0) for k in keep}, "alerts": r.alerts[-5:]}
 
 
+DISCOVER_STATE = ROOT.parent / "log" / "discover_done"   # 맥북: ~/work/설정/미국알림판정/log/discover_done (덴버 날짜 한 줄)
+
+
+def discover_mac(cfg: dict, api: WorkerAPI, client, today: str, state: Path = DISCOVER_STATE) -> dict | None:
+    """하루 한 번(덴버 날짜) 발굴을 Codex 웹 검색으로. 끝나면 Worker 에 완료 표시 → GitHub 정규 실행이 Claude 발굴을 건너뛴다.
+    주제 절반 넘게 실패하면 완료 표시를 하지 않아 GitHub 이 Claude 로 대신 돈다(2026-12-07 소유자 결정)."""
+    if cfg["discover"].get("engine") != "codex" or not cfg["discover"].get("enabled"):
+        return None
+    try:
+        if state.read_text().strip() == today:
+            return None
+    except OSError:
+        pass
+    import run
+    os.environ.setdefault("ANTHROPIC_API_KEY", "codex-subscription")
+    args = SimpleNamespace(mode="mac", dry_run=False, no_ai=False, only=None, max=None, out=None, all_sources=False, usd_cap=None, trace=None)
+    r = run.Run(args, client=client, api=api)
+    r.models = mac_models(r.models)
+    srcs = [s for s in run.load("sources.json")["sources"] if s.get("enabled", True)]
+    try:
+        srcs += api.sources_extra()
+    except Exception as e:  # noqa: BLE001
+        r.alerts.append(f"승격 정보원 조회 실패: {type(e).__name__}")
+    r.all_sources = srcs
+    r.stage("discover", r.discover)
+    d = r.stages.get("discover", {})
+    themes = len(run.DAILY_THEMES) + 1 if r.models["discover"].get("daily_per_bot", True) else 1
+    errors = d.get("errors", themes) if d.get("ok") and not d.get("skipped") else themes
+    if errors * 2 < themes:
+        r.stage("queue", r.enqueue_raw)
+    ok = errors * 2 < themes and bool(r.stages.get("queue", {}).get("ok"))
+    summary = {"sources": d.get("sources", 0), "events": d.get("events", 0), "errors": errors, "queued": r.m.get("queue_added", 0)}
+    if ok:
+        api.discover_done(today, summary)
+        state.parent.mkdir(parents=True, exist_ok=True)
+        state.write_text(today + "\n")
+    return {**summary, "done": ok, "alerts": r.alerts[-5:]}
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-rounds", type=int, default=5, help="추천 대기를 꺼내 처리하는 최대 횟수(회당 최대 60건)")
     ap.add_argument("--extract-max", type=int, default=60, help="한 번 실행에서 추출까지 맡을 대기 항목 수(0 이면 추출 안 함)")
+    ap.add_argument("--no-discover", dest="discover", action="store_false", help="하루 한 번 Codex 발굴을 하지 않음")
     a = ap.parse_args(argv)
     cfg = json.loads((ROOT / "config/models.json").read_text())
     api = WorkerAPI.rec_runner_from_env()
@@ -89,6 +131,14 @@ def main(argv=None) -> int:
             client.close()
         q = report["queued"]
         failed = failed or (q["metrics"]["ai_failed"] > 0 and q["metrics"]["ai_items"] == 0)
+    if a.discover:
+        client = ai.CodexClient(cfg["recommend_codex"])
+        try:
+            report["discover"] = discover_mac(cfg, api, client, today)
+        except Exception as e:  # noqa: BLE001  발굴 실패는 GitHub 이 Claude 로 대신하므로 판정기 실패로 세지 않는다
+            report["discover"] = {"done": False, "error": f"{type(e).__name__}: {str(e)[:200]}"}
+        finally:
+            client.close()
     print(json.dumps(report, ensure_ascii=False))
     return 1 if failed else 0
 

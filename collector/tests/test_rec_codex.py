@@ -24,7 +24,8 @@ def codex_on(monkeypatch, fallback=180):
     def load(name):
         d = real(name)
         if name == "models.json":
-            d["recommend_codex"] = {**d["recommend_codex"], "enabled": True, "fallback_minutes": fallback}
+            # 추천 대기 경로만 본다(추출은 수집 실행이). 맥북 추출 시 GitHub 이 오래된 것만 가져가는 것은 test_github_takes_only_old_items_while_mac_extracts
+            d["recommend_codex"] = {**d["recommend_codex"], "enabled": True, "mac_extract": False, "fallback_minutes": fallback}
         return d
     monkeypatch.setattr(run, "load", load)
 
@@ -194,3 +195,122 @@ def test_requeued_item_with_old_first_seen_is_not_old():
     rows[0]["updated_at"] = (now - timedelta(hours=5)).isoformat()
     out, api = _fallback(rows)
     assert out["needed"] and api.sent, "다시 들어온 뒤로도 오래 남으면 보냄"
+
+
+def test_github_takes_only_old_items_while_mac_extracts(world, monkeypatch):
+    """맥북 Codex 가 추출을 맡는 동안 GitHub(Claude API)은 fallback_minutes 넘게 밀린 항목만 처리한다(2026-12-07, 크레딧 절약)."""
+    real = run.load
+
+    def load(name):
+        d = real(name)
+        if name == "models.json":
+            d["recommend_codex"] = {**d["recommend_codex"], "enabled": True, "mac_extract": True, "fallback_minutes": 180}
+            d["discover"]["enabled"] = False
+        return d
+    monkeypatch.setattr(run, "load", load)
+    api = FakeAPI()
+    c = FakeClient([reply_for])
+    run.main([], client=c, api=api)
+    assert not c.messages.calls, "맥북이 따라가는 중인 새 항목을 Claude 로 처리함"
+    assert any(r["status"] == "queued" and r["attempts"] == 0 for r in api._mem.values())
+    old = (datetime.now(timezone.utc) - timedelta(minutes=200)).isoformat()
+    for r in api._mem.values():
+        r["updated_at"] = old
+    run.main(["--mode", "light"], client=c, api=api)
+    assert c.messages.calls, "맥북이 밀려 오래된 항목은 Claude 로 대신 처리해야 함"
+
+
+# ---------------------------------------------------------------- 맥북 Codex 발굴(2026-12-07)
+def _codex_discover_run(payload, seen):
+    def fake_run(cmd, input=None, **k):
+        seen.append(cmd)
+        out = cmd[cmd.index("-o") + 1]
+        open(out, "w").write(json.dumps(payload))
+        return SimpleNamespace(returncode=0, stdout="", stderr="")
+    return fake_run
+
+
+def test_discover_codex_uses_search_and_drops_dead_known_and_past_urls():
+    payload = {"sources": [{"url": "https://www.thorntonco.gov/rec", "name": "Thornton Rec", "reason": "r", "bots": ["kids"]},
+                           {"url": "https://known.org/cal", "name": "known", "reason": "r", "bots": ["kids"]},
+                           {"url": "https://made-up.example/x", "name": "fake", "reason": "r", "bots": ["kids"]}],
+               "events": [{"url": "https://www.scfd.org/free-days", "title": "Free day", "date": "2027-01-10", "why": "w"},
+                          {"url": "https://www.scfd.org/old", "title": "Old", "date": "2026-01-10", "why": "w"}]}
+    seen = []
+    out = ai.discover_codex({"model": "m", "bin": "/x/codex"}, {"codex_effort": "medium"}, "kids", ["https://known.org/cal"], "2026-12-07",
+                            run=_codex_discover_run(payload, seen), alive=lambda u: "made-up" not in u)
+    cmd = seen[0]
+    assert cmd[:3] == ["/x/codex", "--search", "exec"] and "--ignore-user-config" in cmd and 'model_reasoning_effort="medium"' in cmd
+    assert [s["url"] for s in out["sources"]] == ["https://www.thorntonco.gov/rec"]
+    assert [e["url"] for e in out["events"]] == ["https://www.scfd.org/free-days"]
+
+
+def test_url_alive_keeps_bot_blocked_drops_missing():
+    import httpx
+    codes = {"https://a.org/403": 403, "https://a.org/404": 404, "https://a.org/410": 410, "https://a.org/ok": 200}
+    client = httpx.Client(transport=httpx.MockTransport(lambda req: httpx.Response(codes[str(req.url)])))
+    assert [u for u in codes if ai.url_alive(u, client)] == ["https://a.org/403", "https://a.org/ok"]
+    assert not ai.url_alive("not a url", client)
+
+
+def test_github_skips_claude_discover_when_mac_done(world, monkeypatch):
+    real = run.load
+
+    def load(name):
+        d = real(name)
+        if name == "models.json":
+            d["discover"] = {**d["discover"], "enabled": True, "engine": "codex"}
+        return d
+    monkeypatch.setattr(run, "load", load)
+    monkeypatch.setattr(ai, "discover", lambda *a, **k: (_ for _ in ()).throw(AssertionError("Claude 발굴이 돌았음")))
+    api = FakeAPI()
+    monkeypatch.setattr(api, "discover_mac_done", lambda date: True, raising=False)
+    rep = run.main([], client=FakeClient([reply_for]), api=api)
+    assert rep["stages"]["discover"].get("skipped") == "mac_codex_done"
+
+
+def test_github_runs_claude_discover_when_mac_not_done(world, monkeypatch):
+    real = run.load
+
+    def load(name):
+        d = real(name)
+        if name == "models.json":
+            d["discover"] = {**d["discover"], "enabled": True, "engine": "codex"}
+        return d
+    monkeypatch.setattr(run, "load", load)
+    called = []
+    monkeypatch.setattr(ai, "discover", lambda *a, **k: called.append(1) or {"sources": [], "events": [], "queries": [], "result_urls": 0})
+    api = FakeAPI()
+    monkeypatch.setattr(api, "discover_mac_done", lambda date: False, raising=False)
+    run.main([], client=FakeClient([reply_for]), api=api)
+    assert called, "맥북 발굴이 없는 날 Claude 가 대신 돌아야 함"
+
+
+def test_mac_discover_once_per_day_and_marks_done(tmp_path, monkeypatch):
+    import rec_runner
+    cfg = json.loads((rec_runner.ROOT / "config/models.json").read_text())
+    calls, done = [], []
+    monkeypatch.setattr(ai, "discover_codex", lambda c, dcfg, theme, known, today, run=None, alive=None: calls.append(theme) or
+                        {"sources": [{"url": "https://new.org/cal", "name": "n", "reason": "r", "bots": ["kids"]}],
+                         "events": [{"url": "https://new.org/e1", "title": "E1", "date": None, "why": "w"}], "queries": [], "result_urls": 2})
+    import run as runmod
+    monkeypatch.setattr(runmod, "fetch_detail", lambda e, c, chars=3000: (setattr(e, "text", "Event Jan 5, 2027") or True))
+    api = FakeAPI()
+    monkeypatch.setattr(api, "discover_done", lambda date, summary: done.append((date, summary)), raising=False)
+    state = tmp_path / "discover_done"
+    client = ai.CodexClient(cfg["recommend_codex"])
+    out = rec_runner.discover_mac(cfg, api, client, "2026-12-07", state)
+    assert out["done"] and done and done[0][0] == "2026-12-07" and state.read_text().strip() == "2026-12-07"
+    assert len(calls) == 4 and any(r["url"] == "https://new.org/e1" for r in api._mem.values())
+    assert rec_runner.discover_mac(cfg, api, client, "2026-12-07", state) is None and len(calls) == 4   # 같은 날 두 번 안 함
+
+
+def test_mac_discover_mostly_failed_does_not_mark_done(tmp_path, monkeypatch):
+    import rec_runner
+    cfg = json.loads((rec_runner.ROOT / "config/models.json").read_text())
+    monkeypatch.setattr(ai, "discover_codex", lambda *a, **k: (_ for _ in ()).throw(ai.CodexError("usage limit")))
+    api = FakeAPI()
+    done = []
+    monkeypatch.setattr(api, "discover_done", lambda date, summary: done.append(date), raising=False)
+    out = rec_runner.discover_mac(cfg, api, ai.CodexClient(cfg["recommend_codex"]), "2026-12-07", tmp_path / "s")
+    assert not out["done"] and not done, "실패한 날은 GitHub 이 Claude 로 대신 돌게 표시하지 않아야 함"

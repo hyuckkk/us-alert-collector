@@ -219,6 +219,13 @@ class Run:
         cfg = self.models["discover"]
         if not cfg.get("enabled") or not self.ai_ready():
             return {"skipped": True}
+        # 평소 발굴은 맥북 Codex(구독)가 한다. 오늘(덴버 날짜) 맥북 발굴이 끝났으면 Claude 발굴을 건너뛰고, 안 됐으면 Claude 로 대신(2026-12-07).
+        if cfg.get("engine") == "codex" and self.args.mode != "mac":
+            try:
+                if self.api.discover_mac_done(self.today.isoformat()):
+                    return {"skipped": "mac_codex_done"}
+            except Exception as e:  # noqa: BLE001  확인 실패면 빠뜨리지 않게 Claude 로 진행
+                self.alerts.append(f"맥북 발굴 완료 확인 실패({type(e).__name__}) — Claude 발굴로 진행")
         import ai
         known = [s["url"] for s in getattr(self, "all_sources", [])]
         themes = ([(b, t) for b, t in DAILY_THEMES.items()] if cfg.get("daily_per_bot", True) else []) + [("deep", DEEP_THEMES[self.today.weekday()])]
@@ -377,7 +384,9 @@ class Run:
 
     def process_queue(self):
         cap = self.args.max or self.models["limits"]["max_ai_items_per_run"]
-        rows = self.api.queue_take(cap)
+        # 맥북 Codex 가 추출·정밀 판정을 맡는 동안(구독, 크레딧 0) GitHub(Claude API)은 맥북이 못 따라간 오래된 항목만 처리한다(2026-12-07 소유자 결정).
+        older = int(self.models.get("recommend_codex", {}).get("fallback_minutes", 180)) if self._mac_extracts() else 0
+        rows = self.api.queue_take(cap, older_than_minutes=older) if older else self.api.queue_take(cap)
         self.report["queue_taken"] = len(rows)
         if not rows:
             return {"taken": 0}

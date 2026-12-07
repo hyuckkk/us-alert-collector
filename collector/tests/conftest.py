@@ -95,10 +95,10 @@ class FakeAPI(WorkerAPI):
         finally:
             self.dry_run = False
 
-    def queue_take(self, limit, lease_minutes=30):
+    def queue_take(self, limit, lease_minutes=30, older_than_minutes=0):
         self.dry_run = True
         try:
-            return [dict(r) for r in super().queue_take(limit, lease_minutes)]
+            return [dict(r) for r in super().queue_take(limit, lease_minutes, older_than_minutes)]
         finally:
             self.dry_run = False
 

@@ -600,15 +600,23 @@ export default {
       // 맥북에서 소유자 본인의 경기 달력 개인 링크만 받아 오기(텔레그램을 못 열 때, 2026-12-07)
       if (p === "/rec/sports-link" && request.method === "GET") return json({ ok: true, link: await sportsLink(env, url.origin, env.OWNER_CHAT_ID) });
       if (p === "/rec/candidates" && request.method === "GET") return json(await pipeline.reviewCandidates(env, "GET"));
+      // 맥북 Codex 발굴(2026-12-07): 아는 정보원 목록, 발굴 결과 등록, 오늘 발굴 완료 표시. GitHub 은 완료된 날 Claude 발굴을 건너뛴다.
+      if (p === "/rec/sources-extra" && request.method === "GET") return json(await pipeline.sourcesExtra(env));
       if (request.method !== "POST") return json({ ok: false, error: "not found" }, 404);
       let body = {};
       try { body = await request.json(); } catch { body = {}; }
       if (p === "/rec/queue") {
-        if (!["take", "take_rec", "extend", "result"].includes(body.op)) return json({ ok: false, error: "op not allowed" }, 400);
+        if (!["take", "take_rec", "extend", "result", "check", "add"].includes(body.op)) return json({ ok: false, error: "op not allowed" }, 400);
         if (body.op === "result") body.items = (body.items || []).filter((x) => x && ["done", "release", "retry", "extracted"].includes(x.status));
         return json(await pipeline.queue(env, body));
       }
       if (p === "/rec/enqueue") return json(await pipeline.enqueue(env, body));
+      if (p === "/rec/discover-candidates") return json(await pipeline.candidates(env, { candidates: body.candidates || [] }));
+      if (p === "/rec/discover-done") {
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(String(body.date || ""))) return json({ ok: false, error: "date required" }, 400);
+        await kvSet(env, `discover-mac:${body.date}`, { at: nowIso(), ...(body.summary && typeof body.summary === "object" ? body.summary : {}) });
+        return json({ ok: true });
+      }
       if (p === "/rec/candidates") return json(await pipeline.reviewCandidates(env, "POST", body));
       return json({ ok: false, error: "not found" }, 404);
     }
@@ -649,6 +657,11 @@ export default {
         }
         if (p === "/admin/run-log" && POST) return json(await pipeline.runLog(env, body));
         if (p === "/admin/usage") return json(await pipeline.usage(env, request.method, body, url));
+        if (p === "/admin/discover-mac") {
+          const d = url.searchParams.get("date") || body.date || "";
+          const v = /^\d{4}-\d{2}-\d{2}$/.test(d) ? await kvGet(env, `discover-mac:${d}`) : null;
+          return json({ ok: true, done: !!v, info: v ? JSON.parse(v) : null });
+        }
         if (p === "/admin/candidates") return json(await pipeline.candidates(env, body, url));
         if (p === "/admin/sources-extra") return json(await pipeline.sourcesExtra(env));
         if (p === "/admin/queue" && POST) return json(await pipeline.queue(env, body));

@@ -135,13 +135,16 @@ export async function queue(env, body) {
   // take: 꺼낸 항목에 임대를 건다(1차 재검증 A). 임대 중인 항목은 다른 실행·다음 페이지에서 나오지 않으므로
   // 여러 번 호출해 300건이든 그 이상이든 겹치지 않게 가져갈 수 있고, 동시 실행도 서로 다른 항목을 받는다.
   // 결과 보고(result)가 없으면 lease_minutes 뒤 다시 꺼낼 수 있다(실행이 중간에 죽은 경우).
+  // older_than_minutes: 그보다 오래 (다시) 기다린 것만. 맥북 Codex 가 평소 처리하고, GitHub(Claude API)는 맥북이 밀렸을 때만 가져간다(2026-12-07).
   if (op === "take") {
     const limit = Math.min(Math.max(body.limit | 0, 1), 60);
     const until = addMin(now, Math.min(Math.max(body.lease_minutes | 0 || 30, 5), 180));
+    const older = body.older_than_minutes | 0;
+    const cutoff = older > 0 ? addMin(now, -older) : "9999-12-31T00:00:00Z";
     const rows = await all(env.DB.prepare(
       "UPDATE pending SET lease_id = ?1, lease_until = ?2 WHERE key IN (SELECT key FROM pending WHERE status IN ('queued', 'extracted') " +
-      "AND (lease_until IS NULL OR lease_until < ?3) ORDER BY CASE status WHEN 'extracted' THEN 0 ELSE 1 END, priority DESC, first_seen LIMIT ?4) " +
-      "RETURNING key, hash, lease_id, source_id, url, title, body, hint, priority, status, attempts, result, first_seen").bind(crypto.randomUUID(), until, now, limit));
+      "AND (lease_until IS NULL OR lease_until < ?3) AND COALESCE(updated_at, first_seen) <= ?5 ORDER BY CASE status WHEN 'extracted' THEN 0 ELSE 1 END, priority DESC, first_seen LIMIT ?4) " +
+      "RETURNING key, hash, lease_id, source_id, url, title, body, hint, priority, status, attempts, result, first_seen").bind(crypto.randomUUID(), until, now, limit, cutoff));
     rows.sort((a, b) => (a.status === "extracted" ? 0 : 1) - (b.status === "extracted" ? 0 : 1) || b.priority - a.priority || (a.first_seen < b.first_seen ? -1 : 1));
     return { ok: true, items: rows.map((r) => ({ ...r, body: JSON.parse(r.body || "{}"), result: r.result ? JSON.parse(r.result) : null })), lease_until: until };
   }

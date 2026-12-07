@@ -597,13 +597,15 @@ class CodexError(ValueError):
     """Codex 호출 실패(종료 코드·시간 초과·사용 한도). ValueError 라서 추출·판정의 '이 묶음만 실패' 처리에 그대로 걸린다."""
 
 
-def _codex_call(c: dict, prompt: str, schema_path: str, run=None) -> str:
+def _codex_call(c: dict, prompt: str, schema_path: str, run=None, search: bool = False) -> str:
+    """search=True 면 웹 검색을 켠다(발굴). --search 는 exec 앞에 붙여야 한다(뒤에 붙이면 인자 오류, 12-07 시험).
+    --ignore-user-config: 맥북 Codex 사용자 설정(한국어 답 등)이 섞이지 않게."""
     import subprocess
     import tempfile
     run = run or subprocess.run
     with tempfile.TemporaryDirectory() as d:
         out = os.path.join(d, "out.json")
-        cmd = [c.get("bin") or CODEX_BIN, "exec", "--ephemeral", "--skip-git-repo-check", "-s", "read-only", "-C", d,
+        cmd = [c.get("bin") or CODEX_BIN] + (["--search"] if search else []) + ["exec", "--ephemeral", "--skip-git-repo-check", "--ignore-user-config", "-s", "read-only", "-C", d,
                "-m", c["model"], "-c", f'model_reasoning_effort="{c["effort"]}"', "--output-schema", schema_path, "-o", out, "-"]
         try:
             p = run(cmd, input=prompt, capture_output=True, text=True, timeout=c.get("timeout_sec", 900))
@@ -853,12 +855,68 @@ def norm_bots(bots) -> list[str]:
     return list(dict.fromkeys(BOT_ALIASES[b.lower()] for b in (bots or []) if isinstance(b, str) and b.lower() in BOT_ALIASES))
 
 
+DISCOVER_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["sources", "events"], "properties": {
+    "sources": {"type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["url", "name", "reason", "bots"],
+                "properties": {"url": {"type": "string"}, "name": {"type": "string"}, "reason": {"type": "string"},
+                               "bots": {"type": "array", "items": {"type": "string", "enum": ["kids", "family", "life"]}}}}},
+    "events": {"type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["url", "title", "date", "why"],
+               "properties": {"url": {"type": "string"}, "title": {"type": "string"}, "date": {"type": ["string", "null"]}, "why": {"type": "string"}}}}}}
+_DEAD_STATUS = {404, 410}
+
+
+def url_alive(u: str, client=None) -> bool:
+    """Codex 는 검색 결과 URL 목록을 주지 않으므로, 지어낸 주소를 직접 열어 걸러낸다.
+    404·410·도메인 오류·연결 실패만 버린다. 403·401·429 는 봇 차단일 뿐 실제 페이지라 남긴다(12-07 시험: GPT URL 85개 중 없는 주소 0)."""
+    import httpx
+    if not (isinstance(u, str) and re.match(r"https?://[^/\s]+\.[^/\s]+", u)):
+        return False
+    own = client is None
+    client = client or httpx.Client(timeout=20, follow_redirects=True, headers={"user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36"})
+    try:
+        return client.get(u).status_code not in _DEAD_STATUS
+    except Exception:  # noqa: BLE001
+        return False
+    finally:
+        if own:
+            client.close()
+
+
+def discover_codex(c: dict, dcfg: dict, theme: str, known: list[str], today: str, run=None, alive=None) -> dict:
+    """discover() 와 같은 지시문·입력·결과 형식을 맥북 Codex(ChatGPT 구독, 웹 검색)로. c = recommend_codex 설정(bin·model·timeout)."""
+    import tempfile
+    alive = alive or url_alive
+    cc = {**c, "effort": dcfg.get("codex_effort", "medium"), "timeout_sec": dcfg.get("codex_timeout_sec", 600)}
+    body = f"Today: {today}\nTheme: {theme}\nknown: {json.dumps(known[:60])}"
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
+        json.dump(DISCOVER_SCHEMA, f)
+        schema_path = f.name
+    try:
+        data = json.loads(_codex_call(cc, codex_prompt(DISCOVER_SYSTEM.replace("Use only URLs that appeared in your search results.",
+                                                                                "Use only URLs you actually saw in your web search results; never guess or construct URLs."), body),
+                                      schema_path, run, search=True))
+    finally:
+        os.unlink(schema_path)
+    raw_s, raw_e = data.get("sources") or [], data.get("events") or []
+    known_set = {k.rstrip("/").lower() for k in known}
+    urls = {x.get("url") for x in raw_s + raw_e if isinstance(x, dict)}
+    with ThreadPoolExecutor(8) as ex:
+        live = {u for u, ok in zip(urls, ex.map(alive, urls)) if ok}
+    sources = [{**s, "bots": norm_bots(s.get("bots"))} for s in raw_s if isinstance(s, dict) and s.get("url") in live
+               and s["url"].rstrip("/").lower() not in known_set]
+    events = [e for e in raw_e if isinstance(e, dict) and e.get("url") in live
+              and not (isinstance(e.get("date"), str) and re.match(r"\d{4}-\d{2}-\d{2}$", e["date"]) and e["date"] < today)]
+    return {"sources": sources, "events": events, "dropped_urls": len(raw_s) + len(raw_e) - len(sources) - len(events),
+            "result_urls": len(live), "queries": [], "raw_text": ""}
+
+
 def discover(client, cfg: dict, theme: str, known: list[str], usage: Usage, max_searches: int | None = None, today: str | None = None) -> dict:
     """반환: {"sources": [...], "events": [...], "result_urls": set}. 검색 결과에 실제로 나온 URL 만 남긴다.
     today 를 주면 가까운 일정을 우선하되 미리 발표되는 먼 미래 정보(2027–2028 행사, 조기 신청, 국립공원 허가, 캠프 모집)도 찾게 하고,
     날짜가 오늘 이전인 결과만 버린다(10차 시험: 지난 시즌 일정 위주, 12차: 기간 제한 없음)."""
     c = cfg["discover"]
     today = today or datetime.now(timezone.utc).date().isoformat()
+    if isinstance(client, CodexClient):  # 맥북 판정기: 구독 사용량으로(크레딧 0)
+        return discover_codex(client.c, c, theme, known, today, client.run)
     messages = [{"role": "user", "content": f"Today: {today}\nTheme: {theme}\nknown: {json.dumps(known[:60])}"}]
     tools = [{"type": "web_search_20260209", "name": "web_search", "max_uses": max_searches or c["max_searches"],
               "user_location": {"type": "approximate", "city": "Westminster", "region": "Colorado", "country": "US", "timezone": "America/Denver"}}]

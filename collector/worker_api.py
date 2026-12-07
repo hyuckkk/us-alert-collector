@@ -49,7 +49,7 @@ class WorkerAPI:
             return new, changed
         new, changed = set(), set()
         for i in range(0, len(items), 400):
-            r = self._post("/admin/queue", {"op": "check", "items": [{"key": x["key"], "hash": x["hash"]} for x in items[i:i + 400]]})
+            r = self._post(f"{self.prefix}/queue", {"op": "check", "items": [{"key": x["key"], "hash": x["hash"]} for x in items[i:i + 400]]})
             new.update(r["new"])
             changed.update(r["changed"])
         return new, changed
@@ -64,15 +64,17 @@ class WorkerAPI:
             return len(items)
         n = 0
         for i in range(0, len(items), 25):
-            n += self._post("/admin/queue", {"op": "add", "items": items[i:i + 25]}).get("written", 0)
+            n += self._post(f"{self.prefix}/queue", {"op": "add", "items": items[i:i + 25]}).get("written", 0)
         return n
 
-    def queue_take(self, limit: int, lease_minutes: int = 30) -> list[dict]:
+    def queue_take(self, limit: int, lease_minutes: int = 30, older_than_minutes: int = 0) -> list[dict]:
         """대기열에서 최대 limit 건을 임대해 가져온다. Worker 는 임대 중인 항목을 다시 주지 않으므로 60건씩 반복해 끝까지 받는다.
         서버가 같은 항목을 되풀이하면(임대 미지원) 조용히 멈추지 않고 오류로 알린다(2차 재검증 A)."""
         if self.dry_run:
             now = datetime.now(timezone.utc)
-            rows = [r for r in self._mem.values() if r["status"] in ("queued", "extracted") and not (r.get("lease_until") and r["lease_until"] > now)]
+            cut = (now - timedelta(minutes=older_than_minutes)).isoformat()
+            rows = [r for r in self._mem.values() if r["status"] in ("queued", "extracted") and not (r.get("lease_until") and r["lease_until"] > now)
+                    and (older_than_minutes <= 0 or str(r.get("updated_at") or r.get("first_seen")) <= cut)]
             rows.sort(key=lambda r: (r["status"] != "extracted", -r.get("priority", 0), r["first_seen"]))
             rows = rows[:limit]
             lease_id = uuid.uuid4().hex
@@ -84,7 +86,10 @@ class WorkerAPI:
         out: list[dict] = []
         seen: set[str] = set()
         while len(out) < limit:
-            got = self._post(f"{self.prefix}/queue", {"op": "take", "limit": min(60, limit - len(out)), "lease_minutes": lease_minutes})["items"]
+            body = {"op": "take", "limit": min(60, limit - len(out)), "lease_minutes": lease_minutes}
+            if older_than_minutes > 0:
+                body["older_than_minutes"] = older_than_minutes
+            got = self._post(f"{self.prefix}/queue", body)["items"]
             if not got:
                 break
             dup = [g["key"] for g in got if g["key"] in seen]
@@ -258,10 +263,21 @@ class WorkerAPI:
         return self._post("/admin/gaps", {"gaps": gaps, "sources": sources, "queries": queries})
 
     def sources_extra(self) -> list[dict]:
-        return [] if self.dry_run else self._get("/admin/sources-extra").get("sources", [])
+        return [] if self.dry_run else self._get(f"{self.prefix}/sources-extra").get("sources", [])
 
     def candidates(self, cands: list[dict]) -> dict:
-        return {"dry_run": True} if self.dry_run or not cands else self._post("/admin/candidates", {"candidates": cands})
+        path = "/admin/candidates" if self.prefix == "/admin" else f"{self.prefix}/discover-candidates"
+        return {"dry_run": True} if self.dry_run or not cands else self._post(path, {"candidates": cands})
+
+    # ------------------------------------------------ 맥북 Codex 발굴(2026-12-07)
+    def discover_done(self, date: str, summary: dict) -> dict:
+        """맥북이 오늘(덴버 날짜) 발굴을 마쳤다고 표시. GitHub 실행은 이 표시가 있으면 Claude 발굴을 건너뛴다."""
+        return {"dry_run": True} if self.dry_run else self._post(f"{self.prefix}/discover-done", {"date": date, "summary": summary})
+
+    def discover_mac_done(self, date: str) -> bool:
+        if self.dry_run:
+            return False
+        return bool(self._get(f"/admin/discover-mac?date={date}").get("done"))
 
     def candidates_unverified(self) -> list[dict]:
         return [] if self.dry_run else self._post("/admin/candidates", {"op": "unverified"}).get("items", [])
