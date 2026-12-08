@@ -303,7 +303,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-size:12px;font-weig
 (function(){
 "use strict";
 var state={month:"",data:[],grade:"all",sports:[],price:"all",selected:"",loading:false};
-var grades=[["all","전체"],["elementary","초등"],["middle","중등"],["high","고등"],["university","대학"],["minor","프로 2군"],["pro","프로 1군"],["combat","아마추어 대회"],["event","축제"],["unknown","미분류"]];
+var grades=[["all","전체"],["elementary","초등"],["middle","중등"],["high","고등"],["university","대학"],["minor","프로 2군"],["pro","프로 1군"]];
 var COMBAT=["레슬링","복싱","MMA","주짓수","유도","태권도","가라테","우슈","킥복싱","펜싱","삼보","스모"];
 var prices=[["all","전체"],["free","무료"],["paid","유료"],["unknown","요금 미확인"]];
 var names=["일","월","화","수","목","금","토"];
