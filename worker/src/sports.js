@@ -11,7 +11,7 @@ const GRADE = {
   "middle": /middle.?school|junior.?high|중학/i,
   "high": /high.?school|prep.?school|고등|varsity|jv\b/i
 };
-const SCHOOL_LABEL = { elementary: "초등", middle: "중등", high: "고등", university: "대학", minor: "프로 2군", pro: "프로 1군", event: "축제·로데오", combat: "격투기 대회", unknown: "학교급 미확인" };
+const SCHOOL_LABEL = { elementary: "초등", middle: "중등", high: "고등", university: "대학", minor: "프로 2군", pro: "프로 1군", event: "축제·로데오", combat: "아마추어 대회", unknown: "학교급 미확인" };
 const MONTH_RE = /^\d{4}-(0[1-9]|1[0-2])$/;
 const CORS = { "X-Robots-Tag": "noindex, nofollow, noarchive", "Cache-Control": "private, max-age=300", "Content-Type": "application/json; charset=utf-8", "X-Content-Type-Options": "nosniff" };
 function monthShift(m, by) {
@@ -52,6 +52,7 @@ function sportName(e) {
     taekwondo: "태권도", karate: "가라테", kickboxing: "킥복싱", "muay thai": "킥복싱", sambo: "삼보", sumo: "스모", wushu: "우슈", "kung fu": "우슈"
   };
   if (/^cheer/.test(word)) return "치어리딩";
+  if (!m && /^(unlabeled|other|tbd)?$/i.test(String(e.raw_sport || "").trim())) return "종목 미확인";
   return names[word] || names[word.replace(/\s*&\s*/, " & ")] || (m ? m[0] : (e.raw_sport || "종목 미확인"));
 }
 function costClass(raw) {
@@ -187,8 +188,10 @@ function trackKind(raw, level, date) {
   return level === "university" && (m === 12 || m <= 2 || (m === 3 && d < 15)) ? "육상(실내)" : "육상(실외)";
 }
 export function feedAsCalendar(g) {
-  const level = /^(elementary|middle|high|university|minor|pro|event|combat)$/.test(g.level) ? g.level : "high";
+  let level = /^(elementary|middle|high|university|minor|pro|event|combat)$/.test(g.level) ? g.level : "high";
   const team = s(g.team_level, 60);
+  // 프로 로데오(PRCA·PBR)는 축제가 아니라 프로 1군 경기다.
+  if (level === "event" && /프로|PRCA|PBR/i.test(team)) level = "pro";
   const sportRaw = s(g.sport, 60);
   const e = { title: sportRaw, tags: [], raw_sport: sportRaw };
   const home = s(g.home, 80), away = s(g.away, 80);
@@ -300,7 +303,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-size:12px;font-weig
 (function(){
 "use strict";
 var state={month:"",data:[],grade:"all",sports:[],price:"all",selected:"",loading:false};
-var grades=[["all","전체"],["elementary","초등"],["middle","중등"],["high","고등"],["university","대학"],["minor","2군"],["pro","1군"],["event","축제·로데오"],["combat","격투기 대회"],["unknown","미분류"]];
+var grades=[["all","전체"],["elementary","초등"],["middle","중등"],["high","고등"],["university","대학"],["minor","프로 2군"],["pro","프로 1군"],["combat","아마추어 대회"],["event","축제"],["unknown","미분류"]];
 var COMBAT=["레슬링","복싱","MMA","주짓수","유도","태권도","가라테","우슈","킥복싱","펜싱","삼보","스모"];
 var prices=[["all","전체"],["free","무료"],["paid","유료"],["unknown","요금 미확인"]];
 var names=["일","월","화","수","목","금","토"];
@@ -310,6 +313,7 @@ function currentMonth(){var p=new Intl.DateTimeFormat("en-US",{timeZone:"America
 function label(m){return m.replace("-","년 ")+"월"}
 function dStr(y,m,d){return y+"-"+String(m).padStart(2,"0")+"-"+String(d).padStart(2,"0")}
 function node(id){return document.getElementById(id)}
+function paintGrades(){var n={};(state.data||[]).forEach(function(v){n[v.grade]=(n[v.grade]||0)+1});if(state.grade!=="all"&&!n[state.grade])state.grade="all";setChips("grades",grades.filter(function(a){return a[0]==="all"||n[a[0]]}).map(function(a){return a[0]==="all"?a:[a[0],a[1]+" "+n[a[0]]]}),"grade")}
 function setChips(id,options,key){var root=node(id);root.replaceChildren();options.forEach(function(a){var b=el("button","chip"+(state[key]===a[0]?" selected":""),a[1]);b.type="button";b.setAttribute("aria-pressed",state[key]===a[0]);b.onclick=function(){state[key]=a[0];setChips(id,options,key);render()};root.appendChild(b)})}
 function filtered(){return state.data.filter(function(x){return (state.grade==="all"||x.grade===state.grade)&&(!state.sports.length||state.sports.indexOf(x.sport)>=0)&&(state.price==="all"||x.price===state.price)})}
 function readDate(d){return new Date(d+"T12:00:00Z")}
@@ -331,15 +335,15 @@ function paintList(items){var root=node("details");root.replaceChildren();var x=
  root.appendChild(el("h3","",state.selected?state.selected+" · "+x.length+"경기":"다가오는 경기 · "+items.length+"건"));
  if(!x.length){root.appendChild(el("div","empty",state.selected?"이 날짜에 등록된 경기 정보가 없습니다.":"현재 필터에 해당하는 경기 자료가 없습니다."));return}
  x.forEach(function(v){var card=el("div","item");card.tabIndex=0;card.setAttribute("role","button");
- var body=el("div");body.appendChild(el("span","tag",({elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",event:"축제·로데오",combat:"격투기 대회",unknown:"미분류"})[v.grade]||"학교"));body.appendChild(el("span","tag",v.sport||"경기"));
+ var body=el("div");body.appendChild(el("span","tag",({elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"프로 2군",pro:"프로 1군",event:"축제",combat:"아마추어 대회",unknown:"미분류"})[v.grade]||"학교"));body.appendChild(el("span","tag",v.sport||"경기"));
  body.appendChild(el("strong","",v.title));body.appendChild(el("p","",v.date+" · "+v.time+" · "+v.location));card.appendChild(body);
  card.appendChild(el("span","tag "+v.price,({free:"무료",paid:"유료",unknown:"요금 미확인"})[v.price]));card.onclick=function(){show(v)};card.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();show(v)}};root.appendChild(card)})}
 function show(v){var body=node("modal-body");body.replaceChildren();body.appendChild(el("div","eyebrow",v.sport));body.appendChild(el("h3","",v.title));
- var dl=el("dl");[v.meet?["대회",v.meet+(v.teams&&v.teams.length?" (참가: "+v.teams.join(", ")+")":"")]:["대진",v.home&&v.away?v.home+" vs "+v.away:"공식 제목에서 상대팀 미확인"],["날짜",v.date],["시간",v.time],["장소",v.location],["구분",({elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",event:"축제·로데오",combat:"격투기 대회",unknown:"미분류"})[v.grade]],["입장료",v.cost]].concat(v.entry_age?[["관람 나이",v.entry_age]]:[]).concat(v.ages?[["참가 부문",v.ages]]:[]).concat([["주최",v.org||"미확인"],["검증",v.verification]]).forEach(function(a){dl.appendChild(el("dt","",a[0]));dl.appendChild(el("dd","",a[1]))});body.appendChild(dl);
+ var dl=el("dl");[v.meet?["대회",v.meet+(v.teams&&v.teams.length?" (참가: "+v.teams.join(", ")+")":"")]:["대진",v.home&&v.away?v.home+" vs "+v.away:"공식 제목에서 상대팀 미확인"],["날짜",v.date],["시간",v.time],["장소",v.location],["구분",({elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"프로 2군",pro:"프로 1군",event:"축제",combat:"아마추어 대회",unknown:"미분류"})[v.grade]],["입장료",v.cost]].concat(v.entry_age?[["관람 나이",v.entry_age]]:[]).concat(v.ages?[["참가 부문",v.ages]]:[]).concat([["주최",v.org||"미확인"],["검증",v.verification]]).forEach(function(a){dl.appendChild(el("dt","",a[0]));dl.appendChild(el("dd","",a[1]))});body.appendChild(dl);
  if(v.meet&&!/^(레슬링|복싱|MMA|주짓수|유도|태권도|가라테|우슈|킥복싱|펜싱|삼보|스모)$/.test(v.sport)){var tt=el("p","subtitle");if(v.timetable){var ta=el("a","","⏱️ 종목별 시간표 보기");ta.href=v.timetable;ta.target="_blank";ta.rel="noopener noreferrer";tt.appendChild(ta)}else{tt.textContent="⏱️ 종목별 시간표는 보통 대회 며칠 전에 공개됩니다. 대회 1주 전부터 찾아 여기에 링크를 붙입니다."}body.appendChild(tt)}
  var place=(v.location&&!/미확인/.test(v.location))?v.location:(v.home||v.org||"");if(place){var q=place+(/,\s*(CO|Colorado)\b/i.test(place)?"":", Colorado");var f=el("iframe","map");f.src="https://maps.google.com/maps?q="+encodeURIComponent(q)+"&z=14&output=embed";f.loading="lazy";f.title="경기 장소 지도";f.setAttribute("referrerpolicy","no-referrer-when-downgrade");body.appendChild(f);var act=el("div","pop-act");var g1=el("a","to-place btn1","📍 구글지도에서 보기");var g2=el("a","to-dir btn2","🚗 길찾기");[g1,g2].forEach(function(a){a.target="_blank";a.rel="noopener noreferrer";act.appendChild(a)});body.appendChild(act);linkPlace(body,{location:place,lat:v.lat,lng:v.lng})}
  var link=node("official");link.href=v.url||"#";link.hidden=!v.url;node("modal").showModal()}
-var gmap=null,glayer=null,COLORS={elementary:"#e8833a",middle:"#8e44ad",high:"#2c6fd1",university:"#2e9e5b",minor:"#d4a017",pro:"#c0392b",event:"#8b5a2b",combat:"#5b2c83",unknown:"#7f8c8d"},GL={elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"2군",pro:"1군",event:"축제·로데오",combat:"격투기 대회",unknown:"미분류"};
+var gmap=null,glayer=null,COLORS={elementary:"#e8833a",middle:"#8e44ad",high:"#2c6fd1",university:"#2e9e5b",minor:"#d4a017",pro:"#c0392b",event:"#8b5a2b",combat:"#5b2c83",unknown:"#7f8c8d"},GL={elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"프로 2군",pro:"프로 1군",event:"축제",combat:"아마추어 대회",unknown:"미분류"};
 function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 var KEYK=__SPORTS_K__,GKEY=__GMAPS_KEY__,GUSE=__GMAPS_USE__,gm=null,gmMarks=[],gmInfo=null,gmState="none",lastItems=[],gmWhy="";
 var GSAFE=GUSE.limit-5;if(GKEY&&GUSE.map>=GSAFE){gmState="failed";gmWhy="오늘 구글지도 사용량("+GUSE.map+"/"+GUSE.limit+")이 한도에 가까워 기본 지도로 표시합니다."}
@@ -389,7 +393,7 @@ function render(){
 async function load(){state.loading=true;render();try{
  var res=await fetch("/sports/events?k="+encodeURIComponent(KEYK)+"&month="+encodeURIComponent(state.month),{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);
  var payload=await res.json();if(!payload.ok)throw Error(payload.error||"자료 조회 실패");
- state.data=payload.events||[];state.kinds=Array.from(new Set(state.data.map(a=>a.sport).filter(Boolean))).sort();state.sports=state.sports.filter(function(x){return state.kinds.indexOf(x)>=0});paintSports();
+ state.data=payload.events||[];paintGrades();state.kinds=Array.from(new Set(state.data.map(a=>a.sport).filter(Boolean))).sort();state.sports=state.sports.filter(function(x){return state.kinds.indexOf(x)>=0});paintSports();
  node("source-note").textContent=payload.limit_reached?"자료가 많아 일부만 표시됨 · 업데이트 "+payload.generated_at.slice(0,10):"수집된 경기 "+state.data.length+"건 · "+payload.generated_at.slice(0,10)+" 조회";
  }catch(e){state.data=[];node("source-note").textContent="자료 불러오기 실패: "+e.message+" · 새로고침 후 다시 시도해 주세요";}finally{state.loading=false;render()}}
 function paintSports(){var root=node("sports");root.replaceChildren();var all=el("button","chip"+(state.sports.length?"":" selected"),"전체");all.type="button";all.onclick=function(){state.sports=[];paintSports();render()};root.appendChild(all);var ck=(state.kinds||[]).filter(function(k){return COMBAT.indexOf(k)>=0});if(ck.length){var allOn=ck.every(function(k){return state.sports.indexOf(k)>=0});var cb=el("button","chip"+(allOn?" selected":""),"🥋 격투기 묶음("+ck.length+")");cb.type="button";cb.title=ck.join("·");cb.setAttribute("aria-pressed",allOn);cb.onclick=function(){if(allOn)state.sports=state.sports.filter(function(k){return ck.indexOf(k)<0});else ck.forEach(function(k){if(state.sports.indexOf(k)<0)state.sports.push(k)});paintSports();render()};root.appendChild(cb)}(state.kinds||[]).forEach(function(k){var on=state.sports.indexOf(k)>=0,b=el("button","chip"+(on?" selected":""),k);b.type="button";b.setAttribute("aria-pressed",on);b.onclick=function(){var i=state.sports.indexOf(k);if(i>=0)state.sports.splice(i,1);else state.sports.push(k);paintSports();render()};root.appendChild(b)})}
@@ -397,7 +401,7 @@ node("prev").onclick=function(){state.month=monthAdd(state.month,-1);state.selec
 node("next").onclick=function(){state.month=monthAdd(state.month,1);state.selected="";history.replaceState(null,"","?k="+encodeURIComponent(KEYK)+"&month="+state.month);load()};
 node("reset").onclick=function(){state.month=currentMonth();state.selected="";history.replaceState(null,"","?k="+encodeURIComponent(KEYK));load()};
 node("close").onclick=function(){node("modal").close()};
-setChips("grades",grades,"grade");setChips("prices",prices,"price");
+paintGrades();setChips("prices",prices,"price");
 var urlMonth=new URLSearchParams(location.search).get("month");state.month=/^\d{4}-(0[1-9]|1[0-2])$/.test(urlMonth||"")?urlMonth:currentMonth();load();
 })();
 </script></body></html>`;
