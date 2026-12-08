@@ -1,0 +1,380 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "started_at_utc": "2026-12-08T23:06:27.722Z",
+  "finished_at_utc": "2026-12-08T23:09:35.510Z",
+  "search_requests": 39,
+  "queries": [
+    "Colorado 2027 public open house airport aircraft ride airshow Colorado free 2027",
+    "Colorado 2027 free kids hands on STEM engineering open house science festival Denver Boulder",
+    "Colorado 2027 public tours dam power plant water treatment open house special event",
+    "Colorado December 2026 free hands on family special open house Denver fire station airport",
+    "Colorado 2027 free youth outdoor adventure day fishing archery climbing expo",
+    "Colorado 2027 national park special permit lottery reservations guided tours",
+    "Colorado 2027 model rocket launch spectators public schedule free",
+    "Colorado 2027 school festival student robotics competition free public Denver",
+    "Colorado 2027 free family day special museum behind the scenes Denver",
+    "Colorado 2027 air force academy public events open house graduation air show",
+    "site:broomfield.org \"Water Treatment Facility Tour\" \"free\" Broomfield library",
+    "site:compass.broomfield.org/event 2027 tour facility exhibit registration Broomfield",
+    "Colorado 2027 \"open house\" \"free\" airport fire station public tour festival July August",
+    "Colorado 2027 \"free\" \"hands-on\" festival July August kids science aviation",
+    "Colorado 2027 \"free\" \"registration\" kids fishing derby July August Colorado",
+    "Colorado December 2026 special free public tour train roundhouse holiday Denver",
+    "Colorado 2027 public mine rescue competition free spectators mine tour July August",
+    "Colorado 2027 \"free\" \"open house\" railroad museum roundhouse public",
+    "Colorado 2027 \"free\" \"festival\" \"hands-on\" July August Colorado family 2027",
+    "Colorado 2027 airshow schedule July August September airport open house 2027",
+    "Colorado 2027 \"open house\" \"2027\" laboratory public tour Denver Colorado",
+    "Colorado 2027 \"free\" \"July\" \"kids\" rodeo fishing festival Colorado 2027",
+    "Colorado 2027 \"free\" \"August\" \"kids\" festival hands-on Colorado 2027",
+    "Colorado 2027 \"registration\" \"free\" summer youth camp Colorado conservation aviation",
+    "Colorado 2027 \"free\" \"December\" 2026 special family museum train rides Denver December 2026",
+    "Broomfield 2027 kids fishing derby date Tom Frost reservoir spring program guide",
+    "2027 Colorado air show calendar Longmont Grand Junction Colorado Springs airshow 2027",
+    "2027 Colorado free summer festival hands on kids July August 2027 Colorado event",
+    "2027 Colorado free public festival train rides railroad days 2027 Colorado",
+    "Colorado 2027 summer camp free youth aviation conservation registration 2027 Colorado",
+    "Colorado 2027 national parks lottery permit 2027 July August Colorado wilderness recreation.gov",
+    "Brickies Creation Festival 2027 Fort Collins building competition registration fee age",
+    "Westminster Colorado 80234 to Old Town Square Fort Collins driving distance",
+    "2027 Colorado free kids bike rodeo registration July August 2027 Colorado",
+    "2027 Colorado public \"open house\" \"2027\" \"free\" astronomy observatory July August",
+    "2027 Colorado \"free\" \"hands-on\" \"2027\" \"camp\" kids aviation Denver registration",
+    "Colorado 2027 \"free\" \"July\" \"2027\" \"fishing derby\" kids",
+    "Colorado 2027 \"free\" \"August\" \"2027\" \"touch a truck\"",
+    "2027 Colorado \"free\" \"July\" \"2027\" \"open house\" fire department airport"
+  ],
+  "url_read_attempts": 23,
+  "url_read_successes": 21,
+  "official_detail_verified": 19,
+  "official_detail_verified_urls": [
+    "https://www.brickiescreationfestival.com/",
+    "https://fliphtml5.com/hutyb/2027-Spring-Program-Guide-for-B-REx/",
+    "https://cobroomfieldweb.myvscloud.com/webtrac/web/iteminfo.html?FMID=360193631&Module=AR",
+    "https://cherryarts.org/events/cherry-creek-arts-festival/",
+    "https://www.lsop.colostate.edu/open-house/",
+    "https://cpw.state.co.us/event/events-and-festivals/2027/01/international-sportsmens-expo",
+    "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/special-events/",
+    "https://coloradotu.org/youthcamp/",
+    "https://www.collegiatepeakstu.org/fishing-derbies",
+    "https://www.broomfield.org/4151/Fishing-Derby",
+    "https://www.denverastro.org/events/open-house-neptune-saturn-uranus-jupiter/?occurrence=2027-01-16",
+    "https://erieco.gov/1570/Bike-Rodeo",
+    "https://www.erieco.gov/460/Youth-Fishing-Derby",
+    "https://coloradorailroadmuseum.org/timetable/train-rides/",
+    "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2027",
+    "https://www.supportchildrenscolorado.org/courage-classic/",
+    "https://www.highlandsranchwater.org/request-a-tour-speaker",
+    "https://www.bvsd.org/parents-students/academics/bvsd-sponsored-events/science-fair",
+    "https://www.cortezco.gov/1011/The-Cortez-Outdoor-Discovery-Expo"
+  ],
+  "supporting_page_reads": [
+    "https://www.broomfield.org/programguide",
+    "https://cobroomfieldweb.myvscloud.com/webtrac/web/search.html (city program listing; transient CSRF query omitted)"
+  ],
+  "failed_page_read_urls": [
+    "https://compass.broomfield.org/event/broomfield-water-treatment-facility-tour-and-exhibit-46662",
+    "https://coloradofirst.org/event/stem-school-highlands-ranch-first-lego-league-explore-festival-2027/"
+  ],
+  "candidate_events": 44,
+  "duplicate_candidates": 3,
+  "rejected_events": 17,
+  "held_events": 24,
+  "qualified_events": 0,
+  "known_by_collector": 1,
+  "verified_collector_misses": 0,
+  "submitted_events": 0,
+  "delivered_events": 0,
+  "failed_searches": 0,
+  "failed_page_reads": 2,
+  "account_remaining_usage": "unknown",
+  "notes": "Search count is individual web query records (not batch calls). Explicit open attempts only; search result snippets do not count as official-detail opens. Successful official detail reads include negative/partial checks, not necessarily qualified events. Recurring series treated as one candidate; separately named event opportunities counted individually; incidental results not screened excluded. The current automated collector DB and collect.yml reports were not obtained, so final collector recommendation rejection count and true total known/missed counts are unknown; one confirmed collector-side source capture is a lower bound, not delivery. Three exact prior independent submissions were re-read and excluded as duplicates. No new qualifying event was established. No new inbox file, no Telegram calls, no code or delivery settings changed. Exact ZIP-to-venue distance not verified; city-level Westminster to Fort Collins 58–61 mi reference only. Source registry 79 total/70 enabled SHA 3b2b2274eb69bf6c7cc1bdcb75bfad7b956b0b7a; queries SHA 107e43181f5667fcec91d79d8ff4f5293d87bd5c; metrics SHA f6a954ff4bfab29fd2263193933e5154f3321f2b; external-inbox.yml SHA a6d496638630a3bd620413ab585a1b46287f4c20. GitHub search queries were additional connector operations, not web search workload. Start is first tool timestamp, finish is end of research before log commit.",
+  "qualified_urls": [],
+  "candidate_dispositions": [
+    {
+      "title": "Little Shop of Physics March 7 2027",
+      "status": "duplicate",
+      "reason": "Exact prior external-inbox/chatgpt/20261117T234645Z.json re-read; no proof of independent collector capture.",
+      "url": "https://www.lsop.colostate.edu/open-house/"
+    },
+    {
+      "title": "Longmont model rocket registration",
+      "status": "rejected",
+      "reason": "Routine individual launch permit, no special dated event.",
+      "url": "https://rec.longmontcolorado.gov/webtrac/web/iteminfo.html?FMID=254117967&Module=AR"
+    },
+    {
+      "title": "Highlands Ranch FIRST LEGO Explore April 17",
+      "status": "held",
+      "reason": "Ages 6–10 team expo and free spectators subject to local rules; detail open failed, team affiliation/public access needs confirmation.",
+      "url": "https://coloradofirst.org/event/stem-school-highlands-ranch-first-lego-league-explore-festival-2027/"
+    },
+    {
+      "title": "International Sportsmen's Expo Jan 7–10 2027",
+      "status": "held",
+      "reason": "CPW confirms $18 adult and <=15 free, $3 coupon per adult and stocked fishing tank. Collector-side snapshot explicitly lists event; recommendation and delivery unknown.",
+      "url": "https://cpw.state.co.us/event/events-and-festivals/2027/01/international-sportsmens-expo"
+    },
+    {
+      "title": "DMNS 2027 free days series",
+      "status": "held",
+      "reason": "Published dates and discount, but already monitored general free-day category; individual prior submissions and booking conditions not established.",
+      "url": "https://www.dmns.org/visit/pricing-and-discounts/"
+    },
+    {
+      "title": "Highlands Ranch Water treatment tours",
+      "status": "held",
+      "reason": "2026 capacity reached; spring 2027 reopening, no exact tour date and public eligibility confirmed.",
+      "url": "https://www.highlandsranchwater.org/request-a-tour-speaker"
+    },
+    {
+      "title": "Castle Rock Plum Creek treatment tours",
+      "status": "rejected",
+      "reason": "Public facility tours suspended during construction through 2028; only possible special request.",
+      "url": "https://www.crgov.com/3637/Treatment-Plant-Tours"
+    },
+    {
+      "title": "Cortez Outdoor Discovery Expo June 5 2027",
+      "status": "held",
+      "reason": "Hands-on fishing/biking/climbing; fee and age rules not specified; before household arrival.",
+      "url": "https://www.cortezco.gov/1011/The-Cortez-Outdoor-Discovery-Expo"
+    },
+    {
+      "title": "COSROCS public model rocket launches",
+      "status": "rejected",
+      "reason": "Routine recurring free launches, no special launch on confirmed future date in retrieved source.",
+      "url": "https://cosrocs.org/"
+    },
+    {
+      "title": "Rise of Robotiqs February 27 2027",
+      "status": "held",
+      "reason": "Team event free; public spectator eligibility unconfirmed.",
+      "url": "https://events.vex.com/robot-competitions/vex-iq-competition/VE-IQ-27-67164.html"
+    },
+    {
+      "title": "CRASH rocket club launches",
+      "status": "rejected",
+      "reason": "Routine recurring activity, no distinct upcoming event verified.",
+      "url": "https://crashonline.org/faq/frequently-asked-questions/"
+    },
+    {
+      "title": "CU Wizards",
+      "status": "rejected",
+      "reason": "Recurring monthly science shows; no distinct unusual workshop established.",
+      "url": "https://www.colorado.edu/researchinnovation/cu-wizards"
+    },
+    {
+      "title": "Build Something Cool Oct 10 2026",
+      "status": "rejected",
+      "reason": "Past date; next edition not confirmed.",
+      "url": "https://www.colorado.edu/event/bsc2026/"
+    },
+    {
+      "title": "CYO Family Fishing Derby June 19 2027",
+      "status": "duplicate",
+      "reason": "Exact previous inbox file external-inbox/chatgpt/20261203T233637Z.json re-read.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO 3D Archery Shoot August 2027",
+      "status": "held",
+      "reason": "Exact date and cost not published.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO Camo Cup June 29",
+      "status": "rejected",
+      "reason": "$1500 foursome fundraiser, no exceptional value.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO The Scoot Sept 24",
+      "status": "rejected",
+      "reason": "Routine fundraising dinner/dancing.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "CYO Pick Your Own Pumpkin",
+      "status": "rejected",
+      "reason": "Ordinary pumpkin patch, year unclear.",
+      "url": "https://www.coloradoyo.org/events/"
+    },
+    {
+      "title": "USAF Academy graduation airshow May 2027",
+      "status": "held",
+      "reason": "Third-party ICAS schedule May 27; official current graduation date/public ticket conditions not established.",
+      "url": "https://www.aeropattern.com/airshows/state/co"
+    },
+    {
+      "title": "BVSD Science Fair March 1 2027",
+      "status": "held",
+      "reason": "Open viewing 4:15–5:30 pm, participant registration Dec 1–Jan 22; visitor price and school eligibility not fully verified.",
+      "url": "https://www.bvsd.org/parents-students/academics/bvsd-sponsored-events/science-fair"
+    },
+    {
+      "title": "Broomfield Water Treatment Facility Tour recurring series",
+      "status": "held",
+      "reason": "July 9 2027 2–4 pm, registration Apr 22 10:30 am; future schedule appears monthly. Detail open failed; historical 2023 free price not carried forward without confirmation.",
+      "url": "https://compass.broomfield.org/event/broomfield-water-treatment-facility-tour-and-exhibit-46662"
+    },
+    {
+      "title": "Broomfield Kids' Fishing Derby May 1 2027",
+      "status": "held",
+      "reason": "City spring guide p45 specifies free ages 6–12, poles/bait, adult supervision, three sessions. City registration listing says available and resident Dec 3/nonresident Dec 17; item detail also shows disallowed WebTrac interface and main page still 2026. Confirm actual registration method/eligibility; exact distance unknown; before household arrival.",
+      "url": "https://fliphtml5.com/hutyb/2027-Spring-Program-Guide-for-B-REx/"
+    },
+    {
+      "title": "Salida July 4 fishing derby",
+      "status": "held",
+      "reason": "Organizer states always July 4, free, gear extras, picnic; 2027-specific hours/age/registration not confirmed.",
+      "url": "https://www.collegiatepeakstu.org/fishing-derbies"
+    },
+    {
+      "title": "Buena Vista Labor Day weekend fishing derby",
+      "status": "held",
+      "reason": "Annual rule and free price, but detailed hours refer to 2026; 2027 details pending.",
+      "url": "https://www.collegiatepeakstu.org/fishing-derbies"
+    },
+    {
+      "title": "Erie youth fishing derby",
+      "status": "held",
+      "reason": "Free ages 5–12, first 100 poles; date shown May 30 2026, 2027 not posted.",
+      "url": "https://erieco.gov/1570/Bike-Rodeo"
+    },
+    {
+      "title": "Railroad Museum Small Wonders Weekend",
+      "status": "held",
+      "reason": "Model train operation hands-on; 2027 dates TBA.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Railroad Museum Colorado Power Days",
+      "status": "held",
+      "reason": "Steam and historic equipment, 2027 date TBA; standard admission.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Railroad Museum Wild West Days",
+      "status": "held",
+      "reason": "Gold panning and turntable demonstrations, 2027 date TBA.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Railroad Museum Harvest Haunt Express",
+      "status": "rejected",
+      "reason": "Ordinary themed train ride, normal admission, dates TBA.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Railroad Museum SCFD free days",
+      "status": "held",
+      "reason": "2027 dates TBA; advance booking required.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Day Out With Thomas 2026",
+      "status": "rejected",
+      "reason": "Past dates, no future date published.",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Brickies Creation Festival July 17 2027",
+      "status": "duplicate",
+      "reason": "Prior exact external-inbox/chatgpt/20261120T233500Z.json re-read. Free; Westminster city-level distance 58–61 mi not exact 80234 route.",
+      "url": "https://www.brickiescreationfestival.com/"
+    },
+    {
+      "title": "Dinosaur Green/Yampa 2027 lottery",
+      "status": "rejected",
+      "reason": "Prior review established advanced rafting skills requirement unsuitable for beginner household; no new evidence changing this.",
+      "url": "https://www.recreation.gov/permits/250014"
+    },
+    {
+      "title": "Thornton Dino Fest Aug 7 2027",
+      "status": "held",
+      "reason": "Hands-on STEM 9am–noon; event admission not explicitly stated.",
+      "url": "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2027"
+    },
+    {
+      "title": "Cherry Creek Arts Festival July 2–4 2027",
+      "status": "rejected",
+      "reason": "Free arts festival but specific exceptional participatory program not verified; prior GPT rejection is not automatic collector rejection.",
+      "url": "https://cherryarts.org/events/cherry-creek-arts-festival/"
+    },
+    {
+      "title": "Adams County Fair Aug 4–8 2027",
+      "status": "held",
+      "reason": "Free entrance/shuttle/grounds entertainment; rare specific participation program not yet verified.",
+      "url": "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/special-events/"
+    },
+    {
+      "title": "Steamboat Art in the Park July 10–11 2027",
+      "status": "rejected",
+      "reason": "Ordinary art vendor festival; specific rare hands-on activity not published.",
+      "url": "https://www.steamboatcreates.org/depot-art-center/art-in-the-park/"
+    },
+    {
+      "title": "Pueblo Wings & Wheels Apr 17 2027",
+      "status": "held",
+      "reason": "Third-party calendar date only this run, aircraft access and costs pending.",
+      "url": "https://www.milavia.net/airshows/calendar/showdates-2027-north_america-US-CO.html"
+    },
+    {
+      "title": "Colorado TU River Conservation Fly Fishing Camp June 13–19 2027",
+      "status": "rejected",
+      "reason": "Age 14–18 only, before household arrival; no demonstrated exceptional discount for local teens.",
+      "url": "https://coloradotu.org/youthcamp/"
+    },
+    {
+      "title": "Chamberlin Observatory monthly open house series",
+      "status": "rejected",
+      "reason": "Routine monthly event, no special one-off; January 16 official detail offers free timed-entry ticket at door; other pages inconsistent copied dates.",
+      "url": "https://www.denverastro.org/events/open-house-neptune-saturn-uranus-jupiter/?occurrence=2027-01-16"
+    },
+    {
+      "title": "Erie Police Bike Rodeo Summer 2027",
+      "status": "held",
+      "reason": "Ages 3–10 obstacle course, 9am–noon, exact day/price not published.",
+      "url": "https://erieco.gov/1570/Bike-Rodeo"
+    },
+    {
+      "title": "Courage Classic Bicycle Tour July 17–18 2027",
+      "status": "held",
+      "reason": "Fundraising ride at Copper Mountain; only interest form, cost/minimum fundraising/ages not yet confirmed.",
+      "url": "https://www.supportchildrenscolorado.org/courage-classic/"
+    },
+    {
+      "title": "Woodland Park Bike Rodeo",
+      "status": "held",
+      "reason": "Annual free course; 2027 day not announced.",
+      "url": "https://woodlandpark.gov/457/Bike-Rodeo"
+    },
+    {
+      "title": "Rose-Hulman Oakley Observatory",
+      "status": "rejected",
+      "reason": "Outside Colorado.",
+      "url": "https://rhit.edu/news/2026/rose-hulman-oakley-observatory-to-host-free-public-open-houses.html"
+    }
+  ],
+  "collector_comparison": {
+    "known_source_capture": [
+      "aside/pages/detail/f094bfe8c41d42dc.txt"
+    ],
+    "previous_submissions": [
+      "external-inbox/chatgpt/20261117T234645Z.json",
+      "external-inbox/chatgpt/20261120T233500Z.json",
+      "external-inbox/chatgpt/20261203T233637Z.json"
+    ],
+    "verified_recommendation_rejections": "unknown",
+    "full_db": "unknown",
+    "confirmed_misses": 0,
+    "search_improvements": [
+      "Monitor Broomfield seasonal program guides and B-REx activity pages for G.R.E.E.N. free outdoor skills (activity 7128601); registration opens before event listing is updated. Use stable program guide links and not session-bound search URLs.",
+      "Monitor Compass Broomfield Library offsite facility tours (not just municipal RSS), including April 22 registration opening for July 9 2027. Consolidate monthly repeated dates.",
+      "Monitor Collegiate Peaks Trout Unlimited derby page for 2027 specific dates and Erie Police Bike Rodeo page for summer 2027 date; existing search terms do not explicitly cover these. Source absence does not establish a miss.",
+      "Prioritize newly dated specific hands-on programs over repeating broad festival queries and previously submitted Brickies/Little Shop of Physics."
+    ]
+  },
+  "submission": null
+}
