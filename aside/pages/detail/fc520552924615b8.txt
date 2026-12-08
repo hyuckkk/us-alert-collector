@@ -859,6 +859,7 @@ DEC
 FRI
 Book Babies Storytime - IR
 9:30am–10:30am
+Please note you are looking at an event that has already happened.
 Library Branch: Irving Street
 Room: Community Room
 Age Group: Children & Families
@@ -878,6 +879,7 @@ DEC
 FRI
 Family Storytime - CH
 10:30am–11:00am
+Please note you are looking at an event that has already happened.
 Library Branch: College Hill
 Room: Multipurpose Room L-107
 Age Group: Children & Families
@@ -900,6 +902,7 @@ FRI
 Teen Dungeons & Dragons Club - CH
 2:45pm–5:00pm
 Closed.
+Please note you are looking at an event that has already happened.
 Library Branch: College Hill
 Room: Conference Room L-167
 Age Group: Teens
@@ -923,6 +926,7 @@ FRI
 After Hours: Cocoa, Cookies & Crafts - IR
 5:30pm–7:00pm
 Closed.
+Please note you are looking at an event that has already happened.
 Library Branch: Irving Street
 Room: Community Room
 Age Group: Teens
@@ -945,20 +949,8 @@ DEC
 SAT
 English Language Learning - IR
 1:15pm–2:30pm
+Please note you are looking at an event that has already happened.
 Library Branch: Irving Street
 Room: Community Room
 Age Group: Teens, Adults
-Program Type: Life Skills
-Event Details:
-
-Free conversation group to help you learn and speak English confidently. New and continuing participants welcome. AGES: 18+  
-
-This event is in the "Adults" group
-Genealogy: Familysearch.org Research by Location
-1:30pm–3:30pm
-Adults
-Open
-Registration Required
-Virtual Event
-This event is in the "Adults" group
-DE
+Program Type: Life 

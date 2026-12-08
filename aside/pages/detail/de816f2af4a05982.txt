@@ -8,7 +8,7 @@ Nghiên cứu
 Về chúng tôi
 Nghệ thuật công cộng
 
-Chọn phím Escape để đóng menu. Con trỏ chuột sẽ được đặt vào mục menu đầu tiên.
+Chọn phím Escape để đóng menu. Con trỏ chuột sẽ được đặt vào mục đầu tiên trong menu.
 
 Tìm kiếm
 Trang chủ / Sự kiện & Chương trình
@@ -120,7 +120,7 @@ Từ cừu đến khăn choàng
 01
 Có thể
 2027
-Hãy đến tham gia cùng chúng tôi vào Thứ Bảy, ngày 1 tháng 5 năm 2027, từ 10 giờ sáng đến 3 giờ chiều để xem sự kiện "Từ Cừu đến Khăn choàng" và chứng kiến ​​quá trình biến đổi len từ những sợi lông mới xén thành những sản phẩm len mà chúng ta yêu thích. Miễn phí vé vào cửa – hoạt động vui chơi cho cả gia đình.
+Hãy đến tham gia cùng chúng tôi vào Thứ Bảy, ngày 1 tháng 5 năm 2027, từ 10 giờ sáng đến 3 giờ chiều để tham dự sự kiện "Từ Cừu đến Khăn choàng" và chứng kiến ​​quá trình biến đổi len từ những sợi lông mới xén thành những sản phẩm len mà chúng ta yêu thích. Miễn phí vé vào cửa – vui chơi cho cả gia đình.
 
 Bảo tàng Littleton, 6028 S Gallup St, 80120
 
@@ -181,7 +181,7 @@ Xem trên bản đồ
 ĐT: 303-795-3950
 
 Chân trang
-Ghé thăm các trang web khác ở Littleton
+Ghé thăm các địa điểm khác ở Littleton
 Thành phố Littleton
 Ghé thăm Littleton
 Thư viện công cộng Bemis
@@ -194,7 +194,7 @@ Hãy xem kênh YouTube của chúng tôi
 Theo dõi chúng tôi trên Instagram
 
 Chân trang
-Giờ mở cửa của bảo tàng
+Giờ mở cửa bảo tàng
 
 Thứ Ba - Thứ Bảy: 9 giờ sáng - 5 giờ chiều
 Chủ nhật: 11 giờ sáng - 5 giờ chiều

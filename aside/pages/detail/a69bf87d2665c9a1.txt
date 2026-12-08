@@ -4,9 +4,6 @@ This website or its third-party tools process personal data. You can opt out of 
 
 Opt Out
 Skip to Content
-
-Winter Storm Watch issued December 4 at 1:11PM MST until December 6 at 11:00AM MST by NWS Denver CO
-
 Report an Issue
 Save a Trip
 Connect
@@ -34,7 +31,7 @@ Month
 Today
 Now
  - 
-December 17
+December 24
 Select date.
 Filters
 
@@ -64,27 +61,6 @@ DEC
 18
 Neighborhood Leadership Academy Application Process
 1:00 am - 11:00 pm
-View Event Details
-SAT
-DEC
-05
-2026 North Pole Gift Shop
-8:30 am - 3:00 pm
-Human Services Center
-View Event Details
-MON
-DEC
-07
-Board of County Commissioners and County Attorney Administrative Item Review
-4:00 pm
-Virtual Event
-View Event Details
-TUE
-DEC
-08
-Board of County Commissioners Public Hearing
-9:30 am
-Adams County Government Center
 View Event Details
 WED
 DEC
@@ -139,6 +115,26 @@ THU
 DEC
 17
 Adams County Board of Adjustment Meeting
+5:15 pm
+Conference Center Rooms Platte River C & D, Adams County Government Center
+View Event Details
+TUE
+DEC
+22
+Canceled: Board of County Commissioners Public Hearing
+9:30 am
+Adams County Government Center
+View Event Details
+WED
+DEC
+23
+Canceled: Board of County Commissioners Study Session
+10:00 am
+View Event Details
+THU
+DEC
+24
+Adams County Planning Commission
 5:15 pm
 Conference Center Rooms Platte River C & D, Adams County Government Center
 View Event Details
