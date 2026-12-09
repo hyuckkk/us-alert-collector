@@ -29,6 +29,9 @@ jobs:
           db = [d["uuid"] for d in api("/d1/database?per_page=100") if d["name"] == "us-alert-db"]
           assert len(db) == 1
           q = lambda sql: api("/d1/database/" + db[0] + "/query", {"sql": sql, "params": []})[0]
+          # 보류 사유 요약(2026-12-10): 공개 행사 주소의 도메인과 오류 앞부분만 출력(본문·개인정보 없음)
+          for r in q("SELECT substr(url, instr(url,'//')+2, instr(substr(url, instr(url,'//')+2), '/')-1) AS host, substr(last_error,1,70) AS err, attempts, COUNT(*) AS n, MIN(first_seen) AS since FROM pending WHERE status = 'stuck' GROUP BY host, err ORDER BY n DESC LIMIT 60")["results"]:
+              print("stuck", r)
           where = "status = 'stuck' AND last_error LIKE '%HTTP 403%'"
           print("before", q("SELECT COUNT(*) AS n FROM pending WHERE " + where)["results"])
           r = q("UPDATE pending SET status = 'queued', attempts = 0, lease_id = NULL, lease_until = NULL, updated_at = strftime('%Y-%m-%dT%H:%M:%fZ','now') WHERE " + where)
