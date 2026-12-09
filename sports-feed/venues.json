@@ -461,6 +461,10 @@
 39.68227,
 -104.96169
 ],
+"denver, colo., peter barton lacrosse stadium|": [
+39.73924,
+-104.98486
+],
 "denver, colo., regis baseball field|": [
 39.73924,
 -104.98486
@@ -489,7 +493,10 @@
 39.38967,
 -104.85687
 ],
-"dr. martin luther king jr. early college|": null,
+"dr. martin luther king jr. early college|": [
+39.78141,
+-104.76125
+],
 "dsst: cedar high school|": [
 39.71362,
 -104.97972
@@ -825,6 +832,10 @@
 "lakewood, co, ccu event center|": [
 39.70857,
 -105.08467
+],
+"laramie, wy|": [
+41.57098,
+-105.67432
 ],
 "las cruces, nm|": [
 32.30547,
@@ -1465,6 +1476,10 @@
 "vista peak|": [
 39.72214,
 -104.7003
+],
+"washington, d.c. / capital one arena|": [
+38.89819,
+-77.02094
 ],
 "west - st. thomas|charlotte amalie": [
 39.47429,
