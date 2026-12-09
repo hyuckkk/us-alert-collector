@@ -99,7 +99,7 @@ Etiquetado como:  Eventos importantes
 Jul
 2027
 Miércoles 14 de julio de 2027: 18:30 - 20:00.
-Grupo musical: Por confirmar, anuncios en marzo de 2027.
+Grupo musical: Por confirmar, se anunciará en marzo de 2027.
 
 Museo de Littleton, 6028 S Gallup St, 80120
 
@@ -168,7 +168,7 @@ MM/DD/AAAA
 Abre la ventana emergente del calendario.
 Por categoría
 
-Escriba para filtrar las opciones disponibles. Use las flechas arriba y abajo para desplazarse entre las opciones. Presione la tecla Enter para seleccionar o deseleccionar una opción. Puede seleccionar varias opciones. Las opciones seleccionadas se mostrarán encima del campo de entrada.
+Escriba para filtrar las opciones disponibles. Use las flechas arriba y abajo para desplazarse entre las opciones. Presione la tecla Intro para seleccionar o deseleccionar una opción. Puede seleccionar varias opciones. Las opciones seleccionadas se mostrarán encima del campo de entrada.
 
 Opciones seleccionadas actualmente
 Gratis

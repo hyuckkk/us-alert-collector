@@ -2,7 +2,7 @@
  "id": "littleton-candlelight-walk",
  "url": "https://visitlittleton.org/events-and-programs/candlelight-walk/",
  "pages": 0,
- "read_at": "2026-12-08T20:41:05Z",
+ "read_at": "2026-12-09T20:41:06Z",
  "ok": false,
  "error": "NavigationReadinessTimeoutError: Timed out waiting for interactive page after 30000ms",
  "final_url": "",
