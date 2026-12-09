@@ -1287,14 +1287,14 @@ export async function aiHealth(env) {
 }
 
 // 수집 실행 감시 (1차 검증 5). GitHub Actions 매시 실행과, 소유자가 봇을 쓸 때(웹훅) 함께 확인한다.
-export async function watchdog(env) {
+export async function watchdog(env, { notify = true } = {}) {
   const last = await kvGet(env, "last_collect_ok_at");
   const lastRun = await kvGet(env, "last_run_at");
   const limit = Number(env.COLLECT_STALE_HOURS || 26);
   const hours = last ? (Date.now() - Date.parse(last)) / 3600000 : null;
   const stale = last !== null && hours > limit;
   let notified = false;
-  if (stale && (await claimNotice(env, `watchdog:${localDate(env)}:${Math.floor(hourIn(ownerTz(env)) / 12)}`))) {
+  if (notify && stale && (await claimNotice(env, `watchdog:${localDate(env)}:${Math.floor(hourIn(ownerTz(env)) / 12)}`))) {
     await notifyOwner(env, `⚠️ 매일 수집이 ${Math.floor(hours)}시간째 성공 기록이 없습니다 (기준 ${limit}시간).\n마지막 실행 시작: ${lastRun || "없음"}\nGitHub us-alert-collector 저장소 Actions 탭의 collect 실행을 확인해 주세요. 매시 감시가 살아 있으면 자동으로 다시 실행합니다.`);
     notified = true;
   }

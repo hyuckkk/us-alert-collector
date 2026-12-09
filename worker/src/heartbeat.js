@@ -11,7 +11,8 @@ import { kvGet, kvSet, nowIso, claimNotice, notifyOwner, localDate } from "./com
 
 const MINUTE_OF_HOUR = 35;        // 매시 35분(GitHub dispatch 의 20분과 겹치지 않게)
 const LIGHT_LATE_HOURS = 4;       // 가벼운 수집은 4시간 간격 → 4시간 넘게 실행 기록이 없으면 지연(2026-11-21: GitHub 예약이 5시간 넘게 빠지는 일이 잦아 6→4)
-const FULL_LATE_HOURS = 26;       // 전체 수집은 하루 1회 → 26시간 넘게 성공 기록이 없으면 지연
+const FULL_LATE_HOURS = 26;
+const MAC_GUARD_GRACE_HOURS = 8;  // 맥북 감시가 4시간 지연을 30분 안에 살리므로, 8시간 넘으면 맥북도 못 살린 것       // 전체 수집은 하루 1회 → 26시간 넘게 성공 기록이 없으면 지연
 
 export function nextSlot(now = Date.now()) {
   const d = new Date(now);
@@ -96,9 +97,11 @@ export async function collectGuard(env, now = Date.now()) {
       await notifyOwner(env, `⚠️ 수집이 ${Math.floor(sinceRun)}시간째 실행되지 않아 다시 실행을 요청했지만 실패했습니다(응답 ${res.status}).\nGitHub 수집 실행 토큰(GH_DISPATCH_TOKEN)의 권한·만료를 확인해 주세요.`);
     }
   } else {
+    // 재실행은 맥북 감시(~/work/설정/미국알림판정/collect_guard.sh, 30분마다)가 맡는다(2026-12-10).
+    // 그래서 4시간 지연은 조용히 두고, 맥북도 못 살린 경우(8시간 넘게 실행 없음 = 맥북 꺼짐 등)만 알린다.
     out.action = "no-token";
-    if (await claimNotice(env, `collect-late:${localDate(env)}`)) {
-      await notifyOwner(env, `⚠️ 수집이 ${Math.floor(sinceRun)}시간째 실행되지 않았습니다(GitHub 예약 지연).\n자동 재실행용 토큰이 아직 없어 직접 실행하지 못했습니다. 알림 발송은 따로 매시 계속됩니다.`);
+    if (sinceRun > MAC_GUARD_GRACE_HOURS && (await claimNotice(env, `collect-late:${localDate(env)}`))) {
+      await notifyOwner(env, `⚠️ 미국 알림 수집이 ${Math.floor(sinceRun)}시간째 실행되지 않았습니다.\nGitHub 예약이 빠졌고, 맥북 감시도 다시 실행하지 못했습니다(맥북 꺼짐·잠자기 가능성). 맥북을 켜 두면 30분 안에 자동으로 다시 실행합니다. 알림 발송은 따로 매시 계속됩니다.`);
     }
   }
   return out;

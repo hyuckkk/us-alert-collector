@@ -30,6 +30,7 @@
  *   GET  /admin/sources-extra   승격된 정보원
  *   POST /admin/queue           수집기 처리 대기열 {op: check|add|take|take_rec|result|stats}
  *   POST /rec/queue, /rec/enqueue  맥북 추천 판정기 전용(REC_RUNNER_KEY): await_rec 꺼내기·연장·결과, 판정된 행사 등록
+ *   GET  /rec/collect-status     맥북 수집 감시: 마지막 수집 실행·성공 시각(알림 없이)
  *   GET/POST /rec/candidates     맥북 Claude 정보원 후보 검토: 대기 후보 목록 / {decisions:[{id,add,reason}]} 반영 + 소유자 요약
  *   GET  /admin/event-index     같은 행사 판별용 최근 행사 목록
  *   POST /admin/watch           상세 페이지 재검사 {op: due|update|stats}
@@ -602,6 +603,8 @@ export default {
       if (p === "/rec/candidates" && request.method === "GET") return json(await pipeline.reviewCandidates(env, "GET"));
       // 맥북 Codex 발굴(2026-12-07): 아는 정보원 목록, 발굴 결과 등록, 오늘 발굴 완료 표시. GitHub 은 완료된 날 Claude 발굴을 건너뛴다.
       if (p === "/rec/sources-extra" && request.method === "GET") return json(await pipeline.sourcesExtra(env));
+      // 맥북 수집 감시(2026-12-10): GitHub 예약이 하루 6번 중 2~3번만 돌아 맥북이 30분마다 마지막 실행 시각을 보고 gh 로 직접 실행한다
+      if (p === "/rec/collect-status" && request.method === "GET") return json(await pipeline.watchdog(env, { notify: false }));
       if (request.method !== "POST") return json({ ok: false, error: "not found" }, 404);
       let body = {};
       try { body = await request.json(); } catch { body = {}; }
