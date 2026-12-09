@@ -1,0 +1,537 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "started_at_utc": "2026-12-09T23:17:15.595Z",
+  "finished_at_utc": "2026-12-09T23:20:25.901Z",
+  "search_requests": 35,
+  "queries": [
+    "Colorado 2027 airshow airport open house aircraft rides Colorado dates",
+    "Colorado 2027 free kids hands on outdoor expo fishing festival registration",
+    "Colorado 2027 public open house laboratory science engineering family special tour",
+    "Colorado 2027 free youth aviation camp registration EAA Colorado",
+    "Colorado 2027 national park permit lottery reservation opening dates December",
+    "Colorado 2027 school district community festival student performances robotics competition public",
+    "Colorado December 2026 free special hands on family event Denver December 12 19",
+    "Colorado 2027 summer family special event free train rides roundhouse open house",
+    "Colorado 2027 Colorado Parks Wildlife free fishing clinic kids registration",
+    "Colorado 2027 youth sports free clinic olympic try sport festival Colorado Springs",
+    "2027 Colorado air show dates 2027 Colorado airport airshow open house",
+    "2027 Colorado event \"2027\" \"free\" \"hands-on\" science festival kids Colorado",
+    "2027 Colorado \"open house\" fire station airport public event 2027",
+    "2027 Colorado \"registration\" \"free\" kids ski day camp adaptive youth outdoor",
+    "2027 Colorado train railroad special event dates 2027 roundhouse",
+    "2027 Colorado rocket launch calendar Tripoli Colorado 2027",
+    "Colorado 2027 airshow \"2027\" Colorado Springs Grand Junction air show official",
+    "Colorado 2027 \"open house\" airport fly in aviation Colorado 2027 dates",
+    "Colorado 2027 \"free\" \"registration\" youth fishing derby Colorado city 2027",
+    "Colorado 2027 railroad museum \"2027\" special events steam train days",
+    "Colorado Westminster Ice Centre Promenade holiday figure skating exhibition December 18 2026 free",
+    "Colorado Denver December 2026 Dinosaur Ridge free day December 20 sesquicentennial",
+    "Colorado 2027 public tour dam power plant open house Colorado dates",
+    "Colorado 2027 STEM festival engineering expo public Colorado school university 2027",
+    "site:broomfield.org \"Kids' Fishing Derby\" 2027 May 1",
+    "site:cobroomfieldweb.myvscloud.com \"7128601\" \"May\"",
+    "site:dinoridge.org admission exhibit hall discovery center price bus tours",
+    "site:hylandhills.gov \"Holiday Figure Skating Exhibition\" 2026",
+    "site:icecentre.com \"toy\" \"December 11\" skate 2026",
+    "SCORE Pueblo rocketry launch spectators free hours Hudson Ranch Colorado",
+    "Westminster 80234 Tom Frost Reservoir Broomfield distance miles",
+    "Westminster Colorado Morrison Dinosaur Ridge driving distance miles",
+    "Broomfield spring 2027 program guide \"Fishing Derby\" \"May 1\" Tom Frost",
+    "SCORE rocketry Pueblo \"spectators\" \"free\" launch Southern Colorado",
+    "site:dsstpublicschools.org \"showcase\" \"free\" \"2027\" STEM"
+  ],
+  "url_read_attempts": 24,
+  "successful_page_reads": 20,
+  "failed_page_reads": 4,
+  "official_detail_verified": 18,
+  "official_verified_urls": [
+    "https://www.broomfield.org/4151/Fishing-Derby",
+    "https://www.dsstpublicschools.org/stem-showcase",
+    "https://tripolisoutherncolorado.com/tra-so-col-info-pages",
+    "https://scronline.net/flying-site/",
+    "https://scronline.net/",
+    "https://www.lsop.colostate.edu/open-house/",
+    "https://cpw.state.co.us/event/events-and-festivals/2027/01/international-sportsmens-expo",
+    "https://icecentre.com/schedules/figure-skating-schedule/",
+    "https://icecentre.com/programs/public-skating/",
+    "https://coloradorailroadmuseum.org/timetable/train-rides/",
+    "https://tripoli.org/content.aspx?club_id=795696&item_id=2954617&page_id=4002",
+    "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2027",
+    "https://www.cortezco.gov/1011/The-Cortez-Outdoor-Discovery-Expo",
+    "https://www.broomfield.org/ProgramGuide",
+    "https://www.slvmodelers.org/rocketry/ldrs-45",
+    "https://sustainablelivingassociation.org/earth-day-fort-collins/",
+    "https://ncrocketry.club/about-us/launch-schedule/",
+    "https://www.flydenver.com/business-and-community/ceea/career-pathways/getting-your-wings/"
+  ],
+  "url_reads": [
+    {
+      "url": "https://dinoridge.org/event/scfd-free-day-commemorate-colorados-sesquicentennial-dino-ridge-style/",
+      "status": "failed"
+    },
+    {
+      "url": "https://cobroomfieldweb.myvscloud.com/webtrac/web/search.html (city special events listing; session query omitted)",
+      "status": "failed"
+    },
+    {
+      "url": "https://www.broomfield.org/4151/Fishing-Derby",
+      "status": "official"
+    },
+    {
+      "url": "https://www.dsstpublicschools.org/stem-showcase",
+      "status": "official"
+    },
+    {
+      "url": "https://tripolisoutherncolorado.com/tra-so-col-info-pages",
+      "status": "official"
+    },
+    {
+      "url": "https://scronline.net/flying-site/",
+      "status": "official"
+    },
+    {
+      "url": "https://scronline.net/",
+      "status": "official"
+    },
+    {
+      "url": "https://www.lsop.colostate.edu/open-house/",
+      "status": "official"
+    },
+    {
+      "url": "https://cpw.state.co.us/event/events-and-festivals/2027/01/international-sportsmens-expo",
+      "status": "official"
+    },
+    {
+      "url": "https://icecentre.com/schedules/figure-skating-schedule/",
+      "status": "official"
+    },
+    {
+      "url": "https://icecentre.com/programs/public-skating/",
+      "status": "official"
+    },
+    {
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/",
+      "status": "official"
+    },
+    {
+      "url": "https://tripoli.org/content.aspx?club_id=795696&item_id=2954617&page_id=4002",
+      "status": "official"
+    },
+    {
+      "url": "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2027",
+      "status": "official"
+    },
+    {
+      "url": "https://www.cortezco.gov/1011/The-Cortez-Outdoor-Discovery-Expo",
+      "status": "official"
+    },
+    {
+      "url": "https://cobroomfieldweb.myvscloud.com/webtrac/web/search.html?module=AR&display=detail&keyword=7128601",
+      "status": "failed"
+    },
+    {
+      "url": "https://fliphtml5.com/hutyb/2027-Spring-Program-Guide-for-B-REx/",
+      "status": "shell_only"
+    },
+    {
+      "url": "https://www.broomfield.org/ProgramGuide",
+      "status": "official"
+    },
+    {
+      "url": "https://www.slvmodelers.org/rocketry/ldrs-45",
+      "status": "official"
+    },
+    {
+      "url": "https://sustainablelivingassociation.org/earth-day-fort-collins/",
+      "status": "official"
+    },
+    {
+      "url": "https://ncrocketry.club/about-us/launch-schedule/",
+      "status": "official"
+    },
+    {
+      "url": "https://www.flydenver.com/business-and-community/ceea/career-pathways/getting-your-wings/",
+      "status": "official"
+    },
+    {
+      "url": "https://www.broomfield.org/DocumentCenter/View/47361/2027-Spring-Program-Guide_B-REx",
+      "status": "failed"
+    },
+    {
+      "url": "https://online.fliphtml5.com/hutyb/2027-Spring-Program-Guide-for-B-REx/",
+      "status": "shell_only"
+    }
+  ],
+  "in_page_find_requests": 2,
+  "candidate_events": 56,
+  "duplicate_candidates": 1,
+  "rejected_events": 24,
+  "held_events": 31,
+  "qualified_events": 0,
+  "known_by_collector": 2,
+  "verified_collector_misses": 0,
+  "submitted_events": 0,
+  "delivered_events": 0,
+  "failed_searches": 0,
+  "account_remaining_usage": "unknown",
+  "qualified_urls": [],
+  "candidates": [
+    {
+      "title": "Family Nature Adventure Day Dec 12",
+      "status": "rejected",
+      "reason": "Monthly routine nature/crafts event"
+    },
+    {
+      "title": "Winter in the Wild Dec 12",
+      "status": "rejected",
+      "reason": "Routine seasonal crafts and nature lessons"
+    },
+    {
+      "title": "Nature Wanders of Wonder Dec 12",
+      "status": "rejected",
+      "reason": "Mindfulness walk"
+    },
+    {
+      "title": "Holidays at the Farm Dec 12",
+      "status": "held",
+      "reason": "Actual rare access or activities not specified"
+    },
+    {
+      "title": "DJ Armstrong Toys and Coat Giveaway Dec 12",
+      "status": "rejected",
+      "reason": "Charitable distribution, not participation opportunity"
+    },
+    {
+      "title": "Holidays en Comunidad Dec 17",
+      "status": "rejected",
+      "reason": "Food and toy distribution"
+    },
+    {
+      "title": "Black Santa Toy Giveaway Dec 19",
+      "status": "rejected",
+      "reason": "Charitable distribution"
+    },
+    {
+      "title": "Bethlehem Lutheran Family Christmas Dec 12",
+      "status": "rejected",
+      "reason": "Typical seasonal crafts/live nativity and petting zoo"
+    },
+    {
+      "title": "International Sportsmen's Expo Jan 7–10 2027",
+      "status": "held",
+      "reason": "CPW official detail $18 adults, <=15 free, $3 coupon, youth fishing; existing collector-side CPW copied calendar lists same event, operational decision unknown",
+      "url": "https://cpw.state.co.us/event/events-and-festivals/2027/01/international-sportsmens-expo",
+      "period": "pre-arrival"
+    },
+    {
+      "title": "Cherry Creek carriage rides Dec 12/19",
+      "status": "held",
+      "reason": "Potential free rides but official ride capacity and terms not opened"
+    },
+    {
+      "title": "RiNo Santa Stroll Dec 13",
+      "status": "rejected",
+      "reason": "Ordinary $25 holiday walk"
+    },
+    {
+      "title": "Holiday Wreath Workshop Dec 13",
+      "status": "rejected",
+      "reason": "Commercial $87.21 class"
+    },
+    {
+      "title": "Sleigh Queens Bingo Dec 13",
+      "status": "rejected",
+      "reason": "Routine brunch/bingo"
+    },
+    {
+      "title": "An Evening with the Elders Dec 14",
+      "status": "rejected",
+      "reason": "Conversation program"
+    },
+    {
+      "title": "Holiday Weekly Movie Dec 16",
+      "status": "rejected",
+      "reason": "Routine film"
+    },
+    {
+      "title": "CSU Spur 2nd Saturday Dec 12",
+      "status": "rejected",
+      "reason": "Recurring routine open day; no distinct special access identified"
+    },
+    {
+      "title": "Discover Magnet School Holiday Shoppe Dec 12",
+      "status": "rejected",
+      "reason": "School craft market, not distinctive student performance"
+    },
+    {
+      "title": "Georgetown Christmas Market Dec 12–13",
+      "status": "rejected",
+      "reason": "Routine seasonal market"
+    },
+    {
+      "title": "Cockpit Demo Day Dec 19",
+      "status": "held",
+      "reason": "Potential cockpit access but no current official detail/price checked; recurring"
+    },
+    {
+      "title": "Four Mile Historic Park SCFD Dec 18",
+      "status": "held",
+      "reason": "Free day, distinct programming and normal cost not checked"
+    },
+    {
+      "title": "Dinosaur Ridge Sesquicentennial Dec 20",
+      "status": "held",
+      "reason": "Indexed official listing free two exhibit halls and $5 bus discount; direct open failed; exact URL already in aside/pages/dinoridge-events.json; decision unknown",
+      "url": "https://dinoridge.org/event/scfd-free-day-commemorate-colorados-sesquicentennial-dino-ridge-style/",
+      "period": "2026"
+    },
+    {
+      "title": "Holiday Figure Skating Exhibition Dec 18",
+      "status": "held",
+      "reason": "Official rink says 3:30–5:45 and performer $12.75; secondary spectator listing 3:15–6 free, inconsistent time and free admission not established in primary source",
+      "url": "https://icecentre.com/schedules/figure-skating-schedule/",
+      "period": "2026"
+    },
+    {
+      "title": "Free Skate Toy Donation Dec 11",
+      "status": "rejected",
+      "reason": "$10+ toy for normal $15 admission and rental (normal five $75, if donation per person min $50); modest savings, routine skate, donation unit unclear",
+      "url": "https://icecentre.com/programs/public-skating/",
+      "period": "2026"
+    },
+    {
+      "title": "DEN Project Takeoff",
+      "status": "held",
+      "reason": "2026 date past; no 2027 date",
+      "url": "https://www.flydenver.com/business-and-community/ceea/career-pathways/getting-your-wings/"
+    },
+    {
+      "title": "DEN Academy",
+      "status": "held",
+      "reason": "Ages 7–19 summer hands-on aviation, no 2027 dates/fee verified",
+      "url": "https://www.flydenver.com/business-and-community/ceea/career-pathways/getting-your-wings/"
+    },
+    {
+      "title": "Dinosaur Green/Yampa 2027 lottery",
+      "status": "rejected",
+      "reason": "Technical river trip unsuitable as novice family experience; prior review"
+    },
+    {
+      "title": "Little Shop of Physics March 7 2027",
+      "status": "duplicate",
+      "reason": "Exact prior submission external-inbox/chatgpt/20261117T234645Z.json read",
+      "url": "https://www.lsop.colostate.edu/open-house/",
+      "period": "pre-arrival"
+    },
+    {
+      "title": "SCORE Dec 19 2026 launch",
+      "status": "held",
+      "reason": "Status GO; spectators welcome; fee and current time not published; weather subject to change",
+      "url": "https://tripolisoutherncolorado.com/tra-so-col-info-pages",
+      "period": "2026"
+    },
+    {
+      "title": "SCORE 2027 recurring launch series",
+      "status": "held",
+      "reason": "First/third Saturdays, July 3/17 onward in household window; spectator fee/current hours not established; count series once",
+      "url": "https://tripolisoutherncolorado.com/tra-so-col-info-pages",
+      "period": "family-window"
+    },
+    {
+      "title": "Northern Colorado Rocketry 2027",
+      "status": "held",
+      "reason": "2027 launch schedule not posted; 2026 Dec 5 elapsed",
+      "url": "https://ncrocketry.club/about-us/launch-schedule/"
+    },
+    {
+      "title": "LDRS 45 June 10–14 2027",
+      "status": "held",
+      "reason": "Local host 7am–3pm, Monday noon, lease pending as of Nov 29; fee/spectator status missing",
+      "url": "https://www.slvmodelers.org/rocketry/ldrs-45",
+      "period": "pre-arrival"
+    },
+    {
+      "title": "Tripoli Colorado Fall Frenzy",
+      "status": "held",
+      "reason": "General annual September two-day launch; 2027 dates and price not verified",
+      "url": "https://www.tripolicolorado.org/launch-info/launch-info.html",
+      "period": "family-window"
+    },
+    {
+      "title": "Wonder Lab Westminster Feb 6",
+      "status": "rejected",
+      "reason": "Routine preschool program, ages 2–5"
+    },
+    {
+      "title": "Fort Collins Earth Day Apr 24 2027",
+      "status": "rejected",
+      "reason": "Free ordinary environmental festival, bug zoo/educational activities but no unusual access or substantial exceptional activity verified",
+      "url": "https://sustainablelivingassociation.org/earth-day-fort-collins/",
+      "period": "pre-arrival"
+    },
+    {
+      "title": "Thornton Dino Fest Aug 7 2027",
+      "status": "held",
+      "reason": "9am–noon hands-on STEM; entry fee missing on official page",
+      "url": "https://www.thorntonco.gov/community-culture/festivals-events/dino-fest-2027",
+      "period": "family-window"
+    },
+    {
+      "title": "Oddities Expo octopus specimen lab Oct 10 2027",
+      "status": "held",
+      "reason": "Unusual commercial specimen-making; fee/age unclear, not necessarily appropriate for families"
+    },
+    {
+      "title": "Oddities Expo beetle mini world Oct 9 2027",
+      "status": "held",
+      "reason": "Unusual commercial lab; fee/age unclear"
+    },
+    {
+      "title": "Homeschool Winter Wonders Cascade Mar 1",
+      "status": "rejected",
+      "reason": "Routine library craft/3D pen program"
+    },
+    {
+      "title": "Homeschool Winter Wonders Colorado Springs Feb 9",
+      "status": "rejected",
+      "reason": "Same routine program different venue"
+    },
+    {
+      "title": "Roger Pepper Adventure Camp Jan 3–9 2027",
+      "status": "rejected",
+      "reason": "Teen burn survivors only, applications closed"
+    },
+    {
+      "title": "She Shreds Mar 1–5 2027",
+      "status": "rejected",
+      "reason": "Special eligibility and $1495 paid program"
+    },
+    {
+      "title": "Colorado Railroad Museum Small Wonders Weekend 2027",
+      "status": "held",
+      "reason": "Date TBA",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Colorado Crossings 2027",
+      "status": "held",
+      "reason": "Date TBA, historic steam/railcar operations",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Dinosaur Express Train 2027",
+      "status": "held",
+      "reason": "Date TBA",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Colorado Power Days 2027",
+      "status": "held",
+      "reason": "Date TBA; vintage machinery and steam locomotive",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Wild West Days 2027",
+      "status": "held",
+      "reason": "Date TBA; gold panning/turntable demos",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Harvest Haunt Express 2027",
+      "status": "held",
+      "reason": "Date TBA",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "Railroad Museum SCFD Free Days 2027",
+      "status": "held",
+      "reason": "Dates TBA; advance online reservation required",
+      "url": "https://coloradorailroadmuseum.org/timetable/train-rides/"
+    },
+    {
+      "title": "DSST STEM & Creative Core Showcase Feb 27 2027",
+      "status": "held",
+      "reason": "Public 10am–1pm, student engineering projects, CSU Spur, free parking; explicit admission cost/visitor interactive activities not confirmed",
+      "url": "https://www.dsstpublicschools.org/stem-showcase",
+      "period": "pre-arrival"
+    },
+    {
+      "title": "Broomfield Kids Fishing Derby May 1 2027",
+      "status": "held",
+      "reason": "Indexed city guide page 45: ages 6–12, free poles/bait/clinic, adult supervision, 8/9/10am sessions; city guide registration Dec 3 resident, Dec 17 many nonresident. Indexed registration says Available but direct activity pages and PDF failed, flipbook shell; no new verification of nonresident activity-specific access or exact distance beyond prior held status",
+      "url": "https://www.broomfield.org/ProgramGuide",
+      "period": "pre-arrival"
+    },
+    {
+      "title": "Erie Youth Fishing Derby 2027",
+      "status": "held",
+      "reason": "Official indexed date refers to 2026; 2027 not announced",
+      "url": "https://www.erieco.gov/460/Youth-Fishing-Derby"
+    },
+    {
+      "title": "Cortez Outdoor Discovery Expo June 5 2027",
+      "status": "held",
+      "reason": "3–6pm fishing, biking, climbing and archery; fee/age missing",
+      "url": "https://www.cortezco.gov/1011/The-Cortez-Outdoor-Discovery-Expo",
+      "period": "pre-arrival"
+    },
+    {
+      "title": "Museum of Boulder Holiday Art Fair Dec 12–13",
+      "status": "rejected",
+      "reason": "Routine market; free admission alone not enough"
+    },
+    {
+      "title": "Plains Conservation Center Free Day Dec 17",
+      "status": "held",
+      "reason": "Free admission but event-specific distinctive activities not verified"
+    },
+    {
+      "title": "Thornton WinterFest Dec 12",
+      "status": "held",
+      "reason": "Specific high-value opportunity and conditions not established in this run"
+    },
+    {
+      "title": "Rocks & Rails Show Dec 12",
+      "status": "held",
+      "reason": "Model railroad/mineral event secondary listing; official cost and activities not checked"
+    }
+  ],
+  "collector_comparison": {
+    "sources": 79,
+    "active": 70,
+    "sources_sha": "3b2b2274eb69bf6c7cc1bdcb75bfad7b956b0b7a",
+    "queries_sha": "107e43181f5667fcec91d79d8ff4f5293d87bd5c",
+    "known_by_collector_definition": "2 exact event listings present in collector-side repository copies; not evidence of acceptance, operational DB insertion or delivery",
+    "evidence": [
+      {
+        "path": "aside/pages/dinoridge-events.json",
+        "sha": "40a511890b4252a2fc01cfa2340c5c55bc9f0d0f",
+        "event": "Dinosaur Ridge Dec 20 exact link"
+      },
+      {
+        "path": "aside/pages/detail/f094bfe8c41d42dc.txt",
+        "sha": "9146ab739e9f6789b9bb224f7dd19d2035d387f1",
+        "event": "International Sportsmen's Expo Jan 7 2027"
+      },
+      {
+        "path": "external-inbox/chatgpt/20261117T234645Z.json",
+        "sha": "d571d201672115cd8264d093a309e202efe693db",
+        "event": "Prior submission Little Shop of Physics"
+      }
+    ],
+    "operational_db": "unknown",
+    "recommendation_rejected_events": "unknown",
+    "latest_run_artifacts": "unknown",
+    "all_prior_inboxes_verified": false,
+    "workflow": "external-inbox.yml supersedes chatgpt-inbox.yml; read confirmed existing US workflow; unchanged"
+  },
+  "search_improvements": [
+    "Monitor DSST STEM & Creative Core Showcase official school page and public student project exhibitions; query 'STEM showcase' and 'creative core showcase', not only athletics.",
+    "Monitor Denver airport CEEA Getting Your Wings and DEN Academy registration separately from airport news.",
+    "Add public rocketry launch club calendars and spectator fee/timing follow-up (SCORE, NCR, LDRS host), distinguish regular launch series from special events.",
+    "Broomfield seasonal guide activity 7128601; stable ProgramGuide and official PDF/flipbook rather than session-bound search URL. Direct WebTrac/PDF access failed; indexed guide supports dates but not nonresident slot access.",
+    "Railroad Museum steam-up special event dates TBA; monitor specific Colorado Crossings and Power Days dates rather than routine trains."
+  ],
+  "notes": "35 submitted web search query records (5 search batches); counts exclude repository connector operations and two find-in-page requests. 24 explicit web URL opens/clicks, including 2 successful HTML shells without substantive guide text; 18 distinct opened official organizer/detail or supporting program pages (verification of content, not all event fields). Candidate count is individually screened events/series, not all search hits; repeated series counted once. No fully qualified new submission. Distance: Westminster city to Morrison ~19 road miles only (indexed Rome2Rio), not ZIP-to-venue; exact distances not verified. Search coverage limited by broad result mix and inaccessible pages. Collector current config and workflow read, seven repository text searches and selected records directly fetched; directory fetch unsupported; latest operational DB and artifacts not verified. No code/settings changed, no direct bot calls. Delivered zero proven, actual delivery status unknown. Start timestamp is first observed tool execution; finish research timestamp immediately before log creation."
+}
