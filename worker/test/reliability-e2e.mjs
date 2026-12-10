@@ -133,13 +133,13 @@ try {
     await hook("kids", E.cb(OWNER, "ack:dl", 1));
     const n = E.calls.length;
     await admin("/admin/dispatch", {});
-    const opens = sends(n, /^⏰ <b>(?:<a href="[^"]*">)?행사 opens/).map((c) => String(c.payload.chat_id)).sort();
-    const dl = sends(n, /^⏰ <b>(?:<a href="[^"]*">)?행사 dl/).map((c) => String(c.payload.chat_id));
+    const opens = sends(n, /^<b>\[접수 시작\] (?:<a href="[^"]*">)?행사 opens/).map((c) => String(c.payload.chat_id)).sort();
+    const dl = sends(n, /^<b>\[마감 임박\] (?:<a href="[^"]*">)?행사 dl/).map((c) => String(c.payload.chat_id));
     assert.deepEqual(opens, [FRIEND, OWNER].sort());
     assert.deepEqual(dl, [FRIEND]);
     const n2 = E.calls.length;
     await admin("/admin/dispatch", {});
-    assert.equal(sends(n2, /^⏰/).length, 0, "같은 날 두 번 알리지 않음");
+    assert.equal(sends(n2, /^<b>\[(?:접수 시작|마감 임박)\]/).length, 0, "같은 날 두 번 알리지 않음");
   });
 
   // ------------------------------------------------ 7 요약

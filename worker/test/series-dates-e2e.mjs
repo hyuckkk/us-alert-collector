@@ -36,7 +36,7 @@ try {
     const cic = m.filter((x) => /크리스마스 인 컬러/.test(x.payload.text));
     assert.equal(cic.length, 1, JSON.stringify(r));
     const t = cic[0].payload.text;
-    assert.match(t, /📅 .* ~ .* 매일, .*오후 5시 30분/, t);
+    assert.match(t, /일시: .* ~ .* 매일, .*오후 5시 30분/, t);
     assert.equal(m.filter((x) => /데드마우스/.test(x.payload.text)).length, 1);
   });
 } finally { E.stop(); }

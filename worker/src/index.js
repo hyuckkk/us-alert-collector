@@ -343,7 +343,7 @@ async function handleMessage(env, bot, m) {
   if (["/settings", "/quiet", "/tz", "/city", "/from", "/digest"].includes(cmd)) { await reply(await personCommand(env, fromId, cmd, args)); return; }
   if (cmd === "/sports" || sportsWord(text)) {
     const origin = await kvGet(env, "public_worker_origin");
-    await reply(origin ? `🏟️ 학교·대학·프로 스포츠 경기 달력\n\n${await sportsLink(env, origin, fromId)}\n\n즐겨찾기해 두셔도 됩니다. 링크가 필요할 때는 봇에 "달력"이라고만 보내 주세요.` : "달력 사이트 주소 등록을 확인하는 중입니다.");
+    await reply(origin ? `학교·대학·프로 스포츠 경기 달력\n\n${await sportsLink(env, origin, fromId)}\n\n즐겨찾기해 두셔도 됩니다. 링크가 필요할 때는 봇에 "달력"이라고만 보내 주세요.` : "달력 사이트 주소 등록을 확인하는 중입니다.");
     return;
   }
   if (cmd === "/interests") { await reply(await interestsCommand(env, fromId, args)); return; }
@@ -599,6 +599,8 @@ export default {
       if (!isRecRunner(env, request) && !isAdmin(env, request)) return json({ ok: false, error: "unauthorized" }, 401);
       if (p === "/rec/event-index" && request.method === "GET") return json(await pipeline.eventIndex(env));
       // 맥북에서 소유자 본인의 경기 달력 개인 링크만 받아 오기(텔레그램을 못 열 때, 2026-12-07)
+      // 토요일 경기 달력 안내 시험 발송(소유자에게만, 2026-12-10)
+      if (p === "/rec/sports-weekly-test" && request.method === "POST") return json(await sportsWeekly(env, url.origin, true));
       if (p === "/rec/sports-link" && request.method === "GET") return json({ ok: true, link: await sportsLink(env, url.origin, env.OWNER_CHAT_ID) });
       if (p === "/rec/candidates" && request.method === "GET") return json(await pipeline.reviewCandidates(env, "GET"));
       // 맥북 Codex 발굴(2026-12-07): 아는 정보원 목록, 발굴 결과 등록, 오늘 발굴 완료 표시. GitHub 은 완료된 날 Claude 발굴을 건너뛴다.

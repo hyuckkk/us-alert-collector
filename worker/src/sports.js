@@ -435,10 +435,10 @@ export async function sportsPage(env = {}, url = null) {
   const use = key ? await gmapsUsage(env) : { map: 0, place: 0 };
   return new Response(PAGE.replace("__SPORTS_K__", JSON.stringify(url.searchParams.get("k"))).replace("__GMAPS_KEY__", JSON.stringify(key)).replace("__GMAPS_USE__", JSON.stringify({ map: use.map, place: use.place, limit: GMAPS_DAILY_LIMIT })), { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "strict-origin-when-cross-origin", ...NOINDEX } });
 }
-export async function sportsWeekly(env, origin) {
+export async function sportsWeekly(env, origin, test = false) {
   const parts = new Intl.DateTimeFormat("en-US", { timeZone: ZONE, weekday: "long", hour: "2-digit", hour12: false }).formatToParts(new Date());
   const day = parts.find((x) => x.type === "weekday").value, hour = Number(parts.find((x) => x.type === "hour").value);
-  if (day !== "Saturday" || hour < 9) return { checked: true, eligible_now: false };
+  if (!test && (day !== "Saturday" || hour < 9)) return { checked: true, eligible_now: false };
   const month = denverToday().slice(0, 7);
   const page = new URL(origin + "/sports/events?month=" + month);
   const result = await sportsEvents(env, page), { events } = await result.json();
@@ -447,10 +447,11 @@ export async function sportsWeekly(env, origin) {
   let sent = 0, failed = 0, skipped = 0;
   const stamp = denverToday();
   for (const p of all) {
+    if (test && !isOwner(env, p.chat_id)) { skipped++; continue; } // 시험: 소유자에게만, 하루 한 번 제한 없음
     if (env.DELIVERY_MODE === "owner-only" && !isOwner(env, p.chat_id)) { skipped++; continue; }
     if (p.available_from && p.available_from > monthShift(month,2)+"-01") { skipped++; continue; }
-    if (!(await claimNotice(env, "sports-calendar-weekly:" + stamp + ":" + p.chat_id))) { skipped++; continue; }
-    const text = "🏟️ 학교·대학·프로 스포츠 경기 달력\n\n이번 달·다음 달 경기 " + events.length + "건이 등록돼 있습니다.\n초·중·고·대학·프로 2군·1군, 종목, 무료·유료를 골라 확인하세요.\n\n경기 달력: " + (await sportsLink(env, origin, p.chat_id)) + "\n\n💬 링크가 필요할 때는 봇에 \"달력\"이라고만 보내 주세요.\n일반 정기경기는 개별 알림으로 보내지 않습니다.";
+    if (!test && !(await claimNotice(env, "sports-calendar-weekly:" + stamp + ":" + p.chat_id))) { skipped++; continue; }
+    const text = (test ? "[시험 발송]\n" : "") + "학교·대학·프로 스포츠 경기 달력\n\n이번 달·다음 달 경기 " + events.length + "건이 등록돼 있습니다.\n초·중·고·대학·프로 2군·1군, 종목, 무료·유료를 골라 확인하세요.\n\n경기 달력: " + (await sportsLink(env, origin, p.chat_id)) + "\n\n링크가 필요할 때는 봇에 \"달력\"이라고만 보내 주세요.\n일반 정기경기는 개별 알림으로 보내지 않습니다.";
     const response = await tg(env, "family", "sendMessage", { chat_id: p.chat_id, text, disable_web_page_preview: true });
     if (response.ok) sent++; else failed++;
   }

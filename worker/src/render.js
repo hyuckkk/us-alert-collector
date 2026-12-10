@@ -1,4 +1,4 @@
-// 알림 본문과 버튼. 텔레그램 HTML 모드(제목 굵게). 원문 주소는 본문에 쓰지 않고 [🔗 공식 안내] 버튼으로 연결한다.
+// 알림 본문과 버튼. 텔레그램 HTML 모드(제목 굵게). 원문 주소는 본문에 쓰지 않고 제목 링크로 연결한다.
 
 const U = "미확인";
 const SIGNUP = { fcfs: "선착순", lottery: "추첨", open: "상시 접수", none: "신청 불필요", unknown: null };
@@ -44,8 +44,7 @@ export function mapUrl(d) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 }
 
-// 특징 표시(눈에 띄게 제목 아래). 추천 판정이 고른 것 + 데이터에서 확실히 알 수 있는 것
-const HL_ICON = { "선착순": "🏃", "무료": "🆓", "예약 필요": "📌", "추첨": "🎲", "접수 예정": "🗓", "마감 임박": "⏳", "특별 체험": "✨", "허가 필요": "🎫", "연례 행사": "🎉" };
+// 특징 표시(제목 아래 한 줄, 글자만 — 2026-12-10 GPT 검토 반영: 이모티콘 없이 차분하게)
 export function badges(d, today = new Date().toISOString().slice(0, 10)) {
   const set = new Set(Array.isArray(d.highlights) ? d.highlights : []);
   set.delete("무료"); // '무료'는 원문 비용 정보로만 판단(신청 불필요·비용 미확인을 무료로 보이지 않게)
@@ -56,39 +55,39 @@ export function badges(d, today = new Date().toISOString().slice(0, 10)) {
   if (d.deadline && d.deadline >= today && Date.parse(d.deadline) - Date.parse(today) <= 3 * 86400000) set.add("마감 임박");
   if (d.annual) set.add("연례 행사");
   const order = ["마감 임박", "선착순", "추첨", "접수 예정", "예약 필요", "허가 필요", "무료", "특별 체험", "연례 행사"];
-  return order.filter((x) => set.has(x)).slice(0, 4).map((x) => `${HL_ICON[x]} ${x}`).join("  ");
+  return order.filter((x) => set.has(x)).slice(0, 4).join(" · ");
 }
 
-// 한 건짜리 알림. 본문에 원문 주소를 글자로 넣지 않는다(제목에 링크로 연결).
-// 확인된 정보만 짧게: 특징 → 한두 줄 설명 → 날짜·시간 → 장소 → 비용·대상 → 신청. 없는 항목은 줄째로 뺀다.
-// kind: now | season | digest | more. opts: {version, note}
+// 한 건짜리 알림(2026-12-10 GPT 검토 반영). 첫 줄 = [상태] 제목(굵게, 누르면 공식 안내) →
+// 지금 할 일(접수·마감 시점)이나 바뀐 점 → 특징 한 줄 → 왜 갈 만한지·설명 → 빈 줄 → 이름표 줄(일시·장소·비용·대상·신청·조건).
+// 이모티콘은 쓰지 않는다. 없는 항목은 줄째로 뺀다. kind: now | season | digest | more. opts: {version, note}
 export function renderEvent(d, opts = {}) {
   const note = opts.note || "";
-  const head = d.registration_status === "cancelled" ? "❌ 취소" : note.startsWith("⏰") ? "⏰" : opts.version > 1 ? "🔄 변경" : opts.kind === "season" ? "📆 예고" : "🆕";
-  // 제목을 누르면 공식 안내(원문)가 열린다(별도 '공식 안내' 버튼 줄 없음)
+  const timed = note.startsWith("⏰"); // 내부 표시(접수 시작·마감 당일 알림)
+  const tag = d.registration_status === "cancelled" ? "[취소]" : timed ? (/마감/.test(note) ? "[마감 임박]" : "[접수 시작]") : opts.version > 1 ? "[변경]" : opts.kind === "season" ? "[예고]" : "[신규]";
   const title = esc(cut(d.title_ko || d.title, 120));
   const link = /^https?:\/\//.test(d.url || "") && d.url.length <= 2000 ? d.url : null;
-  const lines = [`${head} <b>${link ? `<a href="${esc(link)}">${title}</a>` : title}</b>`];
-  if (note.startsWith("⏰")) lines.push(`<b>${esc(cut(note.slice(2).trim(), 200))}</b>`);
+  const lines = [`<b>${tag} ${link ? `<a href="${esc(link)}">${title}</a>` : title}</b>`];
+  if (timed) lines.push(`<b>${esc(cut(note.slice(2).trim(), 200))}</b>`);
   else if (opts.version > 1 && note) lines.push(`바뀐 점: ${esc(cut(note, 300))}`);
   if (opts.kind === "season" && d.year_label) lines.push(esc(d.year_label));
   const b = badges(d);
   if (b) lines.push(b);
-  if (d.special_reason) lines.push(`✨ <b>${esc(cut(d.special_reason, 160))}</b>`); // 왜 특별한지 한 문장
+  if (d.special_reason) lines.push(esc(cut(d.special_reason, 160))); // 왜 특별한지 한 문장
   if (d.summary_ko) lines.push(esc(cut(d.summary_ko, 240)));
   lines.push("");
   // 같은 장소·같은 행사의 여러 날짜는 한 통에 모아 보여 준다(opts.dates)
   const when = opts.dates || [dateRange(d), d.time_text].filter(Boolean).join(" ");
-  if (when) lines.push(`📅 ${esc(cut(when, 300))}`);
+  if (when) lines.push(`일시: ${esc(cut(when, 300))}`);
   const org = d.org && !String(d.location || "").includes(d.org) ? d.org : null;
-  if (d.location) lines.push(`📍 <a href="${esc(mapUrl(d))}">${esc(cut(d.location, 140))}</a>${org ? ` · ${esc(cut(org, 60))}` : ""}`);
-  else if (org) lines.push(`📍 ${esc(cut(org, 160))}`);
-  const money = [`💲 ${esc(cut(costLine(d), 120))}`, d.age_text ? `👤 ${esc(cut(d.age_text, 80))}` : null].filter(Boolean).join("   ");
-  lines.push(money);
+  if (d.location) lines.push(`장소: <a href="${esc(mapUrl(d))}">${esc(cut(d.location, 140))}</a>${org ? ` · ${esc(cut(org, 60))}` : ""}`);
+  else if (org) lines.push(`주최: ${esc(cut(org, 160))}`);
+  lines.push(`비용: ${esc(cut(costLine(d), 120))}`);
+  if (d.age_text) lines.push(`대상: ${esc(cut(d.age_text, 80))}`);
   const reg = regLine(d);
-  if (reg) lines.push(`📝 ${esc(cut(reg, 200))}`);
+  if (reg) lines.push(`신청: ${esc(cut(reg, 200))}`);
   const cond = [d.eligibility, d.status_note].filter(Boolean).join(" · ");
-  if (cond) lines.push(`🛂 ${esc(cut(cond, 300))}`);
+  if (cond) lines.push(`조건: ${esc(cut(cond, 300))}`);
   while (lines[lines.length - 1] === "") lines.pop();
   return lines.join("\n");
 }
@@ -96,7 +95,7 @@ export function renderEvent(d, opts = {}) {
 // 요약은 목록이 아니라 짧은 개수 안내 한 통(버튼·주소 없음). 상세는 각각의 메시지 또는 /more
 export function renderCount(botLabel, o) {
   const { total, sent, held } = o;
-  const lines = [`🗓 오늘 새로 찾은 ${esc(botLabel)} 소식 ${total}건`];
+  const lines = [`<b>오늘 새로 찾은 ${esc(botLabel)} 소식 ${total}건</b>`];
   if (sent) lines.push(`중요한 ${sent}건을 따로 보냈습니다.`);
   if (held) lines.push(`나머지 ${held}건은 /more 를 보내면 중요한 순서로 5건씩 보여 드립니다.`);
   return lines.join("\n");
