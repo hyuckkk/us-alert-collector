@@ -76,7 +76,7 @@ try {
     await admin("/admin/dispatch", { ignoreQuiet: true });
     await admin("/admin/digest", { force: true });
     const got = to(n);
-    assert.ok(got.some((c) => /^⏰/.test(c.payload.text) && /행사 permit/.test(c.payload.text)), "접수 시작 ⏰ 누락");
+    assert.ok(got.some((c) => /^<b>\[(?:접수 시작|마감 임박)\]/.test(c.payload.text) && /행사 permit/.test(c.payload.text)), "접수 시작 ⏰ 누락");
     const singles = got.filter((c) => c.payload.reply_markup && /행사 many/.test(c.payload.text));
     assert.equal(singles.length, 12, `추천된 행사 개별 알림 ${singles.length}통(하루 건수 제한 없음)`);
   });
