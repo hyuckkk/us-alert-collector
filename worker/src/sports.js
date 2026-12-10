@@ -281,69 +281,91 @@ export async function sportsEvents(env, url) {
   return new Response(JSON.stringify({ ok: true, month: start, through: monthShift(start, 1), generated_at: new Date().toISOString(), events, inspected: rows.length, latest_record_changed: rows.map((x) => x.last_changed).filter(Boolean).sort().pop() || null,
     limit_reached: rows.length >= 3500, coverage: "현재 수집된 공식 일정 중 날짜·학교·종목·경기로 식별되는 항목만 표시됩니다. 전체 초·중·고 경기 수집을 보장하지 않습니다." }), { headers: CORS });
 }
-const PAGE = String.raw`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><meta name="robots" content="noindex,nofollow,noarchive"><title>Colorado | 학교·대학·프로 스포츠 경기 달력</title><style>
-:root{font-family:system-ui,-apple-system,Segoe UI,Apple SD Gothic Neo,sans-serif;color:#172234;background:#f4f6fa}*{box-sizing:border-box}body{margin:0}.wrap{max-width:1170px;margin:0 auto;padding:26px 18px 50px}
-h1{font-size:27px;letter-spacing:-.9px;margin:5px 0}p{margin:5px 0;line-height:1.6}.top{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;margin-bottom:18px}
-.eyebrow{font-size:12px;letter-spacing:1.5px;font-weight:800;color:#275899}.subtitle{color:#66738a;font-size:13px}.share{background:#fff;border:1px solid #d9e2ef;padding:10px 15px;border-radius:11px;font-size:13px;cursor:pointer}
-.filters{background:white;border:1px solid #dce4ef;border-radius:16px;padding:16px;margin-bottom:15px;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:15px;box-shadow:0 4px 20px #163b6620}
-fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-size:12px;font-weight:750;color:#526078;margin-bottom:9px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:1px solid #dce4ee;background:#f8fafc;color:#3b4a62;padding:8px 11px;border-radius:9px;cursor:pointer;font-size:13px}.chip.selected{background:#e6f1fc;border-color:#3c82ce;color:#13538d;font-weight:800}select{width:100%;font:inherit;font-size:13px;background:#f8fafc;border:1px solid #dce4ee;padding:9px;border-radius:9px}
-.toolbar{display:flex;justify-content:space-between;align-items:center;margin:15px 1px 10px;gap:10px}.toolbar strong{font-size:14px}.toolbar .muted{color:#738198;font-size:12px}.nav{display:flex;align-items:center;gap:7px}.nav button{border:1px solid #d7e0ed;background:#fff;border-radius:9px;padding:8px 10px;cursor:pointer}.nav span{font-weight:750;font-size:13px;white-space:nowrap}
-.months{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.month{background:#fff;border:1px solid #dce4ed;border-radius:16px;padding:18px;min-width:0;box-shadow:0 6px 20px #163b660e}.month h2{font-size:16px;margin:0 0 15px}.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.day-head{color:#7a8799;font-weight:650;text-align:center;font-size:11px;padding:0 0 7px}.day-head:first-child{color:#df6565}.day-head:nth-child(7){color:#466fc3}
-.day{border:1px solid transparent;background:#f6f8fb;border-radius:9px;min-height:75px;padding:6px;cursor:pointer;text-align:left;color:#364458;display:flex;flex-direction:column;gap:4px;overflow:hidden}.day:not(:disabled):hover{border-color:#96badb}.day.out{opacity:.3;cursor:default}.day.today{border-color:#a9d0f6}.day.chosen{border-color:#2c80c5;background:#ecf5ff}.day .num{font-size:12px;font-weight:750}.day .events{font-size:10px;color:#23639a;background:#dbeaf9;padding:4px;border-radius:5px;line-height:1.4;overflow:hidden;text-overflow:ellipsis;max-width:100%}.day .more{font-size:10px;color:#6a7180}.day.noevents .num{color:#aab4c2}
-.day-panel{background:#fff;border:1px solid #dce4ef;border-radius:16px;margin-top:15px;padding:17px}.day-panel h3{margin:0 0 11px;font-size:16px}.item{border:1px solid #e2e8f0;border-radius:11px;padding:13px;margin:8px 0;cursor:pointer;display:flex;gap:12px;justify-content:space-between}.item:hover{border-color:#94bfe5;background:#fafcff}.item strong{font-size:14px}.item p{font-size:12px;color:#647286;margin-top:5px}.tag{font-size:11px;color:#275b95;background:#e9f2fc;border-radius:6px;padding:3px 7px;display:inline-block;margin-right:5px}.free{color:#20764b;background:#e5f6ed}.paid{color:#aa6320;background:#fcf0e1}.unknown{color:#727a88;background:#eff1f4}
-.notice{color:#697991;font-size:12px;line-height:1.65;margin-top:12px}.empty{color:#78879c;background:#f7f9fc;padding:25px;text-align:center;border-radius:10px;font-size:13px}
-.map{width:100%;height:240px;border:0;border-radius:12px;margin-top:16px;background:#eef2f7}.pop-act{display:flex;gap:6px;margin:8px 0 6px;flex-wrap:wrap}.pop-act a{padding:7px 10px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none}.btn1{background:#e8f0fe;color:#1a56b8}.btn2{background:#1a73e8;color:#fff}.pop li a{color:#172234;text-decoration:none}.pop li a:hover{text-decoration:underline}.maplink{display:inline-block;margin-top:8px;font-size:13px;color:#246eac;font-weight:700}.map-panel{background:#fff;border:1px solid #dce4ef;border-radius:16px;margin-top:15px;padding:15px}.map-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px}.map-head button{border:1px solid #d7e0ed;background:#f8fafc;border-radius:9px;padding:7px 10px;cursor:pointer;font-size:13px}#gmap{height:420px;border-radius:12px;z-index:0}.map-note{color:#697991;font-size:12px;margin:8px 0 0}.pin{display:flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-weight:800;font-size:12px;border:2px solid #fff;box-shadow:0 1px 4px #0006}.pop b{display:block;margin-bottom:4px}.pop li{margin:2px 0}.pop ul{padding-left:16px;margin:4px 0}@media(max-width:730px){#gmap{height:320px}}dialog{border:0;border-radius:18px;width:min(520px,94vw);padding:24px;box-shadow:0 24px 80px #142a4b55}dialog::backdrop{background:#15284690}dialog h3{margin:8px 0 18px;font-size:21px}dialog dl{display:grid;grid-template-columns:80px 1fr;gap:11px 10px;font-size:14px}dt{color:#718096}dd{margin:0;overflow-wrap:anywhere}.actions{display:flex;justify-content:flex-end;gap:9px;margin-top:22px}.actions button,.actions a{background:#eaf0f7;color:#254666;border:0;text-decoration:none;padding:10px 12px;border-radius:9px;font-weight:700;font-size:13px;cursor:pointer}.actions a{background:#246eac;color:white}
-@media(max-width:730px){.top{flex-direction:column}.filters{grid-template-columns:1fr}.months{grid-template-columns:1fr}.month{padding:13px}.day{min-height:64px}.day .events{font-size:9px}.wrap{padding:18px 12px}}
-</style></head><body><main class="wrap"><div class="top"><div><div class="eyebrow">COLORADO · COMMUNITY SPORTS</div><h1>학교·대학·프로 스포츠 경기 달력</h1><p class="subtitle">초·중·고·대학·프로 2군·1군 경기·격투기 대회 | 집에서 차로 약 1시간(남쪽은 공군사관학교까지) | 이번 달·다음 달 | 미국 콜로라도 현지시간</p></div><span class="share" id="share" style="cursor:default">🔒 개인 링크 · 다른 사람에게 보내지 마세요</span></div>
-<section class="filters" aria-label="경기 필터"><fieldset><legend>구분</legend><div class="chips" id="grades"></div></fieldset><fieldset><legend>종목</legend><div class="chips" id="sports"></div></fieldset><fieldset><legend>입장료</legend><div class="chips" id="prices"></div></fieldset></section>
-<div class="toolbar"><div><strong id="status">경기 자료 불러오는 중…</strong><div class="muted" id="source-note"></div></div><div class="nav"><button id="prev" aria-label="이전 달">‹</button><span id="period"></span><button id="next" aria-label="다음 달">›</button><button id="reset">이번 달</button></div></div>
-<div id="months" class="months"></div><section class="map-panel"><div class="map-head"><strong id="map-title">경기 장소 지도</strong><button id="locate" type="button">📍 내 위치 표시</button></div><div id="gmap"></div><p class="map-note" id="map-note"></p></section><section class="day-panel" id="details"><h3>날짜를 선택해 주세요</h3><p class="subtitle">달력의 날짜를 누르면 해당 경기의 팀·시각·장소를 볼 수 있습니다.</p></section>
-<p class="notice">* 공식 일정에 올라온 경기·대회를 전 종목으로 보여줍니다(농구·배구·야구·소프트볼·축구·하키·레슬링·수영·육상·테니스·골프·스키·체조·라크로스·사격·펜싱·복싱·치어리딩·로데오 등, 격투기: 레슬링·복싱·MMA·주짓수·유도·태권도·가라테·우슈·킥복싱·펜싱). 집에서 차로 약 1시간(북쪽 Fort Collins까지)·남쪽은 공군사관학교(1시간 20분)까지만 넣고, 그보다 먼 경기장은 뺍니다. 고교(대표팀 Varsity)·중학은 ArbiterLive 학교 공식 일정(홈·원정 장소 모두), 초등(3~6학년)·중학 일부는 CSAL 가톨릭 학교 리그와 Adams 12 학교 달력, 대학은 CU·DU·CSU·Mines·공군사관학교·UNC·Regis·CCU 공식 체육 달력, 프로 1군은 ESPN 공식 일정, 프로 2군·로데오 등은 구단·대회 공식 일정, 격투기 대회는 Smoothcomp(주짓수·NAGA·유도)·IBJJF·USA Wrestling·USA Fencing·COSTA(콜로라도 태권도협회)·Tournament in a Box(USA Karate)·KiHapp(무술 오픈)·USA Wushu Kungfu·World Sabaki Challenge 공식 대회 목록과 경기장·Tapology 일정(UFC 등 전국 단체 카드는 1군, 지역 프로모션은 2군 줄)입니다(매일 갱신). 관람 나이 제한은 공식 페이지에 적힌 경우만 상세에 보입니다. 일정이 아직 안 올라온 종목·시즌은 빈 날짜로 보일 수 있습니다. 경기 시간·장소·입장료는 바뀔 수 있으니 방문 전에 공식 링크를 확인해 주세요.</p>
-</main><dialog id="modal"><div id="modal-body"></div><div class="actions"><button id="close">닫기</button><a id="official" target="_blank" rel="noopener noreferrer" href="#">공식 일정 확인 ↗</a></div></dialog><script>
+const PAGE = String.raw`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><meta name="robots" content="noindex,nofollow,noarchive"><title>Colorado 스포츠 경기</title><style>
+:root{font-family:system-ui,-apple-system,Segoe UI,Apple SD Gothic Neo,sans-serif;color:#172234;background:#f4f6fa}*{box-sizing:border-box}body{margin:0}.wrap{max-width:760px;margin:0 auto;padding:16px 14px 40px}
+h1{font-size:22px;letter-spacing:-.6px;margin:0}.head{display:flex;justify-content:space-between;align-items:center;gap:10px}.sub{color:#6b7890;font-size:12px;margin-top:3px}
+.fbtn{border:1px solid #cfd9e6;background:#fff;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:700;color:#24456b;cursor:pointer;white-space:nowrap}.fbtn.on{background:#24456b;color:#fff;border-color:#24456b}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);background:#e7ecf3;border-radius:11px;padding:3px;margin:12px 0 10px}.tabs button{border:0;background:transparent;padding:8px 0;border-radius:9px;font-size:14px;font-weight:700;color:#5b6a80;cursor:pointer}.tabs button.on{background:#fff;color:#172234;box-shadow:0 1px 3px #0002}
+.active{font-size:12px;color:#6b7890;margin:-2px 2px 8px}
+.sec{background:#fff;border:1px solid #dfe6ef;border-radius:14px;padding:4px 12px 6px;margin-bottom:12px}.sec h2{font-size:15px;margin:10px 0 2px;display:flex;justify-content:space-between;align-items:baseline}.sec h2 small{font-weight:500;color:#7a879a;font-size:12px}
+.dh{font-size:12px;font-weight:800;color:#3c5a80;margin:10px 0 2px;padding-top:8px;border-top:1px solid #eef2f7}.dh:first-of-type{border-top:0;padding-top:0}
+.row{display:grid;grid-template-columns:44px 1fr auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #f0f3f7;cursor:pointer}.row:last-child{border-bottom:0}
+.tm{font-size:13px;font-weight:700;color:#24456b;font-variant-numeric:tabular-nums}.tm.q{color:#a3adbb;font-weight:500}
+.ttl{font-size:14px;font-weight:650;line-height:1.35;min-width:0;overflow-wrap:anywhere}.meta{font-size:12px;color:#6b7890;margin-top:2px;line-height:1.4}.meta a{color:#1a56b8;text-decoration:none;font-weight:650}
+.pr{font-size:11px;border-radius:6px;padding:3px 6px;white-space:nowrap}.free{color:#20764b;background:#e5f6ed}.paid{color:#aa6320;background:#fcf0e1}.unknown{color:#8a92a0;background:#f1f3f6}
+.empty{color:#7a879a;font-size:13px;padding:14px 2px}.tail{color:#7a879a;font-size:12px;padding:10px 2px}
+.cal{background:#fff;border:1px solid #dfe6ef;border-radius:14px;padding:12px}.calnav{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.calnav b{font-size:15px}.calnav button{border:1px solid #d7e0ed;background:#fff;border-radius:9px;padding:6px 11px;cursor:pointer;font-size:14px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.dhd{text-align:center;font-size:11px;color:#7a8799;padding-bottom:4px}.dhd:first-child{color:#df6565}.dhd:nth-child(7){color:#466fc3}
+.day{border:1px solid transparent;background:#f6f8fb;border-radius:9px;height:52px;padding:5px 0;text-align:center;cursor:pointer;color:#364458;display:flex;flex-direction:column;align-items:center;gap:3px}.day.out{visibility:hidden}.day.past{opacity:.45}.day.today{border-color:#f0a35e}.day.chosen{border-color:#2c80c5;background:#ecf5ff}.day .n{font-size:12px;font-weight:700}.day .c{font-size:11px;font-weight:800;color:#fff;background:#3c82ce;border-radius:10px;padding:1px 7px}.day.none .n{color:#b3bcc8}
+#gmap{height:62vh;min-height:360px;border-radius:12px;z-index:0}#map-title{display:block;font-size:13px;margin:0 2px 8px;color:#3c5a80}.map-note{color:#6b7890;font-size:12px;margin:8px 2px}.pin{display:flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;font-weight:800;font-size:12px;border:2px solid #fff;box-shadow:0 1px 4px #0006}.pop b{display:block;margin-bottom:4px}.pop li{margin:2px 0}.pop ul{padding-left:16px;margin:4px 0}.pop li a{color:#172234;text-decoration:none}
+.map{width:100%;height:220px;border:0;border-radius:12px;margin-top:14px;background:#eef2f7}.pop-act{display:flex;gap:6px;margin:8px 0 6px;flex-wrap:wrap}.pop-act a{padding:7px 10px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none}.btn1{background:#e8f0fe;color:#1a56b8}.btn2{background:#1a73e8;color:#fff}
+details.more{margin-top:14px;font-size:12px;color:#5d6b82;line-height:1.7}details.more summary{cursor:pointer;font-weight:700;color:#4a5a72;padding:6px 0}.lock{color:#8a95a6;font-size:11px;margin-top:10px}
+dialog{border:0;border-radius:18px;width:min(520px,94vw);padding:20px;box-shadow:0 24px 80px #142a4b55}dialog::backdrop{background:#15284690}dialog h3{margin:6px 0 14px;font-size:19px}dialog dl{display:grid;grid-template-columns:70px 1fr;gap:9px 10px;font-size:14px}dt{color:#718096}dd{margin:0;overflow-wrap:anywhere}.actions{display:flex;justify-content:flex-end;gap:9px;margin-top:18px}.actions button,.actions a{background:#eaf0f7;color:#254666;border:0;text-decoration:none;padding:10px 12px;border-radius:9px;font-weight:700;font-size:13px;cursor:pointer}.actions a{background:#246eac;color:#fff}.eyebrow{font-size:12px;color:#4b6a91;font-weight:700}.subtitle{color:#66738a;font-size:13px}
+#sheet{position:fixed;inset:auto 0 0 0;margin:0 auto;width:100%;max-width:760px;border-radius:18px 18px 0 0;max-height:82vh;overflow:auto;padding:16px 16px 22px}#sheet h3{margin:0 0 12px;font-size:17px;display:flex;justify-content:space-between}fieldset{border:0;margin:0 0 14px;padding:0}legend{font-size:12px;font-weight:750;color:#526078;margin-bottom:8px}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:1px solid #dce4ee;background:#f8fafc;color:#3b4a62;padding:7px 10px;border-radius:9px;cursor:pointer;font-size:13px}.chip.selected{background:#e6f1fc;border-color:#3c82ce;color:#13538d;font-weight:800}.chip.group{border-style:dashed}
+.sheetbtns{display:flex;gap:8px;margin-top:6px}.sheetbtns button{flex:1;border:0;border-radius:10px;padding:11px;font-size:14px;font-weight:700;cursor:pointer}#fclear{background:#eef2f7;color:#3b4a62}#fdone{background:#24456b;color:#fff}
+</style></head><body><main class="wrap">
+<div class="head"><div><h1>콜로라도 스포츠 경기</h1><div class="sub" id="sub">불러오는 중…</div></div><button class="fbtn" id="fbtn" type="button">필터</button></div>
+<nav class="tabs" role="tablist"><button type="button" data-tab="list" class="on">목록</button><button type="button" data-tab="cal">달력</button><button type="button" data-tab="map">지도</button></nav>
+<div class="active" id="active"></div>
+<section id="v-list"></section>
+<section id="v-cal" hidden><div class="cal"><div class="calnav"><button id="prev" aria-label="이전 달">‹</button><b id="mlabel"></b><button id="next" aria-label="다음 달">›</button></div><div class="days" id="days"></div></div><div id="daylist" style="margin-top:12px"></div></section>
+<section id="v-map" hidden><strong id="map-title"></strong><div id="gmap"></div><p class="map-note" id="map-note"></p></section>
+<details class="more"><summary>자료 출처 · 안내</summary><p>집에서 차로 약 1시간(북쪽 Fort Collins, 남쪽 공군사관학교)까지의 경기만 넣습니다. 고교·중학은 ArbiterLive 학교 공식 일정, 초등(3~6학년)·중학 일부는 CSAL 가톨릭 리그와 Adams 12 학교 달력, 대학은 CU·DU·CSU·Mines·공군사관학교·UNC·Regis·CCU 공식 체육 달력, 프로 1군은 ESPN, 프로 2군·로데오는 구단·대회 공식 일정, 격투기 대회는 Smoothcomp·IBJJF·USA Wrestling·USA Fencing·COSTA 등 공식 대회 목록입니다(매일 갱신). 시간·장소·입장료는 바뀔 수 있으니 가기 전에 공식 링크를 확인해 주세요.</p></details>
+<p class="lock">개인 링크입니다. 다른 사람에게 보내지 마세요.</p>
+</main>
+<dialog id="sheet"><h3>필터 <button type="button" class="chip" id="fx">닫기</button></h3>
+<fieldset><legend>구분</legend><div class="chips" id="grades"></div></fieldset>
+<fieldset><legend>입장료</legend><div class="chips" id="prices"></div></fieldset>
+<fieldset><legend>종목</legend><div class="chips" id="sports"></div></fieldset>
+<div class="sheetbtns"><button type="button" id="fclear">모두 해제</button><button type="button" id="fdone">적용</button></div></dialog>
+<dialog id="modal"><div id="modal-body"></div><div class="actions"><button id="close">닫기</button><a id="official" target="_blank" rel="noopener noreferrer" href="#">공식 일정 ↗</a></div></dialog><script>
 (function(){
 "use strict";
-var state={month:"",data:[],grade:"all",sports:[],price:"all",selected:"",loading:false};
-var grades=[["all","전체"],["elementary","초등"],["middle","중등"],["high","고등"],["university","대학"],["minor","프로 2군"],["pro","프로 1군"]];
+var state={month:"",data:[],grade:[],sports:[],price:[],selected:"",loading:false,kinds:[],tab:"list",calMonth:""};
+var GL={elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"프로 2군",pro:"프로 1군",event:"축제",combat:"아마추어 대회",unknown:"미분류"};
+var GORDER=["elementary","middle","high","university","minor","pro","combat","event","unknown"];
 var COMBAT=["레슬링","복싱","MMA","주짓수","유도","태권도","가라테","우슈","킥복싱","펜싱","삼보","스모"];
 var prices=[["all","전체"],["free","무료"],["paid","유료"],["unknown","요금 미확인"]];
-var names=["일","월","화","수","목","금","토"];
-function el(tag,cls,text){var x=document.createElement(tag);if(cls)x.className=cls;if(text!=null)x.textContent=String(text);return x}
+var WD=["일","월","화","수","목","금","토"];
+function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=String(x);return n}
+function node(i){return document.getElementById(i)}
 function monthAdd(v,n){var a=v.split("-").map(Number);return new Date(Date.UTC(a[0],a[1]-1+n,1)).toISOString().slice(0,7)}
-function currentMonth(){var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Denver",year:"numeric",month:"2-digit"}).formatToParts(new Date());return p.find(x=>x.type==="year").value+"-"+p.find(x=>x.type==="month").value}
-function label(m){return m.replace("-","년 ")+"월"}
+function today(){var p=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Denver",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());return p}
+function addDays(d,n){var x=new Date(d+"T00:00:00Z");x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)}
+function wd(d){return new Date(d+"T00:00:00Z").getUTCDay()}
+function md(d){return (+d.slice(5,7))+"/"+(+d.slice(8,10))}
 function dStr(y,m,d){return y+"-"+String(m).padStart(2,"0")+"-"+String(d).padStart(2,"0")}
-function node(id){return document.getElementById(id)}
-function paintGrades(){var n={};(state.data||[]).forEach(function(v){n[v.grade]=(n[v.grade]||0)+1});if(state.grade!=="all"&&!n[state.grade])state.grade="all";setChips("grades",grades.filter(function(a){return a[0]==="all"||n[a[0]]}).map(function(a){return a[0]==="all"?a:[a[0],a[1]+" "+n[a[0]]]}),"grade")}
-function setChips(id,options,key){var root=node(id);root.replaceChildren();options.forEach(function(a){var b=el("button","chip"+(state[key]===a[0]?" selected":""),a[1]);b.type="button";b.setAttribute("aria-pressed",state[key]===a[0]);b.onclick=function(){state[key]=a[0];setChips(id,options,key);render()};root.appendChild(b)})}
-function filtered(){return state.data.filter(function(x){return (state.grade==="all"||x.grade===state.grade)&&(!state.sports.length||state.sports.indexOf(x.sport)>=0)&&(state.price==="all"||x.price===state.price)})}
-function readDate(d){return new Date(d+"T12:00:00Z")}
-function monthView(month,items){
- var a=month.split("-").map(Number),year=a[0],mon=a[1],first=new Date(Date.UTC(year,mon-1,1)).getUTCDay(),days=new Date(Date.UTC(year,mon,0)).getUTCDate();
- var section=el("section","month"),head=el("h2","",label(month));section.appendChild(head);var grid=el("div","days");names.forEach(function(n){grid.appendChild(el("div","day-head",n))});
- for(var i=0;i<Math.ceil((first+days)/7)*7;i++){
-   var day=i-first+1,valid=day>=1&&day<=days,date=valid?dStr(year,mon,day):"";
-   var xs=valid?items.filter(function(x){return x.date===date}):[];
-   var b=el("button","day"+(valid?"":" out")+(date===state.selected?" chosen":"")+(xs.length?"":" noevents"));b.type="button";b.disabled=!valid;if(valid)b.setAttribute("aria-label",date+" "+xs.length+"경기");
-   b.appendChild(el("span","num",valid?day:""));
-   if(xs.length){b.appendChild(el("span","events",(xs[0].sport||"경기")+" · "+(xs[0].home||xs[0].title).slice(0,17)));if(xs.length>1)b.appendChild(el("span","more","+"+(xs.length-1)+"건"))}
-   if(valid)b.onclick=function(){state.selected=date;render()};
-   grid.appendChild(b);
- }
- section.appendChild(grid);return section
-}
-function paintList(items){var root=node("details");root.replaceChildren();var x=state.selected?items.filter(a=>a.date===state.selected):items.filter(a=>a.date>=state.month+"-01").slice(0,12);
- root.appendChild(el("h3","",state.selected?state.selected+" · "+x.length+"경기":"다가오는 경기 · "+items.length+"건"));
- if(!x.length){root.appendChild(el("div","empty",state.selected?"이 날짜에 등록된 경기 정보가 없습니다.":"현재 필터에 해당하는 경기 자료가 없습니다."));return}
- x.forEach(function(v){var card=el("div","item");card.tabIndex=0;card.setAttribute("role","button");
- var body=el("div");body.appendChild(el("span","tag",({elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"프로 2군",pro:"프로 1군",event:"축제",combat:"아마추어 대회",unknown:"미분류"})[v.grade]||"학교"));body.appendChild(el("span","tag",v.sport||"경기"));
- body.appendChild(el("strong","",v.title));body.appendChild(el("p","",v.date+" · "+v.time+" · "+v.location));card.appendChild(body);
- card.appendChild(el("span","tag "+v.price,({free:"무료",paid:"유료",unknown:"요금 미확인"})[v.price]));card.onclick=function(){show(v)};card.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();show(v)}};root.appendChild(card)})}
+function endOf(x){return (x.home&&x.away&&!x.meet)?x.date:(x.end_date||x.date)}
+function onDay(x,d){return x.date<=d&&endOf(x)>=d}
+function t24(s){if(/^\s*12:0[01]\s*AM/i.test(s||""))return "";var m=/(\d{1,2}):(\d{2})\s*([AaPp])\.?[Mm]?/.exec(s||"");if(m){var h=+m[1]%12+(/[Pp]/.test(m[3])?12:0);return String(h).padStart(2,"0")+":"+m[2]}m=/^(\d{1,2}):(\d{2})/.exec(s||"");return m?m[1].padStart(2,"0")+":"+m[2]:""}
+function weekend(){var t=today(),w=wd(t);if(w===6)return[t,addDays(t,1)];if(w===0)return[t,t];return[addDays(t,6-w),addDays(t,7-w)]}
+function filtered(){return state.data.filter(function(x){return(!state.grade.length||state.grade.indexOf(x.grade)>=0)&&(!state.sports.length||state.sports.indexOf(x.sport)>=0)&&(!state.price.length||state.price.indexOf(x.price)>=0)}).sort(function(a,b){return a.date.localeCompare(b.date)||(t24(a.time)||"99").localeCompare(t24(b.time)||"99")})}
+function nf(){return state.grade.length+state.price.length+state.sports.length}
+function row(v){var r=el("div","row");r.tabIndex=0;var tm=t24(v.time);r.appendChild(el("span","tm"+(tm?"":" q"),tm||"시간?"));
+ var tp=String(v.title).split(" · "),mid=el("div");mid.appendChild(el("div","ttl",tp[0]));var m=el("div","meta");m.appendChild(document.createTextNode((GL[v.grade]||"")+" "+(v.sport||"")+(tp.length>1?" · "+tp.slice(1).join(" · ").replace(/^(Hockey|Wrestling|Swimming|Basketball|Volleyball|Soccer|Pom Pon|Cheer\w*)\s*/i,""):"")+" · "));
+ if(v.location&&!/미확인/.test(v.location)){var a=el("a","",String(v.location).replace(/,.*$/,"").replace(/^[A-Z]{2,6}\s+(?=[A-Z])/,"")+(v.city?" ("+v.city+")":""));a.href=searchUrl(placeQ(v.location));a.target="_blank";a.rel="noopener noreferrer";a.onclick=function(e){e.stopPropagation()};m.appendChild(a)}else m.appendChild(document.createTextNode("장소?"));
+ if(endOf(v)!==v.date)m.appendChild(document.createTextNode(" · ~"+md(endOf(v))));mid.appendChild(m);r.appendChild(mid);
+ r.appendChild(el("span","pr "+v.price,({free:"무료",paid:"유료",unknown:"요금?"})[v.price]));r.onclick=function(){show(v)};r.onkeydown=function(e){if(e.key==="Enter"){show(v)}};return r}
+function dayGroups(root,items,days){var seen={};days.forEach(function(d){var xs=items.filter(function(x){return onDay(x,d)&&!seen[x.id||x.title+x.date]});xs.forEach(function(x){seen[x.id||x.title+x.date]=1});if(!xs.length)return;root.appendChild(el("div","dh",md(d)+" ("+WD[wd(d)]+") · "+xs.length+"건"));xs.forEach(function(v){root.appendChild(row(v))})})}
+function paintList(items){var root=node("v-list");root.replaceChildren();var wk=weekend(),t=today();
+ var s1=el("div","sec"),h=el("h2");h.appendChild(document.createTextNode(wk[0]===t&&wd(t)===0?"오늘(일)":"이번 주말"));var wkItems=items.filter(function(x){return onDay(x,wk[0])||onDay(x,wk[1])});h.appendChild(el("small","",md(wk[0])+(wk[1]!==wk[0]?"~"+md(wk[1]):"")+" · "+wkItems.length+"건"));s1.appendChild(h);
+ if(wkItems.length)dayGroups(s1,items,wk[0]===wk[1]?[wk[0]]:[wk[0],wk[1]]);else s1.appendChild(el("div","empty","이번 주말엔 조건에 맞는 경기가 없습니다. 아래 다가오는 경기를 보세요."));root.appendChild(s1);
+ var days=[],d=t,last=addDays(wk[1],7);while(d<=last){if(d<wk[0]||d>wk[1])days.push(d);d=addDays(d,1)}
+ var up=items.filter(function(x){return x.date>=t&&x.date<=last&&!(onDay(x,wk[0])||onDay(x,wk[1]))});var s2=el("div","sec"),h2=el("h2");h2.appendChild(document.createTextNode("다가오는 경기"));h2.appendChild(el("small","",md(t)+"~"+md(last)+" · "+up.length+"건"));s2.appendChild(h2);
+ if(up.length)days.forEach(function(dd){var xs=up.filter(function(x){return x.date===dd});if(!xs.length)return;s2.appendChild(el("div","dh",md(dd)+" ("+WD[wd(dd)]+") · "+xs.length+"건"));xs.forEach(function(v){s2.appendChild(row(v))})});else s2.appendChild(el("div","empty","이 기간엔 조건에 맞는 경기가 없습니다."));
+ var later=items.filter(function(x){return x.date>last}).length;if(later)s2.appendChild(el("div","tail","그 뒤 "+later+"건은 달력 탭에서 날짜를 누르면 나옵니다."));root.appendChild(s2)}
+function paintCal(items){var m=state.calMonth,a=m.split("-").map(Number),y=a[0],mo=a[1],first=new Date(Date.UTC(y,mo-1,1)).getUTCDay(),n=new Date(Date.UTC(y,mo,0)).getUTCDate(),t=today();
+ node("mlabel").textContent=y+"년 "+mo+"월";var g=node("days");g.replaceChildren();WD.forEach(function(w){g.appendChild(el("div","dhd",w))});
+ for(var i=0;i<Math.ceil((first+n)/7)*7;i++){var day=i-first+1,ok=day>=1&&day<=n,date=ok?dStr(y,mo,day):"",xs=ok?items.filter(function(x){return onDay(x,date)}):[];
+  var b=el("button","day"+(ok?"":" out")+(date&&date<t?" past":"")+(date===t?" today":"")+(date===state.selected?" chosen":"")+(xs.length?"":" none"));b.type="button";b.disabled=!ok;b.appendChild(el("span","n",ok?day:""));if(xs.length)b.appendChild(el("span","c",xs.length));
+  if(ok)(function(d){b.onclick=function(){state.selected=state.selected===d?"":d;render()}})(date);g.appendChild(b)}
+ var dl=node("daylist");dl.replaceChildren();if(state.selected){var s=el("div","sec"),xs2=items.filter(function(x){return onDay(x,state.selected)}),h=el("h2");h.appendChild(document.createTextNode(md(state.selected)+" ("+WD[wd(state.selected)]+")"));h.appendChild(el("small","",xs2.length+"건"));s.appendChild(h);if(xs2.length)xs2.forEach(function(v){s.appendChild(row(v))});else s.appendChild(el("div","empty","이 날짜엔 경기가 없습니다."));dl.appendChild(s)}else dl.appendChild(el("p","map-note","날짜를 누르면 그날 경기가 아래에 나옵니다."))}
 function show(v){var body=node("modal-body");body.replaceChildren();body.appendChild(el("div","eyebrow",v.sport));body.appendChild(el("h3","",v.title));
  var dl=el("dl");[v.meet?["대회",v.meet+(v.teams&&v.teams.length?" (참가: "+v.teams.join(", ")+")":"")]:["대진",v.home&&v.away?v.home+" vs "+v.away:"공식 제목에서 상대팀 미확인"],["날짜",v.date],["시간",v.time],["장소",v.location],["구분",({elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"프로 2군",pro:"프로 1군",event:"축제",combat:"아마추어 대회",unknown:"미분류"})[v.grade]],["입장료",v.cost]].concat(v.entry_age?[["관람 나이",v.entry_age]]:[]).concat(v.ages?[["참가 부문",v.ages]]:[]).concat([["주최",v.org||"미확인"],["검증",v.verification]]).forEach(function(a){dl.appendChild(el("dt","",a[0]));dl.appendChild(el("dd","",a[1]))});body.appendChild(dl);
  if(v.meet&&!/^(레슬링|복싱|MMA|주짓수|유도|태권도|가라테|우슈|킥복싱|펜싱|삼보|스모)$/.test(v.sport)){var tt=el("p","subtitle");if(v.timetable){var ta=el("a","","⏱️ 종목별 시간표 보기");ta.href=v.timetable;ta.target="_blank";ta.rel="noopener noreferrer";tt.appendChild(ta)}else{tt.textContent="⏱️ 종목별 시간표는 보통 대회 며칠 전에 공개됩니다. 대회 1주 전부터 찾아 여기에 링크를 붙입니다."}body.appendChild(tt)}
  var place=(v.location&&!/미확인/.test(v.location))?v.location:(v.home||v.org||"");if(place){var q=place+(/,\s*(CO|Colorado)\b/i.test(place)?"":", Colorado");var f=el("iframe","map");f.src="https://maps.google.com/maps?q="+encodeURIComponent(q)+"&z=14&output=embed";f.loading="lazy";f.title="경기 장소 지도";f.setAttribute("referrerpolicy","no-referrer-when-downgrade");body.appendChild(f);var act=el("div","pop-act");var g1=el("a","to-place btn1","📍 구글지도에서 보기");var g2=el("a","to-dir btn2","🚗 길찾기");[g1,g2].forEach(function(a){a.target="_blank";a.rel="noopener noreferrer";act.appendChild(a)});body.appendChild(act);linkPlace(body,{location:place,lat:v.lat,lng:v.lng})}
  var link=node("official");link.href=v.url||"#";link.hidden=!v.url;node("modal").showModal()}
-var gmap=null,glayer=null,COLORS={elementary:"#e8833a",middle:"#8e44ad",high:"#2c6fd1",university:"#2e9e5b",minor:"#d4a017",pro:"#c0392b",event:"#8b5a2b",combat:"#5b2c83",unknown:"#7f8c8d"},GL={elementary:"초등",middle:"중등",high:"고등",university:"대학",minor:"프로 2군",pro:"프로 1군",event:"축제",combat:"아마추어 대회",unknown:"미분류"};
+var gmap=null,glayer=null,COLORS={elementary:"#e8833a",middle:"#8e44ad",high:"#2c6fd1",university:"#2e9e5b",minor:"#d4a017",pro:"#c0392b",event:"#8b5a2b",combat:"#5b2c83",unknown:"#7f8c8d"};
 function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 var KEYK=__SPORTS_K__,GKEY=__GMAPS_KEY__,GUSE=__GMAPS_USE__,gm=null,gmMarks=[],gmInfo=null,gmState="none",lastItems=[],gmWhy="";
 var GSAFE=GUSE.limit-5;if(GKEY&&GUSE.map>=GSAFE){gmState="failed";gmWhy="오늘 구글지도 사용량("+GUSE.map+"/"+GUSE.limit+")이 한도에 가까워 기본 지도로 표시합니다."}
@@ -354,14 +376,14 @@ function loadGoogle(){if(!GKEY||gmState!=="none")return;gmState="loading";window
 function paintMap(items){lastItems=items;if(GKEY&&gmState!=="failed"){loadGoogle();if(gmState==="ready"){paintGoogle(items);return}if(gmState==="loading")return}
  if(!window.L){node("map-note").textContent="지도를 불러오지 못했습니다.";return}
  if(!gmap){gmap=L.map("gmap",{scrollWheelZoom:false}).setView([39.9,-105.0],10);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,referrerPolicy:"strict-origin-when-cross-origin",attribution:"© OpenStreetMap"}).addTo(gmap);glayer=L.layerGroup().addTo(gmap)}
- glayer.clearLayers();var list=state.selected?items.filter(function(a){return a.date===state.selected}):items;var groups={},off=0;
+ glayer.clearLayers();var list=items.filter(function(a){return endOf(a)>=today()});var groups={},off=0;
  list.forEach(function(v){if(typeof v.lat!=="number"||v.lat<37||v.lat>41.1||v.lng<-109.1||v.lng>-102){off++;return}var k=v.lat+","+v.lng;(groups[k]=groups[k]||[]).push(v)});
  var pts=[];Object.keys(groups).forEach(function(k){var g=groups[k],v=g[0],n=g.length,size=Math.min(22+n*2,44);pts.push([v.lat,v.lng]);
   var html=document.createElement("div");html.innerHTML=popHtml(g);linkPlace(html,v);
   var icon=L.divIcon({className:"",iconSize:[size,size],html:'<div class="pin" style="width:'+size+'px;height:'+size+'px;background:'+COLORS[v.grade]+'">'+n+"</div>"});
   L.marker([v.lat,v.lng],{icon:icon,title:v.location}).bindPopup(html,{maxWidth:320}).addTo(glayer)});
  if(pts.length)gmap.fitBounds(pts,{padding:[30,30],maxZoom:13});
- node("map-title").textContent=(state.selected?state.selected+" ":"")+"경기 장소 "+pts.length+"곳 · "+(list.length-off)+"경기";
+ node("map-title").textContent="오늘 이후 경기 장소 "+pts.length+"곳 · "+(list.length-off)+"경기";
  node("map-note").textContent=(gmWhy?gmWhy+" ":"")+"숫자는 그 장소의 경기 수입니다. 핀을 누르면 경기 목록과 구글지도 링크가 나옵니다."+(off?" 지도 밖(콜로라도 밖 원정·장소 미확인) "+off+"경기는 빠져 있습니다.":"")+useText()}
 var placeCache={};
 function placeQ(loc){loc=String(loc||"").replace(/^[A-Z]{2,6}\s+(?=[A-Z])/,"").replace(/\s+Main(?=,)/,"");return loc+(/colorado|,\s*co\b/i.test(loc)?"":", CO")}
@@ -372,10 +394,10 @@ async function placeFor(v){var q=placeQ(v.location);if(q in placeCache)return pl
   var r=await lib.Place.searchByText(req);var x=r&&r.places&&r.places[0];placeCache[q]=x?{id:x.id,name:x.displayName,addr:x.formattedAddress,url:x.googleMapsURI}:null}catch(e){placeCache[q]=null}return placeCache[q]}
 function linkPlace(root,v){var q=placeQ(v.location);root.querySelectorAll(".to-place").forEach(function(a){a.href=searchUrl(q)});root.querySelectorAll(".to-dir").forEach(function(a){a.href=dirUrl(q)});
  placeFor(v).then(function(p){if(!p)return;root.querySelectorAll(".to-place").forEach(function(a){a.href=p.url||searchUrl(p.name+", "+p.addr)});root.querySelectorAll(".to-dir").forEach(function(a){a.href=dirUrl(q,p)});var t=root.querySelector(".place-name");if(t)t.textContent=p.name+" · "+p.addr})}
-function mapGroups(items){var list=state.selected?items.filter(function(a){return a.date===state.selected}):items;var groups={},off=0;
+function mapGroups(items){var list=items.filter(function(a){return endOf(a)>=today()});var groups={},off=0;
  list.forEach(function(v){if(typeof v.lat!=="number"||v.lat<37||v.lat>41.1||v.lng<-109.1||v.lng>-102){off++;return}var k=v.lat+","+v.lng;(groups[k]=groups[k]||[]).push(v)});return {list:list,groups:groups,off:off}}
 function popHtml(g){var v=g[0],n=g.length,A='target="_blank" rel="noopener noreferrer"';return '<div class="pop"><b class="place-name">'+esc(v.location)+'</b><div class="pop-act"><a class="to-place btn1" '+A+' href="#">📍 구글지도에서 보기</a><a class="to-dir btn2" '+A+' href="#">🚗 길찾기</a></div><ul>'+g.slice(0,8).map(function(x){return'<li><a class="to-place" '+A+' href="#">'+esc(x.date.slice(5)+" "+x.time+" · "+GL[x.grade]+" · "+x.title)+"</a></li>"}).join("")+"</ul>"+(n>8?"외 "+(n-8)+"경기":"")+"</div>"}
-function mapNote(pts,m){node("map-title").textContent=(state.selected?state.selected+" ":"")+"경기 장소 "+pts+"곳 · "+(m.list.length-m.off)+"경기";
+function mapNote(pts,m){node("map-title").textContent="오늘 이후 경기 장소 "+pts+"곳 · "+(m.list.length-m.off)+"경기";
  node("map-note").textContent="숫자는 그 장소의 경기 수입니다. 핀을 누르면 경기 목록과 구글지도 링크가 나옵니다."+(m.off?" 지도 밖(콜로라도 밖 원정·장소 미확인) "+m.off+"경기는 빠져 있습니다.":"")+useText()}
 function paintGoogle(items){var G=google.maps;if(!gm){var box=node("gmap");box.replaceChildren();gm=new G.Map(box,{center:{lat:39.92,lng:-105.0},zoom:10,mapTypeControl:false,streetViewControl:false,gestureHandling:"cooperative"});gmInfo=new G.InfoWindow()}
  gmMarks.forEach(function(m){m.setMap(null)});gmMarks=[];var m=mapGroups(items),b=new G.LatLngBounds(),n=0;
@@ -384,25 +406,30 @@ function paintGoogle(items){var G=google.maps;if(!gm){var box=node("gmap");box.r
    icon:{path:G.SymbolPath.CIRCLE,scale:Math.min(11+g.length,22),fillColor:COLORS[v.grade],fillOpacity:1,strokeColor:"#fff",strokeWeight:2}});
   mk.addListener("click",function(){var box=document.createElement("div");box.innerHTML=popHtml(g);linkPlace(box,v);gmInfo.setContent(box);gmInfo.open({map:gm,anchor:mk})});gmMarks.push(mk)});
  if(n===1){gm.setCenter(b.getCenter());gm.setZoom(13)}else if(n)gm.fitBounds(b,40);mapNote(n,m)}
-node("locate").onclick=function(){if(!navigator.geolocation)return;navigator.geolocation.getCurrentPosition(function(p){var c=[p.coords.latitude,p.coords.longitude];if(gm){var me=new google.maps.Marker({map:gm,position:{lat:c[0],lng:c[1]},title:"내 위치",icon:{path:google.maps.SymbolPath.CIRCLE,scale:8,fillColor:"#e0245e",fillOpacity:1,strokeColor:"#fff",strokeWeight:3}});gm.setCenter(me.getPosition());gm.setZoom(11);return}if(!gmap)return;L.circleMarker(c,{radius:9,color:"#fff",weight:3,fillColor:"#e0245e",fillOpacity:1}).bindPopup("내 위치").addTo(gmap);gmap.setView(c,11)},function(){node("map-note").textContent="위치 권한이 없어 내 위치를 표시하지 못했습니다."})};
-function render(){
- var items=filtered().sort(function(a,b){return a.date.localeCompare(b.date)||a.time.localeCompare(b.time)});
- node("status").textContent=state.loading?"경기 일정 확인 중…":"현재 필터: "+items.length+"경기";
- node("period").textContent=label(state.month)+" — "+label(monthAdd(state.month,1));
- var root=node("months");root.replaceChildren();root.appendChild(monthView(state.month,items));root.appendChild(monthView(monthAdd(state.month,1),items));paintList(items);paintMap(items)}
+function setChips(id,opts,key){var root=node(id);root.replaceChildren();opts.forEach(function(a){var sel=state[key],on=a[0]==="all"?!sel.length:sel.indexOf(a[0])>=0;var b=el("button","chip"+(on?" selected":""),a[1]);b.type="button";b.onclick=function(){if(a[0]==="all")state[key]=[];else{var i=sel.indexOf(a[0]);if(i>=0)sel.splice(i,1);else sel.push(a[0]);if(sel.length===opts.length-1)state[key]=[]}setChips(id,opts,key);render()};root.appendChild(b)})}
+function paintGrades(){var n={};state.data.forEach(function(v){n[v.grade]=(n[v.grade]||0)+1});state.grade=state.grade.filter(function(g){return n[g]});setChips("grades",[["all","전체"]].concat(GORDER.filter(function(g){return n[g]}).map(function(g){return[g,GL[g]+" "+n[g]]})),"grade")}
+function paintSports(){var root=node("sports");root.replaceChildren();var all=el("button","chip"+(state.sports.length?"":" selected"),"전체");all.type="button";all.onclick=function(){state.sports=[];paintSports();render()};root.appendChild(all);
+ var ck=state.kinds.filter(function(k){return COMBAT.indexOf(k)>=0});if(ck.length){var allOn=ck.every(function(k){return state.sports.indexOf(k)>=0});var cb=el("button","chip group"+(allOn?" selected":""),"격투기 묶음");cb.type="button";cb.onclick=function(){if(allOn)state.sports=state.sports.filter(function(k){return ck.indexOf(k)<0});else ck.forEach(function(k){if(state.sports.indexOf(k)<0)state.sports.push(k)});paintSports();render()};root.appendChild(cb)}
+ state.kinds.forEach(function(k){var on=state.sports.indexOf(k)>=0,b=el("button","chip"+(on?" selected":""),k);b.type="button";b.onclick=function(){var i=state.sports.indexOf(k);if(i>=0)state.sports.splice(i,1);else state.sports.push(k);paintSports();render()};root.appendChild(b)})}
+function render(){var items=filtered(),k=nf(),fb=node("fbtn");fb.textContent=k?"필터 "+k:"필터";fb.className="fbtn"+(k?" on":"");
+ node("active").textContent=k?("필터 적용 중: "+[state.grade.map(function(g){return GL[g]}).join("·"),state.price.map(function(p){return({free:"무료",paid:"유료",unknown:"요금 미확인"})[p]}).join("·"),state.sports.join("·")].filter(Boolean).join(" / ")):"";
+ if(state.loading){node("v-list").replaceChildren(el("div","empty","경기 일정 불러오는 중…"));return}
+ if(state.tab==="list")paintList(items);if(state.tab==="cal")paintCal(items);if(state.tab==="map"){paintMap(items);if(gmap)setTimeout(function(){gmap.invalidateSize()},50)}}
+function setTab(t){state.tab=t;document.querySelectorAll(".tabs button").forEach(function(b){b.className=b.dataset.tab===t?"on":""});node("v-list").hidden=t!=="list";node("v-cal").hidden=t!=="cal";node("v-map").hidden=t!=="map";render()}
+document.querySelectorAll(".tabs button").forEach(function(b){b.onclick=function(){setTab(b.dataset.tab)}});
 async function load(){state.loading=true;render();try{
- var res=await fetch("/sports/events?k="+encodeURIComponent(KEYK)+"&month="+encodeURIComponent(state.month),{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);
- var payload=await res.json();if(!payload.ok)throw Error(payload.error||"자료 조회 실패");
- state.data=payload.events||[];paintGrades();state.kinds=Array.from(new Set(state.data.map(a=>a.sport).filter(Boolean))).sort();state.sports=state.sports.filter(function(x){return state.kinds.indexOf(x)>=0});paintSports();
- node("source-note").textContent=payload.limit_reached?"자료가 많아 일부만 표시됨 · 업데이트 "+payload.generated_at.slice(0,10):"수집된 경기 "+state.data.length+"건 · "+payload.generated_at.slice(0,10)+" 조회";
- }catch(e){state.data=[];node("source-note").textContent="자료 불러오기 실패: "+e.message+" · 새로고침 후 다시 시도해 주세요";}finally{state.loading=false;render()}}
-function paintSports(){var root=node("sports");root.replaceChildren();var all=el("button","chip"+(state.sports.length?"":" selected"),"전체");all.type="button";all.onclick=function(){state.sports=[];paintSports();render()};root.appendChild(all);var ck=(state.kinds||[]).filter(function(k){return COMBAT.indexOf(k)>=0});if(ck.length){var allOn=ck.every(function(k){return state.sports.indexOf(k)>=0});var cb=el("button","chip"+(allOn?" selected":""),"🥋 격투기 묶음("+ck.length+")");cb.type="button";cb.title=ck.join("·");cb.setAttribute("aria-pressed",allOn);cb.onclick=function(){if(allOn)state.sports=state.sports.filter(function(k){return ck.indexOf(k)<0});else ck.forEach(function(k){if(state.sports.indexOf(k)<0)state.sports.push(k)});paintSports();render()};root.appendChild(cb)}(state.kinds||[]).forEach(function(k){var on=state.sports.indexOf(k)>=0,b=el("button","chip"+(on?" selected":""),k);b.type="button";b.setAttribute("aria-pressed",on);b.onclick=function(){var i=state.sports.indexOf(k);if(i>=0)state.sports.splice(i,1);else state.sports.push(k);paintSports();render()};root.appendChild(b)})}
-node("prev").onclick=function(){state.month=monthAdd(state.month,-1);state.selected="";history.replaceState(null,"","?k="+encodeURIComponent(KEYK)+"&month="+state.month);load()};
-node("next").onclick=function(){state.month=monthAdd(state.month,1);state.selected="";history.replaceState(null,"","?k="+encodeURIComponent(KEYK)+"&month="+state.month);load()};
-node("reset").onclick=function(){state.month=currentMonth();state.selected="";history.replaceState(null,"","?k="+encodeURIComponent(KEYK));load()};
+ var res=await fetch("/sports/events?k="+encodeURIComponent(KEYK)+"&month="+encodeURIComponent(state.month),{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);var p=await res.json();if(!p.ok)throw Error(p.error||"자료 조회 실패");
+ state.data=p.events||[];state.kinds=Array.from(new Set(state.data.map(function(a){return a.sport}).filter(Boolean))).sort();paintGrades();paintSports();
+ var t=today(),left=state.data.filter(function(x){return endOf(x)>=t}).length;
+ node("sub").textContent="집에서 차로 1시간 안 · 오늘 이후 "+left+"건 · 덴버 시간"+(p.limit_reached?" · 일부만 표시":"");
+ }catch(e){state.data=[];node("sub").textContent="자료 불러오기 실패: "+e.message}finally{state.loading=false;render()}}
+node("prev").onclick=function(){var m=monthAdd(state.calMonth,-1);if(m<state.month)return;state.calMonth=m;state.selected="";render()};
+node("next").onclick=function(){var m=monthAdd(state.calMonth,1);if(m>monthAdd(state.month,1))return;state.calMonth=m;state.selected="";render()};
+node("fbtn").onclick=function(){node("sheet").showModal()};node("fx").onclick=node("fdone").onclick=function(){node("sheet").close()};
+node("fclear").onclick=function(){state.grade=[];state.price=[];state.sports=[];paintGrades();setChips("prices",prices,"price");paintSports();render()};
 node("close").onclick=function(){node("modal").close()};
-paintGrades();setChips("prices",prices,"price");
-var urlMonth=new URLSearchParams(location.search).get("month");state.month=/^\d{4}-(0[1-9]|1[0-2])$/.test(urlMonth||"")?urlMonth:currentMonth();load();
+setChips("prices",prices,"price");
+state.month=today().slice(0,7);state.calMonth=state.month;load();
 })();
 </script></body></html>`;
 // 구글지도 데모 키 사용량(하루 API당 100번, 미국 태평양시 기준으로 셈). 페이지가 실제로 쓴 횟수를 브라우저가 알려 준다.
