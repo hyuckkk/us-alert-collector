@@ -613,9 +613,27 @@ def _codex_call(c: dict, prompt: str, schema_path: str, run=None, search: bool =
             p = run(cmd, input=prompt, capture_output=True, text=True, timeout=c.get("timeout_sec", 900))
         except subprocess.TimeoutExpired as e:
             raise CodexError(f"codex timeout {c.get('timeout_sec', 900)}s") from e
+        _codex_usage_log(c, search, p)
         if p.returncode != 0 or not os.path.exists(out):
             raise CodexError(f"codex exit {p.returncode}: {(p.stderr or p.stdout or '')[-300:]}")
         return open(out).read()
+
+
+def _codex_usage_log(c: dict, search: bool, p) -> None:
+    """구독 사용량 측정(2026-12-10): 맥북에서 CODEX_USAGE_LOG 가 있으면 호출마다 토큰 수를 한 줄씩 남긴다(주간 사용량 보고용)."""
+    path = os.environ.get("CODEX_USAGE_LOG")
+    if not path:
+        return
+    import re
+    import datetime
+    m = re.search(r"tokens used\s*[:\n]\s*([\d,]+)", (getattr(p, "stderr", "") or "") + "\n" + (getattr(p, "stdout", "") or ""))
+    try:
+        with open(path, "a") as f:
+            f.write(json.dumps({"at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "kind": "discover" if search else "judge",
+                                "model": c.get("model"), "effort": c.get("effort"), "tokens": int(m.group(1).replace(",", "")) if m else None,
+                                "rc": getattr(p, "returncode", None)}) + "\n")
+    except OSError:
+        pass
 
 
 def recommend_codex(cfg: dict, items: list[tuple[dict, str]], today: str, run=None) -> RecommendOutcome:
