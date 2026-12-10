@@ -68,8 +68,8 @@ try {
     assert.equal(B.calls.slice(n).filter((c) => c.method === "github").length, 0);
   });
 
-  await step("가벼운 수집이 4시간 넘게 없으면 light 실행을 요청한다", async () => {
-    B.sql(`UPDATE kv SET v = '${hoursAgo(4.5)}' WHERE k = 'last_run_at'`);
+  await step("가벼운 수집이 10시간 넘게 없으면 light 실행을 요청한다", async () => {
+    B.sql(`UPDATE kv SET v = '${hoursAgo(10.5)}' WHERE k = 'last_run_at'`);
     const n = B.calls.length;
     const r = await B.admin("/admin/heartbeat", {});
     assert.equal(r.collect.mode, "light", JSON.stringify(r.collect));
