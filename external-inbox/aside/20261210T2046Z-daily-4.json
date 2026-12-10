@@ -1,0 +1,77 @@
+{
+ "schema": "us-alert-inbox/1",
+ "run": {
+  "started_at": "2026-12-10T20:46:50Z",
+  "finished_at": "2026-12-10T21:16:18Z",
+  "origin": "aside",
+  "pages_read": 12,
+  "pages_failed": 1,
+  "notes": "['adams-county-events', 'usopm-events', 'ncar-visit']: 답 JSON 아님: {\"pages\":[{\"id\":\"adams-county-events\",\"url\":\"https://adcogov.org/even"
+ },
+ "events": [
+  {
+   "title": "Lunar New Year Celebration & Potluck - Presented By: RMEQ and Monarch High School's AASIA Club",
+   "url": "https://calendar.boulderlibrary.org/event/18049713",
+   "start_date": "2027-02-12",
+   "end_date": null,
+   "time": "5:00pm - 8:00pm",
+   "location": "Main Library, Theater",
+   "cost": null,
+   "age": "All ages",
+   "description": "Friday, February 12",
+   "evidence": "Friday, February 12",
+   "source_url": "https://calendar.boulderlibrary.org/event/18049713",
+   "found_at": "2026-12-10T20:46:50Z",
+   "verified": true,
+   "recommend": "interest"
+  },
+  {
+   "title": "Rising Stars Showcase - Presented by: Imagine! Youth Theatre Ensemble",
+   "url": "https://calendar.boulderlibrary.org/event/17873862",
+   "start_date": "2027-02-23",
+   "end_date": null,
+   "time": "6:00pm - 6:30pm",
+   "location": "Main Library, Theater",
+   "cost": null,
+   "age": "All ages",
+   "description": "Tuesday, February 23",
+   "evidence": "Tuesday, February 23",
+   "source_url": "https://calendar.boulderlibrary.org/event/17873862",
+   "found_at": "2026-12-10T20:46:50Z",
+   "verified": true,
+   "recommend": "interest"
+  },
+  {
+   "title": "Colo-Rodeo! Rodeo History in the Centennial State",
+   "url": "https://www.museum.littletonco.gov/Events-Programs/Events/Colo-Rodeo",
+   "start_date": "2027-02-24",
+   "end_date": null,
+   "time": "12:00 PM - 01:00 PM; 11 a.m. to 12 p.m.",
+   "location": "Littleton Museum, 6028 S Gallup St, 80120",
+   "cost": "Free",
+   "age": null,
+   "description": "Wednesday, February 24, 2027 | 12:00 PM - 01:00 PM",
+   "evidence": "At the Littleton Museum on Wednesday, February 24, 2027, from 11 a.m. to 12 p.m.",
+   "source_url": "https://www.museum.littletonco.gov/Events-Programs/Events/Colo-Rodeo",
+   "found_at": "2026-12-10T20:46:50Z",
+   "verified": true,
+   "recommend": "interest"
+  },
+  {
+   "title": "School Visits Program",
+   "url": "https://nationalwestern.com/kids-activities/",
+   "start_date": null,
+   "end_date": null,
+   "time": null,
+   "location": "National Western grounds",
+   "cost": "FREE of charge",
+   "age": "students, teachers, and parents",
+   "description": "Registration for 2027 is now OPEN!",
+   "evidence": "Students have the opportunity to tour the Stock Show grounds and learn about how agriculture impacts their everyday lives. Registration for 2027 is now OPEN!",
+   "source_url": "https://nationalwestern.com/kids-activities/",
+   "found_at": "2026-12-10T20:46:50Z",
+   "verified": true,
+   "recommend": "interest"
+  }
+ ]
+}
