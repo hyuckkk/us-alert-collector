@@ -118,6 +118,10 @@
 30.25451,
 -97.66971
 ],
+"ball arena, denver|denver": [
+39.74868,
+-105.00754
+],
 "ball arena|denver": [
 39.74868,
 -105.00754
@@ -238,6 +242,7 @@
 39.93078,
 -105.07433
 ],
+"buckley sfb, co|": null,
 "buies creek, nc|": [
 35.41233,
 -78.73665
@@ -283,6 +288,14 @@
 39.08686,
 -108.47191
 ],
+"century middle school, 13000 lafayette st|thornton": [
+39.93169,
+-104.96743
+],
+"century middle school|": [
+39.93224,
+-104.9676
+],
 "chaparral hs, 15655 brookstone dr, parker, co 80134|parker": [
 39.54119,
 -104.80759
@@ -294,6 +307,10 @@
 "charleston, s.c. (the citadel)|": [
 32.7964,
 -79.96118
+],
+"charlotte, nc|": [
+35.25604,
+-80.82268
 ],
 "chatfield senior high school, 7227 s simms st, littleton, co 80127|littleton": [
 39.61332,
@@ -523,6 +540,10 @@
 39.62408,
 -104.73554
 ],
+"el macero, ca / el macero country club|": [
+38.54405,
+-121.68909
+],
 "empower field at mile high|denver": [
 39.74395,
 -105.01922
@@ -688,6 +709,14 @@
 "golden, colo., steinhauer fieldhouse|": [
 39.75463,
 -105.22058
+],
+"golden, colo., stermole track & field complex / crouch field events complex|": [
+39.75166,
+-105.22867
+],
+"golden, colo., stermole track|": [
+39.75166,
+-105.22867
 ],
 "granby, co / snow mountain ranch|": [
 39.98381,
@@ -1170,6 +1199,10 @@
 39.50826,
 -119.79786
 ],
+"reno, nv|": [
+39.50826,
+-119.79786
+],
 "riverdale ridge high school, 13380 yosemite street, thornton, co 80602|thornton": [
 39.94026,
 -104.8825
@@ -1492,6 +1525,10 @@
 "west valley city, utah|west valley city": [
 40.69679,
 -111.9867
+],
+"westlake middle school, 2800 w 135th ave|broomfield": [
+39.94164,
+-105.01955
 ],
 "westlake middle school, broomfield|broomfield": [
 39.9409,
