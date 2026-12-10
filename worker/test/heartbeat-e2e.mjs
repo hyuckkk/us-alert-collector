@@ -36,12 +36,12 @@ try {
     assert.ok(sends(A, n).some((c) => String(c.payload.chat_id) === OWNER && /행사 hb1/.test(c.payload.text)));
   });
 
-  await step("수집이 9시간째 없으면(토큰 없음·맥북 감시도 실패) 소유자에게 하루 한 번 알리고, 같은 구간에 다시 요청하지 않는다", async () => {
-    A.sql(`INSERT INTO kv (k, v, updated_at) VALUES ('last_run_at', '${hoursAgo(9)}', '${hoursAgo(9)}'), ('last_collect_ok_at', '${hoursAgo(9)}', '${hoursAgo(9)}') ON CONFLICT(k) DO UPDATE SET v = excluded.v`);
+  await step("수집이 13시간째 없으면(토큰 없음·맥북 감시도 실패) 소유자에게 하루 한 번 알리고, 같은 구간에 다시 요청하지 않는다", async () => {
+    A.sql(`INSERT INTO kv (k, v, updated_at) VALUES ('last_run_at', '${hoursAgo(13)}', '${hoursAgo(13)}'), ('last_collect_ok_at', '${hoursAgo(13)}', '${hoursAgo(13)}') ON CONFLICT(k) DO UPDATE SET v = excluded.v`);
     const n = A.calls.length;
     let r = await A.admin("/admin/heartbeat", {});
     assert.deepEqual([r.collect.late, r.collect.mode, r.collect.action], [true, "light", "no-token"], JSON.stringify(r.collect));
-    assert.equal(sends(A, n).filter((c) => /수집이 9시간째/.test(c.payload.text)).length, 1);
+    assert.equal(sends(A, n).filter((c) => /수집이 13시간째/.test(c.payload.text)).length, 1);
     r = await A.admin("/admin/heartbeat", {});
     assert.equal(r.collect.action, "already-requested");
     const st = await A.admin("/admin/status");

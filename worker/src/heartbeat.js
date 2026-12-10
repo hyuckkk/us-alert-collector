@@ -10,9 +10,9 @@ import * as pipeline from "./pipeline.js";
 import { kvGet, kvSet, nowIso, claimNotice, notifyOwner, localDate } from "./common.js";
 
 const MINUTE_OF_HOUR = 35;        // 매시 35분(GitHub dispatch 의 20분과 겹치지 않게)
-const LIGHT_LATE_HOURS = 4;       // 가벼운 수집은 4시간 간격 → 4시간 넘게 실행 기록이 없으면 지연(2026-11-21: GitHub 예약이 5시간 넘게 빠지는 일이 잦아 6→4)
+const LIGHT_LATE_HOURS = 10;      // 2026-12-10 하루 3번(02:30·11:40·17:40 KST, 최대 간격 9시간)으로 바꿔 10시간. 이전: 4       // 가벼운 수집은 4시간 간격 → 4시간 넘게 실행 기록이 없으면 지연(2026-11-21: GitHub 예약이 5시간 넘게 빠지는 일이 잦아 6→4)
 const FULL_LATE_HOURS = 26;
-const MAC_GUARD_GRACE_HOURS = 8;  // 맥북 감시가 4시간 지연을 30분 안에 살리므로, 8시간 넘으면 맥북도 못 살린 것       // 전체 수집은 하루 1회 → 26시간 넘게 성공 기록이 없으면 지연
+const MAC_GUARD_GRACE_HOURS = 12; // 맥북 감시가 10시간 지연을 30분 안에 살리므로, 12시간 넘으면 맥북도 못 살린 것       // 전체 수집은 하루 1회 → 26시간 넘게 성공 기록이 없으면 지연
 
 export function nextSlot(now = Date.now()) {
   const d = new Date(now);
