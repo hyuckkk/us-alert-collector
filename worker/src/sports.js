@@ -450,9 +450,15 @@ export async function sportsWeekly(env, origin) {
     if (env.DELIVERY_MODE === "owner-only" && !isOwner(env, p.chat_id)) { skipped++; continue; }
     if (p.available_from && p.available_from > monthShift(month,2)+"-01") { skipped++; continue; }
     if (!(await claimNotice(env, "sports-calendar-weekly:" + stamp + ":" + p.chat_id))) { skipped++; continue; }
-    const text = "🏒⚽ 학교·대학·프로 스포츠 경기 달력\n\n이번 달·다음 달 경기 " + events.length + "건이 등록돼 있습니다.\n초·중·고·대학·프로 2군·1군, 종목, 무료·유료를 골라 확인하세요.\n\n📅 내 경기 달력(개인 링크): " + (await sportsLink(env, origin, p.chat_id)) + "\n\n일반 정기경기는 개별 알림으로 보내지 않습니다.";
+    const text = "🏟️ 학교·대학·프로 스포츠 경기 달력\n\n이번 달·다음 달 경기 " + events.length + "건이 등록돼 있습니다.\n초·중·고·대학·프로 2군·1군, 종목, 무료·유료를 골라 확인하세요.\n\n경기 달력: " + (await sportsLink(env, origin, p.chat_id)) + "\n\n💬 링크가 필요할 때는 봇에 \"달력\"이라고만 보내 주세요.\n일반 정기경기는 개별 알림으로 보내지 않습니다.";
     const response = await tg(env, "family", "sendMessage", { chat_id: p.chat_id, text, disable_web_page_preview: true });
     if (response.ok) sent++; else failed++;
   }
   return { checked: true, eligible_now: true, sent, failed, skipped, events: events.length };
+}
+
+// 봇에 짧은 말로 경기 달력 링크 받기(2026-12-10 사용자 지시): 띄어쓰기 뺀 15자 이하 말에 운동·달력·경기·스포츠·sports·calendar
+export function sportsWord(text) {
+  const t = String(text || "").replace(/\s+/g, "").replace(/@\w+$/, "");
+  return !!t && t.length <= 15 && (/^\/sports$/i.test(t) || /운동|달력|경기|스포츠|sports|calendar/i.test(t));
 }

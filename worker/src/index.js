@@ -45,7 +45,7 @@
 import { BUILD, BOTS, botToken, isOwner, nowIso, json, tg, kvGet, kvSet, claimNotice, notifyOwner, localStamp, localDate, daysBetween, ensurePerson, getPerson, validTz, ownerOnly } from "./common.js";
 import { keyboard, rebuildKeyboard } from "./render.js";
 import * as pipeline from "./pipeline.js";
-import { sportsEvents, sportsPage, sportsWeekly, sportsUsage, sportsAccess, sportsDenied, sportsLink, sportsRevoke, sportsVenues } from "./sports.js";
+import { sportsEvents, sportsPage, sportsWeekly, sportsUsage, sportsAccess, sportsDenied, sportsLink, sportsRevoke, sportsVenues, sportsWord } from "./sports.js";
 import { Heartbeat, ensureHeartbeat, beatNow } from "./heartbeat.js";
 import { normCity, CITIES } from "./geo.js";
 
@@ -192,7 +192,7 @@ const HELP_ALL = [
   "/from 2027-07-01 — 이 날짜 이후 행사만 받기 (/from off 로 해제)",
   "/digest daily|weekly|off — 요약 방식 · /digest 8 — 요약 받을 시각(현지)",
   "/myid — 내 텔레그램 ID",
-  "/sports — 초·중·고·대학·프로 경기 달력 링크",
+  "/sports 또는 달력 — 초·중·고·대학·프로 경기 달력 링크",
   "/more — 알림으로 보내지 않고 보관한 행사 5건 더 보기",
   "/interests — 기본 알림에서 빠지는 분야(영유아·시니어·회의 등)를 골라 받기",
   "/stop — 이 봇 알림 그만 받기 (다시 받으려면 /start)",
@@ -341,9 +341,9 @@ async function handleMessage(env, bot, m) {
   if (!active) return;
   if (isOwner(env, fromId)) await pipeline.watchdog(env); // GitHub Actions 가 통째로 멈춰도 소유자가 봇을 쓰면 감지
   if (["/settings", "/quiet", "/tz", "/city", "/from", "/digest"].includes(cmd)) { await reply(await personCommand(env, fromId, cmd, args)); return; }
-  if (cmd === "/sports") {
+  if (cmd === "/sports" || sportsWord(text)) {
     const origin = await kvGet(env, "public_worker_origin");
-    await reply(origin ? `🏟️ 학교·대학·프로 스포츠 경기 달력 (내 개인 링크)\n\n${await sportsLink(env, origin, fromId)}\n\n즐겨찾기해 두셔도 됩니다. 본인 전용 링크이니 다른 사람에게 보내지 마세요. 다른 가족은 봇에서 /sports 를 보내면 자기 링크를 받습니다.` : "달력 사이트 주소 등록을 확인하는 중입니다.");
+    await reply(origin ? `🏟️ 학교·대학·프로 스포츠 경기 달력\n\n${await sportsLink(env, origin, fromId)}\n\n즐겨찾기해 두셔도 됩니다. 링크가 필요할 때는 봇에 "달력"이라고만 보내 주세요.` : "달력 사이트 주소 등록을 확인하는 중입니다.");
     return;
   }
   if (cmd === "/interests") { await reply(await interestsCommand(env, fromId, args)); return; }
