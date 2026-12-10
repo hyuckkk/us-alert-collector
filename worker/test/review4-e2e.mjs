@@ -83,7 +83,7 @@ try {
     const b = E.calls.length;
     await admin("/admin/enqueue", { events: [ev("open2", { registration_opens: denverToday, registration_status: "upcoming", start_date: plus(40) })] });
     await admin("/admin/dispatch", { ignoreQuiet: true });
-    assert.ok(sends(b).some((c) => /^⏰/.test(c.payload.text || "") && /행사 open2/.test(c.payload.text)), "기준선 해제 후 시간 알림 없음");
+    assert.ok(sends(b).some((c) => /^<b>\[(?:접수 시작|마감 임박)\]/.test(c.payload.text || "") && /행사 open2/.test(c.payload.text)), "기준선 해제 후 시간 알림 없음");
   });
 } finally {
   E.stop();
