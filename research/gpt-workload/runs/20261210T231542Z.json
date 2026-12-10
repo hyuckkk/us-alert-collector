@@ -1,0 +1,453 @@
+{
+  "schema": 1,
+  "actor": "chatgpt",
+  "started_at_utc": "2026-12-10T23:12:14.277Z",
+  "finished_at_utc": "2026-12-10T23:15:42.118Z",
+  "search_requests": 39,
+  "queries": [
+    "Colorado 2027 July August September airshow airport open house free aircraft rides Colorado",
+    "Colorado 2027 summer open house public tour dam power plant mine facility special event",
+    "Colorado 2027 July August free kids fishing derby registration family",
+    "Colorado 2027 summer youth free hands on aviation camp scholarship Colorado Denver",
+    "Colorado 2027 July August public rocket launch rocketry Colorado spectator",
+    "Colorado 2027 December January free museum special hands on workshop Denver December 2026",
+    "Colorado 2027 summer national park permit lottery reservations opening dates Colorado",
+    "Denver Colorado 2027 summer youth outdoor skills free event archery kayak fishing",
+    "Colorado 2027 school public student festival engineering competition open house December 2026 2027",
+    "Colorado 2027 summer historic railroad special event steam locomotive ride family",
+    "site:broomfield.org \"Fishing Derby\" \"2027\" May",
+    "Broomfield 2027 kids fishing derby 7128601 May 1 rods bait Tom Frost",
+    "Westminster Colorado 80234 to Tom Frost Reservoir Broomfield distance",
+    "site:rockymountainaerogroup.com \"camp\" \"tuition\" 2027",
+    "Colorado 2027 airshow schedule Colorado aviation events 2027",
+    "Colorado 2027 free public open house science engineering lab summer family",
+    "Colorado 2027 summer festival free kids hands on rodeo airport train",
+    "Colorado 2027 national park special tour reservation lottery cliff dwelling wild cave",
+    "Colorado 2027 special event behind the scenes tour open house public utilities",
+    "Colorado 2027 public airshow airport open house July August September",
+    "Colorado 2027 summer free youth outdoor skills event kids fishing archery",
+    "Colorado 2027 special public tour open house dam mine science laboratory",
+    "Colorado 2027 national park special permits lottery summer reservations",
+    "Colorado 2027 student engineering showcase public robotics event",
+    "Colorado 2027 summer camp aviation Build Fly Glenwood Springs tuition",
+    "2027 Colorado airshow dates August September airport air show 2027 Colorado Longmont Grand Junction",
+    "2027 Colorado event \"free\" \"kids\" \"July\" hands-on festival Colorado 2027",
+    "Colorado 2027 \"open house\" \"free\" airport fire station public event 2027",
+    "Colorado 2027 \"free\" \"July\" \"rodeo\" kids event registration",
+    "Colorado 2027 public \"tour\" \"August\" mine open house Colorado",
+    "Colorado 2027 \"July\" \"free\" \"railroad\" festival event Colorado",
+    "site:pikespeakorbust.org 2027 tickets price children July rodeo",
+    "Pikes Peak or Bust rodeo 2027 tickets general admission child price Colorado Springs",
+    "site:denverartmuseum.org 2027 Friendship Powwow September free dance",
+    "Westminster CO to Norris Penrose Event Center Colorado Springs driving distance",
+    "site:recreation.gov Colorado \"2027\" lottery permit Maroon Bells overnight",
+    "site:recreation.gov Colorado \"2027\" \"lottery\" permit Dinosaur river",
+    "Colorado 2027 free kids aircraft flight young eagles rally scheduled June July August 2027",
+    "Colorado 2027 free \"open house\" \"December\" fire station airport December 2026"
+  ],
+  "url_read_attempts": 19,
+  "successful_page_reads": 17,
+  "failed_page_reads": 2,
+  "official_detail_verified": 15,
+  "official_detail_urls": [
+    "https://cobroomfieldweb.myvscloud.com/webtrac/web/iteminfo.html?FMID=360193631&Module=AR",
+    "https://www.rockymountainaerogroup.com/summercamp",
+    "https://www.colorado.edu/center/spacegrant/statewide-programs/cosgc-design-challenges/colorado-robotics-challenge",
+    "https://www.cortezco.gov/1011/The-Cortez-Outdoor-Discovery-Expo",
+    "https://ncrocketry.club/about-us/launch-schedule/",
+    "https://coloradorailroadmuseum.org/timetable/train-rides/",
+    "https://www.dsstpublicschools.org/stem-showcase",
+    "https://www.pikespeakorbust.org/more-details/",
+    "https://www.pikespeakorbust.org/tickets/",
+    "https://www.denverartmuseum.org/en/calendar/annual-friendship-powwow",
+    "https://www.denverartmuseum.org/en/calendar/dia-del-nino",
+    "https://www.eaa301.org/young-eagles",
+    "https://chapters.eaa.org/eaa1627/young-eagles",
+    "https://www.recreation.gov/permits/4675319",
+    "https://www.recreation.gov/permits/250987"
+  ],
+  "failed_page_urls": [
+    "https://www.rockymountainaerogroup.com/calendar/build-fly-summercamp2",
+    "https://coloradofirst.org/event/stem-school-highlands-ranch-first-lego-league-explore-festival-2027/"
+  ],
+  "other_successful_page_reads": [
+    "Broomfield WebTrac search results (session query omitted)",
+    "https://fliphtml5.com/hutyb/2027-Spring-Program-Guide-for-B-REx/"
+  ],
+  "candidate_events": 61,
+  "duplicate_candidates": 4,
+  "rejected_events": 23,
+  "held_events": 34,
+  "qualified_events": 0,
+  "known_by_collector": 2,
+  "verified_collector_misses": 0,
+  "submitted_events": 0,
+  "delivered_events": 0,
+  "failed_searches": 0,
+  "account_remaining_usage": "unknown",
+  "qualified_urls": [],
+  "candidates": [
+    {
+      "title": "RMAG Build & Fly July 26–30 2027",
+      "status": "duplicate",
+      "reason": "Exact event and $475 price in external-inbox/chatgpt/20261111T000415Z.json; current official page confirms Feb 1 registration, ages 10–16."
+    },
+    {
+      "title": "RMAG Build & Fly June 21–25 2027",
+      "status": "held",
+      "reason": "Before family arrival; same program, tuition not currently published and session-specific details not fully verified."
+    },
+    {
+      "title": "Broomfield Kids Fishing Derby 2027",
+      "status": "held",
+      "reason": "WebTrac lists 7128601 A/B/C available, ages 6–12, free; individual activity explicitly disallows WebTrac/mobile and dates blank. Individual nonresident registration path still unverified. General registration Dec 17 7am."
+    },
+    {
+      "title": "Colorado Robotics Challenge 2027",
+      "status": "held",
+      "reason": "April 10 at Great Sand Dunes; participants affiliated institutions only; public spectator access/price not confirmed."
+    },
+    {
+      "title": "Cortez Outdoor Discovery Expo",
+      "status": "held",
+      "reason": "June 5 2027, 3–6pm, fishing/biking/climbing/archery; cost and age rules unannounced."
+    },
+    {
+      "title": "Northern Colorado Rocketry Dec 12 backup launch",
+      "status": "held",
+      "reason": "Backup only; no go decision, visitor fees/access unclear; local contacts only."
+    },
+    {
+      "title": "Northern Colorado Rocketry 2027 launch season",
+      "status": "held",
+      "reason": "No 2027 schedule on official launch page."
+    },
+    {
+      "title": "Railroad Museum Small Wonders Weekend",
+      "status": "held",
+      "reason": "Supervised model railway operation; 2027 date TBA."
+    },
+    {
+      "title": "Railroad Museum Dinosaur Express",
+      "status": "held",
+      "reason": "2027 date TBA; old text still shows May 30–31."
+    },
+    {
+      "title": "Railroad Museum Colorado Power Days",
+      "status": "held",
+      "reason": "2027 dates TBA."
+    },
+    {
+      "title": "Railroad Museum Wild West Days",
+      "status": "held",
+      "reason": "2027 dates TBA."
+    },
+    {
+      "title": "Railroad Museum Harvest Haunt Express",
+      "status": "held",
+      "reason": "2027 dates TBA."
+    },
+    {
+      "title": "Railroad Museum SCFD free admission and discounted rides",
+      "status": "held",
+      "reason": "2027 dates TBA; $5 adult/$2 child ride price on page, reservation required."
+    },
+    {
+      "title": "Railroad Museum Boulder County free days",
+      "status": "held",
+      "reason": "2027 dates TBA; residency proof required."
+    },
+    {
+      "title": "Railroad Museum standard diesel train rides",
+      "status": "rejected",
+      "reason": "Normal paid access."
+    },
+    {
+      "title": "DSST STEM & Creative Core Showcase",
+      "status": "held",
+      "reason": "Feb 27 2027, 10–13, public and free parking; admission price not explicit, hands-on visitor activity unclear."
+    },
+    {
+      "title": "Highlands Ranch FIRST LEGO League Explore",
+      "status": "held",
+      "reason": "Apr 17 2027, free spectators subject to restrictions in search extract; original open failed."
+    },
+    {
+      "title": "CoorsTek Denver Metro Regional Science and Engineering Fair",
+      "status": "held",
+      "reason": "Grades 6–12, eligible counties; exact public viewing date/access not verified."
+    },
+    {
+      "title": "Longmont Airport Airshow 2027",
+      "status": "held",
+      "reason": "Sept 11 confirmed in organizer listing; full schedule/price not verified."
+    },
+    {
+      "title": "Wings Over Rockies Breakfast Fly-in Dec 12",
+      "status": "held",
+      "reason": "Official organizer detail not opened, price/access not verified."
+    },
+    {
+      "title": "KLMO Chapter 648 Christmas Party",
+      "status": "rejected",
+      "reason": "Club party; no rare experience verified."
+    },
+    {
+      "title": "Boulder Airport Association monthly meeting",
+      "status": "rejected",
+      "reason": "Routine meeting."
+    },
+    {
+      "title": "CABA 2027 aviation scholarship",
+      "status": "rejected",
+      "reason": "Deadline Oct 31 2026 elapsed; professional training rather than family opportunity."
+    },
+    {
+      "title": "ArborAnglers 2027 kids camp",
+      "status": "rejected",
+      "reason": "Commercial $675 weekly camp; no verified substantial discount."
+    },
+    {
+      "title": "DAM SCFD Jan 12 free day",
+      "status": "rejected",
+      "reason": "Regular free admission date without distinctive activity."
+    },
+    {
+      "title": "DAM mixed media portraiture Jan 9",
+      "status": "rejected",
+      "reason": "Ordinary art class."
+    },
+    {
+      "title": "DAM painting flow state Jan 12",
+      "status": "rejected",
+      "reason": "Ordinary class."
+    },
+    {
+      "title": "DAM architecture tours",
+      "status": "rejected",
+      "reason": "Routine recurring tour."
+    },
+    {
+      "title": "DAM demo artist Katie Wells",
+      "status": "rejected",
+      "reason": "Recurring museum activity."
+    },
+    {
+      "title": "DAM Foxy and Shmoxy",
+      "status": "rejected",
+      "reason": "Recurring performance."
+    },
+    {
+      "title": "DAM Rags to Rhinestones",
+      "status": "rejected",
+      "reason": "Talk."
+    },
+    {
+      "title": "DAM Día del Niño Apr 25 2027",
+      "status": "duplicate",
+      "reason": "Collector eval/coverage.json lists exact dated candidate and reports/probe.json lists detail URL; not proof of delivery/AI decision. Free general admission; interactive artmaking and dance."
+    },
+    {
+      "title": "DAM Friendship Powwow Sep 11 2027",
+      "status": "duplicate",
+      "reason": "reports/probe.json already lists exact annual event detail URL; source link discovery confirmed, not delivery or AI classification. Official free general admission and 11am Grand Entry; title ordinal conflict."
+    },
+    {
+      "title": "DAM C. M. Russell symposium Jan 15",
+      "status": "rejected",
+      "reason": "Academic discussion."
+    },
+    {
+      "title": "Cherry Creek Arts Festival July 2–4",
+      "status": "rejected",
+      "reason": "Regular arts fair; distinct scarce activity not verified."
+    },
+    {
+      "title": "Cheesman Park Art Fest July 24–25",
+      "status": "rejected",
+      "reason": "Regular art vendor festival."
+    },
+    {
+      "title": "Douglas County Fair & Rodeo",
+      "status": "held",
+      "reason": "July 30–Aug 8 2027; specific participation schedule not published."
+    },
+    {
+      "title": "Rooftop Rodeo family night",
+      "status": "duplicate",
+      "reason": "Prior exact submitted event external-inbox/chatgpt/20261202T234053Z.json identified from existing history and directory; not refetched this run."
+    },
+    {
+      "title": "Pikes Peak or Bust Rodeo Mutton Bustin",
+      "status": "held",
+      "reason": "July 13–17 2027, ages 4–9 and <=50lb, $20 prelim onsite; early access registration closes March 14 5pm, presale March 15 10am and general Apr 5 10am; 2027 admission prices and five-person total unpublished."
+    },
+    {
+      "title": "National Western Stock Show school visits",
+      "status": "held",
+      "reason": "Free school group program, 2027 registration open; independent family eligibility not verified."
+    },
+    {
+      "title": "National Western Stock Show youth art contest",
+      "status": "held",
+      "reason": "Colorado grades 1–12; deadline and eligibility details not verified."
+    },
+    {
+      "title": "National Western Stock Show Vet 101",
+      "status": "held",
+      "reason": "High-school-only hands-on veterinary program; eligibility, deadline and price not verified."
+    },
+    {
+      "title": "Kenzi Toy Shop",
+      "status": "rejected",
+      "reason": "Need-based gift distribution; document approval required; not experiential."
+    },
+    {
+      "title": "USAF Academy self-guided tour",
+      "status": "rejected",
+      "reason": "Routine visiting opportunity subject to access rules, not special opening."
+    },
+    {
+      "title": "Peterson SFB Pre-Deployment & Remote Tours",
+      "status": "rejected",
+      "reason": "Military family readiness service, not public facility tour."
+    },
+    {
+      "title": "Indian Peaks Wilderness 3-day advance overnight permit",
+      "status": "held",
+      "reason": "$11 per group up to 12; official May 30 2027 weekday conflict (date is Sunday, says Friday); route/fitness requirements and precise release date need clarification."
+    },
+    {
+      "title": "Indian Peaks full-season overnight permits",
+      "status": "held",
+      "reason": "Third-party March 2 release; official full-season details not opened."
+    },
+    {
+      "title": "Maroon Bells-Snowmass overnight permits",
+      "status": "held",
+      "reason": "Third-party Feb 15 release; official details not opened."
+    },
+    {
+      "title": "Great Sand Dunes backcountry permits",
+      "status": "held",
+      "reason": "Rolling 3-month schedule in third-party listing; specific family itinerary/access not verified."
+    },
+    {
+      "title": "Dinosaur Split Mountain permit",
+      "status": "held",
+      "reason": "Road closure through Apr 1 2027 or until repairs, reservations unavailable during closure; rafting experience needed."
+    },
+    {
+      "title": "Dinosaur Green/Yampa high-use lottery",
+      "status": "held",
+      "reason": "Listed as open; prior investigation advanced rafting experience requirement; no suitable novice family option verified."
+    },
+    {
+      "title": "EAA 301 Young Eagles Denver",
+      "status": "held",
+      "reason": "Free ages 8–17; 2026 season ended, no local 2027 dates."
+    },
+    {
+      "title": "EAA 1627 Young Eagles Boulder",
+      "status": "held",
+      "reason": "Free ages 8–17; only 2026 dates published."
+    },
+    {
+      "title": "International Young Eagles Day 2027/2028",
+      "status": "held",
+      "reason": "June 12 2027 and June 10 2028 nationally; no confirmed local participating event."
+    },
+    {
+      "title": "Lory State Park Holiday Open House Dec 12",
+      "status": "rejected",
+      "reason": "Generic seasonal crafts and refreshments."
+    },
+    {
+      "title": "Foothills Fire Santa meet and greet Dec 12",
+      "status": "held",
+      "reason": "Third-party listing, no actual equipment tour verified."
+    },
+    {
+      "title": "Upper Pine River Christmas Dec 12",
+      "status": "rejected",
+      "reason": "Santa arrival on truck, no actual ride or rare access verified."
+    },
+    {
+      "title": "Aspen airport Ready Together open house Dec 16",
+      "status": "rejected",
+      "reason": "Public infrastructure informational meeting."
+    },
+    {
+      "title": "CHEC Legislator Appreciation Day",
+      "status": "rejected",
+      "reason": "Advocacy/legislator meeting, date TBD."
+    },
+    {
+      "title": "Denver Fire Station 6 Dec 5 open house",
+      "status": "rejected",
+      "reason": "Already ended."
+    },
+    {
+      "title": "Colorado Springs Western Street Breakfast June 16",
+      "status": "held",
+      "reason": "Date listed; 2027 price and special activities not verified."
+    }
+  ],
+  "collector_comparison": {
+    "source_count": 79,
+    "active_sources": 70,
+    "source_sha": "3b2b2274eb69bf6c7cc1bdcb75bfad7b956b0b7a",
+    "query_sha": "107e43181f5667fcec91d79d8ff4f5293d87bd5c",
+    "chatgpt_inbox_files": 44,
+    "claude_inbox_files": 1,
+    "confirmed_source_discovery": [
+      "eval/coverage.json: Dia del Nino exact Apr 25 2027 title",
+      "reports/probe.json: Dia del Nino and annual Friendship Powwow detail URLs"
+    ],
+    "confirmed_previous_submission": [
+      "external-inbox/chatgpt/20261111T000415Z.json"
+    ],
+    "collector_event_decisions": "unknown",
+    "collector_db": "unknown",
+    "actual_deliveries": "unknown",
+    "latest_runs": "unknown; workflow runs endpoint returned 400"
+  },
+  "notes": "Search_requests counts actual submitted query strings (39, not results or grouped tool invocations); URL reads count explicit web opens only, excluding GitHub connector reads. Repeated listings/sessions merged where same event; candidates are explicitly screened items, not all search hits. 15 official detail/schedule pages opened, 2 additional non-detail pages; not all qualification fields verified. No new event meets all criteria. Existing source discovery is not proof of adjudication or delivery; zero verified misses means none established, not zero actual misses. Exact road distances and five-person totals where pricing unavailable remain unknown; no new submission. Current external-inbox.yml handles additions to the authorized paths. No code or settings changed. No direct messaging.",
+  "improvement_suggestions": [
+    {
+      "url": "https://www.pikespeakorbust.org/tickets/",
+      "keywords": [
+        "Mutton Bustin",
+        "presale access",
+        "prelim rides"
+      ],
+      "reason": "Monitor newly announced 2027 dates, price release and registration."
+    },
+    {
+      "url": "https://cobroomfieldweb.myvscloud.com/webtrac/web/iteminfo.html?FMID=360193631&Module=AR",
+      "keywords": [
+        "7128601",
+        "Kids Fishing Derby",
+        "WebTrac registration restrictions"
+      ],
+      "reason": "General city calendar may miss program catalog restrictions and opening dates."
+    },
+    {
+      "url": "https://www.eaa301.org/young-eagles",
+      "keywords": [
+        "Young Eagles Rally",
+        "2027 schedule",
+        "free flight"
+      ],
+      "reason": "Direct chapter schedule is more precise than general airshow search."
+    },
+    {
+      "url": "https://chapters.eaa.org/eaa1627/young-eagles",
+      "reason": "Watch local 2027 flight schedule."
+    },
+    {
+      "url": "https://www.rockymountainaerogroup.com/summercamp",
+      "reason": "Check fee and scholarship changes; already submitted July session."
+    }
+  ]
+}
