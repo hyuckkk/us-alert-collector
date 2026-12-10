@@ -191,7 +191,8 @@ export async function queue(env, body) {
       "UPDATE pending SET updated_at = CASE json_extract(j.value,'$.status') WHEN 'release' THEN pending.updated_at ELSE ?1 END, " +
       // release: 처리하지 못하고 돌려놓기(상태·결과·시도 횟수 그대로, 임대만 해제)
       "status = CASE json_extract(j.value,'$.status') WHEN 'done' THEN 'done' WHEN 'extracted' THEN 'extracted' WHEN 'await_rec' THEN 'await_rec' WHEN 'release' THEN pending.status " +
-      "  ELSE CASE WHEN pending.attempts + 1 >= ?3 THEN 'stuck' ELSE 'queued' END END, " +
+      // 상세 페이지가 없어진 것(404·410)은 한도에 닿으면 'gone'(끝난 행사 페이지 삭제, 2026-12-10). 보류 경고에 세지 않는다
+      "  ELSE CASE WHEN pending.attempts + 1 >= ?3 THEN CASE WHEN json_extract(j.value,'$.error') LIKE 'detail-unavailable: HTTP 404%' OR json_extract(j.value,'$.error') LIKE 'detail-unavailable: HTTP 410%' THEN 'gone' ELSE 'stuck' END ELSE 'queued' END END, " +
       "attempts = CASE json_extract(j.value,'$.status') WHEN 'retry' THEN pending.attempts + 1 ELSE pending.attempts END, " +
       "last_error = COALESCE(json_extract(j.value,'$.error'), pending.last_error), " +
       "result = CASE json_extract(j.value,'$.status') WHEN 'extracted' THEN json_extract(j.value,'$.result') WHEN 'await_rec' THEN json_extract(j.value,'$.result') WHEN 'done' THEN NULL ELSE pending.result END, " +
@@ -1260,11 +1261,17 @@ export async function runLog(env, body) {
     ).bind(now, JSON.stringify(src.map((s) => ({ ...s, status: s.ok ? String(s.status || "ok") : String(s.error || s.status || "error").slice(0, 120) })))).run();
   }
   // 재시도 한도를 넘긴 대기열 항목
+  // 못 고친 보류가 남아 있으면 하루 한 번 계속 알린다(사용자 지시 2026-12-10: 남아 있다는 걸 알아야 고치라고 시킨다).
+  // 어느 사이트가 왜 막혔는지 같이 적는다. 없어진 페이지(404·410, status 'gone')는 오류가 아니라 끝난 행사라 따로 센다.
   const qs = await queueStats(env);
-  if (qs.stuck && (await claimNotice(env, `stuck:${qs.stuck}:${localDate(env)}`))) {
+  if (qs.stuck && (await claimNotice(env, `stuck:${localDate(env)}`))) {
     const labels = { "not-attempted": "AI 미실행", "detail-unavailable": "상세 조회 실패", "missing-in-output": "AI 결과 누락", "judge-or-recommend-failed": "판정 실패", other: "기타" };
     const reasons = qs.stuck_reasons.map((r) => `${labels[r.reason] || "기타"} ${r.n}건`).join(", ");
-    alerts.push(`처리하지 못한 항목 ${qs.stuck}건이 재시도 한도를 넘어 보류 중입니다(삭제하지 않음). 사유: ${reasons}`);
+    const hosts = await all(env.DB.prepare(
+      "SELECT substr(url, instr(url,'//')+2, instr(substr(url, instr(url,'//')+2), '/')-1) AS host, substr(last_error, 1, 40) AS err, COUNT(*) AS n " +
+      "FROM pending WHERE status = 'stuck' GROUP BY host, err ORDER BY n DESC LIMIT 6"));
+    const where = hosts.map((h) => `${String(h.host).replace(/^www\./, "")} ${String(h.err || "").replace(/^detail-unavailable: /, "")} ${h.n}건`).join(", ");
+    alerts.push(`아직 처리하지 못한 항목 ${qs.stuck}건(삭제하지 않음). 사유: ${reasons}\n막힌 곳: ${where}${qs.counts.gone ? `\n(끝나서 페이지가 없어진 행사 ${qs.counts.gone}건은 따로 둠)` : ""}`);
   }
   // 같은 경고(예: 접속이 계속 안 되는 핵심 정보원)는 하루 한 번만 알린다. 문구에서 실행 번호·숫자는 빼고 비교
   const fresh = [];
