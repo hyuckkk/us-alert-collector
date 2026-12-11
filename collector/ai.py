@@ -905,15 +905,24 @@ def discover_codex(c: dict, dcfg: dict, theme: str, known: list[str], today: str
     """discover() 와 같은 지시문·입력·결과 형식을 맥북 Codex(ChatGPT 구독, 웹 검색)로. c = recommend_codex 설정(bin·model·timeout)."""
     import tempfile
     alive = alive or url_alive
-    cc = {**c, "effort": dcfg.get("codex_effort", "medium"), "timeout_sec": dcfg.get("codex_timeout_sec", 600)}
+    # 발굴 모델(2026-12-12 소유자 결정): discover.codex_model(gpt-6.3-astra)을 먼저 쓰고, Codex 가 그 모델을 아직 못 쓰면
+    # (ChatGPT 앱 속 codex 가 옛 버전 등 "model is not supported") 판정 모델(recommend_codex.model)로 한 번 다시 돈다.
+    cc = {**c, "model": dcfg.get("codex_model") or c["model"], "effort": dcfg.get("codex_effort", "medium"),
+          "timeout_sec": dcfg.get("codex_timeout_sec", 600)}
     body = f"Today: {today}\nTheme: {theme}\nknown: {json.dumps(known[:60])}"
+    prompt = codex_prompt(DISCOVER_SYSTEM.replace("Use only URLs that appeared in your search results.",
+                                                  "Use only URLs you actually saw in your web search results; never guess or construct URLs."), body)
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
         json.dump(DISCOVER_SCHEMA, f)
         schema_path = f.name
     try:
-        data = json.loads(_codex_call(cc, codex_prompt(DISCOVER_SYSTEM.replace("Use only URLs that appeared in your search results.",
-                                                                                "Use only URLs you actually saw in your web search results; never guess or construct URLs."), body),
-                                      schema_path, run, search=True))
+        try:
+            raw = _codex_call(cc, prompt, schema_path, run, search=True)
+        except CodexError as e:
+            if cc["model"] == c["model"] or not re.search(r"not supported|unknown model|does not exist|model_not_found", str(e), re.I):
+                raise
+            raw = _codex_call({**cc, "model": c["model"]}, prompt, schema_path, run, search=True)
+        data = json.loads(raw)
     finally:
         os.unlink(schema_path)
     raw_s, raw_e = data.get("sources") or [], data.get("events") or []

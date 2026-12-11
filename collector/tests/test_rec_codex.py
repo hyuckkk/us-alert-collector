@@ -245,6 +245,34 @@ def test_discover_codex_uses_search_and_drops_dead_known_and_past_urls():
     assert [e["url"] for e in out["events"]] == ["https://www.scfd.org/free-days"]
 
 
+def test_discover_codex_uses_discover_model_and_falls_back_when_unsupported():
+    payload = {"sources": [], "events": [{"url": "https://www.scfd.org/free-days", "title": "Free day", "date": "2027-01-10", "why": "w"}]}
+    ok, seen = _codex_discover_run(payload, []), []
+
+    def old_codex(cmd, input=None, **k):   # ChatGPT 앱 속 codex 가 옛 버전일 때(2026-12-12 실제 오류 문구)
+        seen.append(cmd)
+        if cmd[cmd.index("-m") + 1] == "gpt-6.3-astra":
+            return SimpleNamespace(returncode=1, stdout="", stderr="ERROR: The 'gpt-6.3-astra' model is not supported when using Codex with a ChatGPT account.")
+        return ok(cmd, input)
+    out = ai.discover_codex({"model": "gpt-6.2-sol", "bin": "/x/codex"}, {"codex_model": "gpt-6.3-astra"}, "kids", [], "2026-12-12",
+                            run=old_codex, alive=lambda u: True)
+    assert [c[c.index("-m") + 1] for c in seen] == ["gpt-6.3-astra", "gpt-6.2-sol"]
+    assert [e["url"] for e in out["events"]] == ["https://www.scfd.org/free-days"]
+    seen.clear()
+    ai.discover_codex({"model": "gpt-6.2-sol", "bin": "/x/codex"}, {"codex_model": "gpt-6.3-astra"}, "kids", [], "2026-12-12",
+                      run=_codex_discover_run(payload, seen), alive=lambda u: True)
+    assert [c[c.index("-m") + 1] for c in seen] == ["gpt-6.3-astra"], "새 codex 면 한 번에 6.3 Astra 로"
+
+    def limit(cmd, input=None, **k):       # 사용 한도 등 다른 오류는 다시 돌지 않고 그대로 실패
+        seen.append(cmd)
+        return SimpleNamespace(returncode=1, stdout="", stderr="usage limit reached")
+    seen.clear()
+    with pytest.raises(ai.CodexError):
+        ai.discover_codex({"model": "gpt-6.2-sol", "bin": "/x/codex"}, {"codex_model": "gpt-6.3-astra"}, "kids", [], "2026-12-12",
+                          run=limit, alive=lambda u: True)
+    assert len(seen) == 1
+
+
 def test_url_alive_keeps_bot_blocked_drops_missing():
     import httpx
     codes = {"https://a.org/403": 403, "https://a.org/404": 404, "https://a.org/410": 410, "https://a.org/ok": 200}
