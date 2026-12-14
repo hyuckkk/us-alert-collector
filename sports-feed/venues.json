@@ -69,6 +69,10 @@
 61.15534,
 -150.0402
 ],
+"anchorage, alaska / kincaid park|": [
+61.15534,
+-150.0402
+],
 "anchorage, alaska|": [
 61.21631,
 -149.89485
@@ -247,6 +251,10 @@
 35.41233,
 -78.73665
 ],
+"cable, wis. / birkie trails|": [
+46.20801,
+-91.29213
+],
 "cable, wis.|": [
 46.20801,
 -91.29213
@@ -409,7 +417,15 @@
 39.75603,
 -104.99293
 ],
+"cos city hub, colorado springs|colorado springs": [
+38.83396,
+-104.82535
+],
 "craftsbury common, vt / craftsbury outdoor center|": [
+44.68032,
+-72.36349
+],
+"craftsbury common, vt. / craftsbury outdoor center|": [
 44.68032,
 -72.36349
 ],
@@ -495,6 +511,10 @@
 39.73924,
 -104.98486
 ],
+"denver, colo., regis turf fields|": [
+39.73924,
+-104.98486
+],
 "denver, colo.|": [
 39.73924,
 -104.98486
@@ -562,6 +582,10 @@
 -105.33304
 ],
 "fairbanks, ak / competition trails at uaf|": [
+64.83785,
+-147.71668
+],
+"fairbanks, alaska / competition trails at uaf|": [
 64.83785,
 -147.71668
 ],
@@ -662,6 +686,10 @@
 33.17997,
 -96.74018
 ],
+"fruita monument high school, 1102 wildcat ave, fruita, co 81521|fruita": [
+39.14799,
+-108.71559
+],
 "galveston, tx|": [
 29.51291,
 -95.0914
@@ -671,6 +699,10 @@
 -104.91529
 ],
 "girdwood, ak / alyeska resort|": [
+60.97027,
+-149.09866
+],
+"girdwood, alaska / alyeska resort|": [
 60.97027,
 -149.09866
 ],
@@ -724,6 +756,10 @@
 -105.22058
 ],
 "granby, co / snow mountain ranch|": [
+39.98381,
+-105.92734
+],
+"granby, colo. / snow mountain ranch|": [
 39.98381,
 -105.92734
 ],
@@ -803,9 +839,21 @@
 29.77411,
 -95.37476
 ],
+"indianapolis, ind., key stadium/kiesel field|": [
+39.70993,
+-86.13153
+],
 "indianapolis, ind.|": [
 39.80738,
 -86.09472
+],
+"irvine, ca, orange county great park - field 2|": [
+33.6857,
+-117.82598
+],
+"irvine, ca, orange county great park - field 4|": [
+33.6857,
+-117.82598
 ],
 "irvine, ca, orange county great park- stadium|": [
 33.67456,
@@ -1386,6 +1434,10 @@
 -108.59732
 ],
 "stowe, vt / stowe mountain resort|": [
+44.52977,
+-72.79368
+],
+"stowe, vt. / stowe mountain resort|": [
 44.52977,
 -72.79368
 ],
