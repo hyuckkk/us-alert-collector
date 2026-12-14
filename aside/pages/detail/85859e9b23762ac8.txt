@@ -29,9 +29,7 @@ Event Views Navigation
 List
 Month
 Today
-Now
- - 
-December 24
+Upcoming
 Select date.
 Filters
 
@@ -62,34 +60,6 @@ DEC
 Neighborhood Leadership Academy Application Process
 1:00 am - 11:00 pm
 View Event Details
-WED
-DEC
-09
-Board of County Commissioners, County Manager, and County Attorney Administrative Item Review
-9:00 am
-Adams County Government Center
-View Event Details
-WED
-DEC
-09
-Board of County Commissioners Study Session
-10:00 am
-Adams County Government Center
-View Event Details
-THU
-DEC
-10
-Adams County Planning Commission
-5:15 pm
-Conference Center Rooms Platte River C & D, Adams County Government Center
-View Event Details
-SAT
-DEC
-12
-2026 ACSO and ACFR Toy Drive Collection Event
-10:30 am - 3:00 pm
-Walmart Supercenter Thornton
-View Event Details
 TUE
 DEC
 15
@@ -114,7 +84,7 @@ View Event Details
 THU
 DEC
 17
-Adams County Board of Adjustment Meeting
+Canceled: Adams County Board of Adjustment Meeting
 5:15 pm
 Conference Center Rooms Platte River C & D, Adams County Government Center
 View Event Details
@@ -137,6 +107,27 @@ DEC
 Adams County Planning Commission
 5:15 pm
 Conference Center Rooms Platte River C & D, Adams County Government Center
+View Event Details
+FRI
+DEC
+25
+Christmas Day
+8:00 am - 5:00 pm
+Adams County
+View Event Details
+TUE
+DEC
+29
+Canceled: Board of County Commissioners Public Hearing
+9:30 am
+Adams County Government Center
+View Event Details
+WED
+DEC
+30
+Board of County Commissioners Study Session
+10:00 am
+Adams County Government Center
 View Event Details
 Previous Events
 Next Events
