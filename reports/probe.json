@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T03:28:55+00:00",
+ "at": "2026-12-15T11:22:05+00:00",
  "user_agent": "Mozilla/5.0 (compatible; us-alert-collector/1.0; +https://github.com/hyuckkk/us-alert-collector)",
  "sources": [
   {
@@ -9,29 +9,29 @@
    "ok": true,
    "status": 200,
    "content_type": "text/xml",
-   "bytes": 11541,
-   "items": 13,
+   "bytes": 7823,
+   "items": 9,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
     "Downtown Westminster Elf Search Scavenger Hunt",
-    "City Council Meeting and Post Meeting",
-    "CANCELED- Planning Commission Meeting"
+    "Music Bingo at Tap & Burger (Holiday Themed)",
+    "Special Permit and License Board Meeting"
    ],
    "sample_urls": [
     "https://www.westminsterco.gov/Calendar.aspx?EID=1785",
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1305",
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1461",
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1748",
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1570",
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1691",
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1786",
-    "https://www.westminsterco.gov/Calendar.aspx?EID=1281"
+    "https://www.westminsterco.gov/Calendar.aspx?EID=1783",
+    "https://www.westminsterco.gov/Calendar.aspx?EID=1356",
+    "https://www.westminsterco.gov/Calendar.aspx?EID=1393",
+    "https://www.westminsterco.gov/Calendar.aspx?EID=1381",
+    "https://www.westminsterco.gov/Calendar.aspx?EID=1317",
+    "https://www.westminsterco.gov/Calendar.aspx?EID=1460",
+    "https://www.westminsterco.gov/Calendar.aspx?EID=637"
    ],
-   "snippet": "Westminster, CO - Calendar https://www.westminsterco.gov/Calendar.aspx Mon, 07 Dec 2026 20:28:55 -0700 Westminster, CO - Get the latest events en-us Downtown Westminster Elf Search Scavenger Hunt https://www.westminsterco.gov/Calendar.aspx?EID=1785 Tue, 24 Nov 2026 13:20:10 -0700 <strong>Event dates:</strong> December 7, 2026 - December 20, 2026<br><strong>Event Time: </strong>12:01 AM - 11:59 PM<br><strong>Location:</strong> <br>Westminster, CO 80031 December 7, 2026 - December 20, 2026 12:01 AM - 11:59 PM Westminster, CO 80031 https://www.westminsterco.gov/Calendar.aspx?EID=1785/639311268100"
+   "snippet": "Westminster, CO - Calendar https://www.westminsterco.gov/Calendar.aspx Tue, 15 Dec 2026 04:22:05 -0700 Westminster, CO - Get the latest events en-us Downtown Westminster Elf Search Scavenger Hunt https://www.westminsterco.gov/Calendar.aspx?EID=1785 Tue, 24 Nov 2026 13:20:10 -0700 <strong>Event dates:</strong> December 7, 2026 - December 20, 2026<br><strong>Event Time: </strong>12:01 AM - 11:59 PM<br><strong>Location:</strong> <br>Westminster, CO 80031 December 7, 2026 - December 20, 2026 12:01 AM - 11:59 PM Westminster, CO 80031 https://www.westminsterco.gov/Calendar.aspx?EID=1785/639311268100"
   },
   {
    "id": "westminster-news",
@@ -40,24 +40,25 @@
    "ok": true,
    "status": 200,
    "content_type": "text/xml",
-   "bytes": 2434,
-   "items": 3,
+   "bytes": 3030,
+   "items": 4,
    "filtered": 0,
    "error": null,
-   "seconds": 0.0,
+   "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "Snow Removal Guide",
-    "How to Support Neighbors During the Holidays",
-    "The Missing Piece: Exploring a Puzzle Paradise in Historic Westminster"
+    "Westminster Community Cookbook",
+    "Vote in WFD’s Mustache Madness",
+    "Support Westminster’s Community Organizations"
    ],
    "sample_urls": [
-    "https://westy.news/snow-removal-guide/",
-    "https://westy.news/hungree-app/",
-    "https://westy.news/missing-piece/"
+    "https://westy.news/cookbook/",
+    "https://westy.news/mustache-madness/",
+    "https://westy.news/support-westminsters-community-organizations/",
+    "https://westy.news/snow-removal-guide/"
    ],
-   "snippet": "Westminster, CO - News Flash https://www.westminsterco.gov/CivicAlerts.aspx Mon, 07 Dec 2026 20:26:01 -0700 Westminster, CO - Get the latest news en-us Snow Removal Guide https://westy.news/snow-removal-guide/ Wed, 02 Dec 2026 17:00:10 -0700 Westminster prepares for winter storms by pre-treating and plowing more than 1,100 lane miles, prioritizing major roads, emergency facilities, schools, transit routes, and difficult areas. Residential streets receive service after accumulations exceed eig https://westy.news/snow-removal-guide//639318312100000000 How to Support Neighbors During the Holidays"
+   "snippet": "Westminster, CO - News Flash https://www.westminsterco.gov/CivicAlerts.aspx Tue, 15 Dec 2026 04:22:05 -0700 Westminster, CO - Get the latest news en-us Westminster Community Cookbook https://westy.news/cookbook/ Thu, 10 Dec 2026 12:39:41 -0700 Westminster’s winter recipe collection celebrates community, family, and cultural traditions through five shared dishes: crispy chicken, cinnamon rolls, lasagna, Nepali sel roti, and chicken biscuit pot pies. Each recipe includes personal memories and det https://westy.news/cookbook//639325067810000000 Vote in WFD&#8217;s Mustache Madness https://westy.n"
   },
   {
    "id": "westminster-camps",
@@ -70,7 +71,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -85,28 +86,19 @@
    "id": "hyland-hills-sports",
    "type": "html",
    "url": "https://www.hylandhills.gov/programs/youth-adult-sports/",
-   "ok": true,
-   "status": 200,
-   "content_type": "text/html",
-   "bytes": 164302,
-   "items": 4,
+   "ok": false,
+   "status": null,
+   "content_type": "",
+   "bytes": 0,
+   "items": 0,
    "filtered": 0,
-   "error": null,
-   "seconds": 2.6,
+   "error": "ConnectTimeout: timed out",
+   "seconds": 50.1,
    "enabled": true,
    "retest": false,
-   "sample_titles": [
-    "Activities Guide",
-    "Registration Policies",
-    "Find current practice and game schedules here."
-   ],
-   "sample_urls": [
-    "https://www.hylandhills.gov/programs/activities-guide/",
-    "https://www.hylandhills.gov/programs/program-class-registration/",
-    "https://www.hylandhills.gov/programs/youth-adult-sports/www.hylandhillssports.com",
-    "https://www.hylandhills.gov/activities-guide/"
-   ],
-   "snippet": "Youth & Adult Sports - Hyland Hills Park & Recreation District {\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/youth-adult-sports\\/\",\"url\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/youth-adult-sports\\/\",\"name\":\"Youth & Adult Sports - Hyland Hills Park & Recreation District\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.hylandhills.gov\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/youth-adult-sports\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/youth-adult-sports\\/#primaryimage\"},\""
+   "sample_titles": [],
+   "sample_urls": [],
+   "snippet": ""
   },
   {
    "id": "butterfly-pavilion",
@@ -115,11 +107,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 126435,
-   "items": 51,
+   "bytes": 136726,
+   "items": 56,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -130,12 +122,12 @@
    "sample_urls": [
     "https://butterflies.org/exhibits-and-animals/",
     "https://butterflies.org/newsroom/",
-    "https://butterflies.org/event/family-rainforest-yoga-kelsey-mueller-dec-9/",
-    "https://butterflies.org/event/fluttering-hearts-escape-a-couples-massage-adventure-3/",
-    "https://butterflies.org/event/rainforest-yoga-kelsey-mueller-dec-12/",
-    "https://butterflies.org/event/beginner-macro-photography-7/",
-    "https://butterflies.org/event/beaded-spider-ornament/",
-    "https://butterflies.org/event/christmas-cobweb-workshop/"
+    "https://butterflies.org/event/rainforest-yoga-callie-phelps-dec-16/",
+    "https://butterflies.org/event/sensory-friendly-afternoon-12-16/",
+    "https://butterflies.org/event/adults-only-after-hours-evening-18/",
+    "https://butterflies.org/event/rainforest-yoga-kelsey-mueller-dec-19/",
+    "https://butterflies.org/event/sweet-bloom-butterfly-pavilion/",
+    "https://butterflies.org/event/rainforest-yoga-kamala-amy-viecelli-dec-20/"
    ],
    "snippet": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-5HBNVMW'); (function(c,l,a,r,i,t,y){ c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)}; t=l.createElement(r);t.async=1;t.src=\"https://www.clarity.ms/tag/\"+i; y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y); })(window, document, \"clarity\", \"script"
   },
@@ -146,11 +138,11 @@
    "ok": true,
    "status": 200,
    "content_type": "aside/snapshot",
-   "bytes": 58332,
-   "items": 319,
+   "bytes": 52849,
+   "items": 279,
    "filtered": 0,
    "error": null,
-   "seconds": 1.5,
+   "seconds": 1.1,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -177,7 +169,7 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 101954,
+   "bytes": 103012,
    "items": 8,
    "filtered": 0,
    "error": null,
@@ -208,27 +200,27 @@
    "ok": true,
    "status": 200,
    "content_type": "aside/snapshot",
-   "bytes": 20022,
-   "items": 26,
+   "bytes": 15776,
+   "items": 15,
    "filtered": 0,
    "error": null,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "enabled": true,
    "retest": false,
    "sample_titles": [
     "Skip to Content",
     "Previous Events",
-    "Next Events"
+    "View Event Details"
    ],
    "sample_urls": [
     "https://adamscountyco.gov/about-adams-county/events/",
     "https://adamscountyco.gov/events/list/?pagename=about-adams-county%2Fevents&shortcode=d050c0bb&eventDisplay=past",
-    "https://adamscountyco.gov/events/list/page/2/?shortcode=d050c0bb",
     "https://adamscountyco.gov/event/neighborhood-leadership-academy-application-process-2026/",
-    "https://adamscountyco.gov/event/board-of-county-commissioners-and-county-attorney-administrative-item-review-120726/",
-    "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-120826/",
-    "https://adamscountyco.gov/event/board-of-county-commissioners-county-manager-and-county-attorney-administrative-item-review-120926/",
-    "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-120926/"
+    "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-121526/",
+    "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-121626/",
+    "https://adamscountyco.gov/event/liquor-marijuana-licensing-authority-121626/",
+    "https://adamscountyco.gov/event/adams-county-board-of-adjustment-meeting-121726/",
+    "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-122226/"
    ],
    "snippet": ""
   },
@@ -239,7 +231,7 @@
    "ok": true,
    "status": 200,
    "content_type": "aside/snapshot",
-   "bytes": 5900,
+   "bytes": 5980,
    "items": 7,
    "filtered": 0,
    "error": null,
@@ -247,7 +239,7 @@
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "Learn More",
+    "Learn More about Zoo Lights",
     "Teacher Programs",
     "Buy Tickets"
    ],
@@ -269,8 +261,8 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 23527,
-   "items": 2,
+   "bytes": 24111,
+   "items": 3,
    "filtered": 0,
    "error": null,
    "seconds": 0.5,
@@ -278,11 +270,13 @@
    "retest": false,
    "sample_titles": [
     "exhibits",
-    "camps & workshops"
+    "camps & workshops",
+    "Tuesdays at the Museum"
    ],
    "sample_urls": [
     "https://www.mychildsmuseum.org/exhibits",
-    "https://www.mychildsmuseum.org/whats-happening/camps-workshops"
+    "https://www.mychildsmuseum.org/whats-happening/camps-workshops",
+    "https://www.mychildsmuseum.org/events/EventDetail/tuesdays-at-the-museum-2/"
    ],
    "snippet": "Events .gradient { filter: none; } .ie-msg { display: block;width:100%;height:100%;top: 0; z-index: 9999;background-color:white; margin:0 auto;margin-top:40px; width:60%;} .ie-content{ margin: 0 auto} .outer-container{display:none;} h3{color:#007d85;margin-top:30px; margin-bottom:5px; font-weight:400;} h2{font-size:28px;color:#595d5f;text-transform:lowercase;font-weight:normal;} p{margin-bottom:10px;#595d5f;font-weight:400;} (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElements"
   },
@@ -293,8 +287,8 @@
    "ok": true,
    "status": 200,
    "content_type": "aside/snapshot",
-   "bytes": 44430,
-   "items": 99,
+   "bytes": 45571,
+   "items": 96,
    "filtered": 0,
    "error": null,
    "seconds": 0.4,
@@ -328,7 +322,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -372,7 +366,7 @@
    "items": 0,
    "filtered": 0,
    "error": null,
-   "seconds": 1.1,
+   "seconds": 0.6,
    "enabled": true,
    "retest": false,
    "sample_titles": [],
@@ -386,29 +380,29 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 182087,
-   "items": 16,
+   "bytes": 192178,
+   "items": 17,
    "filtered": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.7,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "Holly & Ivy",
     "Apply Today",
-    "Homeschool Encore: Astronomy and The Christmas Star Wed, Dec 9 @ 1 p.m."
+    "Homeschool Encore: Astronomy and The Christmas Star Tues, Dec 15 @ 10:45 a.m.",
+    "USAFA Family Movie: A Christmas Carol on Tues, Dec 15 @ 6 p.m."
    ],
    "sample_urls": [
-    "https://www.usafa.edu/event-single/holly-ivy-concert-3/",
     "https://www.usafa.edu/admissions/register/pre-candidate-questionnaire/",
-    "https://www.usafa.edu/event-single/christmas-star-dec-9/",
-    "https://www.usafa.edu/event-single/christmas-vacation/",
     "https://www.usafa.edu/event-single/christmas-star-dec-15/",
     "https://www.usafa.edu/event-single/christmas-carol/",
     "https://www.usafa.edu/event-single/wreaths-across-america/",
-    "https://www.usafa.edu/event-single/home-alone-dec-19/"
+    "https://www.usafa.edu/event-single/home-alone-dec-19/",
+    "https://www.usafa.edu/event-single/elf-dec21/",
+    "https://www.usafa.edu/event-single/home-alone-2/",
+    "https://www.usafa.edu/event-single/how-the-grinch-stole/"
    ],
-   "snippet": "Events from Wednesday, Dec. 9 – Wednesday, Dec. 23 • United States Air Force Academy (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-M8JHPHR'); var tag = document.createElement('script'); tag.src = \"https://www.youtube.com/iframe_api\"; var firstScriptTag = document.getElementsByTagName('script')[0]; firstScriptTag.p"
+   "snippet": "Events from Tuesday, Dec. 15 – Thursday, Feb. 18, 2027 • United States Air Force Academy (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-M8JHPHR'); var tag = document.createElement('script'); tag.src = \"https://www.youtube.com/iframe_api\"; var firstScriptTag = document.getElementsByTagName('script')[0]; firstScriptT"
   },
   {
    "id": "usopm-events",
@@ -417,7 +411,7 @@
    "ok": true,
    "status": 200,
    "content_type": "aside/snapshot",
-   "bytes": 50803,
+   "bytes": 50785,
    "items": 188,
    "filtered": 0,
    "error": null,
@@ -448,7 +442,7 @@
    "ok": true,
    "status": 200,
    "content_type": "aside/snapshot",
-   "bytes": 8546,
+   "bytes": 8994,
    "items": 10,
    "filtered": 0,
    "error": null,
@@ -461,12 +455,12 @@
     "Visit NSF NCAR"
    ],
    "sample_urls": [
-    "https://scied.ucar.edu/visit/field-trips-ncar",
-    "https://scied.ucar.edu/visit/virtual",
-    "https://scied.ucar.edu/visit/ncar",
-    "https://scied.ucar.edu/visit/accessibility",
-    "https://scied.ucar.edu/visit/plan-trip",
-    "https://scied.ucar.edu/visit/ncar-tours",
+    "https://scied.ucar.edu/index%2Ephp/visit/field-trips-ncar",
+    "https://scied.ucar.edu/index%2Ephp/visit/virtual",
+    "https://scied.ucar.edu/index%2Ephp/visit/ncar",
+    "https://scied.ucar.edu/index%2Ephp/visit/accessibility",
+    "https://scied.ucar.edu/index%2Ephp/visit/plan-trip",
+    "https://scied.ucar.edu/index%2Ephp/visit/ncar-tours",
     "https://scied.ucar.edu/visit/ncar-field-trips",
     "https://scied.ucar.edu/visit/virtual-field-trips"
    ],
@@ -479,7 +473,7 @@
    "ok": true,
    "status": 200,
    "content_type": "aside/snapshot",
-   "bytes": 6432,
+   "bytes": 5852,
    "items": 3,
    "filtered": 0,
    "error": null,
@@ -505,29 +499,29 @@
    "ok": true,
    "status": 200,
    "content_type": "text/calendar",
-   "bytes": 133638,
-   "items": 67,
-   "filtered": 208,
+   "bytes": 127570,
+   "items": 62,
+   "filtered": 204,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.8,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "[L] University of Denver Volleyball vs San Diego",
-    "[L] University of Denver Women's Basketball vs Colorado State",
-    "[W] University of Denver #7 Ice Hockey vs Lindenwood - Military Appreciation Night | Hockey Alumni Weekend"
+    "[W] University of Denver Women's Basketball vs Regis",
+    "[W] University of Denver Men's Basketball vs UCCS",
+    "[W] University of Denver Volleyball vs Seattle"
    ],
    "sample_urls": [
-    "https://admin.denverpioneers.com/calendar.aspx?game_id=16089&sport_id=18",
-    "https://admin.denverpioneers.com/calendar.aspx?game_id=16285&sport_id=10",
-    "https://admin.denverpioneers.com/calendar.aspx?game_id=15983&sport_id=4",
-    "https://admin.denverpioneers.com/calendar.aspx?game_id=16268&sport_id=2",
-    "https://admin.denverpioneers.com/calendar.aspx?game_id=15984&sport_id=4",
     "https://admin.denverpioneers.com/calendar.aspx?game_id=16287&sport_id=10",
     "https://admin.denverpioneers.com/calendar.aspx?game_id=16269&sport_id=2",
-    "https://admin.denverpioneers.com/calendar.aspx?game_id=16092&sport_id=18"
+    "https://admin.denverpioneers.com/calendar.aspx?game_id=16092&sport_id=18",
+    "https://admin.denverpioneers.com/calendar.aspx?game_id=15985&sport_id=4",
+    "https://admin.denverpioneers.com/calendar.aspx?game_id=16093&sport_id=18",
+    "https://admin.denverpioneers.com/calendar.aspx?game_id=15986&sport_id=4",
+    "https://admin.denverpioneers.com/calendar.aspx?game_id=16288&sport_id=10",
+    "https://admin.denverpioneers.com/calendar.aspx?game_id=16290&sport_id=10"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:University of Denver Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_16089-admin.denverpioneers.com DTSTAMP:20261208T032904Z DTSTART:20261107T190000Z DTEND:20261107T210000Z LOCATION:Denver\\, Colo., Hamilton Gymnasium SUMMARY:[L] University of Denver Volleyball vs San Diego DESCRIPTION:[L] University of Denver Volleyball vs San Diego\\nL 0-3\\nTV: ESPN+\\nStreaming Video: https://www.espn.com/watch/collections/43573/ncaa\\nTickets: https://denverpioneers.evenue.net/list/V?&RSRC=comms&RDAT=vbtix&utm_source="
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:University of Denver Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_16287-admin.denverpioneers.com DTSTAMP:20261215T112301Z DTSTART:20261117T000000Z DTEND:20261117T020000Z LOCATION:Denver\\, Colo., Hamilton Gymnasium SUMMARY:[W] University of Denver Women's Basketball vs Regis DESCRIPTION:[W] University of Denver Women's Basketball vs Regis \\nW 72-51\\nTV: ESPN+\\nStreaming Video: https://www.espn.com/watch/player?eventCalendarId=401923328\\nTickets: https://denverpioneers.evenue.net/list/WB?&RDAT=releas"
   },
   {
    "id": "space-launches",
@@ -536,60 +530,47 @@
    "ok": true,
    "status": 200,
    "content_type": "application/json",
-   "bytes": 23369,
+   "bytes": 23332,
    "items": 20,
    "filtered": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "Falcon 9 Block 5 | OneWeb 21",
-    "Long March 4B | Unknown Payload",
-    "Falcon 9 Block 5 | NROL-53"
+    "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
+    "Kinetica 1 | Unknown Payload",
+    "HASTE | Blizzard"
    ],
    "sample_urls": [
-    "https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
-    "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/",
-    "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
-    "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/",
     "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/",
-    "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/",
-    "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/",
-    "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/"
+    "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/",
+    "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/",
+    "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/",
+    "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/",
+    "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/",
+    "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
+    "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/"
    ],
-   "snippet": "{\"count\":473,\"next\":\"https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=20&mode=list&offset=20\",\"previous\":null,\"results\":[{\"id\":\"b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c\",\"url\":\"https://ll.thespacedevs.com/2.3.0/launches/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/\",\"name\":\"Falcon 9 Block 5 | OneWeb 21\",\"response_mode\":\"list\",\"slug\":\"falcon-9-block-5-oneweb-21\",\"launch_designator\":\"2026-278\",\"status\":{\"id\":3,\"name\":\"Launch Successful\",\"abbrev\":\"Success\",\"description\":\"The launch vehicle successfully inserted its payload(s) into the target orbit(s).\"},\"last_updated\":\"2026-12-08T02:30:14Z\",\"net\":\""
+   "snippet": "{\"count\":472,\"next\":\"https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=20&mode=list&offset=20\",\"previous\":null,\"results\":[{\"id\":\"548df42c-ae26-4cc9-921a-f0042941911a\",\"url\":\"https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/\",\"name\":\"Electron | Insight In Shining Armor (BlackSky Gen-3 6)\",\"response_mode\":\"list\",\"slug\":\"electron-insight-in-shining-armor-blacksky-gen-3-6\",\"launch_designator\":\"2026-285\",\"status\":{\"id\":3,\"name\":\"Launch Successful\",\"abbrev\":\"Success\",\"description\":\"The launch vehicle successfully inserted its payload(s) into the target orbit(s"
   },
   {
    "id": "hyland-hills-events-api",
    "type": "json",
    "url": "https://www.hylandhills.gov/wp-json/tribe/events/v1/events?per_page=50",
-   "ok": true,
-   "status": 200,
-   "content_type": "application/json",
-   "bytes": 95058,
-   "items": 37,
+   "ok": false,
+   "status": null,
+   "content_type": "",
+   "bytes": 0,
+   "items": 0,
    "filtered": 0,
-   "error": null,
-   "seconds": 3.8,
+   "error": "ConnectTimeout: timed out",
+   "seconds": 50.1,
    "enabled": true,
    "retest": false,
-   "sample_titles": [
-    "Colorado Gives Day",
-    "Creative Outlet",
-    "Prime Rib Dinner"
-   ],
-   "sample_urls": [
-    "https://www.hylandhills.gov/event/colorado-gives-day-2/",
-    "https://www.hylandhills.gov/event/creative-outlet-31/",
-    "https://www.hylandhills.gov/event/prime-rib-dinner-38/",
-    "https://www.hylandhills.gov/event/kids-paint-class-36/",
-    "https://www.hylandhills.gov/event/rec-on-the-road/",
-    "https://www.hylandhills.gov/event/grand-and-me-cocoa-crafts/",
-    "https://www.hylandhills.gov/event/free-public-skate-with-toy-donation/",
-    "https://www.hylandhills.gov/event/gingerbread-house-making-2/"
-   ],
-   "snippet": "{\"events\":[{\"id\":21202,\"global_id\":\"www.hylandhills.gov?id=21202\",\"global_id_lineage\":[\"www.hylandhills.gov?id=21202\"],\"author\":\"4\",\"status\":\"publish\",\"date\":\"2026-11-17 10:39:18\",\"date_utc\":\"2026-11-17 17:39:18\",\"modified\":\"2026-11-17 10:40:16\",\"modified_utc\":\"2026-11-17 17:40:16\",\"url\":\"https:\\/\\/www.hylandhills.gov\\/event\\/colorado-gives-day-2\\/\",\"rest_url\":\"https:\\/\\/www.hylandhills.gov\\/wp-json\\/tribe\\/events\\/v1\\/events\\/21202\",\"title\":\"Colorado Gives Day\",\"description\":\" Join the state\\u2019s largest day of giving, Colorado Gives Day, with a donation to the Hyland Hills Foundation! Ever"
+   "sample_titles": [],
+   "sample_urls": [],
+   "snippet": ""
   },
   {
    "id": "usopm-events-api",
@@ -598,11 +579,11 @@
    "ok": true,
    "status": 200,
    "content_type": "application/json",
-   "bytes": 191085,
-   "items": 147,
+   "bytes": 192063,
+   "items": 124,
    "filtered": 0,
    "error": null,
-   "seconds": 3.7,
+   "seconds": 4.1,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -611,16 +592,16 @@
     "Flagship Tour"
    ],
    "sample_urls": [
-    "https://usopm.org/event/flagship-tour-3/2026-12-07/",
-    "https://usopm.org/event/family-tour-2/2026-12-07/",
-    "https://usopm.org/event/flagship-tour-4/2026-12-07/",
-    "https://usopm.org/event/premium-tour-2/2026-12-07/",
-    "https://usopm.org/event/museum-closed-3/2026-12-08/",
-    "https://usopm.org/event/museum-closed-3/2026-12-09/",
-    "https://usopm.org/event/flagship-tour-3/2026-12-10/",
-    "https://usopm.org/event/family-tour-2/2026-12-10/"
+    "https://usopm.org/event/flagship-tour-3/2026-12-14/",
+    "https://usopm.org/event/family-tour-2/2026-12-14/",
+    "https://usopm.org/event/flagship-tour-4/2026-12-14/",
+    "https://usopm.org/event/premium-tour-2/2026-12-14/",
+    "https://usopm.org/event/museum-closed-3/2026-12-15/",
+    "https://usopm.org/event/museum-closed-3/2026-12-16/",
+    "https://usopm.org/event/flagship-tour-3/2026-12-17/",
+    "https://usopm.org/event/family-tour-2/2026-12-17/"
    ],
-   "snippet": "{\"events\":[{\"id\":10004339,\"global_id\":\"usopm.org?id=10004339\",\"global_id_lineage\":[\"usopm.org?id=10004339\"],\"author\":\"162098\",\"status\":\"publish\",\"date\":\"2026-06-09 14:20:31\",\"date_utc\":\"2026-06-09 20:20:31\",\"modified\":\"2026-10-21 13:53:19\",\"modified_utc\":\"2026-10-21 19:53:19\",\"url\":\"https:\\/\\/usopm.org\\/event\\/flagship-tour-3\\/2026-12-07\\/\",\"rest_url\":\"https:\\/\\/usopm.org\\/wp-json\\/tribe\\/events\\/v1\\/events\\/10004339\",\"title\":\"Flagship Tour\",\"description\":\" Comprehensive Journey Through the Games \\n Our Flagship Tour lasts 60 minutes and offers guests a comprehensive journey through the highli"
+   "snippet": "{\"events\":[{\"id\":10004344,\"global_id\":\"usopm.org?id=10004344\",\"global_id_lineage\":[\"usopm.org?id=10004344\"],\"author\":\"162098\",\"status\":\"publish\",\"date\":\"2026-06-09 14:20:31\",\"date_utc\":\"2026-06-09 20:20:31\",\"modified\":\"2026-10-21 13:53:19\",\"modified_utc\":\"2026-10-21 19:53:19\",\"url\":\"https:\\/\\/usopm.org\\/event\\/flagship-tour-3\\/2026-12-14\\/\",\"rest_url\":\"https:\\/\\/usopm.org\\/wp-json\\/tribe\\/events\\/v1\\/events\\/10004344\",\"title\":\"Flagship Tour\",\"description\":\" Comprehensive Journey Through the Games \\n Our Flagship Tour lasts 60 minutes and offers guests a comprehensive journey through the highli"
   },
   {
    "id": "westminster-library-calendar",
@@ -629,11 +610,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 212365,
+   "bytes": 216530,
    "items": 29,
    "filtered": 0,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.1,
    "enabled": false,
    "retest": true,
    "sample_titles": [
@@ -644,12 +625,12 @@
    "sample_urls": [
     "https://westminsterco.librarycalendar.com/events",
     "https://westminsterco.librarycalendar.com/events/upcoming",
-    "https://westminsterco.librarycalendar.com/event/book-babies-storytime-ch-34959",
-    "https://westminsterco.librarycalendar.com/event/family-storytime-ir-36226",
-    "https://westminsterco.librarycalendar.com/event/toddler-storytime-ch-42671",
-    "https://westminsterco.librarycalendar.com/event/mindfulness-tuesdays-virtual-36714",
-    "https://westminsterco.librarycalendar.com/event/teen-tuesdays-ir-23981",
-    "https://westminsterco.librarycalendar.com/event/teen-hand-made-horrors-34216"
+    "https://westminsterco.librarycalendar.com/event/book-babies-storytime-ch-34960",
+    "https://westminsterco.librarycalendar.com/event/family-storytime-ir-36227",
+    "https://westminsterco.librarycalendar.com/event/toddler-storytime-ch-42672",
+    "https://westminsterco.librarycalendar.com/event/mindfulness-tuesdays-virtual-36715",
+    "https://westminsterco.librarycalendar.com/event/teen-tuesdays-ir-23982",
+    "https://westminsterco.librarycalendar.com/event/citizenship-class-ch-33486"
    ],
    "snippet": "Event List | Westminster Public Library :root { --calendar-theme-external-link-content: \"Opens\\20 in\\20 a\\20 new\\20 tab\\3A \\20 \"; } Skip to main content Toggle Library Hours College Hill Irving Street College Hill 9:00am-8:00pm (303) 658-2700 3705 W 112th Ave Westminster , CO 80031 United States View on Google Maps Sun: 1:00pm-5:00pm Mon-Wed: 9:00am-8:00pm Thu-Fri: 9:00am-5:00pm Sat: 1:00pm-5:00pm Irving Street 9:00am-8:00pm (303) 658-2300 7392 Irving St Westminster , CO 80030 United States View on Google Maps Sun: 1:00pm-5:00pm Mon-Wed: 9:00am-8:00pm Thu-Fri: 9:00am-5:00pm Sat: 1:00pm-5:00pm "
   },
@@ -660,11 +641,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 138103,
+   "bytes": 138446,
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -686,7 +667,7 @@
    "items": 15,
    "filtered": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -731,11 +712,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 861921,
-   "items": 67,
+   "bytes": 874343,
+   "items": 63,
    "filtered": 0,
    "error": null,
-   "seconds": 1.4,
+   "seconds": 1.1,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -751,9 +732,9 @@
     "https://jeffcolibrary.bibliocommons.com/v2/events?audiences=5982266b3006ded52b409392&types=59b2c709ad847025008863be",
     "https://jeffcolibrary.bibliocommons.com/v2/events?types=692f49a00886c55300572bbd",
     "https://jeffcolibrary.bibliocommons.com/events/search/index",
-    "https://jeffcolibrary.bibliocommons.com/v2/events/69f408fe5c04bc0fc0640d73"
+    "https://jeffcolibrary.bibliocommons.com/v2/events/6b0726a389591f003accaaa2"
    ],
-   "snippet": "dataLayer = [{\"bc.localBranch\":null,\"bc.product\":\"core\",\"bc.gaCrossDomainEnabled\":true,\"bc.cmsEnabled\":true,\"bc.language\":\"en-US\",\"bc.externalEventsGAId\":null,\"bc.libraryId\":132,\"bc.ga4MeasurementId\":\"G-TLER9C9ELE\",\"bc.version\":\"nerf05 Version 9.40.0@341eb776 Last updated 2026/12/03 14:19 Built 2026/12/02 22:10\",\"bc.gaCrossDomainNames\":[],\"bc.externalCoreGAId\":\"UA-104075346-2\",\"bc.externalGaId\":\"UA-104075346-2\",\"bc.siteId\":\"CO-JEFFERSON\",\"context\":{},\"bc.domain\":\"jeffcolibrary\",\"bc.cmsUrl\":\"https://jeffcolibrary.org\",\"bc.longName\":\"Jefferson County Public Library\",\"bc.allowGoogleAdFeatures\":fa"
+   "snippet": "dataLayer = [{\"bc.localBranch\":null,\"bc.product\":\"core\",\"bc.gaCrossDomainEnabled\":true,\"bc.cmsEnabled\":true,\"bc.language\":\"en-US\",\"bc.externalEventsGAId\":null,\"bc.libraryId\":132,\"bc.ga4MeasurementId\":\"G-TLER9C9ELE\",\"bc.version\":\"nerf16 Version 9.40.0@341eb776 Last updated 2026/12/03 14:42 Built 2026/12/02 22:10\",\"bc.gaCrossDomainNames\":[],\"bc.externalCoreGAId\":\"UA-104075346-2\",\"bc.externalGaId\":\"UA-104075346-2\",\"bc.siteId\":\"CO-JEFFERSON\",\"context\":{},\"bc.domain\":\"jeffcolibrary\",\"bc.cmsUrl\":\"https://jeffcolibrary.org\",\"bc.longName\":\"Jefferson County Public Library\",\"bc.allowGoogleAdFeatures\":fa"
   },
   {
    "id": "denver-library-html",
@@ -762,11 +743,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 104542,
+   "bytes": 104543,
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.7,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -784,29 +765,29 @@
    "ok": true,
    "status": 200,
    "content_type": "application/json",
-   "bytes": 394913,
-   "items": 328,
+   "bytes": 407595,
+   "items": 332,
    "filtered": 0,
    "error": null,
-   "seconds": 16.7,
+   "seconds": 16.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "Fall 2026 Confirmed Lists for Doctoral Graduates Due",
-    "Fall 2026 Deadline for doctoral students to update diploma name and address in Buff Portal (11:59 p.m.).",
-    "Fall 2026 First Day of Final Exams"
+    "Fall 2026 Deadline for Instructors to Post Grades (11:59 p.m.)",
+    "Fall 2026 Final Grading Deadline (11:59 p.m.)",
+    "Fall 2026 Grading Deadline for Classes with Dec. 11 Finals (11:59 p.m.)"
    ],
    "sample_urls": [
-    "https://calendar.colorado.edu/event/fall-2026-confirmed-lists-for-doctoral-graduates-due",
-    "https://calendar.colorado.edu/event/fall-2026-deadline-for-doctoral-students-to-update-diploma-name-and-address-in-buff-portal-1159-pm",
-    "https://calendar.colorado.edu/event/fall-2026-first-day-of-final-exams",
-    "https://calendar.colorado.edu/event/free-finals-week-at-the-rec-spring-2026",
-    "https://calendar.colorado.edu/event/spring-2027-send-processing-update-notification-begins",
-    "https://calendar.colorado.edu/event/study_break_in_the_gaming_lounge_fall26",
+    "https://calendar.colorado.edu/event/fall-2026-deadline-for-instructors-to-post-grades-1159-pm",
+    "https://calendar.colorado.edu/event/fall-2026-final-grading-deadline-1159-pm",
+    "https://calendar.colorado.edu/event/fall-2026-grading-deadline-for-classes-with-dec-11-finals-1159-pm",
+    "https://calendar.colorado.edu/event/summer-2027-last-day-to-submit-iut-application-notification-edits-and-workflow-enhancement-requests-5-pm",
     "https://calendar.colorado.edu/event/uncontained-100-years-of-architectural-education-in-colorado-an-exhibition",
-    "https://calendar.colorado.edu/event/science-and-technology-committee-meeting"
+    "https://calendar.colorado.edu/event/copy-of-staff-council-communications-committee-monthly-meeting",
+    "https://calendar.colorado.edu/event/prometheus-fire-seeing-and-sensing-climate-change",
+    "https://calendar.colorado.edu/event/copy-of-mornings-at-the-museum-482"
    ],
-   "snippet": "{\"events\":[{\"event\":{\"id\":54135799930040,\"title\":\"Fall 2026 Confirmed Lists for Doctoral Graduates Due\",\"url\":null,\"updated_at\":\"2026-12-06T06:15:59-07:00\",\"created_at\":\"2026-10-02T14:45:21-06:00\",\"facebook_id\":null,\"first_date\":\"2026-12-07\",\"last_date\":\"2026-12-07\",\"hashtag\":null,\"urlname\":\"fall-2026-confirmed-lists-for-doctoral-graduates-due\",\"user_id\":439184,\"directions\":\"\",\"allows_reviews\":true,\"allows_attendance\":false,\"location\":\"\",\"room_number\":null,\"location_name\":\"\",\"status\":\"live\",\"experience\":\"inperson\",\"stream_url\":null,\"stream_info\":null,\"stream_embed_code\":null,\"created_by\":43918"
+   "snippet": "{\"events\":[{\"event\":{\"id\":52426067920745,\"title\":\"Fall 2026 Deadline for Instructors to Post Grades (11:59 p.m.)\",\"url\":null,\"updated_at\":\"2026-12-14T13:09:52-07:00\",\"created_at\":\"2026-03-23T08:48:39-06:00\",\"facebook_id\":null,\"first_date\":\"2026-12-15\",\"last_date\":\"2026-12-15\",\"hashtag\":null,\"urlname\":\"fall-2026-deadline-for-instructors-to-post-grades-1159-pm\",\"user_id\":439184,\"directions\":\"\",\"allows_reviews\":false,\"allows_attendance\":false,\"location\":\"\",\"room_number\":null,\"location_name\":\"\",\"status\":\"live\",\"experience\":\"inperson\",\"stream_url\":null,\"stream_info\":null,\"stream_embed_code\":null,\"c"
   },
   {
    "id": "broomfield-calendar",
@@ -815,29 +796,26 @@
    "ok": true,
    "status": 200,
    "content_type": "text/xml",
-   "bytes": 8567,
-   "items": 10,
+   "bytes": 4466,
+   "items": 5,
    "filtered": 0,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.7,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "Council Meeting - 6 p.m.",
     "Special Council Meeting - 6 p.m.",
-    "Fiscal Leadership on Water (FLOW) Regular Meeting"
+    "Neighborhood Board of Adjustments Meeting",
+    "Holiday Playdate"
    ],
    "sample_urls": [
-    "https://www.broomfield.org/Calendar.aspx?EID=11107",
-    "https://www.broomfield.org/Calendar.aspx?EID=11257",
-    "https://www.broomfield.org/Calendar.aspx?EID=11060",
-    "https://www.broomfield.org/Calendar.aspx?EID=11364",
-    "https://www.broomfield.org/Calendar.aspx?EID=11073",
-    "https://www.broomfield.org/Calendar.aspx?EID=11174",
     "https://www.broomfield.org/Calendar.aspx?EID=11429",
-    "https://www.broomfield.org/Calendar.aspx?EID=11192"
+    "https://www.broomfield.org/Calendar.aspx?EID=11192",
+    "https://www.broomfield.org/Calendar.aspx?EID=11365",
+    "https://www.broomfield.org/Calendar.aspx?EID=11366",
+    "https://www.broomfield.org/Calendar.aspx?EID=11175"
    ],
-   "snippet": "City and County of Broomfield, CO - Calendar https://www.broomfield.org/Calendar.aspx Mon, 07 Dec 2026 20:29:32 -0700 City and County of Broomfield, CO - Get the latest events en-us Council Meeting - 6 p.m. https://www.broomfield.org/Calendar.aspx?EID=11107 Thu, 03 Dec 2026 07:53:04 -0700 <strong>Event date:</strong> December 8, 2026 <br><strong>Event Time: </strong>06:00 PM - 10:00 PM<br><strong>Location:</strong> <br>One DesCombes Drive<br>Broomfield, CO 80020 December 8, 2026 06:00 PM - 10:00 PM One DesCombes DriveBroomfield, CO 80020 https://www.broomfield.org/Calendar.aspx?EID=11107/63931"
+   "snippet": "City and County of Broomfield, CO - Calendar https://www.broomfield.org/Calendar.aspx Tue, 15 Dec 2026 04:24:15 -0700 City and County of Broomfield, CO - Get the latest events en-us Special Council Meeting - 6 p.m. https://www.broomfield.org/Calendar.aspx?EID=11429 Wed, 09 Dec 2026 16:49:15 -0700 <strong>Event date:</strong> December 15, 2026 <br><strong>Event Time: </strong>06:00 PM - 10:00 PM<br><strong>Location:</strong> <br>One DesCombes Drive<br>Broomfield, CO 80020 December 15, 2026 06:00 PM - 10:00 PM One DesCombes DriveBroomfield, CO 80020 https://www.broomfield.org/Calendar.aspx?EID=1"
   },
   {
    "id": "arvada-calendar",
@@ -850,12 +828,12 @@
    "items": 0,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [],
    "sample_urls": [],
-   "snippet": "Arvada, CO - Calendar https://www.arvadaco.gov/Calendar.aspx Mon, 07 Dec 2026 20:29:33 -0700 Arvada, CO - Get the latest events en-us"
+   "snippet": "Arvada, CO - Calendar https://www.arvadaco.gov/Calendar.aspx Tue, 15 Dec 2026 04:24:16 -0700 Arvada, CO - Get the latest events en-us"
   },
   {
    "id": "thornton-calendar",
@@ -864,11 +842,11 @@
    "ok": false,
    "status": 404,
    "content_type": "text/html",
-   "bytes": 100927,
+   "bytes": 99753,
    "items": 0,
    "filtered": 0,
    "error": "HTTP 404",
-   "seconds": 0.8,
+   "seconds": 0.7,
    "enabled": false,
    "retest": true,
    "sample_titles": [],
@@ -882,29 +860,29 @@
    "ok": true,
    "status": 200,
    "content_type": "text/calendar",
-   "bytes": 98351,
-   "items": 46,
-   "filtered": 193,
+   "bytes": 90266,
+   "items": 40,
+   "filtered": 184,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.8,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "[W] Colorado Women's Basketball vs Fresno State - House of Payne Shirt Giveaway",
-    "[L] Colorado Men's Basketball vs San Diego State",
-    "[W] Colorado Men's Basketball vs San Diego"
+    "[L] Colorado Volleyball vs Baylor",
+    "[L] Colorado Men's Basketball vs Portland",
+    "[W] Colorado Men's Basketball vs Stanford"
    ],
    "sample_urls": [
-    "https://admin.cubuffs.com/calendar.aspx?game_id=18235&sport_id=12",
-    "https://admin.cubuffs.com/calendar.aspx?game_id=18135&sport_id=5",
-    "https://admin.cubuffs.com/calendar.aspx?game_id=18136&sport_id=5",
-    "https://admin.cubuffs.com/calendar.aspx?game_id=18025&sport_id=20",
-    "https://admin.cubuffs.com/calendar.aspx?game_id=17950&sport_id=2",
-    "https://admin.cubuffs.com/calendar.aspx?game_id=18237&sport_id=12",
     "https://admin.cubuffs.com/calendar.aspx?game_id=18026&sport_id=20",
-    "https://admin.cubuffs.com/calendar.aspx?game_id=18138&sport_id=5"
+    "https://admin.cubuffs.com/calendar.aspx?game_id=18138&sport_id=5",
+    "https://admin.cubuffs.com/calendar.aspx?game_id=18139&sport_id=5",
+    "https://admin.cubuffs.com/calendar.aspx?game_id=18140&sport_id=5",
+    "https://admin.cubuffs.com/calendar.aspx?game_id=18240&sport_id=12",
+    "https://admin.cubuffs.com/calendar.aspx?game_id=18239&sport_id=12",
+    "https://admin.cubuffs.com/calendar.aspx?game_id=18029&sport_id=20",
+    "https://admin.cubuffs.com/calendar.aspx?game_id=18241&sport_id=12"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_18184-admin.cubuffs.com DTSTAMP:20261208T032934Z DTSTART;VALUE=DATE:20261107 DTEND;VALUE=DATE:20261108 LOCATION:San Diego\\, Calif. SUMMARY:[N] Colorado Tennis vs Day 2 DESCRIPTION:[N] Colorado Tennis vs Day 2\\n NTS\\nStreaming Video: https://web.track.tennis/#/@814e3bdb-6c00-4add-989d-6ffebe247e07/@814e3bdb-6c00-4add-989d-6ffebe247e07/evt-UZU1f2muXso\\n URL:https://admin.cubuffs.com/calendar.aspx?game_id=18184&sport_id=10 PRIORITY:3 END:VEVENT BEG"
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_18026-admin.cubuffs.com DTSTAMP:20261215T112418Z DTSTART:20261115T200000Z DTEND:20261115T220000Z LOCATION:Boulder\\, Colo., CU Events Center SUMMARY:[L] Colorado Volleyball vs Baylor DESCRIPTION:[L] Colorado Volleyball vs Baylor\\nL 2-3\\nTV: ESPN+\\nStreaming Video: https://www.espn.com/watch/player/_/id/d9697d08-4e27-4eb6-b37e-33b8a811005c\\nTickets: https://cubuffs.evenue.net/event/WV26/V15\\n URL:https://admin.cubuffs.com/calendar.aspx?game_id=180"
   },
   {
    "id": "csu-athletics-ics",
@@ -913,29 +891,29 @@
    "ok": true,
    "status": 200,
    "content_type": "text/calendar",
-   "bytes": 94772,
-   "items": 59,
-   "filtered": 146,
+   "bytes": 87332,
+   "items": 53,
+   "filtered": 138,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.6,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "[W] Colorado State University Volleyball vs Boise State",
-    "[L] Colorado State University Football vs Boise State",
-    "[W] Colorado State University Men's Basketball vs Portland State"
+    "[W] Colorado State University Volleyball vs Texas State",
+    "[W] Colorado State University Men's Basketball vs North Dakota State",
+    "[L] Colorado State University Women's Basketball vs Harvard"
    ],
    "sample_urls": [
-    "https://admin.csurams.com/calendar.aspx?game_id=22098&sport_id=14",
-    "https://admin.csurams.com/calendar.aspx?game_id=21971&sport_id=1",
-    "https://admin.csurams.com/calendar.aspx?game_id=22216&sport_id=3",
-    "https://admin.csurams.com/calendar.aspx?game_id=22099&sport_id=14",
-    "https://admin.csurams.com/calendar.aspx?game_id=22234&sport_id=7",
-    "https://admin.csurams.com/calendar.aspx?game_id=22217&sport_id=3",
     "https://admin.csurams.com/calendar.aspx?game_id=22101&sport_id=14",
-    "https://admin.csurams.com/calendar.aspx?game_id=22218&sport_id=3"
+    "https://admin.csurams.com/calendar.aspx?game_id=22218&sport_id=3",
+    "https://admin.csurams.com/calendar.aspx?game_id=22235&sport_id=7",
+    "https://admin.csurams.com/calendar.aspx?game_id=22236&sport_id=7",
+    "https://admin.csurams.com/calendar.aspx?game_id=22219&sport_id=3",
+    "https://admin.csurams.com/calendar.aspx?game_id=22102&sport_id=14",
+    "https://admin.csurams.com/calendar.aspx?game_id=22220&sport_id=3",
+    "https://admin.csurams.com/calendar.aspx?game_id=22415&sport_id=14"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado State University Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_22204-admin.csurams.com DTSTAMP:20261208T032934Z DTSTART;VALUE=DATE:20261107 DTEND;VALUE=DATE:20261108 LOCATION:San Diego\\, CA SUMMARY:Colorado State University Women's Tennis at San Diego State Fall Classic DESCRIPTION:Colorado State University Women's Tennis at San Diego State Fall Classic\\nStreaming Video: https://web.track.tennis/#/@814e3bdb-6c00-4add-989d-6ffebe247e07/@814e3bdb-6c00-4add-989d-6ffebe247e07/evt-UZU1f2muXso\\n "
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado State University Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_22143-admin.csurams.com DTSTAMP:20261215T112418Z DTSTART:20261117T140000Z DTEND:20261117T170000Z LOCATION:Iowa City\\, IA SUMMARY:[N] Colorado State University Women's Swimming & Diving at Hawkeye Invitational DESCRIPTION:[N] Colorado State University Women's Swimming & Diving at Hawkeye Invitational\\n\\nStreaming Video: https://www.youtube.com/@IowaSwimDive\\n URL:https://admin.csurams.com/calendar.aspx?game_id=22143&sport_id=11 P"
   },
   {
    "id": "mines-athletics-ics",
@@ -944,29 +922,29 @@
    "ok": true,
    "status": 200,
    "content_type": "text/calendar",
-   "bytes": 159668,
-   "items": 55,
-   "filtered": 282,
+   "bytes": 132078,
+   "items": 37,
+   "filtered": 248,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "[W] Colorado School of Mines Women's Volleyball vs Regis - Senior Day",
-    "Colorado School of Mines Club Ice Hockey vs Colorado College",
-    "[W] Colorado School of Mines Club Men's Volleyball vs University of Denver \"B\""
+    "[W] Colorado School of Mines Women's Volleyball vs St. Edward's - First Round",
+    "[L] Colorado School of Mines Women's Volleyball vs UT Tyler - Second Round",
+    "[W] Colorado School of Mines Women's Basketball vs Saint Martin's - Team Camp Night! | Premier Basketball Club Night!"
    ],
    "sample_urls": [
-    "https://minesathletics.com/calendar.aspx?game_id=26901&sport_id=16",
-    "https://minesathletics.com/calendar.aspx?game_id=27100&sport_id=27",
-    "https://minesathletics.com/calendar.aspx?game_id=27164&sport_id=41",
-    "https://minesathletics.com/calendar.aspx?game_id=27579&sport_id=41",
-    "https://minesathletics.com/calendar.aspx?game_id=27580&sport_id=41",
-    "https://minesathletics.com/calendar.aspx?game_id=27581&sport_id=41",
-    "https://minesathletics.com/calendar.aspx?game_id=27582&sport_id=41",
-    "https://minesathletics.com/calendar.aspx?game_id=27583&sport_id=41"
+    "https://minesathletics.com/calendar.aspx?game_id=27611&sport_id=16",
+    "https://minesathletics.com/calendar.aspx?game_id=27629&sport_id=16",
+    "https://minesathletics.com/calendar.aspx?game_id=26963&sport_id=11",
+    "https://minesathletics.com/calendar.aspx?game_id=27102&sport_id=27",
+    "https://minesathletics.com/calendar.aspx?game_id=26964&sport_id=11",
+    "https://minesathletics.com/calendar.aspx?game_id=27103&sport_id=27",
+    "https://minesathletics.com/calendar.aspx?game_id=27166&sport_id=41",
+    "https://minesathletics.com/calendar.aspx?game_id=26965&sport_id=11"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado School of Mines Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_26972-minesathletics.com DTSTAMP:20261208T032934Z DTSTART:20261107T163000Z DTEND:20261107T193000Z LOCATION:Rapid City\\, S.D. (Hart Ranch) SUMMARY:[N] Colorado School of Mines Cross Country at RMAC Championships DESCRIPTION:[N] Colorado School of Mines Cross Country at RMAC Championships\\n M: 2nd (48) / W: 4th (69)\\nStreaming Video: https://www.rmacnetwork.com/\\n URL:https://minesathletics.com/calendar.aspx?game_id=26972&sport_id="
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado School of Mines Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_27612-minesathletics.com DTSTAMP:20261215T112419Z DTSTART:20261115T160000Z DTEND:20261115T190000Z LOCATION:Columbia\\, MO SUMMARY:[W] Colorado School of Mines Club Men's Ultimate vs Iowa State University DESCRIPTION:[W] Colorado School of Mines Club Men's Ultimate vs Iowa State University\\nW 13-8\\n URL:https://minesathletics.com/calendar.aspx?game_id=27612&sport_id=56 PRIORITY:3 END:VEVENT BEGIN:VEVENT UID:vcal_27616-minesathletic"
   },
   {
    "id": "afa-athletics-ics",
@@ -975,29 +953,29 @@
    "ok": true,
    "status": 200,
    "content_type": "text/calendar",
-   "bytes": 204623,
-   "items": 74,
+   "bytes": 196913,
+   "items": 65,
    "filtered": 363,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.7,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "[W] Air Force Academy Women's Basketball vs Saint Mary's",
-    "[W] Air Force Academy Women's Volleyball vs New Mexico - Youth Volleyball Day",
-    "[W] Air Force Academy Men's Ice Hockey vs #19 Army"
+    "[W] Air Force Academy Women's Volleyball vs Nevada - Senior Celebration Week",
+    "[L] Air Force Academy Women's Basketball vs Southern Utah - Bingo & Basketball Night",
+    "[W] Air Force Academy Women's Volleyball vs Nevada - Senior Celebration Week"
    ],
    "sample_urls": [
-    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=27173&sport_id=17",
-    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=26500&sport_id=22",
-    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=24340&sport_id=9",
-    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=27066&sport_id=6",
-    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=27067&sport_id=6",
-    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=27174&sport_id=17",
-    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=24342&sport_id=9",
-    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=24341&sport_id=9"
+    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=26503&sport_id=22",
+    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=27176&sport_id=17",
+    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=26504&sport_id=22",
+    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=24318&sport_id=4",
+    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=27070&sport_id=6",
+    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=27062&sport_id=17",
+    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=27071&sport_id=6",
+    "https://admin.goairforcefalcons.com/calendar.aspx?game_id=27063&sport_id=17"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Air Force Academy Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_27133-admin.goairforcefalcons.com DTSTAMP:20261208T032934Z DTSTART;VALUE=DATE:20261107 DTEND;VALUE=DATE:20261108 LOCATION:La Jolla\\, CA SUMMARY:Air Force Academy Fencing vs Western Invititational DESCRIPTION:Air Force Academy Fencing vs Western Invititational\\n URL:https://admin.goairforcefalcons.com/calendar.aspx?game_id=27133&sport_id=3 PRIORITY:3 END:VEVENT BEGIN:VEVENT UID:vcal_27282-admin.goairforcefalcons.com DTSTAMP:20261208T0329"
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Air Force Academy Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_27305-admin.goairforcefalcons.com DTSTAMP:20261215T112419Z DTSTART:20261115T180000Z DTEND:20261115T210000Z LOCATION:West Point\\, NY SUMMARY:[L] Air Force Academy Wrestling at Army West Point DESCRIPTION:[L] Air Force Academy Wrestling at Army West Point\\nL 10-25\\nStreaming Video: https://www.flowrestling.org/events?search=air+force\\n URL:https://admin.goairforcefalcons.com/calendar.aspx?game_id=27305&sport_id=23 PRIORITY:3 END:VEVENT BE"
   },
   {
    "id": "botanic-gardens",
@@ -1006,11 +984,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 88179,
+   "bytes": 86796,
    "items": 8,
    "filtered": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1037,11 +1015,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 133045,
+   "bytes": 124202,
    "items": 16,
    "filtered": 0,
    "error": null,
-   "seconds": 0.9,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1072,7 +1050,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "enabled": false,
    "retest": true,
    "sample_titles": [
@@ -1090,11 +1068,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 157039,
-   "items": 19,
+   "bytes": 142070,
+   "items": 18,
    "filtered": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1121,11 +1099,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 129699,
+   "bytes": 128476,
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1143,20 +1121,19 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 52805,
-   "items": 8,
+   "bytes": 50917,
+   "items": 7,
    "filtered": 0,
    "error": null,
    "seconds": 0.1,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "Dec 8, 2026 SCFD Free Day Enjoy free general admission at the DAM thanks to the residents who support SCFD.",
     "Jan 12, 2027 SCFD Free Day Engage with art, experience onsite activities, and explore the art on view all while enjoying free general admission!",
-    "Feb 9, 2027 SCFD Free Day Engage with art, experience onsite activities, and explore the art on view all while enjoying free general admission!"
+    "Feb 9, 2027 SCFD Free Day Engage with art, experience onsite activities, and explore the art on view all while enjoying free general admission!",
+    "Mar 9, 2027 SCFD Free Day Engage with art, experience onsite activities, and explore the art on view all while enjoying free general admission!"
    ],
    "sample_urls": [
-    "https://www.denverartmuseum.org/en/calendar/free-day-dec-8-2026",
     "https://www.denverartmuseum.org/en/calendar/scfd-free-day-january",
     "https://www.denverartmuseum.org/en/calendar/scfd-free-day-february",
     "https://www.denverartmuseum.org/en/calendar/scfd-free-day-march",
@@ -1174,7 +1151,7 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 108437,
+   "bytes": 108732,
    "items": 1,
    "filtered": 0,
    "error": null,
@@ -1196,29 +1173,29 @@
    "ok": true,
    "status": 200,
    "content_type": "text/xml",
-   "bytes": 19406,
-   "items": 14,
+   "bytes": 14636,
+   "items": 8,
    "filtered": 5,
    "error": null,
    "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "Ronald McDonald Volunteer Trip",
-    "After Dark Dance Fitness Class",
-    "Brighton EDC VIP Holiday Mixer (Invite Only)"
+    "Watercolor Painting Class",
+    "Cupcake Decorating with Mulberries",
+    "After Dark Burlesque Class"
    ],
    "sample_urls": [
-    "https://www.brightonco.gov/Calendar.aspx?EID=6724",
-    "https://www.brightonco.gov/Calendar.aspx?EID=6783",
-    "https://www.brightonco.gov/Calendar.aspx?EID=6814",
-    "https://www.brightonco.gov/Calendar.aspx?EID=6825",
-    "https://www.brightonco.gov/Calendar.aspx?EID=6802",
-    "https://www.brightonco.gov/1834/Breakfast-with-Santa",
-    "https://www.brightonco.gov/Calendar.aspx?EID=6795",
-    "https://www.brightonco.gov/470/Festival-of-Lights-Parade"
+    "https://www.brightonco.gov/Calendar.aspx?EID=6744",
+    "https://www.brightonco.gov/Calendar.aspx?EID=6709",
+    "https://www.brightonco.gov/Calendar.aspx?EID=6787",
+    "https://www.brightonco.gov/3518",
+    "https://www.brightonco.gov/Calendar.aspx?EID=6695",
+    "https://www.brightonco.gov/Calendar.aspx?EID=6719",
+    "https://www.brightonco.gov/Calendar.aspx?EID=6720",
+    "https://www.brightonco.gov/Calendar.aspx?EID=6730"
    ],
-   "snippet": "Brighton, CO - Calendar https://www.brightonco.gov/Calendar.aspx Mon, 07 Dec 2026 20:29:38 -0700 Brighton, CO - Get the latest events en-us Ronald McDonald Volunteer Trip https://www.brightonco.gov/Calendar.aspx?EID=6724 Tue, 18 Aug 2026 11:15:17 -0700 <strong>Event date:</strong> December 7, 2026 <br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Location:</strong> <br>Brighton, CO 80601<br><strong>Description:</strong><br>Ages 12 - 18<BR/>A chance for teens to earn volunteer hours, make a difference in their community, and connect with new people, all while gaining meaningful ex"
+   "snippet": "Brighton, CO - Calendar https://www.brightonco.gov/Calendar.aspx Tue, 15 Dec 2026 04:24:22 -0700 Brighton, CO - Get the latest events en-us Watercolor Painting Class https://www.brightonco.gov/Calendar.aspx?EID=6744 Tue, 18 Aug 2026 11:42:56 -0700 <strong>Event date:</strong> December 15, 2026 <br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Location:</strong> <br>555 N.11th Avenue<br>Brighton, CO 80601<br><strong>Description:</strong><br>Curious about watercolor but not sure where to begin? This relaxed, beginner-friendly workshop is the perfect introduction to painting with wa"
   },
   {
    "id": "lafayette-rss",
@@ -1227,29 +1204,28 @@
    "ok": true,
    "status": 200,
    "content_type": "text/xml",
-   "bytes": 19654,
-   "items": 12,
-   "filtered": 9,
+   "bytes": 14180,
+   "items": 7,
+   "filtered": 8,
    "error": null,
    "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
     "Gathered by Open Studios",
-    "Collective Closed from 3-5pm - Citywide Event",
-    "Winter Wreath Workshop"
+    "Older Adult Learning Club: Glowforge Ornaments - Register",
+    "Santa and Sirens: Night 1"
    ],
    "sample_urls": [
     "https://www.lafayetteco.gov/Calendar.aspx?EID=12267",
-    "https://www.lafayetteco.gov/Calendar.aspx?EID=12288",
-    "https://www.lafayetteco.gov/Calendar.aspx?EID=12130",
-    "https://www.lafayetteco.gov/Calendar.aspx?EID=12279",
-    "https://www.lafayetteco.gov/Calendar.aspx?EID=12277",
-    "https://www.lafayetteco.gov/Calendar.aspx?EID=12284",
-    "https://www.lafayetteco.gov/Calendar.aspx?EID=12278",
-    "https://engage.lafayetteco.gov/ActivityRegistration/b155cd1e-745c-47a2-a92f-f4fa807d5ce1"
+    "https://colafayetteweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=68409401&InterfaceParameter=WebTrac",
+    "https://www.lafayetteco.gov/Calendar.aspx?EID=12286",
+    "https://www.lafayetteco.gov/Calendar.aspx?EID=12280",
+    "https://www.lafayetteco.gov/Calendar.aspx?EID=12287",
+    "https://www.lafayetteco.gov/Calendar.aspx?EID=11594",
+    "https://www.lafayetteco.gov/Calendar.aspx?EID=12262"
    ],
-   "snippet": "Lafayette, CO - Calendar https://www.lafayetteco.gov/Calendar.aspx Mon, 07 Dec 2026 20:29:38 -0700 Lafayette, CO - Get the latest events en-us Fall City-wide Street Sweeping https://www.lafayetteco.gov/Calendar.aspx?EID=11812 Wed, 04 Feb 2026 10:12:19 -0700 <strong>Event dates:</strong> October 19, 2026 - December 31, 2026<br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Location:</strong> <br>Lafayette, CO 80026 October 19, 2026 - December 31, 2026 12:00 AM - 11:59 PM Lafayette, CO 80026 https://www.lafayetteco.gov/Calendar.aspx?EID=11812/639058003390000000 Gathered by Open Stud"
+   "snippet": "Lafayette, CO - Calendar https://www.lafayetteco.gov/Calendar.aspx Tue, 15 Dec 2026 04:24:22 -0700 Lafayette, CO - Get the latest events en-us Fall City-wide Street Sweeping https://www.lafayetteco.gov/Calendar.aspx?EID=11812 Wed, 04 Feb 2026 10:12:19 -0700 <strong>Event dates:</strong> October 19, 2026 - December 31, 2026<br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Location:</strong> <br>Lafayette, CO 80026 October 19, 2026 - December 31, 2026 12:00 AM - 11:59 PM Lafayette, CO 80026 https://www.lafayetteco.gov/Calendar.aspx?EID=11812/639058003390000000 Gathered by Open Stud"
   },
   {
    "id": "erie-rss",
@@ -1258,11 +1234,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/xml",
-   "bytes": 9619,
+   "bytes": 8955,
    "items": 2,
-   "filtered": 9,
+   "filtered": 8,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.7,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1273,7 +1249,7 @@
     "https://www.erieco.gov/Calendar.aspx?EID=5473",
     "https://www.erieco.gov/Calendar.aspx?EID=5530"
    ],
-   "snippet": "Erie, CO - Calendar https://www.erieco.gov/Calendar.aspx Mon, 07 Dec 2026 20:29:39 -0700 Erie, CO - Get the latest events en-us Liquor License Authority https://www.erieco.gov/Calendar.aspx?EID=5594 Mon, 23 Nov 2026 13:22:58 -0700 <strong>Event date:</strong> December 8, 2026 <br><strong>Event Time: </strong>01:00 PM - 11:59 PM<br><strong>Location:</strong> <br>Erie, CO 80516 December 8, 2026 01:00 PM - 11:59 PM Erie, CO 80516 https://www.erieco.gov/Calendar.aspx?EID=5594/639310405780000000 Town Council Meeting https://www.erieco.gov/Calendar.aspx?EID=5424 Wed, 05 Aug 2026 17:34:25 -0700 <stro"
+   "snippet": "Erie, CO - Calendar https://www.erieco.gov/Calendar.aspx Tue, 15 Dec 2026 04:24:23 -0700 Erie, CO - Get the latest events en-us Prevention and Signs of Elder Abuse | Safety Information Series https://www.erieco.gov/Calendar.aspx?EID=5473 Thu, 03 Sep 2026 08:22:54 -0700 <strong>Event date:</strong> December 16, 2026 <br><strong>Event Time: </strong>01:00 PM - 02:00 PM<br><strong>Location:</strong> <br>1000 Telleen Avenue<br>Erie, CO 80516 December 16, 2026 01:00 PM - 02:00 PM 1000 Telleen AvenueErie, CO 80516 https://www.erieco.gov/Calendar.aspx?EID=5473/639240277740000000 Planning Commission M"
   },
   {
    "id": "firestone-rss",
@@ -1282,22 +1258,20 @@
    "ok": true,
    "status": 200,
    "content_type": "text/xml",
-   "bytes": 5207,
-   "items": 2,
-   "filtered": 4,
+   "bytes": 2727,
+   "items": 1,
+   "filtered": 2,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.6,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "Municipal Court",
-    "Municipal Court"
+    "Town Offices Closed - Christmas Holiday"
    ],
    "sample_urls": [
-    "https://www.firestoneco.gov/Calendar.aspx?EID=2664",
-    "https://www.firestoneco.gov/Calendar.aspx?EID=2663"
+    "https://www.firestoneco.gov/Calendar.aspx?EID=2673"
    ],
-   "snippet": "Firestone, CO - Calendar https://www.firestoneco.gov/Calendar.aspx Mon, 07 Dec 2026 20:29:39 -0700 Firestone, CO - Get the latest events en-us Board of Trustees Special Meeting https://www.firestoneco.gov/Calendar.aspx?EID=2772 Fri, 04 Dec 2026 17:28:55 -0700 <strong>Event date:</strong> December 9, 2026 <br><strong>Event Time: </strong>05:30 PM - 11:59 PM<br><strong>Location:</strong> <br>9950 Park Ave<br>Firestone, CO 80504 December 9, 2026 05:30 PM - 11:59 PM 9950 Park AveFirestone, CO 80504 https://www.firestoneco.gov/Calendar.aspx?EID=2772/639320057350000000 Board of Trustees Work Session"
+   "snippet": "Firestone, CO - Calendar https://www.firestoneco.gov/Calendar.aspx Tue, 15 Dec 2026 04:24:23 -0700 Firestone, CO - Get the latest events en-us Board of Trustees Meeting https://www.firestoneco.gov/Calendar.aspx?EID=2624 Mon, 22 Dec 2025 15:57:23 -0700 <strong>Event date:</strong> December 16, 2026 <br><strong>Event Time: </strong>06:00 PM - 07:00 PM December 16, 2026 06:00 PM - 07:00 PM https://www.firestoneco.gov/Calendar.aspx?EID=2624/639020194430000000 Planning & Zoning Commission Meeting- CANCELED https://www.firestoneco.gov/Calendar.aspx?EID=2775 Tue, 01 Dec 2026 10:40:17 -0700 <strong>Ev"
   },
   {
    "id": "frederick-rss",
@@ -1306,16 +1280,16 @@
    "ok": true,
    "status": 200,
    "content_type": "text/xml",
-   "bytes": 5346,
+   "bytes": 2246,
    "items": 0,
-   "filtered": 8,
+   "filtered": 3,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.6,
    "enabled": true,
    "retest": false,
    "sample_titles": [],
    "sample_urls": [],
-   "snippet": "Frederick, CO - Calendar https://www.frederickco.gov/Calendar.aspx Mon, 07 Dec 2026 20:29:40 -0700 Frederick, CO - Get the latest events en-us Historic Preservation Committee Meeting https://www.frederickco.gov/Calendar.aspx?EID=4247 Fri, 30 Oct 2026 10:09:31 -0700 <strong>Event date:</strong> December 8, 2026 <br><strong>Event Time: </strong>02:30 PM - 03:30 PM December 8, 2026 02:30 PM - 03:30 PM https://www.frederickco.gov/Calendar.aspx?EID=4247/639289589710000000 Frederick Arts Committee https://www.frederickco.gov/Calendar.aspx?EID=4163 Fri, 04 Dec 2026 13:12:54 -0700 <strong>Event date:<"
+   "snippet": "Frederick, CO - Calendar https://www.frederickco.gov/Calendar.aspx Tue, 15 Dec 2026 04:24:24 -0700 Frederick, CO - Get the latest events en-us Neighborhood Meeting - Front Range Inflatables https://www.frederickco.gov/Calendar.aspx?EID=4409 Wed, 25 Nov 2026 11:10:05 -0700 <strong>Event date:</strong> December 15, 2026 <br><strong>Event Time: </strong>05:00 PM - 06:00 PM December 15, 2026 05:00 PM - 06:00 PM https://www.frederickco.gov/Calendar.aspx?EID=4409/639312054050000000 Canceled-Board of Trustees Work Session https://www.frederickco.gov/Calendar.aspx?EID=4340 Fri, 30 Oct 2026 10:12:01 -0"
   },
   {
    "id": "dacono-rss",
@@ -1324,16 +1298,20 @@
    "ok": true,
    "status": 200,
    "content_type": "text/xml",
-   "bytes": 2033,
-   "items": 0,
+   "bytes": 2823,
+   "items": 1,
    "filtered": 2,
    "error": null,
-   "seconds": 0.8,
+   "seconds": 1.3,
    "enabled": true,
    "retest": false,
-   "sample_titles": [],
-   "sample_urls": [],
-   "snippet": "City of Dacono - Calendar https://www.daconoco.gov/Calendar.aspx Mon, 07 Dec 2026 20:29:40 -0700 City of Dacono - Get the latest events en-us Planning and Zoning Commission Meeting https://www.daconoco.gov/Calendar.aspx?EID=2259 Thu, 03 Dec 2026 14:03:46 -0700 <strong>Event date:</strong> December 8, 2026 <br><strong>Event Time: </strong>06:00 PM - 11:59 PM<br><strong>Location:</strong> <br>512 Cherry Ave.<br>Bldg C<br>Dacono, CO 80514 December 8, 2026 06:00 PM - 11:59 PM 512 Cherry Ave.<br>Bldg CDacono, CO 80514 https://www.daconoco.gov/Calendar.aspx?EID=2259/639319070260000000 City Council M"
+   "sample_titles": [
+    "City offices closed in observance of Christmas"
+   ],
+   "sample_urls": [
+    "https://www.daconoco.gov/Calendar.aspx?EID=2226"
+   ],
+   "snippet": "City of Dacono - Calendar https://www.daconoco.gov/Calendar.aspx Tue, 15 Dec 2026 04:24:25 -0700 City of Dacono - Get the latest events en-us Planning & Zoning Commission - canceled https://www.daconoco.gov/Calendar.aspx?EID=2161 Wed, 03 Dec 2025 11:43:23 -0700 <strong>Event date:</strong> December 22, 2026 <br><strong>Event Time: </strong>06:00 PM - 11:59 PM<br><strong>Location:</strong> <br>512 Cherry Avenue<br>Dacono, CO 80514 December 22, 2026 06:00 PM - 11:59 PM 512 Cherry AvenueDacono, CO 80514 https://www.daconoco.gov/Calendar.aspx?EID=2161/639003626030000000 City offices closed in obse"
   },
   {
    "id": "jeffco-rss",
@@ -1342,29 +1320,29 @@
    "ok": true,
    "status": 200,
    "content_type": "text/xml",
-   "bytes": 18945,
-   "items": 19,
+   "bytes": 16115,
+   "items": 16,
    "filtered": 2,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
     "Open for Visitors",
-    "Open for Visitors",
-    "RMMA Public Tour"
+    "Closed for Private Event",
+    "Open for Visitors"
    ],
    "sample_urls": [
-    "https://www.jeffco.us/Calendar.aspx?EID=17013",
-    "https://www.jeffco.us/Calendar.aspx?EID=17014",
-    "https://www.jeffco.us/Calendar.aspx?EID=15522",
-    "https://www.jeffco.us/Calendar.aspx?EID=17015",
-    "https://www.jeffco.us/Calendar.aspx?EID=17016",
-    "https://www.jeffco.us/Calendar.aspx?EID=17017",
-    "https://www.jeffco.us/Calendar.aspx?EID=17191",
-    "https://www.jeffco.us/Calendar.aspx?EID=17018"
+    "https://www.jeffco.us/Calendar.aspx?EID=17020",
+    "https://www.jeffco.us/Calendar.aspx?EID=17021",
+    "https://www.jeffco.us/Calendar.aspx?EID=17022",
+    "https://www.jeffco.us/Calendar.aspx?EID=17023",
+    "https://www.jeffco.us/Calendar.aspx?EID=17024",
+    "https://www.jeffco.us/Calendar.aspx?EID=17025",
+    "https://www.jeffco.us/Calendar.aspx?EID=17026",
+    "https://www.jeffco.us/Calendar.aspx?EID=17027"
    ],
-   "snippet": "Jefferson County, CO - Calendar https://www.jeffco.us/Calendar.aspx Mon, 07 Dec 2026 20:29:41 -0700 Jefferson County, CO - Get the latest events en-us Open for Visitors https://www.jeffco.us/Calendar.aspx?EID=17013 Mon, 09 Nov 2026 05:45:16 -0700 <strong>Event date:</strong> December 8, 2026 <br><strong>Event Time: </strong>08:00 AM - 04:00 PM<br><strong>Location:</strong> <br>Jefferson County, CO 80419<br><strong>Description:</strong><br>8:00 a.m. - 4:00 p.m. | Open for visitors and self-guided tours December 8, 2026 08:00 AM - 04:00 PM Jefferson County, CO 80419 https://www.jeffco.us/Calenda"
+   "snippet": "Jefferson County, CO - Calendar https://www.jeffco.us/Calendar.aspx Tue, 15 Dec 2026 04:24:26 -0700 Jefferson County, CO - Get the latest events en-us Open for Visitors https://www.jeffco.us/Calendar.aspx?EID=17020 Mon, 09 Nov 2026 05:51:24 -0700 <strong>Event date:</strong> December 15, 2026 <br><strong>Event Time: </strong>08:00 AM - 11:00 AM<br><strong>Location:</strong> <br>Jefferson County, CO 80419<br><strong>Description:</strong><br>8:00 a.m. - 11:00 a.m. | Open for visitors and self-guided tours December 15, 2026 08:00 AM - 11:00 AM Jefferson County, CO 80419 https://www.jeffco.us/Cale"
   },
   {
    "id": "foothills-prd",
@@ -1373,7 +1351,7 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 285909,
+   "bytes": 289043,
    "items": 4,
    "filtered": 0,
    "error": null,
@@ -1422,11 +1400,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 124416,
+   "bytes": 124400,
    "items": 4,
    "filtered": 0,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 1.1,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1453,7 +1431,7 @@
    "items": 6,
    "filtered": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1478,11 +1456,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 523946,
-   "items": 31,
+   "bytes": 535822,
+   "items": 30,
    "filtered": 0,
    "error": null,
-   "seconds": 2.7,
+   "seconds": 3.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1509,11 +1487,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 228551,
-   "items": 25,
+   "bytes": 200019,
+   "items": 17,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1524,12 +1502,12 @@
    "sample_urls": [
     "https://coloradorailroadmuseum.org/exhibits/",
     "https://coloradorailroadmuseum.org/news/",
-    "https://coloradorailroadmuseum.org/event/the-polar-express-train-ride-23/",
-    "https://coloradorailroadmuseum.org/event/the-polar-express-train-ride-24/",
-    "https://coloradorailroadmuseum.org/event/the-polar-express-train-ride-25/",
-    "https://coloradorailroadmuseum.org/event/the-friday-tour-42/",
-    "https://coloradorailroadmuseum.org/event/the-polar-express-train-ride-26/",
-    "https://coloradorailroadmuseum.org/event/the-polar-express-train-ride-27/"
+    "https://coloradorailroadmuseum.org/event/the-polar-express-train-ride-30/",
+    "https://coloradorailroadmuseum.org/event/the-polar-express-train-ride-31/",
+    "https://coloradorailroadmuseum.org/event/the-polar-express-train-ride-32/",
+    "https://coloradorailroadmuseum.org/event/the-friday-tour-48/",
+    "https://coloradorailroadmuseum.org/event/the-polar-express-train-ride-33/",
+    "https://coloradorailroadmuseum.org/event/the-polar-express-train-ride-34/"
    ],
    "snippet": "document.documentElement.className = 'js'; let jqueryParams=[],jQuery=function(r){return jqueryParams=[...jqueryParams,r],jQuery},$=function(r){return jqueryParams=[...jqueryParams,r],$};window.jQuery=jQuery,window.$=jQuery;let customHeadScripts=!1;jQuery.fn=jQuery.prototype={},$.fn=jQuery.prototype={},jQuery.noConflict=function(r){if(window.jQuery)return jQuery=window.jQuery,$=window.jQuery,customHeadScripts=!0,jQuery.noConflict},jQuery.ready=function(r){jqueryParams=[...jqueryParams,r]},$.ready=function(r){jqueryParams=[...jqueryParams,r]},jQuery.load=function(r){jqueryParams=[...jqueryParam"
   },
@@ -1540,22 +1518,22 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 413669,
-   "items": 94,
+   "bytes": 431489,
+   "items": 97,
    "filtered": 0,
    "error": null,
-   "seconds": 1.0,
+   "seconds": 1.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
     "Event Calendar",
     "Ticketing Information",
-    "Monday, Dec 7, 2026 Christmas in Color"
+    "Tuesday, Dec 15, 2026 Christmas in Color"
    ],
    "sample_urls": [
     "https://www.redrocksonline.com/events?view=grid",
     "https://www.redrocksonline.com/ticketing-information/",
-    "https://www.redrocksonline.com/events/christmas-in-color-2-26/",
+    "https://www.redrocksonline.com/events/christmas-in-color-2-36/",
     "https://www.redrocksonline.com/events/christmas-in-color-2-1/",
     "https://www.redrocksonline.com/events/christmas-in-color-2-2/",
     "https://www.redrocksonline.com/events/christmas-in-color-2-3/",
@@ -1571,20 +1549,20 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 31281,
+   "bytes": 31330,
    "items": 2,
    "filtered": 0,
    "error": null,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "Special Events Member Holiday Shopping Sale December 4-6, 2026 Kick off the holiday season with the Denver Art Museum's annual shopping event!",
-    "Tours Public Tours Daily; various times Join specially trained docents for exhibitions, architecture, and 3 in 30 guided tours."
+    "Tours Public Tours Daily; various times Join specially trained docents for exhibitions, architecture, and 3 in 30 guided tours.",
+    "Programs Mindful Looking Occurs monthly on Tuesday. Next is December 15, 2026 - 1 pm – 1:45 pm Mindful Looking invites you to slow down and spend time with a single work of art."
    ],
    "sample_urls": [
-    "https://www.denverartmuseum.org/en/calendar/member-holiday-shopping-sale",
-    "https://www.denverartmuseum.org/en/calendar/tours"
+    "https://www.denverartmuseum.org/en/calendar/tours",
+    "https://www.denverartmuseum.org/en/calendar/mindful-looking"
    ],
    "snippet": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-NJTTH3S'); window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'DC-3396736'); Events at Denver Art Museum | Tours, Classes & More Skip to main content Main navigation Visit Plan Your Visit Events"
   },
@@ -1595,26 +1573,24 @@
    "ok": true,
    "status": 200,
    "content_type": "text/xml",
-   "bytes": 12261,
-   "items": 5,
-   "filtered": 7,
+   "bytes": 4427,
+   "items": 3,
+   "filtered": 1,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.6,
    "enabled": true,
    "retest": false,
    "sample_titles": [
     "Hometown Holiday Experience Weekend",
-    "Tiny Tots: Passport to Music",
-    "Hometown Holiday Experience Weekend"
+    "Breakfast with Santa and Mrs. Claus",
+    "Breakfast with Santa and Mrs. Claus"
    ],
    "sample_urls": [
-    "https://www.parkerco.gov/Calendar.aspx?EID=7169",
-    "https://www.parkerco.gov/Calendar.aspx?EID=7164",
     "https://www.parkerco.gov/Calendar.aspx?EID=7170",
     "https://www.parkerco.gov/Calendar.aspx?EID=7177",
     "https://www.parkerco.gov/Calendar.aspx?EID=7178"
    ],
-   "snippet": "Town of Parker - Calendar https://www.parkerco.gov/Calendar.aspx Mon, 07 Dec 2026 20:29:47 -0700 Town of Parker - Get the latest events en-us Parker Town Council Study Session https://www.parkerco.gov/Calendar.aspx?EID=7157 Tue, 03 Nov 2026 11:23:38 -0700 <strong>Event date:</strong> December 7, 2026 <br><strong>Event Time: </strong>04:30 PM - 11:59 PM<br><strong>Location:</strong> <br>20120 Mainstreet<br>Parker, CO 80138<br><strong>Description:</strong><br>Town Council study sessions are held on the second and fourth Mondays of each month, with the exception of holidays and 5th Mondays, unles"
+   "snippet": "Town of Parker - Calendar https://www.parkerco.gov/Calendar.aspx Tue, 15 Dec 2026 04:24:34 -0700 Town of Parker - Get the latest events en-us Special Licensing Authority Meeting https://www.parkerco.gov/Calendar.aspx?EID=7012 Mon, 07 Dec 2026 06:32:45 -0700 <strong>Event date:</strong> December 17, 2026 <br><strong>Event Time: </strong>06:30 PM - 11:59 PM<br><strong>Description:</strong><br>The Special Licensing Authority meets the third Thursday of every month at 6:30 p.m. in Town Hall. December 17, 2026 06:30 PM - 11:59 PM https://www.parkerco.gov/Calendar.aspx?EID=7012/639322255650000000 Ho"
   },
   {
    "id": "greenwood-village-rss",
@@ -1623,24 +1599,24 @@
    "ok": true,
    "status": 200,
    "content_type": "text/xml",
-   "bytes": 7819,
+   "bytes": 5811,
    "items": 3,
-   "filtered": 5,
+   "filtered": 3,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "South Metro Denver Chamber Holiday VIP Party",
-    "Festival of Lights",
-    "City Hall Blood Drive by Vitalant"
+    "City Hall Blood Drive by Vitalant",
+    "Maintenance Facility Holiday Luncheon",
+    "City Facilities Closed - Christmas Eve and Christmas Day"
    ],
    "sample_urls": [
-    "https://greenwoodvillage.com/Calendar.aspx?EID=6339",
-    "https://greenwoodvillage.com/Calendar.aspx?EID=6336",
-    "https://greenwoodvillage.com/Calendar.aspx?EID=6274"
+    "https://greenwoodvillage.com/Calendar.aspx?EID=6274",
+    "https://greenwoodvillage.com/Calendar.aspx?EID=6369",
+    "https://greenwoodvillage.com/Calendar.aspx?EID=6205"
    ],
-   "snippet": "Greenwood Village - Calendar https://greenwoodvillage.com/Calendar.aspx Mon, 07 Dec 2026 20:29:48 -0700 Greenwood Village - Get the latest events en-us City Council Study Session and Regular Meeting https://greenwoodvillage.com/Calendar.aspx?EID=6038 Tue, 01 Apr 2025 09:14:34 -0700 <strong>Event date:</strong> December 7, 2026 <br><strong>Event Time: </strong>06:00 PM - 10:30 PM<br><strong>Location:</strong> <br>6060 S Quebec St<br>Greenwood Village, CO 80111 December 7, 2026 06:00 PM - 10:30 PM 6060 S Quebec StGreenwood Village, CO 80111 https://greenwoodvillage.com/Calendar.aspx?EID=6038/638"
+   "snippet": "Greenwood Village - Calendar https://greenwoodvillage.com/Calendar.aspx Tue, 15 Dec 2026 04:24:35 -0700 Greenwood Village - Get the latest events en-us City Hall Blood Drive by Vitalant https://greenwoodvillage.com/Calendar.aspx?EID=6274 Fri, 11 Dec 2026 10:28:14 -0700 <strong>Event date:</strong> December 17, 2026 <br><strong>Event Time: </strong>10:00 AM - 02:00 PM<br><strong>Location:</strong> <br>6060 South Quebec Street<br>Greenwood Village, CO 80111 December 17, 2026 10:00 AM - 02:00 PM 6060 South Quebec StreetGreenwood Village, CO 80111 https://greenwoodvillage.com/Calendar.aspx?EID=627"
   },
   {
    "id": "windsor-rss",
@@ -1649,22 +1625,24 @@
    "ok": true,
    "status": 200,
    "content_type": "text/xml",
-   "bytes": 9371,
-   "items": 2,
-   "filtered": 10,
+   "bytes": 9231,
+   "items": 3,
+   "filtered": 8,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "Holiday Hoopla!",
-    "Wreaths Across America"
+    "Wreaths Across America",
+    "Christmas Eve",
+    "Christmas Tree Recycling Program"
    ],
    "sample_urls": [
-    "https://www.windsorco.gov/Calendar.aspx?EID=8039",
-    "https://www.windsorco.gov/Calendar.aspx?EID=7785"
+    "https://www.windsorco.gov/Calendar.aspx?EID=7785",
+    "https://www.windsorco.gov/Calendar.aspx?EID=6286",
+    "https://www.windsorco.gov/Calendar.aspx?EID=8054"
    ],
-   "snippet": "Town of Windsor - Calendar https://www.windsorco.gov/Calendar.aspx Mon, 07 Dec 2026 20:29:48 -0700 Town of Windsor - Get the latest events en-us Water and Sewer Board https://www.windsorco.gov/Calendar.aspx?EID=7477 Thu, 16 Oct 2025 10:50:42 -0700 <strong>Event date:</strong> December 9, 2026 <br><strong>Event Time: </strong>07:30 AM - 08:30 AM December 9, 2026 07:30 AM - 08:30 AM https://www.windsorco.gov/Calendar.aspx?EID=7477/638962086420000000 Historic Preservation Commission https://www.windsorco.gov/Calendar.aspx?EID=7453 Wed, 15 Oct 2025 12:09:46 -0700 <strong>Event date:</strong> Decem"
+   "snippet": "Town of Windsor - Calendar https://www.windsorco.gov/Calendar.aspx Tue, 15 Dec 2026 04:24:35 -0700 Town of Windsor - Get the latest events en-us Tree Board Work Session https://www.windsorco.gov/Calendar.aspx?EID=8040 Thu, 10 Dec 2026 14:45:50 -0700 <strong>Event date:</strong> December 15, 2026 <br><strong>Event Time: </strong>05:00 PM - 11:59 PM<br><strong>Location:</strong> <br>Community Recreation Center <br>250 N. 11th Street <br>Windsor , CO 80550 December 15, 2026 05:00 PM - 11:59 PM Community Recreation Center <br>250 N. 11th Street Windsor , CO 80550 https://www.windsorco.gov/Calendar"
   },
   {
    "id": "wings-museum-api",
@@ -1673,29 +1651,29 @@
    "ok": true,
    "status": 200,
    "content_type": "application/json",
-   "bytes": 106674,
-   "items": 10,
+   "bytes": 300671,
+   "items": 25,
    "filtered": 0,
    "error": null,
    "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "Colorado Gives Day",
-    "Veterans Coffee Hour",
-    "Santa in the Hangar at the Air & Space Museum"
+    "Santa in the Hangar at the Air & Space Museum",
+    "Winter Chill Camp: Sky Explorers",
+    "Air & Space Museum Closure"
    ],
    "sample_urls": [
-    "https://wingsmuseum.org/events/colorado-gives-day/",
-    "https://wingsmuseum.org/events/veterans-coffee-hour/",
     "https://wingsmuseum.org/events/santa-in-the-hangar-at-air-space-musuem-2026/",
-    "https://wingsmuseum.org/events/cockpit-demo-day/",
     "https://wingsmuseum.org/events/winter-chill-camp-sky-explorers/",
     "https://wingsmuseum.org/events/air-space-museum-closure-56/",
     "https://wingsmuseum.org/events/air-space-museum-closure-55/",
-    "https://wingsmuseum.org/events/winter-chill-camp-aerospace-makers-lab/"
+    "https://wingsmuseum.org/events/winter-chill-camp-aerospace-makers-lab/",
+    "https://wingsmuseum.org/events/cockpit-demo-day/",
+    "https://wingsmuseum.org/events/veterans-coffee-hour/",
+    "https://wingsmuseum.org/events/cockpit-demo-day-feb27/"
    ],
-   "snippet": "{\"events\":[{\"id\":4138,\"global_id\":\"wingsmuseum.org?id=4138\",\"global_id_lineage\":[\"wingsmuseum.org?id=4138\"],\"author\":\"14\",\"status\":\"publish\",\"date\":\"2024-11-15 11:16:12\",\"date_utc\":\"2024-11-15 18:16:12\",\"modified\":\"2026-11-10 17:00:00\",\"modified_utc\":\"2026-11-11 00:00:00\",\"url\":\"https:\\/\\/wingsmuseum.org\\/events\\/colorado-gives-day\\/\",\"rest_url\":\"https:\\/\\/wingsmuseum.org\\/wp-json\\/tribe\\/events\\/v1\\/events\\/4138\",\"title\":\"Colorado Gives Day\",\"description\":\" Help the Next Generation Reach New Heights! \\n At Wings Over the Rockies, we’re inspiring the next generation of aviators, astronauts and"
+   "snippet": "{\"events\":[{\"id\":7139,\"global_id\":\"wingsmuseum.org?id=7139\",\"global_id_lineage\":[\"wingsmuseum.org?id=7139\"],\"author\":\"22\",\"status\":\"publish\",\"date\":\"2026-11-09 13:23:24\",\"date_utc\":\"2026-11-09 20:23:24\",\"modified\":\"2026-12-11 14:28:28\",\"modified_utc\":\"2026-12-11 21:28:28\",\"url\":\"https:\\/\\/wingsmuseum.org\\/events\\/santa-in-the-hangar-at-air-space-musuem-2026\\/\",\"rest_url\":\"https:\\/\\/wingsmuseum.org\\/wp-json\\/tribe\\/events\\/v1\\/events\\/7139\",\"title\":\"Santa in the Hangar at the Air & Space Museum\",\"description\":\" Our annual Santa in the Hangar is back! \\n Join us at Wings Over the Rockies for our"
   },
   {
    "id": "apex-prd-api",
@@ -1704,29 +1682,29 @@
    "ok": true,
    "status": 200,
    "content_type": "application/json",
-   "bytes": 64210,
-   "items": 20,
+   "bytes": 70331,
+   "items": 23,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
-    "TR Holiday Musical",
-    "Guided Acrylic Painting – Gnome for the Holidays",
-    "Wrap, Sip and Shop"
+    "Kids Cook – Holiday Special",
+    "Bunco Bash – White Elephant Gift Exchange",
+    "Active Adult – Friday Bingo"
    ],
    "sample_urls": [
-    "https://apexprd.org/event/tr-holiday-musical/",
-    "https://apexprd.org/event/guided-acrylic-painting-gnome-for-the-holidays/",
-    "https://apexprd.org/event/wrap-sip-and-shop/",
-    "https://apexprd.org/event/cookies-with-santa/",
-    "https://apexprd.org/event/dance-of-the-sugar-plum-fairy-ball/",
     "https://apexprd.org/event/kids-cook-holiday-special/",
     "https://apexprd.org/event/bunco-bash-white-elephant-gift-exchange/",
-    "https://apexprd.org/event/active-adult-friday-bingo-10/"
+    "https://apexprd.org/event/active-adult-friday-bingo-10/",
+    "https://apexprd.org/event/community-movie-series-11/",
+    "https://apexprd.org/event/puzzle-hustle-team-relay-4/",
+    "https://apexprd.org/event/winter-wonderland-bash-3/",
+    "https://apexprd.org/event/holiday-throwback-sing-me-a-story/",
+    "https://apexprd.org/event/blood-drive-2/"
    ],
-   "snippet": "{\"events\":[{\"id\":115199,\"global_id\":\"apexprd.org?id=115199\",\"global_id_lineage\":[\"apexprd.org?id=115199\"],\"author\":\"5\",\"status\":\"publish\",\"date\":\"2026-11-20 12:29:39\",\"date_utc\":\"2026-11-20 19:29:39\",\"modified\":\"2026-11-20 12:30:24\",\"modified_utc\":\"2026-11-20 19:30:24\",\"url\":\"https:\\/\\/apexprd.org\\/event\\/tr-holiday-musical\\/\",\"rest_url\":\"https:\\/\\/apexprd.org\\/wp-json\\/tribe\\/events\\/v1\\/events\\/115199\",\"title\":\"TR Holiday Musical\",\"description\":\" Celebrate the season at the 18th annual holiday production presented by the Therapeutic Recreation department. The \\u201cWinter Christmas Magic\\u20"
+   "snippet": "{\"events\":[{\"id\":115024,\"global_id\":\"apexprd.org?id=115024\",\"global_id_lineage\":[\"apexprd.org?id=115024\"],\"author\":\"5\",\"status\":\"publish\",\"date\":\"2026-10-26 07:48:43\",\"date_utc\":\"2026-10-26 13:48:43\",\"modified\":\"2026-10-26 07:48:43\",\"modified_utc\":\"2026-10-26 13:48:43\",\"url\":\"https:\\/\\/apexprd.org\\/event\\/kids-cook-holiday-special\\/\",\"rest_url\":\"https:\\/\\/apexprd.org\\/wp-json\\/tribe\\/events\\/v1\\/events\\/115024\",\"title\":\"Kids Cook – Holiday Special\",\"description\":\" Get ready for a festive holiday kitchen adventure. Young chefs will prepare a kid-friendly meal featuring mini glazed ham sliders, "
   },
   {
    "id": "rmnp-news",
@@ -1781,11 +1759,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 389839,
+   "bytes": 389830,
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1794,29 +1772,25 @@
    "sample_urls": [
     "https://cpw.state.co.us/camping"
    ],
-   "snippet": "form.antibot > * { display: none !important; } form.antibot noscript { display: block !important; } { \"@context\": \"https://schema.org\", \"@graph\": [ { \"@type\": \"Article\", \"@id\": \"https://cpw.state.co.us/camping\", \"headline\": \"Camping\", \"name\": \"Camping\", \"description\": \"Make more of your state park visit by staying overnight.\", \"datePublished\": \"2024-06-07T14:47:08-0600\", \"isAccessibleForFree\": \"True\", \"dateModified\": \"2026-12-07T14:44:19-0700\" } ] } window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config.templates={}; Camping | Colorado Parks and Wildl"
+   "snippet": "form.antibot > * { display: none !important; } form.antibot noscript { display: block !important; } { \"@context\": \"https://schema.org\", \"@graph\": [ { \"@type\": \"Article\", \"@id\": \"https://cpw.state.co.us/camping\", \"name\": \"Camping\", \"headline\": \"Camping\", \"description\": \"Make more of your state park visit by staying overnight.\", \"datePublished\": \"2024-06-07T14:47:08-0600\", \"isAccessibleForFree\": \"True\", \"dateModified\": \"2026-12-07T14:44:19-0700\" } ] } window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config.templates={}; Camping | Colorado Parks and Wildl"
   },
   {
    "id": "hyland-hills-registration",
    "type": "html",
    "url": "https://www.hylandhills.gov/programs/program-class-registration/",
-   "ok": true,
-   "status": 200,
-   "content_type": "text/html",
-   "bytes": 151532,
-   "items": 1,
+   "ok": false,
+   "status": null,
+   "content_type": "",
+   "bytes": 0,
+   "items": 0,
    "filtered": 0,
-   "error": null,
-   "seconds": 2.1,
+   "error": "ConnectTimeout: timed out",
+   "seconds": 50.1,
    "enabled": true,
    "retest": false,
-   "sample_titles": [
-    "Hyland Hills program/class registration (dates)"
-   ],
-   "sample_urls": [
-    "https://www.hylandhills.gov/programs/program-class-registration/"
-   ],
-   "snippet": "Program/Class Registration - Hyland Hills Park & Recreation District {\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/program-class-registration\\/\",\"url\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/program-class-registration\\/\",\"name\":\"Program\\/Class Registration - Hyland Hills Park & Recreation District\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.hylandhills.gov\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/program-class-registration\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/"
+   "sample_titles": [],
+   "sample_urls": [],
+   "snippet": ""
   },
   {
    "id": "littleton-museum-events",
@@ -1825,11 +1799,11 @@
    "ok": true,
    "status": 200,
    "content_type": "aside/snapshot",
-   "bytes": 29488,
-   "items": 67,
+   "bytes": 30162,
+   "items": 66,
    "filtered": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1874,8 +1848,8 @@
    "ok": true,
    "status": 200,
    "content_type": "aside/snapshot",
-   "bytes": 8687,
-   "items": 13,
+   "bytes": 6301,
+   "items": 9,
    "filtered": 0,
    "error": null,
    "seconds": 0.0,
@@ -1890,11 +1864,11 @@
     "https://littletondda.org/events/",
     "https://littletondda.org/events",
     "https://littletondda.org/events/list/?eventDisplay=past",
-    "https://littletondda.org/event/acc-choir-concert-2/",
-    "https://littletondda.org/event/somatic-energy-realignment-group-session/",
-    "https://littletondda.org/event/the-original-dickens-carolers-roaming-santa-4/",
-    "https://littletondda.org/event/the-original-dickens-carolers-roaming-santa-5/",
-    "https://littletondda.org/event/ldda-december-2026-board-meeting/"
+    "https://littletondda.org/event/ldda-december-2026-board-meeting/",
+    "https://littletondda.org/event/the-original-dickens-carolers-roaming-santa-7/",
+    "https://littletondda.org/event/littleton-holiday-bazaar-free/",
+    "https://littletondda.org/event/the-original-dickens-carolers-roaming-santa-8/",
+    "https://littletondda.org/events/list/?ical=1"
    ],
    "snippet": ""
   },
@@ -1936,8 +1910,8 @@
    "ok": true,
    "status": 200,
    "content_type": "aside/snapshot",
-   "bytes": 8597,
-   "items": 27,
+   "bytes": 8923,
+   "items": 29,
    "filtered": 0,
    "error": null,
    "seconds": 0.1,
@@ -1998,7 +1972,7 @@
    "ok": true,
    "status": 200,
    "content_type": "aside/snapshot",
-   "bytes": 59472,
+   "bytes": 59518,
    "items": 211,
    "filtered": 0,
    "error": null,
@@ -2013,12 +1987,12 @@
    "sample_urls": [
     "https://westminsterco.librarycalendar.com/events",
     "https://westminsterco.librarycalendar.com/events/upcoming?age_groups%5B2%5D=2",
-    "https://westminsterco.librarycalendar.com/event/paws-read-ch-35036",
-    "https://westminsterco.librarycalendar.com/event/book-babies-storytime-ch-34959",
-    "https://westminsterco.librarycalendar.com/event/family-storytime-ir-36226",
-    "https://westminsterco.librarycalendar.com/event/toddler-storytime-ch-42671",
-    "https://westminsterco.librarycalendar.com/event/jiggle-jam-ch-34991",
-    "https://westminsterco.librarycalendar.com/event/jiggle-jam-ir-36210"
+    "https://westminsterco.librarycalendar.com/event/paws-read-ch-35037",
+    "https://westminsterco.librarycalendar.com/event/book-babies-storytime-ch-34960",
+    "https://westminsterco.librarycalendar.com/event/family-storytime-ir-36227",
+    "https://westminsterco.librarycalendar.com/event/toddler-storytime-ch-42672",
+    "https://westminsterco.librarycalendar.com/event/jiggle-jam-ch-34992",
+    "https://westminsterco.librarycalendar.com/event/jiggle-jam-ir-36211"
    ],
    "snippet": ""
   },
@@ -2051,8 +2025,8 @@
   "items": 77,
   "error": null,
   "sample_titles": [
-   "22 Amazing Things To Do With Your Kids In Colorado - Uncover Colorado",
    "Changing with the times: Colorado school gives kids new avenue for education & sports - CBS News",
+   "22 Amazing Things To Do With Your Kids In Colorado - Uncover Colorado",
    "Things to do in Denver this weekend, Aug. 28-30 - Denverite"
   ]
  }
