@@ -696,7 +696,7 @@ export function seriesKey(sourceId, d) {
   return `${sourceId || ""}|${baseTitle(d.title || d.title_ko)}`;
 }
 async function sentSeries(env, chatIds) {
-  const out = { series: new Map(), urls: new Map(), dated: new Map(), groups: new Map(), places: new Map() };
+  const out = { series: new Map(), urls: new Map(), dated: new Map(), groups: new Map(), places: new Map(), titled: new Map() };
   if (!chatIds.length) return out;
   const since = new Date(Date.now() - 180 * 86400000).toISOString();
   const rows = await all(env.DB.prepare(
@@ -744,6 +744,7 @@ function remember(seen, chatId, sourceId, d, eventKey) {
   if (d.start_date) add(seen.dated, `${chatId}|${d.start_date}`, { key: eventKey, tokens: titleTokens(d), location: d.location });
   const lk = locKey(d.location);
   if (lk && d.start_date) add(seen.places, `${chatId}|${lk}`, { key: eventKey, tokens: titleTokens(d), start: d.start_date });
+  if (seen.titled) add(seen.titled, String(chatId), { key: eventKey, tokens: titleTokens(d) });
 }
 // 이 사람이 이미 받은(또는 이번 실행에서 받기로 한) 것과 같은 행사면 사유를 돌려준다. 아니면 기록하고 null.
 // 1) 같은 정보원·같은 원제목의 다른 회차 2) 같은 공식 주소(다른 경로·정보원이 다른 키로 등록) 3) 같은 날짜 + 제목이 대부분 같음
@@ -853,6 +854,11 @@ export function sameAsSent(seen, chatId, sourceId, d, eventKey) {
       return overlap(t, x.tokens) >= 0.6;
     });
     if (near) return "same-event-other-date";
+  }
+  // 2026-12-16: 날짜 없는 기사형 알림("스톡쇼 예매 안내")이 이미 받은 같은 행사와 따로 가던 것 — 제목이 대부분 같으면 같은 행사
+  if (!d.start_date && seen.titled) {
+    const t = titleTokens(d);
+    if (t.size >= 3 && (seen.titled.get(String(chatId)) || []).some((x) => x.key !== eventKey && x.tokens.size >= 3 && overlap(t, x.tokens) >= 0.6)) return "same-event-no-date";
   }
   remember(seen, chatId, sourceId, d, eventKey);
   return null;
