@@ -32,8 +32,6 @@ def codex_on(monkeypatch, fallback=180):
 
 def handed(world, monkeypatch, tmp_path):
     codex_on(monkeypatch)
-    # 연례 행사(annual.json)는 날짜가 다가오면 판정 없이 바로 등록된다 — 12월 중순부터 실제 달력에 걸려 이 시험이 깨졌음(2026-12-14~). 이 시험은 추천 대기만 본다
-    monkeypatch.setattr(run.annual, "due_items", lambda *a, **k: [])
     called = []
     monkeypatch.setattr(ai, "recommend", lambda *a, **k: called.append(1))
     api = FakeAPI()

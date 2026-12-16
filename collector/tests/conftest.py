@@ -247,6 +247,10 @@ def claude_recommend_by_default(monkeypatch):
 
     def load(name):
         d = real(name)
+        # 연례 행사(annual.json)는 실제 날짜가 다가오면 판정 없이 바로 등록돼 시험 결과가 달력에 따라 바뀐다(2026-12-14부터 스톡쇼 등으로 여러 시험 실패).
+        # 연례 행사 자체는 test_annual.py 가 날짜를 고정해 따로 시험한다
+        if name == "annual.json":
+            return {**d, "items": []}
         if name == "models.json" and "recommend_codex" in d:
             d = {**d, "recommend_codex": {**d["recommend_codex"], "enabled": False}}
         return d
