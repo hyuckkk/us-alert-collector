@@ -43,7 +43,7 @@
  */
 
 import { BUILD, BOTS, botToken, isOwner, nowIso, json, tg, kvGet, kvSet, claimNotice, notifyOwner, localStamp, localDate, daysBetween, ensurePerson, getPerson, validTz, ownerOnly } from "./common.js";
-import { keyboard, rebuildKeyboard } from "./render.js";
+import { keyboard, rebuildKeyboard, richFull } from "./render.js";
 import * as pipeline from "./pipeline.js";
 import { sportsEvents, sportsPage, sportsWeekly, sportsUsage, sportsAccess, sportsDenied, sportsLink, sportsRevoke, sportsVenues, sportsWord } from "./sports.js";
 import { Heartbeat, ensureHeartbeat, beatNow } from "./heartbeat.js";
@@ -176,6 +176,14 @@ async function handleCallback(env, bot, cq, updateId) {
     }
   }
   if (stmts.length) await env.DB.batch(stmts);
+  // 글 안 버튼(Rich Message) 알림: 위에 뜨는 글 없이 같은 메시지를 새 모양으로 고친다
+  const rich = msg.message_id && (msg.rich_message || !((msg.reply_markup || {}).inline_keyboard || []).length) ? await kvGet(env, `rich:${chat}:${msg.message_id}`) : null;
+  if (rich) {
+    await tg(env, bot, "answerCallbackQuery", { callback_query_id: cq.id });
+    const info = JSON.parse(rich); const st = await itemStateFor(env, from, itemKey);
+    await tg(env, bot, "editMessageText", { chat_id: chat, message_id: msg.message_id, rich_message: { html: richFull(info.body || "", itemKey, st, info.cal) } });
+    return;
+  }
   await tg(env, bot, "answerCallbackQuery", { callback_query_id: cq.id, text: `${ACTIONS[action].tip} (D1 기록 #${ins.id})` });
   if (msg.message_id) {
     const st = await itemStateFor(env, from, itemKey);

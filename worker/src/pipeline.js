@@ -901,7 +901,7 @@ export async function dispatch(env, opts = {}) {
     const note = row.version === row.cur_version ? row.change_note : null;
     let text = renderEvent(row.data, { kind: row.kind, version: row.version, note, ...(await datesOpt(env, row.data, row.source_id, row.event_key)) });
     if (row.resend) text = "🔁 재전송 (이전 전송의 성공 여부를 확인하지 못했습니다)\n" + text;
-    const d = await sendHtml(env, row.bot, { chat_id: row.chat_id, text, reply_markup: keyboard(row.event_key, { state: row.state }, row.data.url) });
+    const d = await sendHtml(env, row.bot, { chat_id: row.chat_id, text, reply_markup: keyboard(row.event_key, { state: row.state }, row.data.url), _ev: row.data });
     const c = classify(d, { attempts: row.attempts + 1 }, now2);
     // 명백한 발송 실패(HTTP 오류)는 독점 키를 풀어 재시도 허용. 성공 여부 불명은 중복 우려로 유지.
     if (c.status === "failed" || c.status === "dead") await releaseNoticeGroup(env, groupClaim);
@@ -1001,7 +1001,7 @@ export async function digest(env, opts = {}) {
         done.push({ id: x.id, status: "skipped", reason: "same-event-group-claimed" }); r.skipped++;
         continue;
       }
-      const d = await sendHtml(env, g.bot, { chat_id: g.chat_id, text: renderEvent(x.data, { kind: "digest", version: x.version, note: x.change_note || "", ...(await datesOpt(env, x.data, x.source_id, x.event_key)) }), reply_markup: keyboard(x.event_key, { state: x.state }, x.data.url) });
+      const d = await sendHtml(env, g.bot, { chat_id: g.chat_id, text: renderEvent(x.data, { kind: "digest", version: x.version, note: x.change_note || "", ...(await datesOpt(env, x.data, x.source_id, x.event_key)) }), reply_markup: keyboard(x.event_key, { state: x.state }, x.data.url), _ev: x.data });
       calls++;
       const c = classify(d, { attempts: x.attempts + 1 }, nowIso());
       if (c.status === "failed" || c.status === "dead") await releaseNoticeGroup(env, groupClaim);
@@ -1124,7 +1124,7 @@ export async function more(env, chatId, bot, n = 5) {
       done.push({ id: x.id, status: "skipped", reason: duplicate || "same-event-group-claimed" });
       continue;
     }
-    const d = await sendHtml(env, bot, { chat_id: chat, text: renderEvent(x.data, { kind: "more" }), reply_markup: keyboard(x.event_key, { state: x.state }, x.data.url) });
+    const d = await sendHtml(env, bot, { chat_id: chat, text: renderEvent(x.data, { kind: "more" }), reply_markup: keyboard(x.event_key, { state: x.state }, x.data.url), _ev: x.data });
     const c = classify(d, { attempts: (x.attempts || 0) + 1 }, nowIso());
     if (c.status === "failed" || c.status === "dead") await releaseNoticeGroup(env, groupClaim);
     done.push({ id: x.id, ...c, attempted: 1, bot, chat_id: chat, event_key: x.event_key });
@@ -1148,7 +1148,7 @@ export async function preview(env, bot, n = 4, keys = null) {
   const out = [];
   for (const ev of evs) {
     const data = JSON.parse(ev.data);
-    const d = await sendHtml(env, BOTS[data.bot] ? data.bot : bot, { chat_id: owner, text: renderEvent(data, { kind: "digest" }), reply_markup: keyboard(ev.event_key, {}, data.url) });
+    const d = await sendHtml(env, BOTS[data.bot] ? data.bot : bot, { chat_id: owner, text: renderEvent(data, { kind: "digest" }), reply_markup: keyboard(ev.event_key, {}, data.url), _ev: data });
     out.push({ event_key: ev.event_key, ok: !!d.ok, title: data.title_ko || data.title, error: d.ok ? undefined : d.description });
   }
   return { ok: out.every((x) => x.ok), sent: out.filter((x) => x.ok).length, items: out };

@@ -125,3 +125,42 @@ export function rebuildKeyboard(markup, itemKey, st) {
   rows[idx] = actionRow(itemKey, st);
   return { inline_keyboard: rows };
 }
+
+// ---------------------------------------------------------------- 글 안 회색 버튼(Rich Message, 2026-12-16 사용자 "미국 알람도 이걸로")
+// 한국 알림(alert-collector)과 같은 모양: 본문 그대로 + 맨 아래 [좋아요][싫어요]. 누르면 반대 버튼이 사라지고 "의견이 전달됐어요".
+// 본인 좋아요면 '일시:' 줄 끝에 [일정 추가](구글 캘린더 새 일정 화면). 싫어요 뒤에는 예전처럼 [이런 종류 그만]을 하나 더 둔다.
+// 버튼 데이터는 예전과 같은 ack|mute|unack|unmute|tag|untag:<item_key>.
+export const RICH_CAL = "⁣CAL⁣";
+export function richBody(text) {
+  const lines = String(text || "").split("\n");
+  let marked = false;
+  for (let i = 1; i < lines.length && !marked; i++) if (/^일시:/.test(lines[i])) { lines[i] += RICH_CAL; marked = true; }
+  const paras = lines.join("\n").split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean);
+  return paras.map((x) => `<p>${x.replace(/\n/g, "<br>")}</p>`).join("") + (marked ? "" : `<p>${RICH_CAL}</p>`);
+}
+const q = (x) => String(x ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+export function richAct(itemKey, st) {
+  const S = "　", cb = (t, a) => `<tg-button type="callback_data" data="${q(`${a}:${itemKey}`)}">${q(t)}</tg-button>`;
+  const s = (st && st.state) || "NONE";
+  if (s === "ACKNOWLEDGED") return cb(" ✓ 좋아요" + S, "unack") + "  의견이 전달됐어요";
+  if (s === "MUTED") return cb(" ✓ 싫어요" + S, "unmute") + "  의견이 전달됐어요" + S + cb(st.tagMuted ? " ✓ 이런 종류 그만" + S : S + "이런 종류 그만" + S, st.tagMuted ? "untag" : "tag");
+  return cb(S + "좋아요" + S, "ack") + S + cb(S + "싫어요" + S, "mute");
+}
+export function richFull(body, itemKey, st, calUrl) {
+  const cal = calUrl && st && st.state === "ACKNOWLEDGED" ? `  <tg-button type="url" url="${q(calUrl)}">일정 추가</tg-button>` : "";
+  return body.split(`<p>${RICH_CAL}</p>`).join(cal ? `<p>${cal.trim()}</p>` : "").split(RICH_CAL).join(cal) + `<p>${richAct(itemKey, st)}</p>`;
+}
+// 구글 캘린더 새 일정 화면(종일, 덴버 시각). 날짜가 없으면 null
+export function gcalUrl(d) {
+  if (!d || !/^\d{4}-\d{2}-\d{2}/.test(d.start_date || "")) return null;
+  const ymd = (s) => s.slice(0, 10).replace(/-/g, "");
+  const endD = new Date(Date.parse((d.end_date && d.end_date >= d.start_date ? d.end_date : d.start_date).slice(0, 10) + "T00:00:00Z") + 86400000).toISOString();
+  const u = new URL("https://calendar.google.com/calendar/render");
+  u.searchParams.set("action", "TEMPLATE");
+  u.searchParams.set("text", d.title_ko || d.title || "일정");
+  u.searchParams.set("dates", `${ymd(d.start_date)}/${ymd(endD)}`);
+  if (d.location) u.searchParams.set("location", [d.location, d.city].filter(Boolean).join(", "));
+  u.searchParams.set("details", [d.time_text, d.url].filter(Boolean).join("\n"));
+  u.searchParams.set("ctz", "America/Denver");
+  return u.toString();
+}

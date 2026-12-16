@@ -1,6 +1,7 @@
 // 공통: 봇 정의, 텔레그램 호출, 시간, D1 작은 도우미
 
-export const BUILD = "us-0.3.0";
+import { richBody, richFull, gcalUrl } from "./render.js";
+export const BUILD = "us-0.3.1-rich";
 export const BOTS = {
   life: { label: "일상", handle: "@ColoradoLife_bot", secret: "BOT_TOKEN_LIFE" },
   family: { label: "가족 활동", handle: "@ColoradoFamily_bot", secret: "BOT_TOKEN_FAMILY" },
@@ -80,7 +81,20 @@ export function htmlToText(html) {
   return String(html || "").replace(/<a href="([^"]*)">([^<]*)<\/a>/g, (m, u, t) => `${t} ${u.replace(/&amp;/g, "&").replace(/&quot;/g, '"')}`)
     .replace(/<[^>]+>/g, "").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
 }
-export async function sendHtml(env, bot, payload) {
+export async function sendHtml(env, bot, payload0) {
+  const { _ev, ...payload } = payload0 || {};
+  // 2026-12-16 행사 알림은 글 안 회색 버튼(Rich Message). 실패하면 아래 예전 방식. 끄기: 변수 RICH_ON 을 "0"으로
+  const row = (((payload.reply_markup || {}).inline_keyboard || [])[0] || []);
+  const m = /^(ack|unack):(.+)$/.exec((row[0] || {}).callback_data || "");
+  if (env.RICH_ON === "1" && m && _ev !== undefined) {
+    const itemKey = m[2], st = { state: m[1] === "unack" ? "ACKNOWLEDGED" : /^unmute:/.test((row[1] || {}).callback_data || "") ? "MUTED" : "NONE", tagMuted: /^untag:/.test((row[2] || {}).callback_data || "") };
+    const body = richBody(payload.text), cal = isOwner(env, payload.chat_id) ? gcalUrl(_ev) : null;
+    const rp = { chat_id: payload.chat_id, rich_message: { html: richFull(body, itemKey, st, cal) } };
+    if (payload.disable_notification) rp.disable_notification = true;
+    const r = await tg(env, bot, "sendRichMessage", rp);
+    if (r.ok && r.result) { try { await kvSet(env, `rich:${payload.chat_id}:${r.result.message_id}`, { body, cal }); } catch {} return r; }
+    if (r.network) return r;   // 닿았는지 모름: 중복 방지로 예전 방식 재발송 안 함
+  }
   const d = await tg(env, bot, "sendMessage", { ...payload, parse_mode: "HTML", disable_web_page_preview: true });
   if (!d.ok && d.error_code === 400 && /parse entities|can't parse|unsupported start tag/i.test(d.description || "")) {
     return tg(env, bot, "sendMessage", { ...payload, text: htmlToText(payload.text), disable_web_page_preview: true });

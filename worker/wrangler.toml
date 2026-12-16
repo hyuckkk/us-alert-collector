@@ -16,6 +16,7 @@ SYSTEM_BOT = "life"        # 시스템 알림(만료·키 점검)을 보낼 봇
 OWNER_TZ = "Asia/Seoul"    # 소유자 기준 날짜·시각. 입국 후 "America/Denver" 로 변경
 # 소유자(가족)의 참가 가능 시작일은 개인 일정이라 여기 두지 않는다 → GitHub 비밀값 FAMILY_AVAILABLE_FROM 을 배포 때 복사. 봇에서 /from 으로도 설정
 GH_REPO = "hyuckkk/us-alert-collector"   # 수집이 늦을 때 매시 감시가 수집 실행을 요청할 저장소(토큰은 비밀값 GH_DISPATCH_TOKEN)
+RICH_ON = "1"                          # 2026-12-16 행사 알림 글 안 회색 버튼("0"이면 예전 버튼)
 DELIVERY_MODE = "all"                  # 승인된 지인과 소유자에게 발송. /start 신규 신청은 소유자 /approve 이후 활성화
 
 [[d1_databases]]
