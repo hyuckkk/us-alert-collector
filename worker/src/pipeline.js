@@ -800,16 +800,30 @@ async function sentLedger(env, chatIds) {
   const rows = await all(env.DB.prepare("SELECT chat_id, event_key, MAX(version) AS v, MAX(COALESCE(sent_at, created_at)) AS at FROM outbox " +
     "WHERE chat_id IN (SELECT value FROM json_each(?1)) AND status IN ('sent', 'sending') GROUP BY chat_id, event_key").bind(JSON.stringify(chatIds.map(String))));
   for (const r of rows) out.set(`${r.chat_id}|${r.event_key}`, { v: r.v, at: r.at });
+  // 2026-12-16: 이미 보낸 변경 문구(같은 행사·같은 사람). 출처끼리 값이 오락가락해 판만 올라가고 같은 "시작일 12-08 → 12-11"이 4번 간 일(웨스턴 원더랜드)
+  const notes = await all(env.DB.prepare("SELECT k, v FROM kv WHERE k IN (SELECT 'sentnote:' || c.value || '|' || ek.value FROM json_each(?1) AS c, json_each(?2) AS ek)")
+    .bind(JSON.stringify(chatIds.map(String)), JSON.stringify([...new Set(rows.map((r) => r.event_key))])));
+  for (const n of notes) { const L = out.get(n.k.slice(9)); if (L) L.notes = JSON.parse(n.v || "[]"); }
   return out;
+}
+export function noteKey(note) { return String(note || "").replace(/\s+/g, "").slice(0, 300); }
+// 보낸 뒤 기록(같은 변경 문구를 다시 보내지 않게). 최근 10개만
+export async function rememberNote(env, ledger, chatId, eventKey, note) {
+  const nk = noteKey(note); if (!nk) return;
+  const k = `${chatId}|${eventKey}`, L = ledger.get(k) || {};
+  const list = [...(L.notes || []).filter((x) => x !== nk), nk].slice(-10);
+  ledger.set(k, { ...L, notes: list });
+  await kvSet(env, `sentnote:${k}`, JSON.stringify(list));
 }
 // 보내기 직전 마지막 관문. 이미 받은 판 이상이면 안 보냄, 받은 지 3일 안의 장소·시간만 바뀐 알림은 막는다(날짜·취소·비용·접수·마감·⏰은 통과).
 export function resendGate(ledger, chatId, eventKey, version, note) {
   const k = `${chatId}|${eventKey}`, L = ledger.get(k);
   let why = null;
   if (L && L.v >= version) why = "already-sent";
+  else if (L && note && (L.notes || []).includes(noteKey(note))) why = "same-change-sent"; // 같은 변경·같은 '⏰ 내일 마감'을 또 보내지 않음
   else if (L && !String(note || "").startsWith("⏰") && !/시작일|종료일|취소|비용|접수|마감/.test(note || "") && Date.now() - Date.parse(L.at) < 3 * 86400000) why = "recently-sent";
   else if (L && note && !String(note).startsWith("⏰") && !/시작일|종료일|취소|비용|접수|마감|장소|시간/.test(note)) why = "not-significant"; // 옛 규칙 대기분(신청 방식·메모만 바뀜)
-  if (!why) ledger.set(k, { v: version, at: new Date().toISOString() });
+  if (!why) ledger.set(k, { ...(L || {}), v: version, at: new Date().toISOString() });
   return why;
 }
 
@@ -907,6 +921,7 @@ export async function dispatch(env, opts = {}) {
     if (c.status === "failed" || c.status === "dead") await releaseNoticeGroup(env, groupClaim);
     done.push({ id: row.id, ...c, attempted: 1, bot: row.bot, chat_id: row.chat_id, event_key: row.event_key });
     if (c.status === "sent") r.sent++; else if (c.status === "uncertain") r.uncertain++; else r.failed++;
+    if (c.status === "sent" || c.status === "uncertain") await rememberNote(env, ledger, row.chat_id, row.event_key, note);
   }
   await finish(env, done);
   const left = await env.DB.prepare("SELECT COUNT(*) AS n FROM outbox WHERE status IN ('pending', 'failed', 'uncertain', 'sending') AND kind IN ('now', 'season')").first();
@@ -1004,6 +1019,7 @@ export async function digest(env, opts = {}) {
       const d = await sendHtml(env, g.bot, { chat_id: g.chat_id, text: renderEvent(x.data, { kind: "digest", version: x.version, note: x.change_note || "", ...(await datesOpt(env, x.data, x.source_id, x.event_key)) }), reply_markup: keyboard(x.event_key, { state: x.state }, x.data.url), _ev: x.data });
       calls++;
       const c = classify(d, { attempts: x.attempts + 1 }, nowIso());
+      if (c.status === "sent" || c.status === "uncertain") await rememberNote(env, ledger, g.chat_id, x.event_key, x.version === x.cur_version ? x.change_note : "");
       if (c.status === "failed" || c.status === "dead") await releaseNoticeGroup(env, groupClaim);
       // 보충분은 보낸 뒤에도 reason=catchup 을 남겨 하루 상한(CATCHUP_PER_DAY)을 셀 수 있게
       done.push({ id: x.id, ...c, ...(x.reason === "catchup" && c.status === "sent" ? { reason: "catchup" } : {}), attempted: 1, bot: g.bot, chat_id: g.chat_id, event_key: x.event_key });
