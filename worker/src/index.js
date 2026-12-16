@@ -43,7 +43,7 @@
  */
 
 import { BUILD, BOTS, botToken, isOwner, nowIso, json, tg, kvGet, kvSet, claimNotice, notifyOwner, localStamp, localDate, daysBetween, ensurePerson, getPerson, validTz, ownerOnly } from "./common.js";
-import { keyboard, rebuildKeyboard, richFull } from "./render.js";
+import { keyboard, rebuildKeyboard, richFull, bundleCollapsed, bundleExpanded } from "./render.js";
 import * as pipeline from "./pipeline.js";
 import { sportsEvents, sportsPage, sportsWeekly, sportsUsage, sportsAccess, sportsDenied, sportsLink, sportsRevoke, sportsVenues, sportsWord } from "./sports.js";
 import { Heartbeat, ensureHeartbeat, beatNow } from "./heartbeat.js";
@@ -142,12 +142,30 @@ async function handleCallback(env, bot, cq, updateId) {
   const chat = msg.chat ? String(msg.chat.id) : from;
   const data = cq.data || "";
   const sep = data.indexOf(":");
-  const action = sep > 0 ? data.slice(0, sep) : "";
-  const itemKey = sep > 0 ? data.slice(sep + 1) : "";
+  let action = sep > 0 ? data.slice(0, sep) : "";
+  let itemKey = sep > 0 ? data.slice(sep + 1) : "";
   if (action === "cpro" || action === "cign") return handleCandidateCallback(env, bot, cq, action, itemKey);
   if (!(await isActiveRecipient(env, bot, from))) {
     await tg(env, bot, "answerCallbackQuery", { callback_query_id: cq.id, text: "권한이 없습니다." });
     return;
+  }
+  // 묶음 알림(2026-12-16 샘플): [행사 고르기] → 행사별 [n 좋아요 · 이름][싫어요] → [접기]. 좋아요·싫어요는 한 건짜리와 같은 기록(item_state)
+  let bundle = null;
+  if (["bopen", "bclose", "bk", "bm"].includes(action) && msg.message_id) {
+    const raw = await kvGet(env, `bundle:${chat}:${msg.message_id}`);
+    bundle = raw ? JSON.parse(raw) : null;
+    if (!bundle) { await tg(env, bot, "answerCallbackQuery", { callback_query_id: cq.id }); return; }
+    const states = async () => Promise.all(bundle.items.map(async (it) => (await itemStateFor(env, from, it.key)).state || null));
+    if (action === "bopen" || action === "bclose") {
+      await tg(env, bot, "answerCallbackQuery", { callback_query_id: cq.id });
+      await tg(env, bot, "editMessageReplyMarkup", { chat_id: chat, message_id: msg.message_id, reply_markup: action === "bopen" ? bundleExpanded(bundle, await states()) : bundleCollapsed() });
+      return;
+    }
+    const it = bundle.items[parseInt(itemKey, 10)];
+    if (!it) { await tg(env, bot, "answerCallbackQuery", { callback_query_id: cq.id }); return; }
+    const cur = (await itemStateFor(env, from, it.key)).state;
+    action = action === "bk" ? (cur === "ACKNOWLEDGED" ? "unack" : "ack") : (cur === "MUTED" ? "unmute" : "mute");
+    itemKey = it.key;
   }
   if (!ACTIONS[action] || !itemKey) {
     await tg(env, bot, "answerCallbackQuery", { callback_query_id: cq.id });
@@ -182,6 +200,12 @@ async function handleCallback(env, bot, cq, updateId) {
     await tg(env, bot, "answerCallbackQuery", { callback_query_id: cq.id });
     const info = JSON.parse(rich); const st = await itemStateFor(env, from, itemKey);
     await tg(env, bot, "editMessageText", { chat_id: chat, message_id: msg.message_id, rich_message: { html: richFull(info.body || "", itemKey, st, info.cal) } });
+    return;
+  }
+  if (bundle) {
+    await tg(env, bot, "answerCallbackQuery", { callback_query_id: cq.id });
+    const states = await Promise.all(bundle.items.map(async (it) => (await itemStateFor(env, from, it.key)).state || null));
+    await tg(env, bot, "editMessageReplyMarkup", { chat_id: chat, message_id: msg.message_id, reply_markup: bundleExpanded(bundle, states) });
     return;
   }
   await tg(env, bot, "answerCallbackQuery", { callback_query_id: cq.id, text: `${ACTIONS[action].tip} (D1 기록 #${ins.id})` });
@@ -679,6 +703,7 @@ export default {
         if (p === "/admin/sources-extra") return json(await pipeline.sourcesExtra(env));
         if (p === "/admin/queue" && POST) return json(await pipeline.queue(env, body));
         if (p === "/admin/event-index") return json(await pipeline.eventIndex(env));
+        if (p === "/admin/preview-bundle" && POST) return json(await pipeline.previewBundle(env, body.bot, Math.min(Math.max(body.n | 0 || 5, 2), 8)));
         if (p === "/admin/preview" && POST) return json(await pipeline.preview(env, body.bot, Math.min(Math.max(body.n | 0 || 4, 1), 8), body.keys));
         if (p === "/admin/recommend-update" && POST) return json(await pipeline.recommendUpdate(env, body));
         if (p === "/admin/outbox-skip" && POST) {

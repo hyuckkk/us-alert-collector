@@ -3,7 +3,7 @@
 // D1 무료 요금제의 호출당 쿼리 수 제한 때문에 여러 건은 json_each 로 한 번에 처리한다.
 
 import { BOTS, isOwner, nowIso, ownerOnly, tg, sendHtml, claimNotice, notifyOwner, kvGet, kvSet, defaultPerson, ensurePerson, hourIn, weekdayIn, dateIn, inQuiet, localDate, ownerTz } from "./common.js";
-import { renderEvent, renderCount, keyboard, krDate } from "./render.js";
+import { renderEvent, renderCount, keyboard, krDate, renderBundle, bundleShort, bundleCollapsed } from "./render.js";
 import { isRoutineSportsMatch } from "./sports.js";
 import { tooFar } from "./geo.js";
 
@@ -1136,6 +1136,23 @@ export async function more(env, chatId, bot, n = 5) {
 
 // ---------------------------------------------------------------- 소유자 시험 발송: 실제 DB 의 대표 행사(추천 '적극 알림', 아직 안 끝난 것)를 실제 형식으로
 // keys 를 주면 그 행사만(외부 연결 시험 등). 소유자에게만 보낸다
+// 묶음 샘플(2026-12-16): 추천 행사 n건을 한 메시지로, 버튼은 [행사 고르기] 네모. 누름 처리는 index.js handleCallback(bundle:<chat>:<msgid>)
+export async function previewBundle(env, bot, n = 5) {
+  const owner = String(env.OWNER_CHAT_ID || "");
+  if (!owner || !BOTS[bot]) return { ok: false, error: "owner or bot missing" };
+  const today = dateIn(DENVER);
+  const evs = await all(env.DB.prepare(
+    "SELECT event_key, data FROM events WHERE bot = ?1 AND json_extract(data, '$.rec_level') = 'push' " +
+    "AND COALESCE(end_date, start_date, registration_opens, '9999-12-31') >= ?2 ORDER BY CAST(json_extract(data, '$.rec_score') AS INTEGER) DESC LIMIT ?3").bind(bot, today, n));
+  const list = evs.map((e) => ({ key: e.event_key, d: JSON.parse(e.data) }));
+  const at = (d) => (d.start_date && d.start_date < today ? today : d.start_date || d.registration_opens || "9999");
+  list.sort((a, b) => String(at(a.d)).localeCompare(String(at(b.d))));
+  if (!list.length) return { ok: false, error: "no events" };
+  const d = await sendHtml(env, bot, { chat_id: owner, text: renderBundle(list.map((x) => x.d), BOTS[bot].label), reply_markup: bundleCollapsed() });
+  if (d.ok && d.result) await kvSet(env, `bundle:${owner}:${d.result.message_id}`, { items: list.map((x) => ({ key: x.key, short: bundleShort(x.d) })) });
+  return { ok: !!d.ok, message_id: d.ok ? d.result.message_id : null, items: list.map((x) => x.d.title_ko || x.d.title), error: d.ok ? undefined : d.description };
+}
+
 export async function preview(env, bot, n = 4, keys = null) {
   const owner = String(env.OWNER_CHAT_ID || "");
   if (!owner || !BOTS[bot]) return { ok: false, error: "owner or bot missing" };

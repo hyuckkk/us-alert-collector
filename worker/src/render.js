@@ -164,3 +164,38 @@ export function gcalUrl(d) {
   u.searchParams.set("ctz", "America/Denver");
   return u.toString();
 }
+
+// ---------------------------------------------------------------- 묶음 알림(2026-12-16 샘플, 사용자 "샘플로 만들어서 보여봐")
+// 많은 날만 묶기 안: 한 메시지에 날짜순, 행사당 3줄(번호+제목 / 날짜·시간·장소 / 비용·대상·신청). 버튼은 한국과 같은 네모 [행사 고르기] → 펼침.
+// Codex 자문(디자인자문/2026-12-16_132521.md) 1안 + 머리줄에 무료 건수.
+export function bundleShort(d) { return cut(String(d.title_ko || d.title || "행사").replace(/\s+/g, " ").trim(), 14); }
+export function renderBundle(list, label) {
+  const free = list.filter((d) => isFree(d.cost_text)).length;
+  const lines = [`<b>콜로라도 ${esc(label)} 행사 ${list.length}건</b>${free ? ` · 무료 ${free}건` : ""}`];
+  list.forEach((d, i) => {
+    const title = esc(cut(d.title_ko || d.title, 80));
+    const link = /^https?:\/\//.test(d.url || "") && d.url.length <= 2000 ? d.url : null;
+    lines.push("", `<b>${i + 1}. ${link ? `<a href="${esc(link)}">${title}</a>` : title}</b>`);
+    const when = [dateRange(d), d.time_text ? cut(d.time_text, 40) : null].filter(Boolean).join(" ");
+    const place = d.location ? `<a href="${esc(mapUrl(d))}">${esc(cut(d.location, 40))}</a>` : "";
+    const l2 = [when ? esc(when) : "", place].filter(Boolean).join(" · ");
+    if (l2) lines.push(l2);
+    const reg = regLine(d);
+    const opens = d.registration_opens && d.registration_opens > new Date().toISOString().slice(0, 10);
+    const l3 = [esc(cut(costLine(d), 40)), d.age_text ? esc(cut(d.age_text, 30)) : "", reg ? (opens ? `<b>${esc(cut(reg, 60))}</b>` : esc(cut(reg, 60))) : ""].filter(Boolean).join(" · ");
+    if (l3) lines.push(l3);
+  });
+  lines.push("", "행사명을 누르면 공식 안내, 장소를 누르면 지도가 열립니다.");
+  return lines.join("\n");
+}
+export function bundleCollapsed() { return { inline_keyboard: [[{ text: "행사 고르기", callback_data: "bopen:0" }]] }; }
+// states[i] = "ACKNOWLEDGED" | "MUTED" | null
+export function bundleExpanded(info, states) {
+  const rows = (info.items || []).map((it, i) => {
+    const s = states[i];
+    return [{ text: `${s === "ACKNOWLEDGED" ? "✓ " : ""}${i + 1} 좋아요 · ${it.short}`, callback_data: `bk:${i}` },
+      { text: s === "MUTED" ? "✓ 싫어요" : "싫어요", callback_data: `bm:${i}` }];
+  });
+  rows.push([{ text: "접기", callback_data: "bclose:0" }]);
+  return { inline_keyboard: rows };
+}
