@@ -1,7 +1,7 @@
 // 공통: 봇 정의, 텔레그램 호출, 시간, D1 작은 도우미
 
 import { richBody, richFull, gcalUrl } from "./render.js";
-export const BUILD = "us-0.3.1-rich";
+export const BUILD = "us-0.3.2-rich-cal-all";
 export const BOTS = {
   life: { label: "일상", handle: "@ColoradoLife_bot", secret: "BOT_TOKEN_LIFE" },
   family: { label: "가족 활동", handle: "@ColoradoFamily_bot", secret: "BOT_TOKEN_FAMILY" },
@@ -88,7 +88,7 @@ export async function sendHtml(env, bot, payload0) {
   const m = /^(ack|unack):(.+)$/.exec((row[0] || {}).callback_data || "");
   if (env.RICH_ON === "1" && m && _ev !== undefined) {
     const itemKey = m[2], st = { state: m[1] === "unack" ? "ACKNOWLEDGED" : /^unmute:/.test((row[1] || {}).callback_data || "") ? "MUTED" : "NONE", tagMuted: /^untag:/.test((row[2] || {}).callback_data || "") };
-    const body = richBody(payload.text), cal = isOwner(env, payload.chat_id) ? gcalUrl(_ev) : null;
+    const body = richBody(payload.text), cal = gcalUrl(_ev);   // 12-16 일정 추가는 지인에게도(각자 자기 구글 달력)
     const rp = { chat_id: payload.chat_id, rich_message: { html: richFull(body, itemKey, st, cal) } };
     if (payload.disable_notification) rp.disable_notification = true;
     const r = await tg(env, bot, "sendRichMessage", rp);

@@ -27,7 +27,7 @@ const pl = { chat_id: "1", text, reply_markup: keyboard("life:k1", { state: "NON
 let r = await sendHtml(env, "life", pl);
 assert.ok(r.ok && calls[0].m === "sendRichMessage" && !("_ev" in calls[0].b) && JSON.parse(kv["rich:1:77"]).cal.includes("calendar.google.com"));
 await sendHtml(env, "life", { ...pl, chat_id: "2" });
-assert.equal(JSON.parse(kv["rich:2:77"]).cal, null);   // 지인은 일정 추가 없음
+assert.ok(JSON.parse(kv["rich:2:77"]).cal.includes("calendar.google.com"));   // 12-16부터 지인도 일정 추가
 calls.length = 0; richOk = false; await sendHtml(env, "life", pl);
 assert.deepEqual(calls.map((c) => c.m), ["sendRichMessage", "sendMessage"]); assert.ok(calls[1].b.reply_markup && !("_ev" in calls[1].b));
 calls.length = 0; await sendHtml({ ...env, RICH_ON: "0" }, "life", pl);
