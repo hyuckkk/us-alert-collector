@@ -361,6 +361,10 @@
 38.80294,
 -104.85717
 ],
+"cincinnati, oh|": [
+39.10128,
+-84.51274
+],
 "clune arena, usafa|colorado springs": [
 38.99124,
 -104.85883
@@ -406,6 +410,10 @@
 -104.82535
 ],
 "colorado springs, co|": [
+38.83396,
+-104.82535
+],
+"colorado springs, co|colorado springs": [
 38.83396,
 -104.82535
 ],
@@ -550,6 +558,10 @@
 "denver, co|denver": [
 39.78807,
 -104.9656
+],
+"discovery canyon campus, 1810 north gate boulevard, colorado springs, co 80921|colorado springs": [
+39.03047,
+-104.79462
 ],
 "douglas county event center, 500 fairgrounds rd, castle rock, co 80104|castle rock": [
 39.36324,
@@ -755,6 +767,10 @@
 39.75183,
 -105.23074
 ],
+"golden, colo., csm stermole track & field complex|": [
+39.75463,
+-105.22058
+],
 "golden, colo., jim darden field|": [
 39.75183,
 -105.23074
@@ -804,6 +820,10 @@
 -105.93946
 ],
 "grandview high school, 20500 e arapahoe rd., aurora, co 80016|aurora": [
+39.59155,
+-104.74733
+],
+"grandview high school|": [
 39.59155,
 -104.74733
 ],
@@ -1027,6 +1047,14 @@
 39.74906,
 -105.22275
 ],
+"long beach, calif., jack rose track|": [
+33.78469,
+-118.11382
+],
+"long beach, calif.|": [
+33.77169,
+-118.13551
+],
 "long beach, ca|": [
 33.77169,
 -118.13551
@@ -1171,6 +1199,10 @@
 39.89694,
 -104.97261
 ],
+"northridge high school|": [
+40.4334,
+-104.7891
+],
 "ocala, fla.|": [
 29.1872,
 -82.14009
@@ -1283,6 +1315,10 @@
 "regis groff campus|": [
 39.78817,
 -104.77805
+],
+"regis university - regis field house, denver|denver": [
+39.73924,
+-104.98486
 ],
 "reno, nev. / mount rose-ski tahoe|": [
 39.52618,
@@ -1662,6 +1698,10 @@
 "windsor high school|": [
 40.48235,
 -104.91495
+],
+"yuma school district, 500 s elm st, yuma, co 80759|yuma": [
+40.12191,
+-102.73076
 ],
 "장소 미발표|": null
 }
