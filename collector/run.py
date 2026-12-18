@@ -31,8 +31,8 @@ from worker_api import WorkerAPI  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DENVER = ZoneInfo("America/Denver")
-MAX_DETAIL_FETCH = 120     # 실행당 새 링크 상세 본문 조회 상한(넘는 것은 다음 실행에서 대기열 처리 전에 조회)
-MAX_WATCH_PER_RUN = 120    # 실행당 상세 재검사 상한
+MAX_DETAIL_FETCH = None    # 기본은 모든 새 링크. 명시적으로 지정한 시험만 분할.
+MAX_WATCH_PER_RUN = 120    # 재검사 API 한 묶음. 다음 묶음은 반영 후 조회
 OUTAGE_NOTICE_HOURS = 36   # AI 가 이 시간 넘게 막히면 검증 전 정보를 소유자에게
 DAILY_THEMES = {           # 세 분야를 매일 발굴(1차 검증 2-1)
     "kids": "kids and teens near Westminster/Denver: after-school programs, classes, camps (incl. registration openings), youth sports leagues, library and museum kids programs",
@@ -257,7 +257,7 @@ class Run:
             found_events += [(bot, e) for e in d["events"]]
         self.api.candidates(found_sources)
         seen_urls = set()
-        for bot, ev in found_events[:30]:
+        for bot, ev in found_events:
             u = normalize_url(ev["url"])
             if u in seen_urls:
                 continue
@@ -270,7 +270,17 @@ class Run:
     def watch(self):
         """변경된 페이지는 먼저 대기열에 보존하고, 보존에 성공한 경우에만 새 지문을 기록한다(2차 재검증 E).
         한 페이지에 행사가 여럿이면 event_keys 를 모두 넘겨, 재추출 결과를 그 행사들과 대조한다(2차 재검증 F)."""
-        due = self.api.watch_due(MAX_WATCH_PER_RUN)
+        checked = set()
+        while True:
+            due = self.api.watch_due(MAX_WATCH_PER_RUN)
+            fresh = [w for w in due if w["url"] not in checked]
+            if not fresh:break
+            self._watch_page(fresh)
+            checked.update(w["url"] for w in fresh)
+            if len(due) < MAX_WATCH_PER_RUN:break
+        return {"checked": self.m["watch_checked"], "changed": self.m["watch_changed"]}
+
+    def _watch_page(self, due):
         updates, changed = [], []
         with new_client() as hc:
             for w in due:

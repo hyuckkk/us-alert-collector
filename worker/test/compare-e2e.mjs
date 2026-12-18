@@ -1,5 +1,11 @@
 // 이슈 #20: 3경로(GitHub 수집기·Claude·ChatGPT) 발견 기록·대조, 작업량 저장(텔레그램 요약 없음), 외부 입력 파일 재처리 방지, 내보내기, 경고 전용 사용액 알림.
 import assert from "node:assert/strict";
+import { catchupBudget } from "../src/pipeline.js";
+const silent = { quiet_start: 22, quiet_end: 7 };
+const backlog = Array.from({length: 50}, () => ({reason:"catchup",data:{start_date:"2027-02-22"}}));
+assert.equal(catchupBudget(backlog, "2027-01-01", 20, silent), 25);
+assert.equal(catchupBudget(backlog, "2027-01-01", 21, silent), 50);
+assert.equal(catchupBudget(backlog.map(x => ({...x,data:{deadline:"2027-01-02"}})), "2027-01-01", 9, silent), 50);
 import { startEnv, stepper, OWNER } from "./harness.mjs";
 
 const { step, failed } = stepper();
@@ -96,6 +102,8 @@ try {
       sql("INSERT OR IGNORE INTO notices (key, sent_at) VALUES ('digest:" + OWNER + ":family:" + d + "', '2026-10-23')");
     }
     const n = E.calls.length;
+    await admin("/admin/digest", {});
+    // Non-urgent backlog may span windows. The next run must continue without duplicates.
     await admin("/admin/digest", {});
     const got = to(n);
     for (const k of ["late", "heldone"]) assert.equal(got.filter((c) => new RegExp(`행사 ${k}\\b`).test(c.payload.text)).length, 1, k);

@@ -98,8 +98,8 @@ def discover_mac(cfg: dict, api: WorkerAPI, client, today: str, state: Path = DI
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--max-rounds", type=int, default=5, help="추천 대기를 꺼내 처리하는 최대 횟수(회당 최대 60건)")
-    ap.add_argument("--extract-max", type=int, default=60, help="한 번 실행에서 추출까지 맡을 대기 항목 수(0 이면 추출 안 함)")
+    ap.add_argument("--max-rounds", type=int, default=None, help="명시적 시험에서만 회차를 지정. 평소에는 진전이 있는 동안 계속")
+    ap.add_argument("--extract-max", type=int, default=None, help="시험용 추출 건수(0이면 추출 안 함). 평소에는 남은 작업을 이어서 처리")
     ap.add_argument("--no-discover", dest="discover", action="store_false", help="하루 한 번 Codex 발굴을 하지 않음")
     a = ap.parse_args(argv)
     cfg = json.loads((ROOT / "config/models.json").read_text())
@@ -109,10 +109,16 @@ def main(argv=None) -> int:
         return 2
     today = datetime.now(ZoneInfo("America/Denver")).date().isoformat()
     total = {"rounds": 0, "rows": 0, "events": 0, "missing_rows": 0, "levels": {}}
-    for _ in range(max(a.max_rounds, 1)):
+    seen_batches = set()
+    while a.max_rounds is None or total["rounds"] < a.max_rounds:
         rows = api.queue_take_rec(60, lease_minutes=60)
         if not rows:
             break
+        batch = frozenset((row["key"], row.get("hash")) for row in rows)
+        if batch in seen_batches:
+            api.queue_result([{"key":row["key"],"status":"release"} for row in rows])
+            break
+        seen_batches.add(batch)
         out = ai.process_await_rec(api, rows, lambda items: ai.recommend_codex(cfg, items, today), found_by="mac_codex")
         total["rounds"] += 1
         for k in ("rows", "events", "missing_rows"):
@@ -123,10 +129,23 @@ def main(argv=None) -> int:
             break  # 이번 묶음이 전부 실패(사용 한도 등): 더 꺼내지 않고 다음 실행에서 다시
     report = {"at": datetime.now().isoformat(timespec="seconds"), "await_rec": total}
     failed = bool(total["rows"]) and total["missing_rows"] == total["rows"]
-    if cfg["recommend_codex"].get("mac_extract") and a.extract_max > 0 and not failed:
+    if cfg["recommend_codex"].get("mac_extract") and (a.extract_max is None or a.extract_max > 0) and not failed:
         client = ai.CodexClient(cfg["recommend_codex"])
         try:
-            report["queued"] = extract_queued(cfg, api, client, a.extract_max)
+            while True:
+                part = extract_queued(cfg, api, client, a.extract_max or 60)
+                stage = part["stages"].get("ai", {})
+                metrics = part["metrics"]
+                if "queued" not in report:
+                    report["queued"] = part
+                else:
+                    for k,v in metrics.items():
+                        report["queued"]["metrics"][k] += v
+                    report["queued"]["alerts"].extend(part["alerts"])
+                if (a.extract_max is not None or not stage.get("ok") or not part["stages"].get("enqueue",{}).get("ok")
+                        or not stage.get("taken") or metrics["ai_items"] <= 0
+                        or metrics["ai_failed"] or metrics["ai_deferred"] or metrics["detail_missing"]):
+                    break
         finally:
             client.close()
         q = report["queued"]

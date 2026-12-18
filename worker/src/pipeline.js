@@ -17,8 +17,19 @@ const SEND_LIMIT = 20;            // 무료 요금제 하위 요청 50개 한도
 const DIGEST_SINGLES = Infinity;  // 소유자 지시(2026-10-22): 하루 건수 제한 없이 추천된 행사는 모두 한 통씩. 한 번 실행에서 못 다 보낸 것은 다음 매시 실행에서 이어 보냄
 const DIGEST_CALLS = 25;          // 한 번 실행에서 보내는 요약 메시지 최대 수(넘으면 다음 매시 실행에서 이어 보냄)
 // 보충 발송(밀린 적극 알림)은 며칠에 걸쳐 조금씩, 급한 순으로(소유자 지시 2026-11-24: 한꺼번에 오면 보기 힘들다)
-const CATCHUP_PER_RUN = 2;        // 매시 실행에서 봇마다
-const CATCHUP_PER_DAY = 15;       // 한 사람에게 24시간 동안(모든 봇 합계)
+// No per-day catch-up quota. Distribute deferred work over the remaining non-quiet
+// delivery windows. A near deadline should never wait for a new date.
+export function catchupBudget(events, today, hour, person) {
+  const due = events.filter(x => x.reason === "catchup");
+  if (!due.length) return 0;
+  let windows = 1;
+  for (let h = hour + 1; h < 24; h++) {
+    if (!inQuiet(h, person.quiet_start, person.quiet_end)) windows++;
+  }
+  const soon = due.filter(x => [x.data.deadline, x.data.registration_opens, x.data.start_date]
+    .some(d => d && d >= today && d <= plusDays(today, 1))).length;
+  return soon + Math.ceil((due.length - soon) / windows);
+}
 const MAX_SEND_ATTEMPTS = 6;
 const BACKOFF_MIN = [5, 30, 120, 360, 720];
 const STALE_SENDING_MIN = 10;     // 'sending' 으로 이 시간 넘게 남으면 결과 불명으로 본다
@@ -1007,9 +1018,11 @@ export async function digest(env, opts = {}) {
       || String(firstDate(a.data)).localeCompare(String(firstDate(b.data))));
     const singles = live.slice(0, DIGEST_SINGLES), rest = live.slice(DIGEST_SINGLES);
     let sentNow = 0, catchupNow = 0;
-    const catchupDay = (await env.DB.prepare("SELECT COUNT(*) AS n FROM outbox WHERE chat_id = ? AND reason = 'catchup' AND status = 'sent' AND sent_at >= ?")
-      .bind(g.chat_id, new Date(Date.now() - 24 * 3600e3).toISOString()).first())?.n || 0;
-    const catchupMax = Math.max(0, Math.min(CATCHUP_PER_RUN, CATCHUP_PER_DAY - catchupDay));
+    const catchupMax = opts.force ? Infinity : catchupBudget(singles, today, hourIn(p.tz), p);
+    // Imminent deadlines must consume their share before any routine backlog.
+    const urgentCatchup = x => x.reason === "catchup" && [x.data.deadline, x.data.registration_opens, x.data.start_date]
+      .some(d => d && d >= today && d <= plusDays(today, 1));
+    singles.sort((a,b) => Number(urgentCatchup(b))-Number(urgentCatchup(a)));
     for (const x of singles) {
       if (calls >= DIGEST_CALLS || calls - groupStart >= perGroup) break;
       if (x.reason === "catchup" && catchupNow >= catchupMax) continue; // 남은 보충분은 pending 그대로 → 다음 매시 실행
@@ -1027,7 +1040,7 @@ export async function digest(env, opts = {}) {
       const c = classify(d, { attempts: x.attempts + 1 }, nowIso());
       if (c.status === "sent" || c.status === "uncertain") await rememberNote(env, ledger, g.chat_id, x.event_key, x.version === x.cur_version ? x.change_note : "");
       if (c.status === "failed" || c.status === "dead") await releaseNoticeGroup(env, groupClaim);
-      // 보충분은 보낸 뒤에도 reason=catchup 을 남겨 하루 상한(CATCHUP_PER_DAY)을 셀 수 있게
+      // Preserve the delivery route for diagnostics.
       done.push({ id: x.id, ...c, ...(x.reason === "catchup" && c.status === "sent" ? { reason: "catchup" } : {}), attempted: 1, bot: g.bot, chat_id: g.chat_id, event_key: x.event_key });
       if (c.status === "sent") { r.messages++; r.items++; sentNow++; } else r.failed++;
     }
@@ -1041,7 +1054,7 @@ export async function digest(env, opts = {}) {
     }
     // 아직 보내지 못한 묶음은 다음 실행에서 시간 조건 없이 보내도록 retry 상태로 둔다
     const sentIds = new Set(done.map((u) => u.id));
-    for (const x of live) if (!sentIds.has(x.id)) done.push({ id: x.id, status: "failed", reason: "다음 실행에서 이어 보냄", next_attempt_at: nowIso() });
+    for (const x of live) if (!sentIds.has(x.id) && x.reason !== "catchup") done.push({ id: x.id, status: "failed", reason: "다음 실행에서 이어 보냄", next_attempt_at: nowIso() });
     await finish(env, done);
   }
   return { ok: true, ...r };
