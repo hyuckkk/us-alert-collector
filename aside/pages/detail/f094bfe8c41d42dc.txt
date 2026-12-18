@@ -34,10 +34,6 @@ Filterable Event List
 
 Find an Event
 
-Filter by Park
-
-All State Parks
-
 Filter by Location
 
 All Locations
@@ -52,66 +48,9 @@ All Upcoming
 Next 7 days
 Next 30 days
 
-4 results
+1 results
 
 Clear All Filters
-
-Jan
-
-1
-
-North Sterling First Day Hike
-
-Jan 1, 2027 · 7:00am
-
-North Sterling State Park
-
-Let's go for a walk!
-
-View Details 
-EVENTS AND FESTIVALS
-
-Jan
-
-1
-
-Registration Required:
-
- 
-
-Please register for this event.
-
-First Day Hikes
-
-Jan 1, 2027 · 8:00am
-
-State Forest State Park
-
-Celebrate the New Year with fresh air and scenic views by participating in a First Day Hike at one of Colorado’s state parks...
-
-View Details 
-EVENTS AND FESTIVALS
-
-Jan
-
-1
-
-Registration Required:
-
- 
-
-Please register for this event.
-
-First Day 5k
-
-Jan 1, 2027 · 10:00am
-
-Chatfield State Park
-
-Get a head start on your outdoors goals by doing your first 5k run/walk of the year!
-
-View Details 
-EVENTS AND FESTIVALS
 
 Jan
 
@@ -119,7 +58,7 @@ Jan
 
 International Sportsmen's Expo
 
-Jan 7, 2027 · 12:00pm
+Jan 7, 2027 · 12:00pm - Jan 10, 2027 · 4:00pm
 
 America's Premier Expo for Hunters, Anglers and Outdoor Enthusiasts - January 7 - 10, 2027.
 

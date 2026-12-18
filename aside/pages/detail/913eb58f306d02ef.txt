@@ -26,6 +26,8 @@ SHARE
 
 « All Events
 
+This event has passed.
+
 Museum Closed
 December 16
 
@@ -84,3 +86,5 @@ Website development supported in part by a grant from the Colorado Tourism Offic
 
 ©2026 ALL RIGHTS RESERVED   |
 TERMS  ⦁  PRIVACY
+
+ 
