@@ -4,6 +4,7 @@
 """
 from __future__ import annotations
 
+import datetime as _dt
 import email.utils
 import hashlib
 import html as html_lib
@@ -137,7 +138,8 @@ def _dig(obj, path: str):
 def parse_json(data, source_id: str, base: str, mapping: dict | None) -> list[Entry]:
     if not mapping:
         return []
-    items = _dig(data, mapping["items"]) if isinstance(data, dict) else None
+    # items 가 "" 이면 응답 맨 바깥이 목록(Communico eeventcaldata 등)
+    items = data if (mapping["items"] == "" and isinstance(data, list)) else (_dig(data, mapping["items"]) if isinstance(data, dict) else None)
     if not isinstance(items, list):
         raise ValueError(f"json mapping: '{mapping['items']}' is not a list")
     out = []
@@ -148,7 +150,9 @@ def parse_json(data, source_id: str, base: str, mapping: dict | None) -> list[En
         url = _dig(it, mapping["url"])
         if not title or not url:
             continue
-        text = _dig(it, mapping.get("text", "")) if mapping.get("text") else ""
+        tk = mapping.get("text")
+        # text 가 목록이면 여러 칸(날짜·장소·나이 등)을 이어 붙인다
+        text = " | ".join(str(_dig(it, k) or "") for k in tk if _dig(it, k)) if isinstance(tk, list) else (_dig(it, tk) if tk else "")
         if isinstance(text, (dict, list)):
             text = json.dumps(text, ensure_ascii=False)
         out.append(Entry(source_id, normalize_url(str(url), base), title, clean_text(str(text or "")),
@@ -461,6 +465,8 @@ def fetch_source(source: dict, secrets=None, probe: bool = False, client: httpx.
             return FetchResult(False, error=f"aside {type(e).__name__}: {str(e)[:150]}")
         return _post_filter(res, source)
     url = gnews_url(source["query"]) if source["type"] == "gnews" else source["url"]
+    if "{today}" in url:  # 날짜가 들어가는 달력 주소(Communico 등)는 실행일 기준으로
+        url = url.replace("{today}", _dt.date.today().isoformat())
     need = source.get("requires_secret")
     if need:
         if not secrets.get(need):
