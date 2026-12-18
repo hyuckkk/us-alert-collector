@@ -1,6 +1,6 @@
 {
  "schema": "school-sports-feed/1",
- "updated": "2026-12-17T21:24:46Z",
+ "updated": "2026-12-18T21:49:17Z",
  "sources_read": [
   "arb-broomfield-hs",
   "arb-century-ms-arb",
@@ -18,10 +18,6 @@
   "arb-thornton",
   "arb-westlake-ms-arb",
   "arb-westminster-hs",
-  "cb-ball-arena",
-  "cb-coliseum-nw",
-  "cb-comanews-0",
-  "cb-tapology-co",
   "colorado-summit",
   "comanews",
   "costa",
@@ -67,332 +63,44 @@
    "ids": [
     "silver-hills-ms"
    ],
-   "error": "Cloudflare 차단 화면만 렌더링됨"
+   "error": "Cloudflare 차단: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
   },
   {
    "ids": [
     "westlake-ms"
    ],
-   "error": "Cloudflare 차단 화면만 렌더링됨"
+   "error": "Cloudflare 차단: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
   },
   {
    "ids": [
     "northglenn-ms"
    ],
-   "error": "Cloudflare 차단: Sorry, you have been blocked"
+   "error": "Cloudflare 차단: You are unable to access finalsitecdn.com"
   },
   {
    "ids": [
     "stem-lab"
    ],
-   "error": "Cloudflare 차단: Sorry, you have been blocked"
+   "error": "Cloudflare 차단: You are unable to access finalsitecdn.com"
   },
   {
    "ids": [
     "shadow-ridge-ms"
    ],
-   "error": "Cloudflare 차단: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
+   "error": "Cloudflare: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
   }
  ],
  "count": {
-  "elementary": 59,
-  "middle": 19,
-  "high": 620,
-  "university": 936,
+  "elementary": 57,
+  "middle": 17,
+  "high": 630,
+  "university": 953,
   "minor": 23,
   "pro": 77,
   "event": 29,
-  "combat": 37
+  "combat": 40
  },
  "games": [
-  {
-   "source": "gofan",
-   "school_id": "thornton",
-   "school": "Thornton High School",
-   "level": "high",
-   "city": "Thornton",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "12:00 AM",
-   "home": "Thornton Trojans",
-   "away": "Adams City Eagles",
-   "sport": "Basketball",
-   "team_level": "Girls Varsity & Boys",
-   "location": "Thornton High School, Thornton",
-   "cost": "",
-   "url": "https://gofan.co/event/7116239?schoolId=CO5346",
-   "evidence": "Home Thu Dec  17 12:00 AM Thornton Trojans vs Adams City Eagles Basketball Girls Varsity & Boys"
-  },
-  {
-   "source": "sidearm",
-   "school_id": "ncaa-regis",
-   "school": "Regis University",
-   "level": "university",
-   "city": "",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "3:00 PM",
-   "home": "Regis University",
-   "away": "Adams State University",
-   "sport": "Women's Basketball",
-   "team_level": "",
-   "location": "Denver, Colo., Regis Field House",
-   "cost": "",
-   "url": "https://regisrangers.com/calendar.aspx?game_id=6937&sport_id=8",
-   "evidence": "Regis University Women's Basketball vs Adams State University"
-  },
-  {
-   "source": "arbiter",
-   "school_id": "arb-legacy",
-   "school": "Legacy High School",
-   "level": "high",
-   "city": "",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "4:30 PM",
-   "home": "Boulder High School",
-   "away": "Legacy High School",
-   "sport": "Swimming",
-   "team_level": "Varsity Girls",
-   "location": "Boulder High School",
-   "cost": "",
-   "url": "https://arbiterlive.com/Teams/Game/104922065/12619/8875255/93",
-   "evidence": "Varsity Girls Swimming at Boulder High School"
-  },
-  {
-   "source": "csal",
-   "school_id": "csal",
-   "school": "Frassati Catholic Academy",
-   "level": "elementary",
-   "city": "Thornton",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "5:00 PM",
-   "home": "Frassati Catholic Academy (Larry)",
-   "away": "St. Thomas More (McCabe)",
-   "sport": "Basketball",
-   "team_level": "5·6학년 JV Boys Group 2",
-   "location": "FCA Frassati Catholic Academy, 3952 Cottonwood Lakes Blvd, Thornton",
-   "cost": "",
-   "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
-   "evidence": "CSAL JV Boys Group 2 FCA  Larry vs STM McCabe"
-  },
-  {
-   "source": "arbiter",
-   "school_id": "arb-holy-family",
-   "school": "Holy Family High School",
-   "level": "high",
-   "city": "Broomfield",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "5:30 PM",
-   "home": "Holy Family High School",
-   "away": "Mullen High School",
-   "sport": "Basketball",
-   "team_level": "Varsity Girls",
-   "location": "Holy Family High School, 5195 W 144th Ave",
-   "cost": "",
-   "url": "https://arbiterlive.com/Teams/Game/104364050/10313/5174007/93",
-   "evidence": "Varsity Girls Basketball vs. Mullen High School"
-  },
-  {
-   "source": "arbiter",
-   "school_id": "arb-westminster-hs",
-   "school": "Westminster High School",
-   "level": "high",
-   "city": "",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "5:30 PM",
-   "home": "Regis Groff Campus",
-   "away": "Westminster High School",
-   "sport": "Basketball",
-   "team_level": "Varsity Girls",
-   "location": "Regis Groff Campus",
-   "cost": "",
-   "url": "https://arbiterlive.com/Teams/Game/104425833/25530/7489405/93",
-   "evidence": "Varsity Girls Basketball at Regis Groff Campus"
-  },
-  {
-   "source": "arbiter",
-   "school_id": "arb-mountain-range",
-   "school": "Mountain Range High School",
-   "level": "high",
-   "city": "Westminster",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "6:00 PM",
-   "home": "Mountain Range High School",
-   "away": "Centaurus High School",
-   "sport": "Basketball",
-   "team_level": "Varsity Girls",
-   "location": "Mountain Range High School, 12500 Huron St",
-   "cost": "",
-   "url": "https://arbiterlive.com/Teams/Game/101786075/32438/7895342/93",
-   "evidence": "Varsity Girls Basketball vs. Centaurus High School"
-  },
-  {
-   "source": "csal",
-   "school_id": "csal",
-   "school": "Frassati Catholic Academy",
-   "level": "elementary",
-   "city": "Thornton",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "6:00 PM",
-   "home": "Frassati Catholic Academy (Altman)",
-   "away": "St. Thomas More (Kolbet)",
-   "sport": "Basketball",
-   "team_level": "5·6학년 JV Girls Group 2",
-   "location": "FCA Frassati Catholic Academy, 3952 Cottonwood Lakes Blvd, Thornton",
-   "cost": "",
-   "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
-   "evidence": "CSAL JV Girls Group 2 FCA   Altman vs STM Kolbet"
-  },
-  {
-   "source": "arbiter",
-   "school_id": "arb-broomfield-hs",
-   "school": "Broomfield High School",
-   "level": "high",
-   "city": "Broomfield",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "7:00 PM",
-   "home": "Broomfield High School",
-   "away": "Shawnee Mission South High School",
-   "sport": "Basketball",
-   "team_level": "Varsity Boys",
-   "location": "Broomfield High School, 1 Eagle Way",
-   "cost": "",
-   "url": "https://arbiterlive.com/Teams/Game/104549247/2571/5173948/93",
-   "evidence": "Varsity Boys Basketball vs. Shawnee Mission South High School"
-  },
-  {
-   "source": "arbiter",
-   "school_id": "arb-holy-family",
-   "school": "Holy Family High School",
-   "level": "high",
-   "city": "Broomfield",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "7:00 PM",
-   "home": "Holy Family High School",
-   "away": "Skyview High School",
-   "sport": "Basketball",
-   "team_level": "Varsity Boys",
-   "location": "Holy Family High School, 5195 W 144th Ave",
-   "cost": "",
-   "url": "https://arbiterlive.com/Teams/Game/104363975/10313/5174003/93",
-   "evidence": "Varsity Boys Basketball vs. Skyview High School"
-  },
-  {
-   "source": "arbiter",
-   "school_id": "arb-northglenn",
-   "school": "Northglenn High School",
-   "level": "high",
-   "city": "",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "7:00 PM",
-   "home": "Littleton High School",
-   "away": "Northglenn High School",
-   "sport": "Basketball",
-   "team_level": "Varsity Boys",
-   "location": "Littleton High School",
-   "cost": "",
-   "url": "https://arbiterlive.com/Teams/Game/103852838/16506/7905078/93",
-   "evidence": "Varsity Boys Basketball at Littleton High School"
-  },
-  {
-   "source": "arbiter",
-   "school_id": "arb-westminster-hs",
-   "school": "Westminster High School",
-   "level": "high",
-   "city": "",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "7:00 PM",
-   "home": "Lakewood High School",
-   "away": "Westminster High School",
-   "sport": "Basketball",
-   "team_level": "Varsity Boys",
-   "location": "Lakewood High School",
-   "cost": "",
-   "url": "https://arbiterlive.com/Teams/Game/103663087/25530/7489401/93",
-   "evidence": "Varsity Boys Basketball at Lakewood High School"
-  },
-  {
-   "source": "csal",
-   "school_id": "csal",
-   "school": "Frassati Catholic Academy",
-   "level": "middle",
-   "city": "Thornton",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "7:00 PM",
-   "home": "Frassati Catholic Academy (Imming)",
-   "away": "St. Thomas More (Andryscik)",
-   "sport": "Basketball",
-   "team_level": "7·8학년 Varsity Boys Group 3",
-   "location": "FCA Frassati Catholic Academy, 3952 Cottonwood Lakes Blvd, Thornton",
-   "cost": "",
-   "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
-   "evidence": "CSAL Varsity Boys Group 3 FCA  Imming vs STM Andryscik"
-  },
-  {
-   "source": "sidearm",
-   "school_id": "ncaa-regis",
-   "school": "Regis University",
-   "level": "university",
-   "city": "",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "7:00 PM",
-   "home": "Regis University",
-   "away": "Colorado Mesa",
-   "sport": "Men's Basketball",
-   "team_level": "",
-   "location": "Denver, Colo. , Regis Field House",
-   "cost": "",
-   "url": "https://regisrangers.com/calendar.aspx?game_id=6907&sport_id=3",
-   "evidence": "Regis University Men's Basketball vs Colorado Mesa"
-  },
-  {
-   "source": "espn",
-   "school_id": "pro-nuggets",
-   "school": "Denver Nuggets",
-   "level": "pro",
-   "city": "Denver",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "7:00 PM",
-   "home": "Denver Nuggets",
-   "away": "Atlanta Hawks",
-   "sport": "Basketball",
-   "team_level": "NBA",
-   "location": "Ball Arena",
-   "cost": "",
-   "url": "https://www.espn.com/nba/game/_/gameId/401910132/hawks-nuggets",
-   "evidence": "Atlanta Hawks at Denver Nuggets"
-  },
-  {
-   "source": "csal",
-   "school_id": "csal",
-   "school": "Frassati Catholic Academy",
-   "level": "middle",
-   "city": "Thornton",
-   "date": "2026-12-17",
-   "end_date": "",
-   "time": "8:00 PM",
-   "home": "Frassati Catholic Academy (Barnes)",
-   "away": "St. Thomas More (Johnson)",
-   "sport": "Basketball",
-   "team_level": "7·8학년 Varsity Boys Group 1",
-   "location": "FCA Frassati Catholic Academy, 3952 Cottonwood Lakes Blvd, Thornton",
-   "cost": "",
-   "url": "https://www.csaldenver.org/sports/2026-27-basketball/games/0/0/0",
-   "evidence": "CSAL Varsity Boys Group 1 FCA Barnes vs STM Johnson"
-  },
   {
    "source": "arbiter",
    "school_id": "arb-broomfield-hs",
@@ -590,24 +298,6 @@
    "cost": "",
    "url": "https://minesathletics.com/calendar.aspx?game_id=26984&sport_id=4",
    "evidence": "Colorado School of Mines Men's Basketball vs West Texas A&M"
-  },
-  {
-   "source": "arbiter",
-   "school_id": "arb-horizon",
-   "school": "Horizon High School",
-   "level": "high",
-   "city": "",
-   "date": "2026-12-18",
-   "end_date": "",
-   "time": "5:00 PM",
-   "home": "Regis Groff Campus",
-   "away": "Horizon High School",
-   "sport": "Basketball",
-   "team_level": "Varsity Boys",
-   "location": "Regis Groff Campus",
-   "cost": "",
-   "url": "https://arbiterlive.com/Teams/Game/105124533/10478/7863862/93",
-   "evidence": "Varsity Boys Basketball at Regis Groff Campus"
   },
   {
    "source": "csal",
@@ -1576,7 +1266,7 @@
    "location": "Denver, Colo., Magness Arena",
    "cost": "",
    "url": "https://denverpioneers.com/calendar.aspx?game_id=16346&sport_id=12",
-   "evidence": "University of Denver Gymnastics vs Crimson & Gold Showcase - Free Admission"
+   "evidence": "University of Denver #18 Gymnastics vs Crimson & Gold Showcase - Free Admission"
   },
   {
    "source": "sidearm",
@@ -1631,6 +1321,24 @@
    "cost": "",
    "url": "https://www.espn.com/nhl/game/_/gameId/401892977/kraken-avalanche",
    "evidence": "Seattle Kraken at Colorado Avalanche"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-horizon",
+   "school": "Horizon High School",
+   "level": "high",
+   "city": "",
+   "date": "2026-12-21",
+   "end_date": "",
+   "time": "1:00 PM",
+   "home": "Regis Groff Campus",
+   "away": "Horizon High School",
+   "sport": "Basketball",
+   "team_level": "Varsity Boys",
+   "location": "Regis Groff Campus",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106241439/10478/7863862/93",
+   "evidence": "Varsity Boys Basketball at Regis Groff Campus"
   },
   {
    "source": "sidearm",
@@ -1973,6 +1681,48 @@
    "cost": "",
    "url": "https://denverpioneers.com/calendar.aspx?game_id=16317&sport_id=20",
    "evidence": "University of Denver Skiing vs 10K Freestyle"
+  },
+  {
+   "source": "usaw",
+   "school_id": "usaw-co",
+   "school": "USA Wrestling 콜로라도",
+   "level": "combat",
+   "city": "Henderson",
+   "date": "2027-01-02",
+   "end_date": "",
+   "time": "",
+   "home": "USA Wrestling 콜로라도",
+   "away": "P2P - Northeast Knockout",
+   "event_name": "P2P - Northeast Knockout",
+   "sport": "Wrestling",
+   "team_level": "",
+   "location": "Prairie View, 12909 E 120th Ave, Henderson, CO 80640",
+   "cost": "",
+   "ages": "Folkstyle",
+   "entry_age": "",
+   "url": "https://usawrestlingevents.com/event/2700151602",
+   "evidence": "P2P - Northeast Knockout | Folkstyle | Henderson, CO"
+  },
+  {
+   "source": "usaw",
+   "school_id": "usaw-co",
+   "school": "USA Wrestling 콜로라도",
+   "level": "combat",
+   "city": "Colorado Springs",
+   "date": "2027-01-02",
+   "end_date": "",
+   "time": "",
+   "home": "USA Wrestling 콜로라도",
+   "away": "P2P - New Year's Revolution",
+   "event_name": "P2P - New Year's Revolution",
+   "sport": "Wrestling",
+   "team_level": "",
+   "location": "Sandcreek HS, 7005 Carefree Cir N, Colorado Springs, CO 80922",
+   "cost": "",
+   "ages": "Folkstyle",
+   "entry_age": "",
+   "url": "https://usawrestlingevents.com/event/2700152802",
+   "evidence": "P2P - New Year's Revolution | Folkstyle | Colorado Springs, CO"
   },
   {
    "source": "sidearm",
@@ -4864,6 +4614,27 @@
    "evidence": "P2P - Southern League Regionals - DGC | Folkstyle | Monument, CO"
   },
   {
+   "source": "usaw",
+   "school_id": "usaw-co",
+   "school": "USA Wrestling 콜로라도",
+   "level": "combat",
+   "city": "Thornton",
+   "date": "2027-01-09",
+   "end_date": "",
+   "time": "",
+   "home": "USA Wrestling 콜로라도",
+   "away": "P2P - Northern League Regionals - DGC",
+   "event_name": "P2P - Northern League Regionals - DGC",
+   "sport": "Wrestling",
+   "team_level": "",
+   "location": "Riverdale Ridge HS, 13380 Yosemite St, Thornton, CO 80602",
+   "cost": "",
+   "ages": "Folkstyle",
+   "entry_age": "",
+   "url": "https://usawrestlingevents.com/event/2700152902",
+   "evidence": "P2P - Northern League Regionals - DGC | Folkstyle | Thornton, CO"
+  },
+  {
    "source": "csal",
    "school_id": "csal",
    "school": "Frassati Catholic Academy",
@@ -5093,9 +4864,9 @@
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "$49 - $61",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-0e33dcc9-716b-4fc7-8177-4ce72fb080f5",
-   "evidence": "Team Colorado Vs Team World: CINCH World Team Semi-Final 11:00 AM - 1:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-8177-4ce72fb080f5",
+   "evidence": "Ticketed Event·Rodeos Team Colorado Vs Team World: CINCH World Team Semi-Final 11:00 AM - 1:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "gofan",
@@ -5467,13 +5238,13 @@
    "end_date": "",
    "time": "3:30 PM",
    "home": "National Western Stock Show Rodeo",
-   "away": "Team Colorado Vs Team CINCH World: Colorado Team Semi-Final",
+   "away": "Team Colorado Vs Team World: Casamigos Colorado Team Semi-Final",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "$57 - $69",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-58694989-1bb6-4dc4-89f4-4fa7a52df3ed",
-   "evidence": "Team Colorado Vs Team CINCH World: Colorado Team Semi-Final 3:30 PM - 5:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-89f4-4fa7a52df3ed",
+   "evidence": "Ticketed Event·Rodeos Team Colorado Vs Team World: Casamigos Colorado Team Semi-Final 3:30 PM - 5:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "csal",
@@ -5777,9 +5548,9 @@
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "$62 - $72",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-9437a234-0a39-4cb3-a23d-1a814dfef8da",
-   "evidence": "Team Colorado Vs Team World FINALS 8:00 PM - 10:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-a23d-1a814dfef8da",
+   "evidence": "Ticketed Event·Rodeos Team Colorado Vs Team World FINALS 8:00 PM - 10:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -5830,13 +5601,13 @@
    "end_date": "",
    "time": "2:00 PM",
    "home": "University of Denver",
-   "away": "Boise State, Texas Woman's",
+   "away": "(35) Boise State, Texas Woman's",
    "sport": "Gymnastics",
    "team_level": "",
    "location": "Denver, Colo., Magness Arena",
    "cost": "",
    "url": "https://denverpioneers.com/calendar.aspx?game_id=16380&sport_id=12",
-   "evidence": "University of Denver Gymnastics vs Boise State, Texas Woman's - Colorado Club Day & Camp Reunion, Judges Cup Recognition, Girl Scout Day"
+   "evidence": "University of Denver #18 Gymnastics vs (35) Boise State, Texas Woman's - Colorado Club Day & Camp Reunion, Judges Cup Recognition, Girl Scout Day"
   },
   {
    "source": "team",
@@ -5852,9 +5623,9 @@
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "$69 - 74",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-8007422d-0374-4d7d-87c9-daa78c068612",
-   "evidence": "Mexican Rodeo Extravaganza 2:00 PM - 4:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-87c9-daa78c068612",
+   "evidence": "Ticketed Event·Rodeos Mexican Rodeo Extravaganza 2:00 PM - 4:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "espn",
@@ -5888,9 +5659,9 @@
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "$64 - $103",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-c7bd9d7f-c4d8-4eec-b063-e97216dd28f6",
-   "evidence": "Mexican Rodeo Extravaganza 6:30 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "cost": "",
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-b063-e97216dd28f6",
+   "evidence": "Ticketed Event·Rodeos Mexican Rodeo Extravaganza 6:30 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "csal",
@@ -5997,8 +5768,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-1cb243ab-1592-4b35-990c-7c879401e797",
-   "evidence": "PBR Bull Riding: Semi-Final 1 7:00 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-990c-7c879401e797",
+   "evidence": "Ticketed Event·Rodeos PBR Bull Riding: Semi-Final 1 7:00 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "csal",
@@ -6465,8 +6236,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-40c26f92-1dc6-4b48-bd16-a2d640f37e8f",
-   "evidence": "PBR Bull Riding: Semi-Final 2 7:00 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-bd16-a2d640f37e8f",
+   "evidence": "Ticketed Event·Rodeos PBR Bull Riding: Semi-Final 2 7:00 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "gofan",
@@ -6843,8 +6614,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-cf4d82d6-f9c8-4540-bc9b-6e1c5b66e739",
-   "evidence": "PBR Bull Riding FINALS 7:00 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-bc9b-6e1c5b66e739",
+   "evidence": "Ticketed Event·Rodeos PBR Bull Riding FINALS 7:00 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "team",
@@ -7311,8 +7082,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-218b2d56-a525-4b97-a312-6fba82a0beab",
-   "evidence": "Pro Rodeo 7:00 PM - 9:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-4b97-a312-6fba82a0beab",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 7:00 PM - 9:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "espn",
@@ -7527,8 +7298,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-c9b8aaa1-28d1-4f49-8dff-8bbd21457bc2",
-   "evidence": "Pro Rodeo 1:30 PM - 4:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-4f49-8dff-8bbd21457bc2",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 1:30 PM - 4:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "sidearm",
@@ -8103,8 +7874,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-af067e30-0653-4fea-91c3-67df0621e57e",
-   "evidence": "Pro Rodeo 8:00 PM - 10:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-4fea-91c3-67df0621e57e",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 8:00 PM - 10:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "sidearm",
@@ -8216,6 +7987,48 @@
    "entry_age": "",
    "url": "https://member.usafencing.org/details/tournaments/13936",
    "evidence": "Jan 16, 2027 | Durango Argle-Bargle | Durango, CO"
+  },
+  {
+   "source": "usaw",
+   "school_id": "usaw-co",
+   "school": "USA Wrestling 콜로라도",
+   "level": "combat",
+   "city": "Longmont",
+   "date": "2027-01-16",
+   "end_date": "",
+   "time": "",
+   "home": "USA Wrestling 콜로라도",
+   "away": "P2P Hammer or Nail",
+   "event_name": "P2P Hammer or Nail",
+   "sport": "Wrestling",
+   "team_level": "",
+   "location": "Mead HS, 12750 Co Rd 7, Longmont, CO 80504",
+   "cost": "",
+   "ages": "Folkstyle",
+   "entry_age": "",
+   "url": "https://usawrestlingevents.com/event/2700153102",
+   "evidence": "P2P Hammer or Nail | Folkstyle | Longmont, CO"
+  },
+  {
+   "source": "usaw",
+   "school_id": "usaw-co",
+   "school": "USA Wrestling 콜로라도",
+   "level": "combat",
+   "city": "Monument",
+   "date": "2027-01-16",
+   "end_date": "",
+   "time": "",
+   "home": "USA Wrestling 콜로라도",
+   "away": "P2P - Thin Air Throwdown",
+   "event_name": "P2P - Thin Air Throwdown",
+   "sport": "Wrestling",
+   "team_level": "",
+   "location": "Palmer Ridge HS, 19255 Frontage Rd, Monument, CO 80132",
+   "cost": "",
+   "ages": "Folkstyle",
+   "entry_age": "",
+   "url": "https://usawrestlingevents.com/event/2700152702",
+   "evidence": "P2P - Thin Air Throwdown | Folkstyle | Monument, CO"
   },
   {
    "source": "csal",
@@ -8340,8 +8153,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-ba1b6d1e-2b90-4968-a21c-b9a36c76addf",
-   "evidence": "Pro Rodeo 11:00 AM - 1:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-4968-a21c-b9a36c76addf",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 11:00 AM - 1:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "team",
@@ -8664,8 +8477,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-13098ae7-3bd8-4252-a0df-3b27a75f712b",
-   "evidence": "Pro Rodeo 3:30 PM - 6:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-4252-a0df-3b27a75f712b",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 3:30 PM - 6:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "csal",
@@ -8916,8 +8729,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-021c4ed0-2edc-45e9-80bf-eb52f034db36",
-   "evidence": "Pro Rodeo 8:00 PM - 10:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-80bf-eb52f034db36",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 8:00 PM - 10:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -9171,8 +8984,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-9fc26495-d60a-4132-9b8c-08378ea300a5",
-   "evidence": "Hunger Action Pro Rodeo 2:00 PM - 4:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-9b8c-08378ea300a5",
+   "evidence": "Ticketed Event·Rodeos Hunger Action Pro Rodeo 2:00 PM - 4:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "sidearm",
@@ -9207,8 +9020,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-d0ceb55f-ae6f-444c-9a93-04072a8dd40b",
-   "evidence": "Pro Rodeo 6:00 PM - 8:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-9a93-04072a8dd40b",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 6:00 PM - 8:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "espn",
@@ -9336,8 +9149,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-b1e23990-7f32-44d2-b209-a95cd4c8b126",
-   "evidence": "Pro Rodeo 1:00 PM - 3:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-b209-a95cd4c8b126",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 1:00 PM - 3:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "espn",
@@ -9372,8 +9185,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-391dcd4c-b13a-4d90-a6cb-499b32bf3f48",
-   "evidence": "MLK Jr. African-American Heritage Rodeo 6:00 PM - 8:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-a6cb-499b32bf3f48",
+   "evidence": "Ticketed Event·Rodeos MLK Jr. African-American Heritage Rodeo 6:00 PM - 8:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -9642,8 +9455,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-ce027a36-0257-462b-acec-f728cea4116f",
-   "evidence": "Military Appreciation Pro Rodeo 7:00 PM - 9:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-acec-f728cea4116f",
+   "evidence": "Ticketed Event·Rodeos Military Appreciation Pro Rodeo 7:00 PM - 9:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "gofan",
@@ -9714,8 +9527,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-76af97a3-69b7-4754-a03f-fb86edacd301",
-   "evidence": "Pro Rodeo 1:30 PM - 4:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-a6d0-21b7554bf35d-1800476100000",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 1:30 PM - 4:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -10002,8 +9815,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-1fb49bbf-488c-4abf-a32e-31e219ff8dff",
-   "evidence": "First Responders Pro Rodeo 7:00 PM - 9:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-a32e-31e219ff8dff",
+   "evidence": "Ticketed Event·Rodeos First Responders Pro Rodeo 7:00 PM - 9:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "espn",
@@ -10164,8 +9977,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-349f11c1-4c54-446a-b2ba-d88dbdcdeac2",
-   "evidence": "Pro Rodeo 1:30 PM - 4:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-b2ba-d88dbdcdeac2",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 1:30 PM - 4:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -10506,8 +10319,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-cbad5670-c2a3-4a3f-954a-35524b653d28",
-   "evidence": "Pro Rodeo 7:00 PM - 9:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-954a-35524b653d28",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 7:00 PM - 9:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "espn",
@@ -10618,6 +10431,27 @@
    "evidence": "University of Northern Colorado Women's Indoor Track & Field  Day Two"
   },
   {
+   "source": "usaw",
+   "school_id": "usaw-co",
+   "school": "USA Wrestling 콜로라도",
+   "level": "combat",
+   "city": "Castle Rock",
+   "date": "2027-01-22",
+   "end_date": "",
+   "time": "",
+   "home": "USA Wrestling 콜로라도",
+   "away": "P2P - 2027 League Championship Dual",
+   "event_name": "P2P - 2027 League Championship Dual",
+   "sport": "Wrestling",
+   "team_level": "",
+   "location": "Miller Activity Complex, 1375 W Plum Creek Pkwy, Castle Rock, CO 80109",
+   "cost": "",
+   "ages": "Folkstyle",
+   "entry_age": "",
+   "url": "https://usawrestlingevents.com/event/2700153202",
+   "evidence": "P2P - 2027 League Championship Dual | Folkstyle | Castle Rock, CO"
+  },
+  {
    "source": "sidearm",
    "school_id": "ncaa-afa",
    "school": "Air Force Academy",
@@ -10686,8 +10520,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-5e9adfc8-0056-4e92-ac0e-94a5a388afc8",
-   "evidence": "Pro Rodeo 1:30 PM - 4:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-ac0e-94a5a388afc8",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 1:30 PM - 4:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -11028,8 +10862,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-044870df-7cf0-4a0e-a02e-56ad9b1d77d7",
-   "evidence": "Pro Rodeo 8:00 PM - 10:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-a02e-56ad9b1d77d7",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 8:00 PM - 10:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "sidearm",
@@ -11218,6 +11052,27 @@
    "evidence": "P2P - Bear Cave Final Challenge - DGC | Folkstyle | Severance, CO"
   },
   {
+   "source": "usaw",
+   "school_id": "usaw-co",
+   "school": "USA Wrestling 콜로라도",
+   "level": "combat",
+   "city": "Castle Rock",
+   "date": "2027-01-23",
+   "end_date": "",
+   "time": "",
+   "home": "USA Wrestling 콜로라도",
+   "away": "P2P - Olympian Final Challenge - DGC",
+   "event_name": "P2P - Olympian Final Challenge - DGC",
+   "sport": "Wrestling",
+   "team_level": "",
+   "location": "Castleview HS, 5254 N Meadows Dr, Castle Rock, CO 80109",
+   "cost": "",
+   "ages": "Folkstyle",
+   "entry_age": "",
+   "url": "https://usawrestlingevents.com/event/2700153302",
+   "evidence": "P2P - Olympian Final Challenge - DGC | Folkstyle | Castle Rock, CO"
+  },
+  {
    "source": "sidearm",
    "school_id": "ncaa-afa",
    "school": "Air Force Academy",
@@ -11268,8 +11123,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-f642f805-4b2e-4f9f-aceb-c36a46693769",
-   "evidence": "Pro Rodeo: Semi-Final 1 11:00 AM - 1:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-aceb-c36a46693769",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo: Semi-Final 1 11:00 AM - 1:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "sidearm",
@@ -11556,8 +11411,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-4b710a43-2447-4588-9838-87669753bac2",
-   "evidence": "Pro Rodeo: Semi-Final 2 3:30 PM - 6:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-9838-87669753bac2",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo: Semi-Final 2 3:30 PM - 6:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "espn",
@@ -11664,8 +11519,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-635fd3bf-60c3-4884-896b-0038b32adae7",
-   "evidence": "Pro Rodeo: Semi-Final 3 8:00 PM - 10:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-896b-0038b32adae7",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo: Semi-Final 3 8:00 PM - 10:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -11883,8 +11738,8 @@
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
    "cost": "",
-   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-96a6-78a4cde12de4-event-9d85b2e1-17c3-4469-9c24-716cdb70b29d",
-   "evidence": "Pro Rodeo FINALS 2:00 PM - 4:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
+   "url": "https://nationalwestern.com/schedule/#calendar-c213836c-cff6-407c-9c24-716cdb70b29d",
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo FINALS 2:00 PM - 4:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "espn",
@@ -13723,48 +13578,6 @@
    "evidence": "University of Northern Colorado Women's Indoor Track & Field  Day Two"
   },
   {
-   "source": "usaw",
-   "school_id": "usaw-co",
-   "school": "USA Wrestling 콜로라도",
-   "level": "combat",
-   "city": "Parker",
-   "date": "2027-01-30",
-   "end_date": "",
-   "time": "",
-   "home": "USA Wrestling 콜로라도",
-   "away": "P2P - Battle at Black Fox",
-   "event_name": "P2P - Battle at Black Fox",
-   "sport": "Wrestling",
-   "team_level": "",
-   "location": "Chaparral HS, 15655 Brookstone Dr, Parker, CO 80134",
-   "cost": "",
-   "ages": "Folkstyle",
-   "entry_age": "",
-   "url": "https://usawrestlingevents.com/event/2700030902",
-   "evidence": "P2P - Battle at Black Fox | Folkstyle | Parker, CO"
-  },
-  {
-   "source": "usaw",
-   "school_id": "usaw-co",
-   "school": "USA Wrestling 콜로라도",
-   "level": "combat",
-   "city": "Colorado Springs",
-   "date": "2027-01-30",
-   "end_date": "",
-   "time": "",
-   "home": "USA Wrestling 콜로라도",
-   "away": "P2P - The Battle at Cheyenne Mt",
-   "event_name": "P2P - The Battle at Cheyenne Mt",
-   "sport": "Wrestling",
-   "team_level": "",
-   "location": "Cheyenne Mt HS, 1200 Cresta Rd, colorado Springs, CO 80906",
-   "cost": "",
-   "ages": "Folkstyle",
-   "entry_age": "",
-   "url": "https://usawrestlingevents.com/event/2700153402",
-   "evidence": "P2P - The Battle at Cheyenne Mt | Folkstyle | colorado Springs, CO"
-  },
-  {
    "source": "sidearm",
    "school_id": "ncaa-du",
    "school": "University of Denver",
@@ -14176,7 +13989,7 @@
    "location": "Denver, Colo., Magness Arena",
    "cost": "",
    "url": "https://denverpioneers.com/calendar.aspx?game_id=16389&sport_id=12",
-   "evidence": "University of Denver Gymnastics vs BYU - Winterfest & My Ribbon, My Reason"
+   "evidence": "University of Denver #18 Gymnastics vs BYU - Winterfest & My Ribbon, My Reason"
   },
   {
    "source": "sidearm",
@@ -16777,25 +16590,25 @@
    "evidence": "University of Northern Colorado Men's Indoor Track & Field  Day Two"
   },
   {
-   "source": "usaw",
-   "school_id": "usaw-co",
-   "school": "USA Wrestling 콜로라도",
+   "source": "smoothcomp",
+   "school_id": "smoothcomp",
+   "school": "Smoothcomp 대회",
    "level": "combat",
-   "city": "Pueblo",
+   "city": "Castle Rock",
    "date": "2027-02-06",
    "end_date": "",
    "time": "",
-   "home": "USA Wrestling 콜로라도",
-   "away": "P2P - SOCO Show",
-   "event_name": "P2P - SOCO Show",
-   "sport": "Wrestling",
+   "home": "Smoothcomp 대회",
+   "away": "PBG OPEN SUB-ONLY-JWI-OVERTIME - GI-OR-NOGI",
+   "event_name": "PBG OPEN SUB-ONLY-JWI-OVERTIME - GI-OR-NOGI",
+   "sport": "Jiu-Jitsu",
    "team_level": "",
-   "location": "Pueblo East HS, 1521 Constitution Rd, Pueblo, CO 81001",
+   "location": "Castle Rock, Colorado",
    "cost": "",
-   "ages": "Folkstyle",
+   "ages": "",
    "entry_age": "",
-   "url": "https://usawrestlingevents.com/event/2700031102",
-   "evidence": "P2P - SOCO Show | Folkstyle | Pueblo, CO"
+   "url": "https://smoothcomp.com/en/event/37354",
+   "evidence": "PBG OPEN SUB-ONLY-JWI-OVERTIME - GI-OR-NOGI | 2027 February 06 | Castle Rock, Colorado"
   },
   {
    "source": "arbiter",
@@ -17518,7 +17331,7 @@
    "location": "Denver, Colo., Magness Arena",
    "cost": "",
    "url": "https://denverpioneers.com/calendar.aspx?game_id=16393&sport_id=12",
-   "evidence": "University of Denver Gymnastics vs Air Force, Penn, San Jose State - Crimson Out"
+   "evidence": "University of Denver #18 Gymnastics vs Air Force, Penn, San Jose State - Crimson Out"
   },
   {
    "source": "sidearm",
@@ -19108,7 +18921,7 @@
    "location": "Denver, Colo., Magness Arena",
    "cost": "",
    "url": "https://denverpioneers.com/calendar.aspx?game_id=16397&sport_id=12",
-   "evidence": "University of Denver Gymnastics vs Ball State, Temple - Pink Meet"
+   "evidence": "University of Denver #18 Gymnastics vs Ball State, Temple - Pink Meet"
   },
   {
    "source": "sidearm",
@@ -20398,27 +20211,6 @@
    "evidence": "2027 Colorado State Championships | 2027 February 20 | Denver CO"
   },
   {
-   "source": "usaw",
-   "school_id": "usaw-co",
-   "school": "USA Wrestling 콜로라도",
-   "level": "combat",
-   "city": "Usafa",
-   "date": "2027-02-20",
-   "end_date": "",
-   "time": "",
-   "home": "USA Wrestling 콜로라도",
-   "away": "P2P - Air Force Classic",
-   "event_name": "P2P - Air Force Classic",
-   "sport": "Wrestling",
-   "team_level": "",
-   "location": "AF Academy Cadet Gym, 2169 Field House Dr, USAFA, CO 80640",
-   "cost": "",
-   "ages": "Folkstyle",
-   "entry_age": "",
-   "url": "https://usawrestlingevents.com/event/2700031402",
-   "evidence": "P2P - Air Force Classic | Folkstyle | USAFA, CO"
-  },
-  {
    "source": "sidearm",
    "school_id": "ncaa-afa",
    "school": "Air Force Academy",
@@ -20971,6 +20763,24 @@
    "end_date": "",
    "time": "11:00 AM",
    "home": "University of Denver",
+   "away": "Vanderbilt",
+   "sport": "Women's Lacrosse",
+   "team_level": "",
+   "location": "Denver, Colo., Peter Barton Lacrosse Stadium",
+   "cost": "",
+   "url": "https://denverpioneers.com/calendar.aspx?game_id=16467&sport_id=13",
+   "evidence": "University of Denver Women's Lacrosse vs Vanderbilt"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-du",
+   "school": "University of Denver",
+   "level": "university",
+   "city": "",
+   "date": "2027-02-21",
+   "end_date": "",
+   "time": "11:00 AM",
+   "home": "University of Denver",
    "away": "Florida Gulf Coast",
    "sport": "Men's Tennis",
    "team_level": "",
@@ -21049,7 +20859,7 @@
    "location": "Denver, Colo., Magness Arena",
    "cost": "",
    "url": "https://denverpioneers.com/calendar.aspx?game_id=16400&sport_id=12",
-   "evidence": "University of Denver Gymnastics vs West Virginia - Blackout, Senior Day & Alumni Reunion"
+   "evidence": "University of Denver #18 Gymnastics vs West Virginia - Blackout, Senior Day & Alumni Reunion"
   },
   {
    "source": "sidearm",
@@ -21914,6 +21724,24 @@
    "cost": "",
    "url": "https://ccucougars.com/calendar.aspx?game_id=7971&sport_id=17",
    "evidence": "Colorado Christian University Softball vs Regis"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-du",
+   "school": "University of Denver",
+   "level": "university",
+   "city": "",
+   "date": "2027-02-26",
+   "end_date": "",
+   "time": "2:00 PM",
+   "home": "University of Denver",
+   "away": "USC",
+   "sport": "Women's Lacrosse",
+   "team_level": "",
+   "location": "Denver, Colo., Peter Barton Lacrosse Stadium",
+   "cost": "",
+   "url": "https://denverpioneers.com/calendar.aspx?game_id=16468&sport_id=13",
+   "evidence": "University of Denver Women's Lacrosse vs USC"
   },
   {
    "source": "sidearm",
@@ -22981,27 +22809,6 @@
    "evidence": "University of Northern Colorado Men's Basketball vs Starch Madness"
   },
   {
-   "source": "usafencing",
-   "school_id": "usafencing-co",
-   "school": "USA Fencing",
-   "level": "combat",
-   "city": "Colorado Springs",
-   "date": "2027-03-05",
-   "end_date": "",
-   "time": "",
-   "home": "USA Fencing",
-   "away": "SN Div Qualifier - Test (National Division)",
-   "event_name": "SN Div Qualifier - Test (National Division)",
-   "sport": "Fencing",
-   "team_level": "",
-   "location": "Colorado Springs, CO",
-   "cost": "",
-   "ages": "",
-   "entry_age": "",
-   "url": "https://member.usafencing.org/details/tournaments/14061",
-   "evidence": "Mar 5, 2027 | SN Div Qualifier - Test (National Division) | Colorado Springs, CO"
-  },
-  {
    "source": "sidearm",
    "school_id": "ncaa-regis",
    "school": "Regis University",
@@ -23288,6 +23095,24 @@
    "cost": "",
    "url": "https://arbiterlive.com/Teams/Game/104141750/2571/8081485/93",
    "evidence": "Varsity Boys Baseball at Holy Family High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-mountain-range",
+   "school": "Mountain Range High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-03-06",
+   "end_date": "",
+   "time": "11:00 AM",
+   "home": "Thompson Valley High School",
+   "away": "Mountain Range High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Thompson Valley High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106238315/32438/7620845/93",
+   "evidence": "Varsity Boys Baseball at Thompson Valley High School"
   },
   {
    "source": "sidearm",
@@ -24028,7 +23853,7 @@
    "location": "Denver, Colo., Magness Arena",
    "cost": "",
    "url": "https://denverpioneers.com/calendar.aspx?game_id=16404&sport_id=12",
-   "evidence": "University of Denver Gymnastics vs Arizona State - Fan Appreciation Night, Carnival on the Concourse & Faculty/Staff Appreciation"
+   "evidence": "University of Denver #18 Gymnastics vs Arizona State - Fan Appreciation Night, Carnival on the Concourse & Faculty/Staff Appreciation"
   },
   {
    "source": "sidearm",
@@ -24695,6 +24520,24 @@
    "cost": "",
    "url": "https://uncbears.com/calendar.aspx?game_id=15131&sport_id=24",
    "evidence": "University of Northern Colorado Men's Indoor Track & Field  Day One"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-du",
+   "school": "University of Denver",
+   "level": "university",
+   "city": "",
+   "date": "2027-03-11",
+   "end_date": "",
+   "time": "1:00 PM",
+   "home": "University of Denver",
+   "away": "Michigan",
+   "sport": "Women's Lacrosse",
+   "team_level": "",
+   "location": "Denver, Colo., Peter Barton Lacrosse Stadium",
+   "cost": "",
+   "url": "https://denverpioneers.com/calendar.aspx?game_id=16470&sport_id=13",
+   "evidence": "University of Denver Women's Lacrosse vs Michigan"
   },
   {
    "source": "arbiter",
@@ -26306,6 +26149,24 @@
   },
   {
    "source": "arbiter",
+   "school_id": "arb-mountain-range",
+   "school": "Mountain Range High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2027-03-16",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Mountain Range High School",
+   "away": "Thornton High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Mountain Range High School, 12500 Huron St",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106220725/32438/7620845/93",
+   "evidence": "Varsity Boys Baseball vs. Thornton High School"
+  },
+  {
+   "source": "arbiter",
    "school_id": "arb-northglenn",
    "school": "Northglenn High School",
    "level": "high",
@@ -27112,7 +26973,7 @@
    "location": "West Valley City, Utah",
    "cost": "",
    "url": "https://denverpioneers.com/calendar.aspx?game_id=16408&sport_id=12",
-   "evidence": "University of Denver Gymnastics vs Big 12 Championship"
+   "evidence": "University of Denver #18 Gymnastics vs Big 12 Championship"
   },
   {
    "source": "arbiter",
@@ -27149,6 +27010,24 @@
    "cost": "",
    "url": "https://arbiterlive.com/Teams/Game/103962855/16506/7586698/93",
    "evidence": "Varsity Boys Baseball at Central High School - Grand Junction"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-mountain-range",
+   "school": "Mountain Range High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2027-03-20",
+   "end_date": "",
+   "time": "11:00 AM",
+   "home": "Mountain Range High School",
+   "away": "Berthoud High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Mountain Range High School, 12500 Huron St",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106220737/32438/7620845/93",
+   "evidence": "Varsity Boys Baseball vs. Berthoud High School"
   },
   {
    "source": "sidearm",
@@ -27239,6 +27118,24 @@
    "cost": "",
    "url": "https://denverpioneers.com/calendar.aspx?game_id=16420&sport_id=17",
    "evidence": "University of Denver Women's Tennis vs Pacific"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-du",
+   "school": "University of Denver",
+   "level": "university",
+   "city": "",
+   "date": "2027-03-20",
+   "end_date": "",
+   "time": "12:00 PM",
+   "home": "University of Denver",
+   "away": "Butler",
+   "sport": "Women's Lacrosse",
+   "team_level": "",
+   "location": "Denver, Colo., Peter Barton Lacrosse Stadium",
+   "cost": "",
+   "url": "https://denverpioneers.com/calendar.aspx?game_id=16472&sport_id=13",
+   "evidence": "University of Denver Women's Lacrosse vs Butler"
   },
   {
    "source": "sidearm",
@@ -28231,6 +28128,24 @@
    "evidence": "Varsity Girls Tennis vs. Erie High School"
   },
   {
+   "source": "arbiter",
+   "school_id": "arb-mountain-range",
+   "school": "Mountain Range High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2027-03-25",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Mountain Range High School",
+   "away": "Boulder High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Mountain Range High School, 12500 Huron St",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106237744/32438/7620845/93",
+   "evidence": "Varsity Boys Baseball vs. Boulder High School"
+  },
+  {
    "source": "sidearm",
    "school_id": "ncaa-cu",
    "school": "CU Boulder",
@@ -28898,6 +28813,42 @@
   },
   {
    "source": "arbiter",
+   "school_id": "arb-broomfield-hs",
+   "school": "Broomfield High School",
+   "level": "high",
+   "city": "Broomfield",
+   "date": "2027-03-29",
+   "end_date": "",
+   "time": "12:01 AM",
+   "home": "Broomfield High School",
+   "away": "Legacy High School",
+   "sport": "Golf",
+   "team_level": "Varsity Girls",
+   "location": "Broomfield High School, 1 Eagle Way",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106240631/2571/11336273/93",
+   "evidence": "Varsity Girls Golf vs. Legacy High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-horizon",
+   "school": "Horizon High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-03-29",
+   "end_date": "",
+   "time": "12:01 AM",
+   "home": "Broomfield High School",
+   "away": "Horizon High School",
+   "sport": "Golf",
+   "team_level": "Varsity Girls",
+   "location": "Broomfield High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106240631/10478/8821104/93",
+   "evidence": "Varsity Girls Golf at Broomfield High School"
+  },
+  {
+   "source": "arbiter",
    "school_id": "arb-mountain-range",
    "school": "Mountain Range High School",
    "level": "high",
@@ -28985,6 +28936,24 @@
    "cost": "",
    "url": "https://arbiterlive.com/Teams/Game/106151203/2571/11357648/93",
    "evidence": "Varsity Girls Tennis at Fort Collins High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-horizon",
+   "school": "Horizon High School",
+   "level": "high",
+   "city": "Thornton",
+   "date": "2027-03-30",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Horizon High School",
+   "away": "Rocky Mountain High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Horizon High School, 5321 E 136th Ave",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106220542/10478/7635444/93",
+   "evidence": "Varsity Boys Baseball vs. Rocky Mountain High School"
   },
   {
    "source": "arbiter",
@@ -29078,6 +29047,24 @@
   },
   {
    "source": "arbiter",
+   "school_id": "arb-legacy",
+   "school": "Legacy High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-03-30",
+   "end_date": "",
+   "time": "6:00 PM",
+   "home": "Thompson Valley High School",
+   "away": "Legacy High School",
+   "sport": "Soccer",
+   "team_level": "Varsity Girls",
+   "location": "Thompson Valley High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106238987/12619/7728816/93",
+   "evidence": "Varsity Girls Soccer at Thompson Valley High School"
+  },
+  {
+   "source": "arbiter",
    "school_id": "arb-thornton",
    "school": "Thornton High School",
    "level": "high",
@@ -29128,7 +29115,7 @@
    "location": "Denver, Colo., Magness Arena",
    "cost": "",
    "url": "https://denverpioneers.com/calendar.aspx?game_id=16409&sport_id=12",
-   "evidence": "University of Denver Gymnastics vs NCAA Regionals - Hosted by University of Denver"
+   "evidence": "University of Denver #18 Gymnastics vs NCAA Regionals - Hosted by University of Denver"
   },
   {
    "source": "arbiter",
@@ -29453,6 +29440,24 @@
    "cost": "",
    "url": "https://arbiterlive.com/Teams/Game/105341221/12619/10934299/93",
    "evidence": "Varsity Boys Volleyball vs. Niwot High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-mountain-range",
+   "school": "Mountain Range High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-04-01",
+   "end_date": "",
+   "time": "6:00 PM",
+   "home": "Brighton High School",
+   "away": "Mountain Range High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Brighton High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106240974/32438/7620845/93",
+   "evidence": "Varsity Boys Baseball at Brighton High School"
   },
   {
    "source": "arbiter",
@@ -29798,6 +29803,24 @@
   },
   {
    "source": "arbiter",
+   "school_id": "arb-mountain-range",
+   "school": "Mountain Range High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2027-04-03",
+   "end_date": "",
+   "time": "11:00 AM",
+   "home": "Mountain Range High School",
+   "away": "Pomona High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Mountain Range High School, 12500 Huron St",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106220790/32438/7620845/93",
+   "evidence": "Varsity Boys Baseball vs. Pomona High School"
+  },
+  {
+   "source": "arbiter",
    "school_id": "arb-thornton",
    "school": "Thornton High School",
    "level": "high",
@@ -29813,6 +29836,24 @@
    "cost": "",
    "url": "https://arbiterlive.com/Teams/Game/101404584/23393/8031955/93",
    "evidence": "Varsity Boys Baseball at Jefferson Junior/Senior High School"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-du",
+   "school": "University of Denver",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-03",
+   "end_date": "",
+   "time": "12:00 PM",
+   "home": "University of Denver",
+   "away": "Villanova",
+   "sport": "Women's Lacrosse",
+   "team_level": "",
+   "location": "Denver, Colo., Peter Barton Lacrosse Stadium",
+   "cost": "",
+   "url": "https://denverpioneers.com/calendar.aspx?game_id=16475&sport_id=13",
+   "evidence": "University of Denver Women's Lacrosse vs Villanova"
   },
   {
    "source": "sidearm",
@@ -30173,6 +30214,24 @@
    "cost": "",
    "url": "https://csurams.com/calendar.aspx?game_id=22134&sport_id=9",
    "evidence": "Colorado State University Women's Golf  Silverado Showdown"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-du",
+   "school": "University of Denver",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-05",
+   "end_date": "",
+   "time": "12:00 PM",
+   "home": "University of Denver",
+   "away": "UC Davis",
+   "sport": "Women's Lacrosse",
+   "team_level": "",
+   "location": "Denver, Colo., Peter Barton Lacrosse Stadium",
+   "cost": "",
+   "url": "https://denverpioneers.com/calendar.aspx?game_id=16476&sport_id=13",
+   "evidence": "University of Denver Women's Lacrosse vs UC Davis"
   },
   {
    "source": "arbiter",
@@ -30662,6 +30721,24 @@
   },
   {
    "source": "arbiter",
+   "school_id": "arb-mountain-range",
+   "school": "Mountain Range High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2027-04-08",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Mountain Range High School",
+   "away": "Westminster High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Mountain Range High School, 12500 Huron St",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106236655/32438/7620845/93",
+   "evidence": "Varsity Boys Baseball vs. Westminster High School"
+  },
+  {
+   "source": "arbiter",
    "school_id": "arb-northglenn",
    "school": "Northglenn High School",
    "level": "high",
@@ -30731,6 +30808,42 @@
    "cost": "",
    "url": "https://arbiterlive.com/Teams/Game/106055420/25530/10075798/93",
    "evidence": "Varsity Boys Volleyball at Vista PEAK"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-legacy",
+   "school": "Legacy High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-04-08",
+   "end_date": "",
+   "time": "6:00 PM",
+   "home": "Arvada West High School",
+   "away": "Legacy High School",
+   "sport": "Volleyball",
+   "team_level": "Varsity Boys",
+   "location": "Arvada West High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106227052/12619/10934299/93",
+   "evidence": "Varsity Boys Volleyball at Arvada West High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-northglenn",
+   "school": "Northglenn High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-04-08",
+   "end_date": "",
+   "time": "6:00 PM",
+   "home": "Brighton High School",
+   "away": "Northglenn High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Brighton High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106241019/16506/7586698/93",
+   "evidence": "Varsity Boys Baseball at Brighton High School"
   },
   {
    "source": "arbiter",
@@ -31240,6 +31353,24 @@
    "evidence": "Varsity Boys Baseball at Denver South High School"
   },
   {
+   "source": "arbiter",
+   "school_id": "arb-mountain-range",
+   "school": "Mountain Range High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2027-04-10",
+   "end_date": "",
+   "time": "11:00 AM",
+   "home": "Mountain Range High School",
+   "away": "Wheat Ridge High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Mountain Range High School, 12500 Huron St",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106236733/32438/7620845/93",
+   "evidence": "Varsity Boys Baseball vs. Wheat Ridge High School"
+  },
+  {
    "source": "sidearm",
    "school_id": "ncaa-ccu",
    "school": "Colorado Christian",
@@ -31727,6 +31858,42 @@
   },
   {
    "source": "arbiter",
+   "school_id": "arb-broomfield-hs",
+   "school": "Broomfield High School",
+   "level": "high",
+   "city": "Broomfield",
+   "date": "2027-04-12",
+   "end_date": "",
+   "time": "12:01 AM",
+   "home": "Broomfield High School",
+   "away": "Legacy High School",
+   "sport": "Golf",
+   "team_level": "Varsity Girls",
+   "location": "Broomfield High School, 1 Eagle Way",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106241545/2571/11336273/93",
+   "evidence": "Varsity Girls Golf vs. Legacy High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-horizon",
+   "school": "Horizon High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-04-12",
+   "end_date": "",
+   "time": "12:01 AM",
+   "home": "Broomfield High School",
+   "away": "Horizon High School",
+   "sport": "Golf",
+   "team_level": "Varsity Girls",
+   "location": "Broomfield High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106241545/10478/8821104/93",
+   "evidence": "Varsity Girls Golf at Broomfield High School"
+  },
+  {
+   "source": "arbiter",
    "school_id": "arb-standley-lake",
    "school": "Standley Lake High School",
    "level": "high",
@@ -31906,6 +32073,42 @@
    "evidence": "Varsity Girls Soccer vs. Arvada West High School"
   },
   {
+   "source": "sidearm",
+   "school_id": "ncaa-du",
+   "school": "University of Denver",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-14",
+   "end_date": "",
+   "time": "1:00 PM",
+   "home": "University of Denver",
+   "away": "Arizona State",
+   "sport": "Women's Lacrosse",
+   "team_level": "",
+   "location": "Denver, Colo., Peter Barton Lacrosse Stadium",
+   "cost": "",
+   "url": "https://denverpioneers.com/calendar.aspx?game_id=16478&sport_id=13",
+   "evidence": "University of Denver Women's Lacrosse vs Arizona State"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-holy-family",
+   "school": "Holy Family High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-04-14",
+   "end_date": "",
+   "time": "6:00 PM",
+   "home": "Thompson Valley High School",
+   "away": "Holy Family High School",
+   "sport": "Lacrosse",
+   "team_level": "Varsity Boys",
+   "location": "Thompson Valley High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106239550/10313/8147567/93",
+   "evidence": "Varsity Boys Lacrosse - Boys at Thompson Valley High School"
+  },
+  {
    "source": "arbiter",
    "school_id": "arb-mountain-range",
    "school": "Mountain Range High School",
@@ -31975,7 +32178,7 @@
    "location": "Fort Worth, Texas",
    "cost": "",
    "url": "https://denverpioneers.com/calendar.aspx?game_id=16410&sport_id=12",
-   "evidence": "University of Denver Gymnastics vs NCAA Nationals"
+   "evidence": "University of Denver #18 Gymnastics vs NCAA Nationals"
   },
   {
    "source": "sidearm",
@@ -32156,6 +32359,24 @@
    "cost": "",
    "url": "https://arbiterlive.com/Teams/Game/106154031/12619/7620834/93",
    "evidence": "Varsity Boys Baseball vs. Fort Collins High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-mountain-range",
+   "school": "Mountain Range High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2027-04-15",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Mountain Range High School",
+   "away": "Northglenn High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Mountain Range High School, 12500 Huron St",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106236869/32438/7620845/93",
+   "evidence": "Varsity Boys Baseball vs. Northglenn High School"
   },
   {
    "source": "arbiter",
@@ -32464,6 +32685,24 @@
    "evidence": "Regis University Baseball vs Colorado State University Pueblo"
   },
   {
+   "source": "arbiter",
+   "school_id": "arb-thornton",
+   "school": "Thornton High School",
+   "level": "high",
+   "city": "Thornton",
+   "date": "2027-04-16",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Thornton High School",
+   "away": "St. John Paul the Great Catholic High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Thornton High School, 9351 Washington St",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106219631/23393/8031955/93",
+   "evidence": "Varsity Boys Baseball vs. St. John Paul the Great Catholic High School"
+  },
+  {
    "source": "espn",
    "school_id": "pro-rockies",
    "school": "Colorado Rockies",
@@ -32500,6 +32739,78 @@
    "evidence": "Colorado Men's Golf vs First Two Rounds"
   },
   {
+   "source": "sidearm",
+   "school_id": "ncaa-unc",
+   "school": "Northern Colorado",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-17",
+   "end_date": "",
+   "time": "",
+   "home": "Northern Colorado",
+   "away": "Day Three",
+   "sport": "Women's Outdoor Track & Field",
+   "team_level": "",
+   "location": "Azusa, CA",
+   "cost": "",
+   "url": "https://uncbears.com/calendar.aspx?game_id=15301&sport_id=27",
+   "evidence": "University of Northern Colorado Women's Outdoor Track & Field  Day Three"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-unc",
+   "school": "Northern Colorado",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-17",
+   "end_date": "",
+   "time": "",
+   "home": "Northern Colorado",
+   "away": "CSM Osness Invite",
+   "sport": "Women's Outdoor Track & Field",
+   "team_level": "",
+   "location": "Golden, CO",
+   "cost": "",
+   "url": "https://uncbears.com/calendar.aspx?game_id=15302&sport_id=27",
+   "evidence": "University of Northern Colorado Women's Outdoor Track & Field  CSM Osness Invite"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-unc",
+   "school": "Northern Colorado",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-17",
+   "end_date": "",
+   "time": "",
+   "home": "Northern Colorado",
+   "away": "Day Three",
+   "sport": "Men's Outdoor Track & Field",
+   "team_level": "",
+   "location": "Azusa, CA",
+   "cost": "",
+   "url": "https://uncbears.com/calendar.aspx?game_id=15289&sport_id=25",
+   "evidence": "University of Northern Colorado Men's Outdoor Track & Field  Day Three"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-unc",
+   "school": "Northern Colorado",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-17",
+   "end_date": "",
+   "time": "",
+   "home": "Northern Colorado",
+   "away": "CSM Osness Invite",
+   "sport": "Men's Outdoor Track & Field",
+   "team_level": "",
+   "location": "Golden, CO",
+   "cost": "",
+   "url": "https://uncbears.com/calendar.aspx?game_id=15290&sport_id=25",
+   "evidence": "University of Northern Colorado Men's Outdoor Track & Field  CSM Osness Invite"
+  },
+  {
    "source": "smoothcomp",
    "school_id": "smoothcomp",
    "school": "Smoothcomp 대회",
@@ -32519,6 +32830,168 @@
    "entry_age": "",
    "url": "https://impactbjj.smoothcomp.com/en/event/37273",
    "evidence": "Colorado Impact BJJ 2027 | 2027 April 17 | Arvada, CO"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-afa",
+   "school": "Air Force Academy",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-17",
+   "end_date": "",
+   "time": "12:00 PM",
+   "home": "Air Force Academy",
+   "away": "Queens",
+   "sport": "Men's Lacrosse",
+   "team_level": "",
+   "location": "USAFA, CO",
+   "cost": "",
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27508&sport_id=10",
+   "evidence": "Air Force Academy Men's Lacrosse vs Queens"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-ccu",
+   "school": "Colorado Christian",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-17",
+   "end_date": "",
+   "time": "12:00 PM",
+   "home": "Colorado Christian",
+   "away": "New Mexico Highlands University",
+   "sport": "Baseball",
+   "team_level": "",
+   "location": "Lakewood, CO, All Star Park",
+   "cost": "",
+   "url": "https://ccucougars.com/calendar.aspx?game_id=8043&sport_id=1",
+   "evidence": "Colorado Christian University Baseball vs New Mexico Highlands University"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-regis",
+   "school": "Regis University",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-17",
+   "end_date": "",
+   "time": "12:00 PM",
+   "home": "Regis University",
+   "away": "Colorado State University Pueblo",
+   "sport": "Baseball",
+   "team_level": "",
+   "location": "Denver, Colo., Regis Baseball Field",
+   "cost": "",
+   "url": "https://regisrangers.com/calendar.aspx?game_id=7056&sport_id=1",
+   "evidence": "Regis University Baseball vs Colorado State University Pueblo"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-afa",
+   "school": "Air Force Academy",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-17",
+   "end_date": "",
+   "time": "1:00 PM",
+   "home": "Air Force Academy",
+   "away": "University of Nevada",
+   "sport": "Baseball",
+   "team_level": "",
+   "location": "USAFA, CO, Erdle Field - Baseball",
+   "cost": "",
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27474&sport_id=1",
+   "evidence": "Air Force Academy Baseball vs University of Nevada"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-cu",
+   "school": "CU Boulder",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-17",
+   "end_date": "",
+   "time": "1:00 PM",
+   "home": "CU Boulder",
+   "away": "Texas Tech",
+   "sport": "Tennis",
+   "team_level": "",
+   "location": "Boulder, Colo., Meadows Club",
+   "cost": "",
+   "url": "https://cubuffs.com/calendar.aspx?game_id=18219&sport_id=10",
+   "evidence": "Colorado Tennis vs Texas Tech"
+  },
+  {
+   "source": "espn",
+   "school_id": "pro-rockies",
+   "school": "Colorado Rockies",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-04-17",
+   "end_date": "",
+   "time": "1:10 PM",
+   "home": "Colorado Rockies",
+   "away": "New York Mets",
+   "sport": "Baseball",
+   "team_level": "MLB",
+   "location": "Coors Field",
+   "cost": "",
+   "url": "https://www.espn.com/mlb/game/_/gameId/401894072/mets-rockies",
+   "evidence": "New York Mets at Colorado Rockies"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-ccu",
+   "school": "Colorado Christian",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-17",
+   "end_date": "",
+   "time": "3:00 PM",
+   "home": "Colorado Christian",
+   "away": "New Mexico Highlands University",
+   "sport": "Baseball",
+   "team_level": "",
+   "location": "Lakewood, CO, All Star Park",
+   "cost": "",
+   "url": "https://ccucougars.com/calendar.aspx?game_id=8044&sport_id=1",
+   "evidence": "Colorado Christian University Baseball vs New Mexico Highlands University"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-regis",
+   "school": "Regis University",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-17",
+   "end_date": "",
+   "time": "3:00 PM",
+   "home": "Regis University",
+   "away": "Colorado State University Pueblo",
+   "sport": "Baseball",
+   "team_level": "",
+   "location": "Denver, Colo., Regis Baseball Field",
+   "cost": "",
+   "url": "https://regisrangers.com/calendar.aspx?game_id=7057&sport_id=1",
+   "evidence": "Regis University Baseball vs Colorado State University Pueblo"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-cu",
+   "school": "CU Boulder",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-17",
+   "end_date": "",
+   "time": "8:00 AM",
+   "home": "CU Boulder",
+   "away": "Third Round",
+   "sport": "Men's Golf",
+   "team_level": "",
+   "location": "Phoenix, Ariz.",
+   "cost": "",
+   "url": "https://cubuffs.com/calendar.aspx?game_id=18120&sport_id=7",
+   "evidence": "Colorado Men's Golf vs Third Round"
   },
   {
    "source": "ibjjf",
