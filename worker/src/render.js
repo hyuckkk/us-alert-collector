@@ -150,18 +150,84 @@ export function richFull(body, itemKey, st, calUrl) {
   const cal = calUrl && st && st.state === "ACKNOWLEDGED" ? `  <tg-button type="url" url="${q(calUrl)}">일정 추가</tg-button>` : "";
   return body.split(`<p>${RICH_CAL}</p>`).join(cal ? `<p>${cal.trim()}</p>` : "").split(RICH_CAL).join(cal) + `<p>${richAct(itemKey, st)}</p>`;
 }
-// 구글 캘린더 새 일정 화면(종일, 덴버 시각). 날짜가 없으면 null
+// 구글 캘린더 새 일정 화면. 날짜가 없으면 null.
+// 2026-12-19 사용자 "Q1(시각까지 넣어 줘)": 하루짜리이고 시각 글이 한 구간으로 확실히 읽히면 행사 현지 시각(event_tz, 없으면 덴버)을
+// UTC(Z)로 바꿔 넣는다 → 누른 사람 폰 시간대로 맞게 보인다(한국 알림과 같은 방식, ctz 무시하는 안드로이드 앱 대비).
+// 여러 날 행사·시각이 여러 개("또는", "평일 …, 주말 …")·"미확인" 등은 예전처럼 종일, 시각 글은 메모에.
+const TIME_TZ = "America/Denver";
+function tzOk(tz) { try { new Intl.DateTimeFormat("en-US", { timeZone: tz }); return true; } catch { return false; } }
+function tzOffsetMs(ms, tz) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit" })
+    .formatToParts(new Date(ms)).map((x) => [x.type, x.value]));
+  return Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute, +p.second) - ms;
+}
+// 현지 y-m-d 0시 + min분 → UTC ms (서머타임 경계도 두 번 맞춤)
+export function zonedMs(ymd, min, tz) {
+  const [y, mo, d] = ymd.split("-").map(Number);
+  const guess = Date.UTC(y, mo - 1, d, 0, min);
+  let ms = guess - tzOffsetMs(guess, tz);
+  ms = guess - tzOffsetMs(ms, tz);
+  return ms;
+}
+// 시각 글 → { s, e }(그날 0시부터 분, e 는 없으면 null). 확실하지 않으면 null.
+export function parseTimeRange(t) {
+  let x = String(t || "").trim();
+  if (!x) return null;
+  x = x.replace(/\s*[(（][^()（）]*[)）]\s*$/, "").trim();          // 끝 괄호 하나(도어·세션 설명)는 버림
+  x = x.replace(/\b([ap])\.\s?m\.?/gi, "$1m").replace(/\bnoon\b/gi, "12:00 pm").replace(/\bmidnight\b/gi, "12:00 am");
+  const KO = "(오전|오후|아침|낮|저녁|밤)?";
+  const tok = `${KO}\\s*(\\d{1,2})(?::(\\d{2})|\\s*시\\s*반|\\s*시(?:\\s*(\\d{1,2})\\s*분)?)?\\s*(am|pm)?`;
+  const m = new RegExp(`^${tok}(?:\\s*(?:[-–—~～]|to)\\s*${tok})?$`, "i").exec(x);
+  if (!m) return null;
+  const one = (ko, h, mm, km, ap, raw) => {
+    if (h == null) return null;
+    let hh = +h, mi = mm != null ? +mm : km != null ? +km : /시\s*반/.test(raw || "") ? 30 : 0;
+    if (hh > 24 || mi > 59) return null;
+    return { hh, mi, ko: ko || null, ap: ap ? ap.toLowerCase() : null, colon: mm != null, si: /시/.test(raw || "") };
+  };
+  const raw1 = x.split(/\s*(?:[-–—~～]|to)\s*/i)[0];
+  const a = one(m[1], m[2], m[3], m[4], m[5], raw1);
+  const b = m[7] != null ? one(m[6], m[7], m[8], m[9], m[10], x.slice(raw1.length)) : null;
+  const to24 = (v, ko, ap) => {
+    let h = v.hh;
+    if (ap) { if (h > 12) return null; h = ap === "pm" ? (h % 12) + 12 : h % 12; }
+    else if (ko) { if (ko === "오전" || ko === "아침") h = h === 12 ? 0 : h; else if (ko === "낮") h = h < 6 ? h + 12 : h; else h = h < 12 ? h + 12 : h; }
+    else if (!v.colon && !v.si) return null;                          // "10" 처럼 오전·오후 모를 맨숫자
+    else if (v.si && h <= 12) return null;                            // "10시" 오전·오후 없음
+    return h * 60 + v.mi;
+  };
+  if (!b) { const s = to24(a, a.ko, a.ap); return s == null ? null : { s, e: null }; }
+  // 오전·오후 표시는 앞뒤로 물려받는다: 한국어는 앞 → 뒤, 영어 am/pm 은 뒤 → 앞
+  let s = to24(a, a.ko, a.ap || (!a.ko ? b.ap : null));
+  let e = to24(b, b.ko || (!b.ap ? a.ko : null), b.ap || (!b.ko && !a.ko ? a.ap : null));
+  if (s == null || e == null) return null;
+  if (!a.ap && !a.ko && b.ap === "pm" && s > e) s -= 12 * 60;        // "11–1 pm" → 11am
+  if (e <= s && !b.ap && !b.ko && s < 12 * 60 && e + 720 > s) e += 720;   // "오전 11시–1시" → 오후 1시
+  if (e <= s) e += 24 * 60;                                          // 밤을 넘기는 행사
+  if (e - s > 16 * 60 || s < 0) return null;
+  return { s, e };
+}
 export function gcalUrl(d) {
   if (!d || !/^\d{4}-\d{2}-\d{2}/.test(d.start_date || "")) return null;
   const ymd = (s) => s.slice(0, 10).replace(/-/g, "");
+  const sd = d.start_date.slice(0, 10);
   const endD = new Date(Date.parse((d.end_date && d.end_date >= d.start_date ? d.end_date : d.start_date).slice(0, 10) + "T00:00:00Z") + 86400000).toISOString();
+  const tz = d.event_tz && tzOk(d.event_tz) ? d.event_tz : TIME_TZ;
+  const oneDay = !d.end_date || d.end_date.slice(0, 10) === sd;
+  const tr = oneDay ? parseTimeRange(d.time_text) : null;
+  let dates = `${ymd(sd)}/${ymd(endD)}`;
+  if (tr) {
+    const z = (ms) => new Date(ms).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+    const s = zonedMs(sd, tr.s, tz), e = tr.e != null ? zonedMs(sd, tr.e, tz) : s + 2 * 3600000;
+    dates = `${z(s)}/${z(e)}`;
+  }
   const u = new URL("https://calendar.google.com/calendar/render");
   u.searchParams.set("action", "TEMPLATE");
   u.searchParams.set("text", d.title_ko || d.title || "일정");
-  u.searchParams.set("dates", `${ymd(d.start_date)}/${ymd(endD)}`);
+  u.searchParams.set("dates", dates);
   if (d.location) u.searchParams.set("location", [d.location, d.city].filter(Boolean).join(", "));
-  u.searchParams.set("details", [d.time_text, d.url].filter(Boolean).join("\n"));
-  u.searchParams.set("ctz", "America/Denver");
+  u.searchParams.set("details", [d.time_text ? `시각(현지): ${d.time_text}${tr && tr.e == null ? " · 끝 시각 미정이라 2시간으로 넣음" : ""}` : "", d.url].filter(Boolean).join("\n"));
+  u.searchParams.set("ctz", tz);
   return u.toString();
 }
 
