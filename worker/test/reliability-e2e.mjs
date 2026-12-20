@@ -17,6 +17,8 @@ const ev = (key, over = {}) => ({
 const E = await startEnv({ tgPort: 9993, wPort: 8803, vars: { DELIVERY_MODE: "all", FAMILY_AVAILABLE_FROM: "2026-01-01" } });
 const { admin, hook, msg, since, sql } = E;
 const sends = (n, re) => since(n).filter((c) => c.method === "sendMessage" && !c.failed && (!re || re.test(c.payload.text)));
+// 요약 시험은 kids 봇 발송만 본다: 덴버 토요일 9시 이후에는 /admin/digest 가 family 봇으로 주간 경기 달력 안내도 보낸다(sportsWeekly)
+const kidsSends = (n) => sends(n).filter((c) => c.token === "tKIDS");
 const outbox = (key) => sql(`SELECT chat_id, version, status, attempts, resend, reason FROM outbox WHERE event_key = '${key}' ORDER BY id`);
 const due = (key) => sql(`UPDATE outbox SET next_attempt_at = '2000-01-01T00:00:00Z' WHERE event_key = '${key}'`);
 
@@ -150,9 +152,9 @@ try {
     const n = E.calls.length;
     const r = await admin("/admin/digest", { force: true });
     assert.deepEqual([r.items, r.messages, r.held || 0], [23, 23, 0], JSON.stringify(r));
-    const keys = sends(n).map((c) => /행사 (d\d+)/.exec(c.payload.text)[1]);
+    const keys = kidsSends(n).map((c) => /행사 (d\d+)/.exec(c.payload.text)[1]);
     assert.equal(new Set(keys).size, 23);
-    assert.ok(sends(n).every((c) => c.payload.reply_markup && !/https?:/.test(c.payload.text.replace(/<a href="[^"]*">/g, ""))));
+    assert.ok(kidsSends(n).every((c) => c.payload.reply_markup && !/https?:/.test(c.payload.text.replace(/<a href="[^"]*">/g, ""))));
   });
 
   await step("7 아주 긴 행사 30건: 한 통 4,096자 이하, 버튼은 그 행사에 연결, 한 번에 못 보낸 것은 다음 실행에서 이어 보내 모두 발송", async () => {
@@ -166,7 +168,7 @@ try {
     sql("UPDATE outbox SET next_attempt_at = '2000-01-01T00:00:00Z' WHERE event_key LIKE 'L%' AND status = 'failed'");
     r = await admin("/admin/digest", {});
     assert.equal(r.items, 5, JSON.stringify(r));
-    for (const c of sends(n)) {
+    for (const c of kidsSends(n)) {
       assert.ok(c.payload.text.length <= 4096);
       const key = c.payload.reply_markup.inline_keyboard[0][0].callback_data.split(":")[1];
       assert.ok(c.payload.text.includes(`/${key}">행사 ${key} `), "제목 링크가 다른 행사");

@@ -1,6 +1,7 @@
 """10차 전체 검색 시험에서 확인된 결함의 재현 테스트(무료, 실제 공식 원문·실패 사례 기반). 수정 전 실패, 수정 후 통과."""
 import json
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
+from email.utils import format_datetime
 from types import SimpleNamespace
 
 import ai
@@ -192,8 +193,10 @@ def test_13_json_api_reads_following_pages():
 
 def test_14_entities_decoded_and_old_news_posts_skipped():
     assert fetch.clean_text("Air &#038; Space &#8211; Bingo&nbsp;Night") == "Air & Space – Bingo Night"
+    # 최근 글은 실행 날짜 기준 10일 전(고정 날짜면 max_age_days 60일이 지나 시험이 저절로 깨짐)
+    recent = format_datetime(datetime.now(timezone.utc) - timedelta(days=10), usegmt=True)
     rss = ("<rss><channel>"
-           "<item><title>Timed entry reservations open Nov 1</title><link>https://nps.gov/a</link><pubDate>" + "Mon, 19 Oct 2026 10:00:00 GMT" + "</pubDate></item>"
+           "<item><title>Timed entry reservations open Nov 1</title><link>https://nps.gov/a</link><pubDate>" + recent + "</pubDate></item>"
            "<item><title>Timed entry 2019 pilot</title><link>https://nps.gov/b</link><pubDate>Mon, 07 Oct 2019 10:00:00 GMT</pubDate></item>"
            "</channel></rss>")
 
