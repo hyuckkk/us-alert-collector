@@ -439,6 +439,8 @@ class Run:
                         if err == "HTTP 403 (aside-cap)" or (err == "HTTP 403" and not aside_enabled() and self._mac_extracts()):
                             no_detail[i] = "not-attempted: detail-blocked HTTP 403 (맥북 Aside 대기)"
         self.m["detail_missing"] = len(no_detail)
+        # 상세 페이지를 못 읽어 AI 로 보내지 않은 항목(다시 대기). AI 실패와 구분해 판정기 실패로 세지 않는다(2026-12-21)
+        self.m["detail_failed"] = sum(1 for v in no_detail.values() if not v.startswith("not-attempted: "))
         if todo:
             if not ready:
                 # 처리하지 않은 항목은 임대만 풀고 대기열에 그대로 둔다(시도 횟수도 늘리지 않음)

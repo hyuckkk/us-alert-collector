@@ -342,3 +342,17 @@ def test_mac_discover_mostly_failed_does_not_mark_done(tmp_path, monkeypatch):
     monkeypatch.setattr(api, "discover_done", lambda date, summary: done.append(date), raising=False)
     out = rec_runner.discover_mac(cfg, api, ai.CodexClient(cfg["recommend_codex"]), "2026-12-07", tmp_path / "s")
     assert not out["done"] and not done, "실패한 날은 GitHub 이 Claude 로 대신 돌게 표시하지 않아야 함"
+
+
+@pytest.mark.parametrize("ai_failed,detail_failed,rc", [(2, 2, 0), (3, 2, 1), (2, 0, 1)])
+def test_runner_does_not_fail_when_only_unreadable_details_remain(monkeypatch, ai_failed, detail_failed, rc):
+    """상세 페이지를 못 읽은 항목만 남은 회차는 Codex 실패가 아니다(2026-12-21 맥북 점검: 같은 2건으로 종료코드 1 반복)."""
+    import rec_runner
+    api = SimpleNamespace(dry_run=False, queue_take_rec=lambda *a, **k: [])
+    monkeypatch.setattr(rec_runner.WorkerAPI, "rec_runner_from_env", staticmethod(lambda: api))
+    monkeypatch.setattr(ai, "CodexClient", lambda *a, **k: SimpleNamespace(close=lambda: None))
+    metrics = {"ai_items": 0, "ai_failed": ai_failed, "ai_deferred": 0, "events_out": 0, "outbox": 0, "rec_push": 0,
+               "rec_interest": 0, "rec_none": 0, "detail_missing": detail_failed, "detail_failed": detail_failed}
+    monkeypatch.setattr(rec_runner, "extract_queued", lambda *a, **k: {"stages": {"ai": {"ok": True, "taken": 2}, "enqueue": {"ok": True}},
+                                                                       "metrics": dict(metrics), "alerts": []})
+    assert rec_runner.main(["--no-discover"]) == rc

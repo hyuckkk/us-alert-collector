@@ -52,7 +52,7 @@ def extract_queued(cfg: dict, api: WorkerAPI, client, limit: int) -> dict:
     r.models = mac_models(r.models)
     r.stage("ai", r.process_queue)
     r.stage("enqueue", r.enqueue_events)
-    keep = ("ai_items", "ai_failed", "ai_deferred", "events_out", "outbox", "rec_push", "rec_interest", "rec_none", "detail_missing")
+    keep = ("ai_items", "ai_failed", "ai_deferred", "events_out", "outbox", "rec_push", "rec_interest", "rec_none", "detail_missing", "detail_failed")
     return {"stages": {k: {kk: vv for kk, vv in v.items() if kk in ("ok", "taken", "events", "error", "seconds")} for k, v in r.stages.items()},
             "metrics": {k: r.m.get(k, 0) for k in keep}, "alerts": r.alerts[-5:]}
 
@@ -149,7 +149,8 @@ def main(argv=None) -> int:
         finally:
             client.close()
         q = report["queued"]
-        failed = failed or (q["metrics"]["ai_failed"] > 0 and q["metrics"]["ai_items"] == 0)
+        # 상세를 못 읽은 항목만 남아 실패한 것은 Codex 실패가 아니다(그 항목은 대기열에서 시도 횟수를 쓰다 보류로 빠짐)
+        failed = failed or (q["metrics"]["ai_failed"] - q["metrics"].get("detail_failed", 0) > 0 and q["metrics"]["ai_items"] == 0)
     if a.discover:
         client = ai.CodexClient(cfg["recommend_codex"])
         try:
