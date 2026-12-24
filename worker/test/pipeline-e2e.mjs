@@ -6,7 +6,8 @@ const FRIEND = "222";
 // 고정 날짜는 시간이 지나면 '지난 행사(expired)'가 되어 실패한다 → 오늘 기준 상대 날짜(UTC, YYYY-MM-DD)
 const daysFromNow = (n) => new Date(Date.now() + n * 86400000).toISOString().slice(0, 10);
 const SOON = daysFromNow(10);
-const koDate = (iso) => { const d = new Date(iso + "T00:00:00Z"); return `${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일(${"일월화수목금토"[d.getUTCDay()]})`; };
+// render.js krDate 와 같은 규칙: 올해가 아니면 연도를 붙인다(연말에 SOON 이 다음 해로 넘어가도 맞게)
+const koDate = (iso) => { const d = new Date(iso + "T00:00:00Z"); const y = d.getUTCFullYear() !== new Date().getUTCFullYear() ? `${d.getUTCFullYear()}년 ` : ""; return `${y}${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일(${"일월화수목금토"[d.getUTCDay()]})`; };
 // SOON: 소유자 참가 가능일(FAMILY_AVAILABLE_FROM) 전, 지인에게는 즉시 알림 대상
 const { step, failed } = stepper();
 
