@@ -1,0 +1,93 @@
+{
+ "schema": "us-alert-inbox/1",
+ "run": {
+  "started_at": "2026-12-25T20:47:16Z",
+  "finished_at": "2026-12-25T21:13:01Z",
+  "origin": "aside",
+  "pages_read": 15,
+  "pages_failed": 0,
+  "notes": ""
+ },
+ "events": [
+  {
+   "title": "Public Noon Tour - NSF NCAR Mesa Lab",
+   "url": "https://scied.ucar.edu/index%2Ephp/events",
+   "start_date": "2027-03-17",
+   "end_date": null,
+   "time": "12:00 – 1:00pm",
+   "location": "NCAR Mesa Laboratory, 1850 Table Mesa Dr, Boulder, CO 80305, USA",
+   "cost": "free",
+   "age": "Kids are welcome, but the content is best for students above 6th grade.",
+   "description": "Wednesday, March 17, 2027",
+   "evidence": "Wednesday, March 17, 2027·12:00 – 1:00pm, Public Noon Tour - NSF NCAR Mesa Lab, Location: NCAR Mesa Laboratory, 1850 Table Mesa Dr, Boulder, CO 80305, USA. No reservations are necessary, and the tour is free.",
+   "source_url": "https://scied.ucar.edu/index%2Ephp/events",
+   "found_at": "2026-12-25T20:47:16Z",
+   "verified": true,
+   "recommend": "interest"
+  },
+  {
+   "title": "Public Noon Tour - NSF NCAR Mesa Lab",
+   "url": "https://scied.ucar.edu/index%2Ephp/events",
+   "start_date": "2027-03-19",
+   "end_date": null,
+   "time": "12:00 – 1:00pm",
+   "location": "NCAR Mesa Laboratory, 1850 Table Mesa Dr, Boulder, CO 80305, USA",
+   "cost": "free",
+   "age": "Kids are welcome, but the content is best for students above 6th grade.",
+   "description": "Friday, March 19, 2027",
+   "evidence": "Friday, March 19, 2027·12:00 – 1:00pm, Public Noon Tour - NSF NCAR Mesa Lab, Location: NCAR Mesa Laboratory, 1850 Table Mesa Dr, Boulder, CO 80305, USA. No reservations are necessary, and the tour is free.",
+   "source_url": "https://scied.ucar.edu/index%2Ephp/events",
+   "found_at": "2026-12-25T20:47:16Z",
+   "verified": true,
+   "recommend": "interest"
+  },
+  {
+   "title": "Horse-Powered Reading with Spurs Academy",
+   "url": "https://events.anythinklibraries.org/event/18251177",
+   "start_date": "2027-03-20",
+   "end_date": "2027-03-20",
+   "time": "2:00pm - 3:00pm",
+   "location": "Anythink Thornton Community Center",
+   "cost": null,
+   "age": "Children Tweens",
+   "description": "Saturday, March 20: 2:00pm - 3:00pm",
+   "evidence": "Horse-Powered Reading with Spurs Academy - Lectura con caballos de fuerza con Spurs AcademySaturday, March 20: 2:00pm - 3:00pm Anythink Thornton Community CenterAge group: Children Tweens event type: Animals, Early Literacy, OutdoorCombine real horses with reading at the library and you get Horse-Powered Reading! Join an expert from Spurs Academy to interact with horses and practice your reading skills. RegisterRegistration opens on Saturday, March 6 2027 at 12:00pm",
+   "source_url": "https://events.anythinklibraries.org/event/18251177",
+   "found_at": "2026-12-25T20:47:16Z",
+   "verified": true,
+   "recommend": "interest"
+  },
+  {
+   "title": "Public Noon Tour - NSF NCAR Mesa Lab",
+   "url": "https://scied.ucar.edu/index%2Ephp/events",
+   "start_date": "2027-03-24",
+   "end_date": null,
+   "time": "12:00 – 1:00pm",
+   "location": "NCAR Mesa Laboratory, 1850 Table Mesa Dr, Boulder, CO 80305, USA",
+   "cost": "free",
+   "age": "Kids are welcome, but the content is best for students above 6th grade.",
+   "description": "Wednesday, March 24, 2027",
+   "evidence": "Wednesday, March 24, 2027·12:00 – 1:00pm, Public Noon Tour - NSF NCAR Mesa Lab, Location: NCAR Mesa Laboratory, 1850 Table Mesa Dr, Boulder, CO 80305, USA. No reservations are necessary, and the tour is free.",
+   "source_url": "https://scied.ucar.edu/index%2Ephp/events",
+   "found_at": "2026-12-25T20:47:16Z",
+   "verified": true,
+   "recommend": "interest"
+  },
+  {
+   "title": "Public Noon Tour - NSF NCAR Mesa Lab",
+   "url": "https://scied.ucar.edu/index%2Ephp/events",
+   "start_date": "2027-03-26",
+   "end_date": null,
+   "time": "12:00 – 1:00pm",
+   "location": "NCAR Mesa Laboratory, 1850 Table Mesa Dr, Boulder, CO 80305, USA",
+   "cost": "free",
+   "age": "Kids are welcome, but the content is best for students above 6th grade.",
+   "description": "Friday, March 26, 2027",
+   "evidence": "Friday, March 26, 2027·12:00 – 1:00pm, Public Noon Tour - NSF NCAR Mesa Lab, Location: NCAR Mesa Laboratory, 1850 Table Mesa Dr, Boulder, CO 80305, USA. No reservations are necessary, and the tour is free.",
+   "source_url": "https://scied.ucar.edu/index%2Ephp/events",
+   "found_at": "2026-12-25T20:47:16Z",
+   "verified": true,
+   "recommend": "interest"
+  }
+ ]
+}
