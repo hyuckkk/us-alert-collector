@@ -1,6 +1,6 @@
 {
  "schema": "school-sports-feed/1",
- "updated": "2026-12-26T21:16:35Z",
+ "updated": "2026-12-27T21:40:24Z",
  "sources_read": [
   "arb-broomfield-hs",
   "arb-century-ms-arb",
@@ -33,9 +33,7 @@
   "ncaa-mines",
   "ncaa-regis",
   "ncaa-unc",
-  "nwss-rodeo",
   "outlaws",
-  "owlz",
   "pro-avalanche",
   "pro-broncos",
   "pro-mammoth",
@@ -63,42 +61,49 @@
    "ids": [
     "silver-hills-ms"
    ],
-   "error": "Cloudflare blocked: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
+   "error": "Cloudflare 차단: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
   },
   {
    "ids": [
     "westlake-ms"
    ],
-   "error": "Cloudflare blocked: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
+   "error": "Cloudflare 차단: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
   },
   {
    "ids": [
     "northglenn-ms"
    ],
-   "error": "Sorry, you have been blocked; You are unable to access finalsitecdn.com"
+   "error": "Cloudflare: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
   },
   {
    "ids": [
     "stem-lab"
    ],
-   "error": "Sorry, you have been blocked; You are unable to access finalsitecdn.com"
+   "error": "Cloudflare: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
   },
   {
    "ids": [
     "shadow-ridge-ms"
    ],
-   "error": "Cloudflare 차단 화면: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
+   "error": "Cloudflare 차단: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
+  },
+  {
+   "ids": [
+    "owlz",
+    "nwss-rodeo"
+   ],
+   "error": "답 JSON 아님: {\"schools\":[{\"id\":\"owlz\",\"opened\":false,\"error\":\"Site in Maintenance Mode, please contact Support.\",\"games\":[]},{\"id\":\"nwss-rodeo\",\"opened\":true,\"error\":\"\",\"games\":[{\"home_away\":\"Neutral\",\""
   }
  ],
  "count": {
   "elementary": 54,
   "middle": 16,
   "high": 646,
-  "university": 973,
+  "university": 975,
   "minor": 20,
   "pro": 77,
   "event": 13,
-  "combat": 39
+  "combat": 40
  },
  "games": [
   {
@@ -291,8 +296,8 @@
    "end_date": "",
    "time": "",
    "home": "USA Fencing",
-   "away": "Hangover Open Walk N' Roll Tournament begins in 6 days.",
-   "event_name": "Hangover Open Walk N' Roll Tournament begins in 6 days.",
+   "away": "Hangover Open Walk N' Roll Tournament begins in 5 days.",
+   "event_name": "Hangover Open Walk N' Roll Tournament begins in 5 days.",
    "sport": "Fencing",
    "team_level": "",
    "location": "Denver, CO",
@@ -300,7 +305,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://member.usafencing.org/details/tournaments/14100",
-   "evidence": "Jan 1, 2027 | Hangover Open Walk N' Roll Tournament begins in 6 days. | Denver, CO"
+   "evidence": "Jan 1, 2027 | Hangover Open Walk N' Roll Tournament begins in 5 days. | Denver, CO"
   },
   {
    "source": "espn",
@@ -2770,12 +2775,12 @@
    "time": "5:00 PM",
    "home": "Air Force Academy",
    "away": "Colorado Mesa University",
-   "sport": "Men's Swimming and Diving",
+   "sport": "Women's Swimming and Diving",
    "team_level": "",
    "location": "USAFA, CO, Cadet Natatorium",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27234&sport_id=12",
-   "evidence": "Air Force Academy Men's Swimming and Diving vs Colorado Mesa University"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27197&sport_id=20",
+   "evidence": "Air Force Academy Women's Swimming and Diving vs Colorado Mesa University"
   },
   {
    "source": "sidearm",
@@ -2788,12 +2793,12 @@
    "time": "5:00 PM",
    "home": "Air Force Academy",
    "away": "Colorado Mesa University",
-   "sport": "Women's Swimming and Diving",
+   "sport": "Men's Swimming and Diving",
    "team_level": "",
    "location": "USAFA, CO, Cadet Natatorium",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27197&sport_id=20",
-   "evidence": "Air Force Academy Women's Swimming and Diving vs Colorado Mesa University"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27234&sport_id=12",
+   "evidence": "Air Force Academy Men's Swimming and Diving vs Colorado Mesa University"
   },
   {
    "source": "arbiter",
@@ -3426,13 +3431,13 @@
    "end_date": "",
    "time": "11:00 AM",
    "home": "Air Force Academy",
-   "away": "Seattle University",
+   "away": "Colorado School of Mines",
    "sport": "Women's Swimming and Diving",
    "team_level": "",
    "location": "USAFA, CO, Cadet Natatorium",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27202&sport_id=20",
-   "evidence": "Air Force Academy Women's Swimming and Diving vs Seattle University"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27201&sport_id=20",
+   "evidence": "Air Force Academy Women's Swimming and Diving vs Colorado School of Mines"
   },
   {
    "source": "sidearm",
@@ -3498,13 +3503,13 @@
    "end_date": "",
    "time": "11:00 AM",
    "home": "Air Force Academy",
-   "away": "Colorado Mesa University",
-   "sport": "Men's Swimming and Diving",
+   "away": "Seattle University",
+   "sport": "Women's Swimming and Diving",
    "team_level": "",
    "location": "USAFA, CO, Cadet Natatorium",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27237&sport_id=12",
-   "evidence": "Air Force Academy Men's Swimming and Diving vs Colorado Mesa University"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27202&sport_id=20",
+   "evidence": "Air Force Academy Women's Swimming and Diving vs Seattle University"
   },
   {
    "source": "sidearm",
@@ -3516,13 +3521,13 @@
    "end_date": "",
    "time": "11:00 AM",
    "home": "Air Force Academy",
-   "away": "Colorado School of Mines",
-   "sport": "Women's Swimming and Diving",
+   "away": "Colorado Mesa University",
+   "sport": "Men's Swimming and Diving",
    "team_level": "",
    "location": "USAFA, CO, Cadet Natatorium",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27201&sport_id=20",
-   "evidence": "Air Force Academy Women's Swimming and Diving vs Colorado School of Mines"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27237&sport_id=12",
+   "evidence": "Air Force Academy Men's Swimming and Diving vs Colorado Mesa University"
   },
   {
    "source": "gofan",
@@ -11757,13 +11762,13 @@
    "end_date": "",
    "time": "",
    "home": "Air Force Academy",
-   "away": "Schiller Duals (@Northwestern)",
-   "sport": "Fencing",
+   "away": "UT Arlington",
+   "sport": "Women's Tennis",
    "team_level": "",
-   "location": "Evanston, IL",
+   "location": "Norman, Okla.",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27136&sport_id=3",
-   "evidence": "Air Force Academy Fencing vs Schiller Duals (@Northwestern)"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27104&sport_id=21",
+   "evidence": "Air Force Academy Women's Tennis vs UT Arlington"
   },
   {
    "source": "sidearm",
@@ -11775,13 +11780,13 @@
    "end_date": "",
    "time": "",
    "home": "Air Force Academy",
-   "away": "UT Arlington",
-   "sport": "Women's Tennis",
+   "away": "Schiller Duals (@Northwestern)",
+   "sport": "Fencing",
    "team_level": "",
-   "location": "Norman, Okla.",
+   "location": "Evanston, IL",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27104&sport_id=21",
-   "evidence": "Air Force Academy Women's Tennis vs UT Arlington"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27136&sport_id=3",
+   "evidence": "Air Force Academy Fencing vs Schiller Duals (@Northwestern)"
   },
   {
    "source": "sidearm",
@@ -12049,12 +12054,12 @@
    "time": "12:00 PM",
    "home": "Air Force Academy",
    "away": "Colorado Sprint Championships",
-   "sport": "Men's Swimming and Diving",
+   "sport": "Women's Swimming and Diving",
    "team_level": "",
    "location": "USAFA, CO, Cadet Natatorium",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27245&sport_id=12",
-   "evidence": "Air Force Academy Men's Swimming and Diving vs Colorado Sprint Championships"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27209&sport_id=20",
+   "evidence": "Air Force Academy Women's Swimming and Diving vs Colorado Sprint Championships"
   },
   {
    "source": "sidearm",
@@ -12067,12 +12072,12 @@
    "time": "12:00 PM",
    "home": "Air Force Academy",
    "away": "Colorado Sprint Championships",
-   "sport": "Women's Swimming and Diving",
+   "sport": "Men's Swimming and Diving",
    "team_level": "",
    "location": "USAFA, CO, Cadet Natatorium",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27209&sport_id=20",
-   "evidence": "Air Force Academy Women's Swimming and Diving vs Colorado Sprint Championships"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27245&sport_id=12",
+   "evidence": "Air Force Academy Men's Swimming and Diving vs Colorado Sprint Championships"
   },
   {
    "source": "sidearm",
@@ -14088,13 +14093,13 @@
    "end_date": "",
    "time": "",
    "home": "Air Force Academy",
-   "away": "Bellarmine",
+   "away": "Presbyterian College",
    "sport": "Wrestling",
    "team_level": "",
    "location": "Buies Creek, NC",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27310&sport_id=23",
-   "evidence": "Air Force Academy Wrestling vs Bellarmine"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27322&sport_id=23",
+   "evidence": "Air Force Academy Wrestling vs Presbyterian College"
   },
   {
    "source": "sidearm",
@@ -14106,13 +14111,13 @@
    "end_date": "",
    "time": "",
    "home": "Air Force Academy",
-   "away": "Presbyterian College",
+   "away": "Bellarmine",
    "sport": "Wrestling",
    "team_level": "",
    "location": "Buies Creek, NC",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27322&sport_id=23",
-   "evidence": "Air Force Academy Wrestling vs Presbyterian College"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27310&sport_id=23",
+   "evidence": "Air Force Academy Wrestling vs Bellarmine"
   },
   {
    "source": "sidearm",
@@ -15576,6 +15581,27 @@
    "evidence": "Colorado School of Mines Club Ski Team vs Slalom - Buckley"
   },
   {
+   "source": "smoothcomp",
+   "school_id": "smoothcomp",
+   "school": "Smoothcomp 대회",
+   "level": "combat",
+   "city": "Dumont",
+   "date": "2027-02-07",
+   "end_date": "",
+   "time": "",
+   "home": "Smoothcomp 대회",
+   "away": "'27 Winter Classic",
+   "event_name": "'27 Winter Classic",
+   "sport": "Jiu-Jitsu",
+   "team_level": "",
+   "location": "Dumont, CO 80436",
+   "cost": "",
+   "ages": "",
+   "entry_age": "",
+   "url": "https://smoothcomp.com/en/event/37479",
+   "evidence": "'27 Winter Classic | 2027 February 07 | Dumont, CO 80436"
+  },
+  {
    "source": "usaw",
    "school_id": "usaw-co",
    "school": "USA Wrestling 콜로라도",
@@ -15642,13 +15668,13 @@
    "end_date": "",
    "time": "11:30 AM",
    "home": "Regis University",
-   "away": "Cal State San Marcos",
+   "away": "California State University, San Bernardino",
    "sport": "Softball",
    "team_level": "",
    "location": "Lake Elsinore, Calif., Rosetta Canyon Sports Park",
    "cost": "",
    "url": "https://regisrangers.com/calendar.aspx?game_id=7083&sport_id=7",
-   "evidence": "Regis University Softball vs Cal State San Marcos"
+   "evidence": "Regis University Softball vs California State University, San Bernardino"
   },
   {
    "source": "sidearm",
@@ -16761,6 +16787,24 @@
    "end_date": "",
    "time": "6:30 PM",
    "home": "Air Force Academy",
+   "away": "Centenary",
+   "sport": "Women's Gymnastics",
+   "team_level": "",
+   "location": "USAFA, Colo., Cadet West Gym - Gymnastics",
+   "cost": "",
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27418&sport_id=18",
+   "evidence": "Air Force Academy Women's Gymnastics vs Centenary"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-afa",
+   "school": "Air Force Academy",
+   "level": "university",
+   "city": "",
+   "date": "2027-02-12",
+   "end_date": "",
+   "time": "6:30 PM",
+   "home": "Air Force Academy",
    "away": "Ball State",
    "sport": "Women's Gymnastics",
    "team_level": "",
@@ -16786,24 +16830,6 @@
    "cost": "",
    "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27417&sport_id=18",
    "evidence": "Air Force Academy Women's Gymnastics vs Temple"
-  },
-  {
-   "source": "sidearm",
-   "school_id": "ncaa-afa",
-   "school": "Air Force Academy",
-   "level": "university",
-   "city": "",
-   "date": "2027-02-12",
-   "end_date": "",
-   "time": "6:30 PM",
-   "home": "Air Force Academy",
-   "away": "Centenary",
-   "sport": "Women's Gymnastics",
-   "team_level": "",
-   "location": "USAFA, Colo., Cadet West Gym - Gymnastics",
-   "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27418&sport_id=18",
-   "evidence": "Air Force Academy Women's Gymnastics vs Centenary"
   },
   {
    "source": "arbiter",
@@ -33223,6 +33249,42 @@
    "cost": "",
    "url": "https://regisrangers.com/calendar.aspx?game_id=7120&sport_id=7",
    "evidence": "Regis University Softball vs Black Hills State"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-unc",
+   "school": "Northern Colorado",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-26",
+   "end_date": "",
+   "time": "",
+   "home": "Northern Colorado",
+   "away": "Big Sky Conference",
+   "sport": "Men's Golf",
+   "team_level": "",
+   "location": "Payson, Ariz, The Rim Golf Club",
+   "cost": "",
+   "url": "https://uncbears.com/calendar.aspx?game_id=15319&sport_id=6",
+   "evidence": "University of Northern Colorado Men's Golf vs Big Sky Conference - Day 1"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-cu",
+   "school": "CU Boulder",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-26",
+   "end_date": "",
+   "time": "8:00 AM",
+   "home": "CU Boulder",
+   "away": "First Two Rounds",
+   "sport": "Men's Golf",
+   "team_level": "",
+   "location": "Columbus, Texas",
+   "cost": "",
+   "url": "https://cubuffs.com/calendar.aspx?game_id=18121&sport_id=7",
+   "evidence": "Colorado Men's Golf vs First Two Rounds"
   },
   {
    "source": "combat",
