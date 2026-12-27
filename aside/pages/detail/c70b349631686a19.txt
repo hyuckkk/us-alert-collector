@@ -33,32 +33,6 @@ Least Busy
 Most Busy
 Sunday	Monday	Tuesday	Wednesday	Thursday	Friday	Saturday
 
-20
-Sunday 20 December 2026
-	
-21
-Monday 21 December 2026
-	
-22
-Tuesday 22 December 2026
-	
-23
-Wednesday 23 December 2026
-Zoo Admission
-	
-24
-Thursday 24 December 2026
-Zoo Admission
-	
-25
-Friday 25 December 2026
-Zoo Closed
-	
-26
-Saturday 26 December 2026
-Zoo Admission
-
-
 27
 Sunday 27 December 2026
 Zoo Admission
