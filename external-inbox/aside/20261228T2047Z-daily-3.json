@@ -1,0 +1,45 @@
+{
+ "schema": "us-alert-inbox/1",
+ "run": {
+  "started_at": "2026-12-28T20:47:55Z",
+  "finished_at": "2026-12-28T21:29:52Z",
+  "origin": "aside",
+  "pages_read": 12,
+  "pages_failed": 1,
+  "notes": "['cpw-events', 'anythink-events', 'boulder-library-events']: 답 JSON 아님: {\"pages\":[{\"id\":\"cpw-events\",\"url\":\"https://cpw.state.co.us/events\",\""
+ },
+ "events": [
+  {
+   "title": "Baby Keepsake Art - CH",
+   "url": "https://westminsterco.librarycalendar.com/event/baby-keepsake-art-40246",
+   "start_date": "2027-05-02",
+   "end_date": null,
+   "time": "3:30pm–4:00pm",
+   "location": "Multipurpose Room L-107",
+   "cost": null,
+   "age": "0-2",
+   "description": "Sunday, May 2, 2027",
+   "evidence": "Sunday, May 2, 2027",
+   "source_url": "https://westminsterco.librarycalendar.com/event/baby-keepsake-art-40246",
+   "found_at": "2026-12-28T20:47:55Z",
+   "verified": true,
+   "recommend": "interest"
+  },
+  {
+   "title": "Youth Art Contest",
+   "url": "https://nationalwestern.com/kids-activities/",
+   "start_date": null,
+   "end_date": null,
+   "time": null,
+   "location": "National Western Stock Show",
+   "cost": "FREE to enter for all Colorado students",
+   "age": "Students in grades 1st-12th",
+   "description": "2027 National Western Stock Show",
+   "evidence": "The Youth Art Contest showcases western-inspired works of art from students in grades 1st-12th. Champion, Reserve Champion and Honorable Mention artwork will be displayed at the 2027 National Western Stock Show.",
+   "source_url": "https://nationalwestern.com/kids-activities/",
+   "found_at": "2026-12-28T20:47:55Z",
+   "verified": true,
+   "recommend": "interest"
+  }
+ ]
+}
