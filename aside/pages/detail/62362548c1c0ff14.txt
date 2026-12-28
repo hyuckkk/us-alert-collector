@@ -45,15 +45,14 @@ Phone: 303-405-3200
 
 Hours
 Skip Opening Hours widget
-We're closed Thursday December 24
-We're closed Friday December 25
-Mon, Dec 21	9:00AM to 8:00PM
-Tue, Dec 22	9:00AM to 8:00PM
-Wed, Dec 23	9:00AM to 8:00PM
-Thu, Dec 24	Closed
-Fri, Dec 25	Closed
-Sat, Dec 26	9:00AM to 5:00PM
-Sun, Dec 27	Closed
+We're closed Friday January 01
+Mon, Dec 28	9:00AM to 8:00PM
+Tue, Dec 29	9:00AM to 8:00PM
+Wed, Dec 30	9:00AM to 8:00PM
+Thu, Dec 31	9:00AM to 3:00PM
+Fri, Jan 01	Closed
+Sat, Jan 02	9:00AM to 5:00PM
+Sun, Jan 03	Closed
  previous
 this week
 next 
@@ -65,32 +64,6 @@ Anythink Commerce City blends sleek, sustainable design with a warm sense of com
 
 Upcoming events
 Skip Upcoming Events widget
-CANCELLED
-Ayuda tecnológica sin necesidad de cita (en español)
-Thu, Dec 24, 2:00pm - 3:00pm
-Anythink Huron Street
-Ven a la biblioteca sin necesidad de cita recibe ayuda personalizada con cualquier dispositivo tecnológico.
- 
-BMoCA at Anythink - “Recontextualized Roots” by artist Diego Florez-Arroyo
-Sat, Dec 26, 9:00am - 5:00pm
-Anythink Bennett
-Boulder Museum of Contemporary Art (BMoCA) and Anythink present “Recontextualized Roots,” a three-part art installation by local artist Diego Florez-Arroyo.
- 
-BMoCA at Anythink - Recontextualized Roots by artist Diego Florez-Arroyo
-Sat, Dec 26, 9:00am - 5:00pm
-Anythink Thornton Community Center
-Boulder Museum of Contemporary Art (BMoCA) and Anythink present “Recontextualized Roots,” a three-part art installation by local artist Diego Florez-Arroyo.
- 
-3D Modeling 101 - Modelado 3D Nivel 101
-Sat, Dec 26, 10:30am - 11:30am
-Anythink World
-Curious about 3D modeling but not sure where to start? Learn the fundamentals of 3D design using Tinkercad in this beginner‑friendly workshop in Anythink World. 
- This event is full
-Learn Your Express Library
-Sat, Dec 26, 2:00pm - 5:00pm
-Anythink Reunion Express Library
-Discover how to make the most of the new Anythink Reunion Express Library. Stop by to learn how to access the library, use the computers and printers, check out materials using
- 
 BMoCA at Anythink - “Recontextualized Roots” by artist Diego Florez-Arroyo
 Mon, Dec 28, 9:00am - 8:00pm
 Anythink Bennett
@@ -112,9 +85,10 @@ Mon, Dec 28, 10:00am - 11:30am
 Anythink Huron Street - Huron Street Kay Riddle Room
 Discover, play and explore with new friends. Appropriate for ages 2 to 6. No advanced registration necessary.
  
+CANCELLED
 Ayuda tecnológica sin necesidad de cita (en español)
 Mon, Dec 28, 10:00am - 11:00am
-Anythink Huron Street - Huron Street Conference Room
+Anythink Huron Street
 Ven a la biblioteca sin necesidad de cita recibe ayuda personalizada con cualquier dispositivo tecnológico.
  
 Kids Café - Café para niños
@@ -304,12 +278,12 @@ Morning Yoga Flow
 Sat, Jan 02, 9:15am - 10:00am
 Anythink Huron Street
 Start your weekend off on a peaceful, relaxing note with this gentle yoga class by Bianca Biazevich.
- Register
+ This event is full
 Cricut Level 1: New Year Vision Boards - Cricut nivel 1: Tableros de visión para el año nuevo
 Sat, Jan 02, 10:30am - 12:30pm
 The Studio At Anythink Wright Farms
 Start the new year right and manifest a 2027 where your dreams come true!
- Register
+ This event is full Join the wait list
 Frost Fest: Cozy Day - Festival escarchado: Día acogedor
 Sat, Jan 02, 12:00pm - 4:00pm
 Anythink Huron Street - Huron Street Kay Riddle Room
@@ -405,4 +379,30 @@ Tue, Jan 05, All Day
 Anythink Huron Street
 Explore new flavors of tea or revisit an old favorite this year by securing a pouch of looseleaf tea (2+ servings).
  Register
-BMoCA at Anythink - “Recontextualize
+BMoCA at Anythink - “Recontextualized Roots” by artist Diego Florez-Arroyo
+Tue, Jan 05, 9:00am - 8:00pm
+Anythink Bennett
+Boulder Museum of Contemporary Art (BMoCA) and Anythink present “Recontextualized Roots,” a three-part art installation by local artist Diego Florez-Arroyo.
+ 
+BMoCA at Anythink - Recontextualized Roots by artist Diego Florez-Arroyo
+Tue, Jan 05, 9:00am - 8:00pm
+Anythink Thornton Community Center
+Boulder Museum of Contemporary Art (BMoCA) and Anythink present “Recontextualized Roots,” a three-part art installation by local artist Diego Florez-Arroyo.
+ 
+Baby Bounce - Hora de cuentos para bebés
+Tue, Jan 05, 9:30am - 10:15am
+Anythink Brighton
+Share time with your little one while engaging in songs, rhymes and stories. Appropriate for ages birth to 23 months and their caregivers.
+ Register
+Vision Boards - Tableros de visión
+Tue, Jan 05, 10:00am - 11:00am
+Anythink Brighton - Brighton Large Meeting Room
+Start the New Year with intention! ¡Empieza el año nuevo con propósito!
+ Register
+Baby Bounce - Hora de cuentos para bebés
+Tue, Jan 05, 10:00am - 10:30am
+Anythink Huron Street - Huron Street Kay Riddle Room
+Share time with your little one while engaging in songs, rhymes and stories. Appropriate for ages birth to 23 months and their caregivers.
+ 
+Community Support Drop-in with Reaching Hope - Centro de apoyo comunitario con Reaching Hope
+Tue, Jan 0
