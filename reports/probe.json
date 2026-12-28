@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T23:46:06+00:00",
+ "at": "2026-12-28T23:53:05+00:00",
  "user_agent": "Mozilla/5.0 (compatible; us-alert-collector/1.0; +https://github.com/hyuckkk/us-alert-collector)",
  "sources": [
   {
@@ -28,7 +28,7 @@
     "https://www.westminsterco.gov/Calendar.aspx?EID=632",
     "https://www.westminsterco.gov/Calendar.aspx?EID=1825"
    ],
-   "snippet": "Westminster, CO - Calendar https://www.westminsterco.gov/Calendar.aspx Mon, 28 Dec 2026 16:46:07 -0700 Westminster, CO - Get the latest events en-us CANCELLED: City Council Meeting and Post Meeting https://www.westminsterco.gov/Calendar.aspx?EID=1293 Tue, 28 Apr 2026 14:23:19 -0700 <strong>Event date:</strong> December 28, 2026 <br><strong>Event Time: </strong>06:30 PM - 10:00 PM<br><strong>Location:</strong> <br>4800 W 92nd Ave<br>Westminster, CO 80031 December 28, 2026 06:30 PM - 10:00 PM 4800 W 92nd AveWestminster, CO 80031 https://www.westminsterco.gov/Calendar.aspx?EID=1293/63912990199000"
+   "snippet": "Westminster, CO - Calendar https://www.westminsterco.gov/Calendar.aspx Mon, 28 Dec 2026 16:53:05 -0700 Westminster, CO - Get the latest events en-us CANCELLED: City Council Meeting and Post Meeting https://www.westminsterco.gov/Calendar.aspx?EID=1293 Tue, 28 Apr 2026 14:23:19 -0700 <strong>Event date:</strong> December 28, 2026 <br><strong>Event Time: </strong>06:30 PM - 10:00 PM<br><strong>Location:</strong> <br>4800 W 92nd Ave<br>Westminster, CO 80031 December 28, 2026 06:30 PM - 10:00 PM 4800 W 92nd AveWestminster, CO 80031 https://www.westminsterco.gov/Calendar.aspx?EID=1293/63912990199000"
   },
   {
    "id": "westminster-news",
@@ -41,7 +41,7 @@
    "items": 6,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -57,7 +57,7 @@
     "https://westy.news/support-westminsters-community-organizations/",
     "https://westy.news/snow-removal-guide/"
    ],
-   "snippet": "Westminster, CO - News Flash https://www.westminsterco.gov/CivicAlerts.aspx Mon, 28 Dec 2026 16:46:07 -0700 Westminster, CO - Get the latest news en-us Westminster IT Department Receives Digital Cities Award for 23rd Consecutive Year https://westy.news/westminster-it-department-receives-digital-cities-award-for-23rd-consecutive-year/ Wed, 23 Dec 2026 11:40:11 -0700 The Center for Digital Government has once again awarded the City of Westminster’s IT department the Digital Cities Survey Award for Digital Government. This national recognition reflects our City’s commitment to using technology an"
+   "snippet": "Westminster, CO - News Flash https://www.westminsterco.gov/CivicAlerts.aspx Mon, 28 Dec 2026 16:53:06 -0700 Westminster, CO - Get the latest news en-us Westminster IT Department Receives Digital Cities Award for 23rd Consecutive Year https://westy.news/westminster-it-department-receives-digital-cities-award-for-23rd-consecutive-year/ Wed, 23 Dec 2026 11:40:11 -0700 The Center for Digital Government has once again awarded the City of Westminster’s IT department the Digital Cities Survey Award for Digital Government. This national recognition reflects our City’s commitment to using technology an"
   },
   {
    "id": "westminster-camps",
@@ -70,7 +70,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -85,19 +85,27 @@
    "id": "hyland-hills-sports",
    "type": "html",
    "url": "https://www.hylandhills.gov/programs/youth-adult-sports/",
-   "ok": false,
-   "status": 403,
+   "ok": true,
+   "status": 200,
    "content_type": "text/html",
-   "bytes": 77,
-   "items": 0,
+   "bytes": 164626,
+   "items": 3,
    "filtered": 0,
-   "error": "HTTP 403",
-   "seconds": 1.4,
+   "error": null,
+   "seconds": 2.1,
    "enabled": true,
    "retest": false,
-   "sample_titles": [],
-   "sample_urls": [],
-   "snippet": "Forbidden - Visitors from your country are not permitted to browse this site."
+   "sample_titles": [
+    "Activities Guide",
+    "Registration Policies",
+    "Activity Guide"
+   ],
+   "sample_urls": [
+    "https://www.hylandhills.gov/programs/activities-guide/",
+    "https://www.hylandhills.gov/programs/program-class-registration/",
+    "https://www.hylandhills.gov/activities-guide/"
+   ],
+   "snippet": "Youth & Adult Sports - Hyland Hills Park & Recreation District {\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/youth-adult-sports\\/\",\"url\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/youth-adult-sports\\/\",\"name\":\"Youth & Adult Sports - Hyland Hills Park & Recreation District\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.hylandhills.gov\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/youth-adult-sports\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/youth-adult-sports\\/#primaryimage\"},\""
   },
   {
    "id": "butterfly-pavilion",
@@ -110,7 +118,7 @@
    "items": 72,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -141,7 +149,7 @@
    "items": 276,
    "filtered": 0,
    "error": null,
-   "seconds": 6.0,
+   "seconds": 7.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -289,7 +297,7 @@
    "items": 105,
    "filtered": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.6,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -364,7 +372,7 @@
    "items": 0,
    "filtered": 0,
    "error": "json mapping matched 0 items",
-   "seconds": 1.4,
+   "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [],
@@ -382,7 +390,7 @@
    "items": 10,
    "filtered": 0,
    "error": null,
-   "seconds": 1.1,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -413,7 +421,7 @@
    "items": 188,
    "filtered": 0,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.7,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -499,7 +507,7 @@
    "items": 54,
    "filtered": 232,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 1.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -517,7 +525,7 @@
     "https://admin.denverpioneers.com/calendar.aspx?game_id=16280&sport_id=2",
     "https://admin.denverpioneers.com/calendar.aspx?game_id=16295&sport_id=10"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:University of Denver Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_16272-admin.denverpioneers.com DTSTAMP:20261228T234620Z DTSTART:20261128T200000Z DTEND:20261128T220000Z LOCATION:Las Cruces\\, N.M. SUMMARY:[L] University of Denver Men's Basketball at New Mexico State DESCRIPTION:[L] University of Denver Men's Basketball at New Mexico State\\nL 54-65\\nTV: ESPN+\\nStreaming Video: https://www.espn.com/watch/player/_/id/057ffa81-8e26-4960-bf21-12103ea0507f\\n URL:https://admin.denverpioneers.com/calendar."
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:University of Denver Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_16272-admin.denverpioneers.com DTSTAMP:20261228T235320Z DTSTART:20261128T200000Z DTEND:20261128T220000Z LOCATION:Las Cruces\\, N.M. SUMMARY:[L] University of Denver Men's Basketball at New Mexico State DESCRIPTION:[L] University of Denver Men's Basketball at New Mexico State\\nL 54-65\\nTV: ESPN+\\nStreaming Video: https://www.espn.com/watch/player/_/id/057ffa81-8e26-4960-bf21-12103ea0507f\\n URL:https://admin.denverpioneers.com/calendar."
   },
   {
    "id": "space-launches",
@@ -526,11 +534,11 @@
    "ok": true,
    "status": 200,
    "content_type": "application/json",
-   "bytes": 23129,
+   "bytes": 23141,
    "items": 20,
    "filtered": 0,
    "error": null,
-   "seconds": 0.1,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -539,16 +547,16 @@
     "Falcon 9 Block 5 | Starlink Group 15-19"
    ],
    "sample_urls": [
-    "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
+    "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json",
     "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/",
     "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/",
-    "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/",
-    "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/",
-    "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json",
+    "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json",
+    "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json",
+    "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/",
     "https://ll.thespacedevs.com/2.3.0/launches/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
     "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/"
    ],
-   "snippet": "{\"count\":482,\"next\":\"https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=20&mode=list&offset=20\",\"previous\":null,\"results\":[{\"id\":\"912a8aee-8fc2-47b4-81a5-040fa0e0a36f\",\"url\":\"https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/\",\"name\":\"Vega-C | IRIDE 1\",\"response_mode\":\"list\",\"slug\":\"vega-c-iride-1\",\"launch_designator\":null,\"status\":{\"id\":3,\"name\":\"Launch Successful\",\"abbrev\":\"Success\",\"description\":\"The launch vehicle successfully inserted its payload(s) into the target orbit(s).\"},\"last_updated\":\"2026-12-28T16:46:13Z\",\"net\":\"2026-12-28T09:44:25Z\",\"net_pre"
+   "snippet": "{\"count\":482,\"next\":\"https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=20&mode=list&offset=20\",\"previous\":null,\"results\":[{\"id\":\"912a8aee-8fc2-47b4-81a5-040fa0e0a36f\",\"url\":\"https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json\",\"name\":\"Vega-C | IRIDE 1\",\"response_mode\":\"list\",\"slug\":\"vega-c-iride-1\",\"launch_designator\":null,\"status\":{\"id\":3,\"name\":\"Launch Successful\",\"abbrev\":\"Success\",\"description\":\"The launch vehicle successfully inserted its payload(s) into the target orbit(s).\"},\"last_updated\":\"2026-12-28T16:46:13Z\",\"net\":\"2026-12-28T09:44:2"
   },
   {
    "id": "hyland-hills-events-api",
@@ -561,7 +569,7 @@
    "items": 138,
    "filtered": 0,
    "error": null,
-   "seconds": 6.2,
+   "seconds": 6.8,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -592,7 +600,7 @@
    "items": 84,
    "filtered": 0,
    "error": null,
-   "seconds": 1.6,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -623,7 +631,7 @@
    "items": 29,
    "filtered": 0,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 0.2,
    "enabled": false,
    "retest": true,
    "sample_titles": [
@@ -654,7 +662,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -676,7 +684,7 @@
    "items": 15,
    "filtered": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -707,7 +715,7 @@
    "items": 0,
    "filtered": 0,
    "error": "HTTP 404",
-   "seconds": 0.3,
+   "seconds": 0.2,
    "enabled": false,
    "retest": true,
    "sample_titles": [],
@@ -725,7 +733,7 @@
    "items": 0,
    "filtered": 0,
    "error": "empty body",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [],
@@ -743,7 +751,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.6,
+   "seconds": 1.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -765,7 +773,7 @@
    "items": 362,
    "filtered": 0,
    "error": null,
-   "seconds": 13.4,
+   "seconds": 8.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -813,7 +821,7 @@
     "https://www.broomfield.org/Calendar.aspx?EID=11488",
     "https://www.broomfield.org/Calendar.aspx?EID=11404"
    ],
-   "snippet": "City and County of Broomfield, CO - Calendar https://www.broomfield.org/Calendar.aspx Mon, 28 Dec 2026 16:46:44 -0700 City and County of Broomfield, CO - Get the latest events en-us Canceled: Land Use Review Commission Meeting https://www.broomfield.org/Calendar.aspx?EID=11175 Thu, 10 Dec 2026 11:11:38 -0700 <strong>Event date:</strong> December 28, 2026 <br><strong>Event Time: </strong>06:00 PM - 08:00 PM<br><strong>Location:</strong> <br>One DesCombes Drive<br>Broomfield, CO 80020 December 28, 2026 06:00 PM - 08:00 PM One DesCombes DriveBroomfield, CO 80020 https://www.broomfield.org/Calenda"
+   "snippet": "City and County of Broomfield, CO - Calendar https://www.broomfield.org/Calendar.aspx Mon, 28 Dec 2026 16:53:40 -0700 City and County of Broomfield, CO - Get the latest events en-us Canceled: Land Use Review Commission Meeting https://www.broomfield.org/Calendar.aspx?EID=11175 Thu, 10 Dec 2026 11:11:38 -0700 <strong>Event date:</strong> December 28, 2026 <br><strong>Event Time: </strong>06:00 PM - 08:00 PM<br><strong>Location:</strong> <br>One DesCombes Drive<br>Broomfield, CO 80020 December 28, 2026 06:00 PM - 08:00 PM One DesCombes DriveBroomfield, CO 80020 https://www.broomfield.org/Calenda"
   },
   {
    "id": "arvada-calendar",
@@ -831,7 +839,7 @@
    "retest": false,
    "sample_titles": [],
    "sample_urls": [],
-   "snippet": "Arvada, CO - Calendar https://www.arvadaco.gov/Calendar.aspx Mon, 28 Dec 2026 16:46:45 -0700 Arvada, CO - Get the latest events en-us"
+   "snippet": "Arvada, CO - Calendar https://www.arvadaco.gov/Calendar.aspx Mon, 28 Dec 2026 16:53:40 -0700 Arvada, CO - Get the latest events en-us"
   },
   {
    "id": "thornton-calendar",
@@ -844,7 +852,7 @@
    "items": 0,
    "filtered": 0,
    "error": "HTTP 404",
-   "seconds": 0.9,
+   "seconds": 0.3,
    "enabled": false,
    "retest": true,
    "sample_titles": [],
@@ -862,7 +870,7 @@
    "items": 33,
    "filtered": 176,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.7,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -880,7 +888,7 @@
     "https://admin.cubuffs.com/calendar.aspx?game_id=18244&sport_id=12",
     "https://admin.cubuffs.com/calendar.aspx?game_id=18143&sport_id=5"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_18241-admin.cubuffs.com DTSTAMP:20261228T234646Z DTSTART:20261128T160000Z DTEND:20261128T180000Z LOCATION:Cancun\\, Mexico SUMMARY:[W] Colorado Women's Basketball vs Maryland Eastern Shore DESCRIPTION:[W] Colorado Women's Basketball vs Maryland Eastern Shore\\nW 83-49\\nTV: FloHoops\\nStreaming Video: https://flosports.link/3TGHq4L\\nStreaming Audio: https://admin.cubuffs.com/showcase?Live=3247\\n URL:https://admin.cubuffs.com/calendar.aspx?game_id=18"
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_18241-admin.cubuffs.com DTSTAMP:20261228T235341Z DTSTART:20261128T160000Z DTEND:20261128T180000Z LOCATION:Cancun\\, Mexico SUMMARY:[W] Colorado Women's Basketball vs Maryland Eastern Shore DESCRIPTION:[W] Colorado Women's Basketball vs Maryland Eastern Shore\\nW 83-49\\nTV: FloHoops\\nStreaming Video: https://flosports.link/3TGHq4L\\nStreaming Audio: https://admin.cubuffs.com/showcase?Live=3247\\n URL:https://admin.cubuffs.com/calendar.aspx?game_id=18"
   },
   {
    "id": "csu-athletics-ics",
@@ -893,7 +901,7 @@
    "items": 42,
    "filtered": 131,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -911,7 +919,7 @@
     "https://admin.csurams.com/calendar.aspx?game_id=22224&sport_id=3",
     "https://admin.csurams.com/calendar.aspx?game_id=22247&sport_id=7"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado State University Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_21978-admin.csurams.com DTSTAMP:20261228T234647Z DTSTART:20261128T230000Z DTEND:20261129T020000Z LOCATION:Fort Collins\\, CO SUMMARY:[L] Colorado State University Football vs Boise State DESCRIPTION:[L] Colorado State University Football vs Boise State\\nL 28-49\\nTV: USA Sports\\nRadio: Rams Radio Network\\nStreaming Audio: https://thevarsitynetwork.com/\\nTickets: https://csurams.evenue.net/list/FB\\n URL:https://admin.csurams.com/ca"
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado State University Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_21978-admin.csurams.com DTSTAMP:20261228T235342Z DTSTART:20261128T230000Z DTEND:20261129T020000Z LOCATION:Fort Collins\\, CO SUMMARY:[L] Colorado State University Football vs Boise State DESCRIPTION:[L] Colorado State University Football vs Boise State\\nL 28-49\\nTV: USA Sports\\nRadio: Rams Radio Network\\nStreaming Audio: https://thevarsitynetwork.com/\\nTickets: https://csurams.evenue.net/list/FB\\n URL:https://admin.csurams.com/ca"
   },
   {
    "id": "mines-athletics-ics",
@@ -924,7 +932,7 @@
    "items": 29,
    "filtered": 230,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -942,7 +950,7 @@
     "https://minesathletics.com/calendar.aspx?game_id=27050&sport_id=11",
     "https://minesathletics.com/calendar.aspx?game_id=27051&sport_id=11"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado School of Mines Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_27045-minesathletics.com DTSTAMP:20261228T234647Z DTSTART:20261202T000000Z DTEND:20261202T020000Z LOCATION:Golden\\, Colo., Lockridge Arena SUMMARY:[L] Colorado School of Mines Women's Basketball vs MSU Denver - Women's Basketball Summer Camp Night! DESCRIPTION:[L] Colorado School of Mines Women's Basketball vs MSU Denver - Women's Basketball Summer Camp Night! \\nL 68-72\\nStreaming Video: https://www.rmacnetwork.com/coschoolmines/"
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Colorado School of Mines Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_27045-minesathletics.com DTSTAMP:20261228T235342Z DTSTART:20261202T000000Z DTEND:20261202T020000Z LOCATION:Golden\\, Colo., Lockridge Arena SUMMARY:[L] Colorado School of Mines Women's Basketball vs MSU Denver - Women's Basketball Summer Camp Night! DESCRIPTION:[L] Colorado School of Mines Women's Basketball vs MSU Denver - Women's Basketball Summer Camp Night! \\nL 68-72\\nStreaming Video: https://www.rmacnetwork.com/coschoolmines/"
   },
   {
    "id": "afa-athletics-ics",
@@ -955,7 +963,7 @@
    "items": 59,
    "filtered": 338,
    "error": null,
-   "seconds": 1.1,
+   "seconds": 0.6,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -973,7 +981,7 @@
     "https://admin.goairforcefalcons.com/calendar.aspx?game_id=24348&sport_id=9",
     "https://admin.goairforcefalcons.com/calendar.aspx?game_id=27073&sport_id=6"
    ],
-   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Air Force Academy Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_24346-admin.goairforcefalcons.com DTSTAMP:20261228T234647Z DTSTART:20261128T100500Z DTEND:20261128T130500Z LOCATION:Worcester\\, MA SUMMARY:[W] Air Force Academy Men's Ice Hockey at Holy Cross DESCRIPTION:[W] Air Force Academy Men's Ice Hockey at Holy Cross\\nW 4-1\\nRadio: XtraSports1300 AM\\nStreaming Video: https://go.flohockey.tv/partner/aha?utm_medium=partner&utm_source=multiple&utm_content=signup&utm_term=aha&utm_campaign=atlantic-hoc"
+   "snippet": "BEGIN:VCALENDAR VERSION:2.0 PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN X-WR-CALNAME:Air Force Academy Athletics X-PUBLISHED-TTL:PT120M BEGIN:VEVENT UID:vcal_24346-admin.goairforcefalcons.com DTSTAMP:20261228T235342Z DTSTART:20261128T100500Z DTEND:20261128T130500Z LOCATION:Worcester\\, MA SUMMARY:[W] Air Force Academy Men's Ice Hockey at Holy Cross DESCRIPTION:[W] Air Force Academy Men's Ice Hockey at Holy Cross\\nW 4-1\\nRadio: XtraSports1300 AM\\nStreaming Video: https://go.flohockey.tv/partner/aha?utm_medium=partner&utm_source=multiple&utm_content=signup&utm_term=aha&utm_campaign=atlantic-hoc"
   },
   {
    "id": "botanic-gardens",
@@ -986,7 +994,7 @@
    "items": 8,
    "filtered": 0,
    "error": null,
-   "seconds": 1.0,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1013,11 +1021,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 123350,
+   "bytes": 123298,
    "items": 16,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1070,7 +1078,7 @@
    "items": 19,
    "filtered": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1101,7 +1109,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1123,7 +1131,7 @@
    "items": 7,
    "filtered": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1153,7 +1161,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1193,7 +1201,7 @@
     "https://www.brightonco.gov/1339/Dance-Camps",
     "https://www.brightonco.gov/3206/Specialty-Classes"
    ],
-   "snippet": "Brighton, CO - Calendar https://www.brightonco.gov/Calendar.aspx Mon, 28 Dec 2026 16:46:51 -0700 Brighton, CO - Get the latest events en-us Winter Break Camp 2 Begins https://www.brightonco.gov/Calendar.aspx?EID=6720 Tue, 18 Aug 2026 11:12:00 -0700 <strong>Event date:</strong> December 28, 2026 <br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Location:</strong> <br>555 N.11th Avenue<br>Brighton, CO 80601<br><strong>Description:</strong><br>Your camper will enjoy spending their School Break with us. Campers will play gym games, go swimming, and complete arts and crafts while off "
+   "snippet": "Brighton, CO - Calendar https://www.brightonco.gov/Calendar.aspx Mon, 28 Dec 2026 16:53:45 -0700 Brighton, CO - Get the latest events en-us Winter Break Camp 2 Begins https://www.brightonco.gov/Calendar.aspx?EID=6720 Tue, 18 Aug 2026 11:12:00 -0700 <strong>Event date:</strong> December 28, 2026 <br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Location:</strong> <br>555 N.11th Avenue<br>Brighton, CO 80601<br><strong>Description:</strong><br>Your camper will enjoy spending their School Break with us. Campers will play gym games, go swimming, and complete arts and crafts while off "
   },
   {
    "id": "lafayette-rss",
@@ -1206,7 +1214,7 @@
    "items": 0,
    "filtered": 0,
    "error": "ParseError: undefined entity: line 7, column 22",
-   "seconds": 0.1,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [],
@@ -1233,7 +1241,7 @@
    "sample_urls": [
     "https://www.erieco.gov/Calendar.aspx?EID=5533"
    ],
-   "snippet": "Erie, CO - Calendar https://www.erieco.gov/Calendar.aspx Mon, 28 Dec 2026 16:46:52 -0700 Erie, CO - Get the latest events en-us Historic Preservation Advisory Board Meeting - Canceled https://www.erieco.gov/Calendar.aspx?EID=5358 Mon, 28 Dec 2026 10:23:51 -0700 <strong>Event date:</strong> December 28, 2026 <br><strong>Event Time: </strong>06:30 PM - 11:59 PM<br><strong>Location:</strong> <br>Town Hall Community Room<br>645 Holbrook Street<br>Erie, CO 80516 December 28, 2026 06:30 PM - 11:59 PM Town Hall Community Room<br>645 Holbrook StreetErie, CO 80516 https://www.erieco.gov/Calendar.aspx?E"
+   "snippet": "Erie, CO - Calendar https://www.erieco.gov/Calendar.aspx Mon, 28 Dec 2026 16:53:46 -0700 Erie, CO - Get the latest events en-us Historic Preservation Advisory Board Meeting - Canceled https://www.erieco.gov/Calendar.aspx?EID=5358 Mon, 28 Dec 2026 10:23:51 -0700 <strong>Event date:</strong> December 28, 2026 <br><strong>Event Time: </strong>06:30 PM - 11:59 PM<br><strong>Location:</strong> <br>Town Hall Community Room<br>645 Holbrook Street<br>Erie, CO 80516 December 28, 2026 06:30 PM - 11:59 PM Town Hall Community Room<br>645 Holbrook StreetErie, CO 80516 https://www.erieco.gov/Calendar.aspx?E"
   },
   {
    "id": "firestone-rss",
@@ -1246,7 +1254,7 @@
    "items": 0,
    "filtered": 0,
    "error": "ParseError: undefined entity: line 7, column 22",
-   "seconds": 0.2,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [],
@@ -1282,7 +1290,7 @@
    "items": 2,
    "filtered": 3,
    "error": null,
-   "seconds": 1.4,
+   "seconds": 1.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1293,7 +1301,7 @@
     "https://www.daconoco.gov/Calendar.aspx?EID=2363",
     "https://www.daconoco.gov/Calendar.aspx?EID=2236"
    ],
-   "snippet": "City of Dacono - Calendar https://www.daconoco.gov/Calendar.aspx Mon, 28 Dec 2026 16:46:53 -0700 City of Dacono - Get the latest events en-us City Council Meeting- canceled https://www.daconoco.gov/Calendar.aspx?EID=2100 Mon, 26 Oct 2026 11:27:05 -0700 <strong>Event date:</strong> December 28, 2026 <br><strong>Event Time: </strong>06:00 PM - 08:00 PM<br><strong>Location:</strong> <br>512 Cherry Ave<br>Building C<br>Dacono, CO 80514 December 28, 2026 06:00 PM - 08:00 PM 512 Cherry Ave<br>Building CDacono, CO 80514 https://www.daconoco.gov/Calendar.aspx?EID=2100/639286180250000000 City offices c"
+   "snippet": "City of Dacono - Calendar https://www.daconoco.gov/Calendar.aspx Mon, 28 Dec 2026 16:53:47 -0700 City of Dacono - Get the latest events en-us City Council Meeting- canceled https://www.daconoco.gov/Calendar.aspx?EID=2100 Mon, 26 Oct 2026 11:27:05 -0700 <strong>Event date:</strong> December 28, 2026 <br><strong>Event Time: </strong>06:00 PM - 08:00 PM<br><strong>Location:</strong> <br>512 Cherry Ave<br>Building C<br>Dacono, CO 80514 December 28, 2026 06:00 PM - 08:00 PM 512 Cherry Ave<br>Building CDacono, CO 80514 https://www.daconoco.gov/Calendar.aspx?EID=2100/639286180250000000 City offices c"
   },
   {
    "id": "jeffco-rss",
@@ -1306,7 +1314,7 @@
    "items": 14,
    "filtered": 0,
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1324,7 +1332,7 @@
     "https://www.jeffco.us/Calendar.aspx?EID=17219",
     "https://www.jeffco.us/Calendar.aspx?EID=17220"
    ],
-   "snippet": "Jefferson County, CO - Calendar https://www.jeffco.us/Calendar.aspx Mon, 28 Dec 2026 16:46:54 -0700 Jefferson County, CO - Get the latest events en-us Open for Visitors https://www.jeffco.us/Calendar.aspx?EID=17035 Mon, 09 Nov 2026 06:41:36 -0700 <strong>Event date:</strong> December 29, 2026 <br><strong>Event Time: </strong>08:00 AM - 04:00 PM<br><strong>Location:</strong> <br>Jefferson County, CO 80419<br><strong>Description:</strong><br>8:00 a.m. - 4:00 p.m. | Open for visitors and self-guided tours December 29, 2026 08:00 AM - 04:00 PM Jefferson County, CO 80419 https://www.jeffco.us/Calen"
+   "snippet": "Jefferson County, CO - Calendar https://www.jeffco.us/Calendar.aspx Mon, 28 Dec 2026 16:53:48 -0700 Jefferson County, CO - Get the latest events en-us Open for Visitors https://www.jeffco.us/Calendar.aspx?EID=17035 Mon, 09 Nov 2026 06:41:36 -0700 <strong>Event date:</strong> December 29, 2026 <br><strong>Event Time: </strong>08:00 AM - 04:00 PM<br><strong>Location:</strong> <br>Jefferson County, CO 80419<br><strong>Description:</strong><br>8:00 a.m. - 4:00 p.m. | Open for visitors and self-guided tours December 29, 2026 08:00 AM - 04:00 PM Jefferson County, CO 80419 https://www.jeffco.us/Calen"
   },
   {
    "id": "foothills-prd",
@@ -1413,7 +1421,7 @@
    "items": 6,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1473,7 +1481,7 @@
    "items": 106,
    "filtered": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1500,11 +1508,11 @@
    "ok": true,
    "status": 200,
    "content_type": "text/html",
-   "bytes": 415559,
+   "bytes": 415584,
    "items": 92,
    "filtered": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 1.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1535,7 +1543,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.0,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1557,12 +1565,12 @@
    "items": 0,
    "filtered": 2,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "enabled": true,
    "retest": false,
    "sample_titles": [],
    "sample_urls": [],
-   "snippet": "Town of Parker - Calendar https://www.parkerco.gov/Calendar.aspx Mon, 28 Dec 2026 16:47:00 -0700 Town of Parker - Get the latest events en-us Parker Town Council Meeting https://www.parkerco.gov/Calendar.aspx?EID=7179 Mon, 07 Dec 2026 06:18:14 -0700 <strong>Event date:</strong> January 4, 2027 <br><strong>Event Time: </strong>07:00 PM - 11:59 PM<br><strong>Location:</strong> <br>20120 Mainstreet<br>Parker, CO 80138<br><strong>Description:</strong><br>Regular Town Council meetings are held on the first and third Monday of each month unless announced otherwise. Meetings are held in the Council C"
+   "snippet": "Town of Parker - Calendar https://www.parkerco.gov/Calendar.aspx Mon, 28 Dec 2026 16:53:55 -0700 Town of Parker - Get the latest events en-us Parker Town Council Meeting https://www.parkerco.gov/Calendar.aspx?EID=7179 Mon, 07 Dec 2026 06:18:14 -0700 <strong>Event date:</strong> January 4, 2027 <br><strong>Event Time: </strong>07:00 PM - 11:59 PM<br><strong>Location:</strong> <br>20120 Mainstreet<br>Parker, CO 80138<br><strong>Description:</strong><br>Regular Town Council meetings are held on the first and third Monday of each month unless announced otherwise. Meetings are held in the Council C"
   },
   {
    "id": "greenwood-village-rss",
@@ -1586,7 +1594,7 @@
     "https://greenwoodvillage.com/Calendar.aspx?EID=6367",
     "https://greenwoodvillage.com/Calendar.aspx?EID=6366"
    ],
-   "snippet": "Greenwood Village - Calendar https://greenwoodvillage.com/Calendar.aspx Mon, 28 Dec 2026 16:47:00 -0700 Greenwood Village - Get the latest events en-us City Facilities Closed - New Year's Day https://greenwoodvillage.com/Calendar.aspx?EID=6367 Mon, 30 Nov 2026 11:53:17 -0700 <strong>Event date:</strong> January 1, 2027 <br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Location:</strong> <br>6060 S Quebec Street<br>Greenwood Village, CO 80111<br><strong>Description:</strong><br>City Facilities will be closed in observance of New Year's Day January 1, 2027 12:00 AM - 11:59 PM 6060 "
+   "snippet": "Greenwood Village - Calendar https://greenwoodvillage.com/Calendar.aspx Mon, 28 Dec 2026 16:53:52 -0700 Greenwood Village - Get the latest events en-us City Facilities Closed - New Year's Day https://greenwoodvillage.com/Calendar.aspx?EID=6367 Mon, 30 Nov 2026 11:53:17 -0700 <strong>Event date:</strong> January 1, 2027 <br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Location:</strong> <br>6060 S Quebec Street<br>Greenwood Village, CO 80111<br><strong>Description:</strong><br>City Facilities will be closed in observance of New Year's Day January 1, 2027 12:00 AM - 11:59 PM 6060 "
   },
   {
    "id": "windsor-rss",
@@ -1599,7 +1607,7 @@
    "items": 2,
    "filtered": 14,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1610,7 +1618,7 @@
     "https://www.windsorco.gov/Calendar.aspx?EID=8054",
     "https://www.windsorco.gov/Calendar.aspx?EID=8055"
    ],
-   "snippet": "Town of Windsor - Calendar https://www.windsorco.gov/Calendar.aspx Mon, 28 Dec 2026 16:47:01 -0700 Town of Windsor - Get the latest events en-us Christmas Tree Recycling Program https://www.windsorco.gov/Calendar.aspx?EID=8054 Mon, 14 Dec 2026 08:10:42 -0700 <strong>Event date:</strong> December 28, 2026 <br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Location:</strong> <br> Windsor Lake Rd.<br>Windsor, CO 80550<br><strong>Description:</strong><br>Looking to get rid of your live tree after the holidays? The Town of Windsor is offering free Christmas tree recycling for residents"
+   "snippet": "Town of Windsor - Calendar https://www.windsorco.gov/Calendar.aspx Mon, 28 Dec 2026 16:53:56 -0700 Town of Windsor - Get the latest events en-us Christmas Tree Recycling Program https://www.windsorco.gov/Calendar.aspx?EID=8054 Mon, 14 Dec 2026 08:10:42 -0700 <strong>Event date:</strong> December 28, 2026 <br><strong>Event Time: </strong>12:00 AM - 11:59 PM<br><strong>Location:</strong> <br> Windsor Lake Rd.<br>Windsor, CO 80550<br><strong>Description:</strong><br>Looking to get rid of your live tree after the holidays? The Town of Windsor is offering free Christmas tree recycling for residents"
   },
   {
    "id": "wings-museum-api",
@@ -1623,7 +1631,7 @@
    "items": 27,
    "filtered": 0,
    "error": null,
-   "seconds": 3.2,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1654,7 +1662,7 @@
    "items": 16,
    "filtered": 0,
    "error": null,
-   "seconds": 0.9,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1709,7 +1717,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1731,7 +1739,7 @@
    "items": 1,
    "filtered": 0,
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1746,19 +1754,23 @@
    "id": "hyland-hills-registration",
    "type": "html",
    "url": "https://www.hylandhills.gov/programs/program-class-registration/",
-   "ok": false,
-   "status": 403,
+   "ok": true,
+   "status": 200,
    "content_type": "text/html",
-   "bytes": 77,
-   "items": 0,
+   "bytes": 151850,
+   "items": 1,
    "filtered": 0,
-   "error": "HTTP 403",
-   "seconds": 1.9,
+   "error": null,
+   "seconds": 2.1,
    "enabled": true,
    "retest": false,
-   "sample_titles": [],
-   "sample_urls": [],
-   "snippet": "Forbidden - Visitors from your country are not permitted to browse this site."
+   "sample_titles": [
+    "Hyland Hills program/class registration (dates)"
+   ],
+   "sample_urls": [
+    "https://www.hylandhills.gov/programs/program-class-registration/"
+   ],
+   "snippet": "Program/Class Registration - Hyland Hills Park & Recreation District {\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/program-class-registration\\/\",\"url\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/program-class-registration\\/\",\"name\":\"Program\\/Class Registration - Hyland Hills Park & Recreation District\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.hylandhills.gov\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/program-class-registration\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.hylandhills.gov\\/programs\\/"
   },
   {
    "id": "littleton-museum-events",
@@ -1771,7 +1783,7 @@
    "items": 65,
    "filtered": 0,
    "error": null,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "enabled": true,
    "retest": false,
    "sample_titles": [
@@ -1915,7 +1927,7 @@
    "items": 671,
    "filtered": 0,
    "error": null,
-   "seconds": 1.3,
+   "seconds": 1.1,
    "enabled": true,
    "retest": false,
    "sample_titles": [
