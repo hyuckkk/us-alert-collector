@@ -31,7 +31,7 @@ jobs:
           dbs = api("/d1/database?per_page=100")
           ids = [d["uuid"] for d in dbs if d["name"] == "us-alert-db"]
           assert len(ids) == 1
-          result = api("/d1/database/" + ids[0] + "/query", {"sql": "SELECT url, last_error, length(json_extract(body,'$.text')) AS text_chars FROM pending WHERE status='stuck' LIMIT 2000", "params": []})
+          result = api("/d1/database/" + ids[0] + "/query", {"sql": "SELECT url, last_error, first_seen, updated_at, attempts, length(json_extract(body,'$.text')) AS text_chars FROM pending WHERE status='stuck' LIMIT 2000", "params": []})
           rows = result[0]["results"]
           counts = collections.Counter()
           for row in rows:
@@ -44,6 +44,9 @@ jobs:
               candidates = [r for r in rows if urllib.parse.urlsplit(r["url"]).hostname == host and ((re.search(r"HTTP [0-9]{3}|[A-Za-z]+Error|TimeoutException", r.get("last_error") or "").group(0) if re.search(r"HTTP [0-9]{3}|[A-Za-z]+Error|TimeoutException", r.get("last_error") or "") else "unclassified") == error)]
               samples.extend({"host": host, "path": urllib.parse.urlsplit(r["url"]).path, "error": error} for r in candidates[:3])
           print(json.dumps({"samples": samples}))
+          for host in sorted({h for h, _ in counts}):
+              mine = [r for r in rows if (urllib.parse.urlsplit(r["url"]).hostname or "unknown") == host]
+              print(json.dumps({"when": host, "n": len(mine), "first_seen": [min(r["first_seen"] for r in mine), max(r["first_seen"] for r in mine)], "last_try": [min(r["updated_at"] or "" for r in mine), max(r["updated_at"] or "" for r in mine)]}))
           # 미국 서버(이 실행)에서 실제로 열리는지: 사이트·오류마다 1장(읽기만). 맥북(한국)에서만 막힌 것인지 가린다(2026-12-29)
           sys.path.insert(0, "collector")
           from fetch import new_client, page_text
