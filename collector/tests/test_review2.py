@@ -227,3 +227,60 @@ def test_B2_bot_blocked_detail_waits_for_mac_aside_without_using_attempts(world,
     run.main([], client=FakeClient([echo_reply]), api=api)
     bad = next(r for r in api._mem.values() if r["url"].endswith("/bad"))
     assert bad["status"] == "queued" and bad["attempts"] == attempts
+
+
+# ---------------------------------------------------------------- B3. 맥북이 못 연 페이지는 서버가 열어 볼 때까지 시도 횟수를 쓰지 않는다(2026-12-29 보류 56건)
+@pytest.mark.parametrize("mode, err, aside, last_error, status, attempts, marker", [
+    ("mac", "HTTP 406", True, None, "queued", 0, True),          # 일시 차단: 서버에 넘김
+    ("mac", "HTTP 403", True, None, "queued", 0, True),          # Aside 로도 못 엶(한국 접속 차단): 서버에 넘김
+    ("mac", "HTTP 403", False, "TRIED-OLD", "queued", 0, True),  # Aside 를 못 쓰는 회차가 '맥북 실패' 표시를 지우지 않음
+    ("mac", "HTTP 404", True, None, "queued", 1, False),         # 없어진 페이지는 그대로 셈
+    ("light", "HTTP 403", False, "TRIED", "queued", 1, False),   # 서버도 실패: 이때 한 번으로 셈
+    ("light", "HTTP 403", False, None, "queued", 0, False),      # 맥북이 아직 안 열어 봄: 세지 않음
+    ("light", "HTTP 503", False, None, "queued", 1, False),
+])
+def test_B3_attempt_is_counted_only_after_server_also_fails(monkeypatch, mode, err, aside, last_error, status, attempts, marker):
+    from datetime import datetime, timedelta, timezone
+    now = datetime.now(timezone.utc)
+    prior = {"TRIED": run.mac_tried(err, now), "TRIED-OLD": run.mac_tried(err, now - timedelta(hours=run.MAC_RETRY_HOURS + 1))}.get(last_error)
+    monkeypatch.setattr(run, "aside_enabled", lambda: aside)
+
+    def fail(entry, client, chars=3000):
+        entry.extra["detail_error"] = err
+        return False
+    monkeypatch.setattr(run, "fetch_detail", fail)
+    r, api = _queued_run(mode, prior)
+    r.process_queue()
+    row = api._mem["k"]
+    assert (row["status"], row["attempts"]) == (status, attempts)
+    assert str(row.get("last_error") or "").startswith(run.MAC_TRIED) is marker
+
+
+def test_B3_mac_does_not_reopen_page_handed_to_server(monkeypatch):
+    monkeypatch.setattr(run, "aside_enabled", lambda: True)
+    monkeypatch.setattr(run, "fetch_detail", lambda *a, **k: pytest.fail("서버에 넘긴 항목을 다시 열었음"))
+    r, api = _queued_run("mac", run.mac_tried("HTTP 403"))
+    r.process_queue()
+    assert api._mem["k"]["status"] == "queued" and api._mem["k"]["attempts"] == 0
+    assert r.m["detail_missing"] == 0 and r.m["ai_deferred"] == 0 and r.m["ai_failed"] == 0
+
+
+def _queued_run(mode, last_error):
+    from types import SimpleNamespace
+    args = SimpleNamespace(mode=mode, dry_run=False, no_ai=False, only=None, max=None, out=None, all_sources=False, usd_cap=None, trace=None)
+    api = FakeAPI()
+    r = run.Run(args, client=FakeClient([echo_reply]), api=api)
+    r.models = {**r.models, "recommend_codex": {**r.models.get("recommend_codex", {}), "enabled": True, "mac_extract": True, "fallback_minutes": 0}}
+    r.usage = ai.Usage(r.models["prices"], r.models.get("web_search_usd", 0.01))
+    r.ai_ready = lambda: True
+    api.queue_add([{"key": "k", "hash": "h", "source_id": "ai-discover", "url": "https://x.org/e", "title": "E", "priority": 0,
+                    "body": {"text": "", "extra": {"needs_detail": True}}}])
+    if last_error:
+        api._mem["k"]["last_error"] = last_error
+    return r, api
+
+
+def test_B3_link_without_scheme_goes_to_its_own_site():
+    from fetch import normalize_url
+    assert normalize_url("www.hylandhillssports.com", "https://www.hylandhills.gov/programs/youth-adult-sports/") == "https://www.hylandhillssports.com/"
+    assert normalize_url("www.html", "https://a.org/b/") == "https://a.org/b/www.html"

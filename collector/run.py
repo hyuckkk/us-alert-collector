@@ -52,6 +52,17 @@ OFFICIAL_TLD = (".gov", ".edu", ".us", ".org", ".mil")
 MIN_SOURCE_OK_RATIO = 0.5  # 정보원 조회 성공률이 이보다 낮으면 '정상 수집'으로 기록하지 않는다(2차 재검증 G)
 DETAIL_SOURCE_TYPES = ("ai-discover",)
 DETAIL_WORKERS = 8           # 상세 페이지 동시 조회 수(사이트별 부담은 작음: 대부분 서로 다른 기관)
+MAC_TRIED = "not-attempted: 맥북 조회 실패"   # 맥북이 상세 페이지를 못 열어 서버(GitHub)에 넘긴 표시(대기열 last_error 에 남는다)
+MAC_RETRY_HOURS = 12         # 서버가 이만큼 지나도 시도하지 못했으면(예약 누락 등) 맥북이 다시 열어 본다
+
+
+def mac_tried(err, now: datetime | None = None) -> str:
+    return f"{MAC_TRIED} {err} @{(now or datetime.now(timezone.utc)).strftime('%Y-%m-%dT%H:%MZ')} (서버 조회 대기)"
+
+
+def mac_wait_fresh(last_error: str, now: datetime | None = None) -> bool:
+    m = re.search(r"@(\d{4}-\d\d-\d\dT\d\d:\d\d)Z", last_error) if last_error.startswith(MAC_TRIED) else None
+    return bool(m) and (now or datetime.now(timezone.utc)) - datetime.fromisoformat(m[1] + "+00:00") < timedelta(hours=MAC_RETRY_HOURS)
 RSS_DETAIL_MIN_CHARS = 400  # 공식 피드 항목 본문이 이보다 짧으면 상세 페이지를 연다
 FEED_HAS_COST = re.compile(r"\$\s?\d|\bfree\b|\bcost\b|\bfees?\b|\badmission\b|\bprice\b|no charge", re.I)  # 길어도 비용 정보가 없으면 상세 페이지를 연다
 LEASE_EXTEND_MIN = 60       # AI 호출·Worker 등록 직전에 대기열 임대를 이만큼 연장(3차 검증 2)
@@ -422,8 +433,13 @@ class Run:
         # 상세 본문이 필요한데 없는 항목은 AI 전에 반드시 조회한다. 실패하면 AI 로 보내지 않고(추측 금지) 다시 대기(2차 재검증 B).
         no_detail: dict[int, str] = {}
         ready = bool(todo) and self.ai_ready()
+        on_mac = self.args.mode == "mac"
+        prior = [str(r.get("last_error") or "") for r in todo]
+        # 맥북이 이미 열어 보고 서버에 넘긴 항목은 서버가 시도할 때까지 다시 열지 않는다(30분마다 같은 사이트를 두드리지 않게)
+        skipped = {i for i in range(len(todo)) if ready and on_mac and self._needs_detail(entries[i]) and mac_wait_fresh(prior[i])}
+        no_detail.update({i: prior[i] for i in skipped})
         with new_client() as hc, ThreadPoolExecutor(DETAIL_WORKERS) as ex:
-            want = [i for i, e in enumerate(entries) if ready and self._needs_detail(e)]  # AI 를 못 쓰면 조회해도 보관하지 않으므로 건너뜀
+            want = [i for i, e in enumerate(entries) if ready and i not in skipped and self._needs_detail(e)]  # AI 를 못 쓰면 조회해도 보관하지 않으므로 건너뜀
             oks = dict(zip(want, ex.map(lambda i: self._detail(entries[i], hc), want)))  # 상세 페이지는 동시에 여러 개 조회
             for i, e in enumerate(entries):
                 if i in oks:
@@ -435,10 +451,18 @@ class Run:
                         # 봇 확인(403)으로 막힌 페이지는 맥북 판정기가 Aside 로 다시 읽는다. Aside 가 없는 실행(GitHub)은
                         # 시도 횟수를 쓰지 않고 돌려놓는다(6번 넘으면 보류로 빠져 맥북도 못 가져감, 12-07 보류 261건 중 238건).
                         # 맥북에서 Aside 한도(실행당 30장)를 넘어 못 읽은 것도 다음 실행으로 그냥 넘긴다.
+                        # 그 밖의 실패(한국 접속 차단·일시 차단 406·429·5xx 등)도 맥북에서는 횟수를 쓰지 않고 미국 서버(GitHub)에 넘긴다.
+                        # 맥북이 30분 간격으로 6번을 다 써 서버가 한 번도 못 열어 보고 보류로 빠지던 것(12-18 artscomplex 22건 등, 2026-12-29).
+                        # 시도 횟수는 서버까지 실패했을 때만 센다. 없어진 페이지(404·410)는 어디서나 그대로 센다.
                         err = e.extra.get("detail_error")
-                        if err == "HTTP 403 (aside-cap)" or (err == "HTTP 403" and not aside_enabled() and self._mac_extracts()):
+                        waiting = err == "HTTP 403 (aside-cap)" or (err == "HTTP 403" and not aside_enabled())
+                        if self._mac_extracts() and waiting and not prior[i].startswith(MAC_TRIED):
                             no_detail[i] = "not-attempted: detail-blocked HTTP 403 (맥북 Aside 대기)"
-        self.m["detail_missing"] = len(no_detail)
+                        elif on_mac and waiting:
+                            no_detail[i] = prior[i] if prior[i].startswith(MAC_TRIED) else "not-attempted: detail-blocked HTTP 403 (맥북 Aside 대기)"
+                        elif on_mac and err not in ("HTTP 404", "HTTP 410"):
+                            no_detail[i] = mac_tried(err)
+        self.m["detail_missing"] = len(no_detail) - len(skipped)  # 넘겨 둔 항목 때문에 판정기가 남은 묶음을 멈추지 않게 뺀다
         # 상세 페이지를 못 읽어 AI 로 보내지 않은 항목(다시 대기). AI 실패와 구분해 판정기 실패로 세지 않는다(2026-12-21)
         self.m["detail_failed"] = sum(1 for v in no_detail.values() if not v.startswith("not-attempted: "))
         if todo:
@@ -465,8 +489,9 @@ class Run:
                 out.failed = {**{send[j]: v for j, v in out.failed.items()}, **no_detail}
                 self.m["ai_items"] = len(out.results)
                 self.m["ai_missing"] = sum(1 for v in out.failed.values() if v == "missing-in-output")
-                self.m["ai_deferred"] = sum(v.startswith("not-attempted: ") for v in out.failed.values())
-                self.m["ai_failed"] = len(out.failed) - self.m["ai_deferred"]
+                deferred = sum(v.startswith("not-attempted: ") for v in out.failed.values())
+                self.m["ai_deferred"] = deferred - len(skipped - lost_idx)
+                self.m["ai_failed"] = len(out.failed) - deferred
                 self.ai_ok = bool(out.results) or not out.failed
                 if out.stopped:
                     self.alerts.append(f"AI 추출 중단({out.stopped}) — 남은 {len(out.failed)}건은 대기열에 보존")

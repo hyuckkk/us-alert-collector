@@ -55,6 +55,8 @@ class FetchResult:
 def normalize_url(url: str, base: str | None = None) -> str:
     """추적용 파라미터와 #조각을 떼어 같은 글이 다른 주소로 두 번 잡히지 않게 한다."""
     url = html_lib.unescape(url.strip())  # 피드에 HTML 이스케이프된 주소(&amp;)가 그대로 오는 경우(13차: 경기 일정 주소 깨짐)
+    if re.match(r"www\.[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}(/|$)", url, re.I):
+        url = "https://" + url  # 사이트가 https:// 를 빠뜨린 링크(www.hylandhillssports.com)가 엉뚱한 하위 주소로 붙던 것
     if base:
         url = urllib.parse.urljoin(base, url)
     p = urllib.parse.urlsplit(url)

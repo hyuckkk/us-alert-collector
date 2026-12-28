@@ -15,11 +15,12 @@ jobs:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
       - uses: actions/checkout@v4
+      - run: pip install -q -r collector/requirements.txt
       - run: bash scripts/cf_env.sh
       - name: Read stuck queue diagnostics (no mutations)
         run: |
           python3 - <<'PY'
-          import os, json, urllib.request, urllib.parse, collections, re
+          import os, sys, json, urllib.request, urllib.parse, collections, re
           base = "https://api.cloudflare.com/client/v4/accounts/" + os.environ["CLOUDFLARE_ACCOUNT_ID"]
           def api(path, data=None):
               req = urllib.request.Request(base + path, data=json.dumps(data).encode() if data else None, headers={"Authorization": "Bearer " + os.environ["CLOUDFLARE_API_TOKEN"], "Content-Type": "application/json"})
@@ -43,6 +44,17 @@ jobs:
               candidates = [r for r in rows if urllib.parse.urlsplit(r["url"]).hostname == host and ((re.search(r"HTTP [0-9]{3}|[A-Za-z]+Error|TimeoutException", r.get("last_error") or "").group(0) if re.search(r"HTTP [0-9]{3}|[A-Za-z]+Error|TimeoutException", r.get("last_error") or "") else "unclassified") == error)]
               samples.extend({"host": host, "path": urllib.parse.urlsplit(r["url"]).path, "error": error} for r in candidates[:3])
           print(json.dumps({"samples": samples}))
+          # 미국 서버(이 실행)에서 실제로 열리는지: 사이트·오류마다 1장(읽기만). 맥북(한국)에서만 막힌 것인지 가린다(2026-12-29)
+          sys.path.insert(0, "collector")
+          from fetch import new_client, page_text
+          with new_client() as client:
+              for host, error in counts:
+                  url = next(r["url"] for r in rows if (urllib.parse.urlsplit(r["url"]).hostname or "unknown") == host and error in ((r.get("last_error") or "") if error != "unclassified" else error))
+                  try:
+                      status, text = page_text(client, url)
+                      print(json.dumps({"server_check": host, "was": error, "now": status, "chars": len(text)}))
+                  except Exception as e:
+                      print(json.dumps({"server_check": host, "was": error, "now": type(e).__name__}))
           print(json.dumps({"total": len(rows), "by_host_error": [{"host": h, "error": e, "count": n} for (h,e),n in counts.most_common()], "with_body_400_chars": sum((r["text_chars"] or 0)>=400 for r in rows)}, ensure_ascii=False))
           PY
 

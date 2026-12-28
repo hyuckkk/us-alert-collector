@@ -155,7 +155,7 @@ export async function queue(env, body) {
     const rows = await all(env.DB.prepare(
       "UPDATE pending SET lease_id = ?1, lease_until = ?2 WHERE key IN (SELECT key FROM pending WHERE status IN ('queued', 'extracted') " +
       "AND (lease_until IS NULL OR lease_until < ?3) AND COALESCE(updated_at, first_seen) <= ?5 ORDER BY CASE status WHEN 'extracted' THEN 0 ELSE 1 END, priority DESC, first_seen LIMIT ?4) " +
-      "RETURNING key, hash, lease_id, source_id, url, title, body, hint, priority, status, attempts, result, first_seen").bind(crypto.randomUUID(), until, now, limit, cutoff));
+      "RETURNING key, hash, lease_id, source_id, url, title, body, hint, priority, status, attempts, result, first_seen, last_error").bind(crypto.randomUUID(), until, now, limit, cutoff));
     rows.sort((a, b) => (a.status === "extracted" ? 0 : 1) - (b.status === "extracted" ? 0 : 1) || b.priority - a.priority || (a.first_seen < b.first_seen ? -1 : 1));
     return { ok: true, items: rows.map((r) => ({ ...r, body: JSON.parse(r.body || "{}"), result: r.result ? JSON.parse(r.result) : null })), lease_until: until };
   }

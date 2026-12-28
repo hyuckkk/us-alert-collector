@@ -1,4 +1,4 @@
-# 봇 확인(HTTP 403)으로 상세 페이지를 못 읽어 보류(stuck)된 대기 항목을 다시 대기(queued)로 돌린다(2026-12-07).
+# 상세 페이지를 못 읽어 보류(stuck)된 대기 항목을 다시 대기(queued)로 돌린다(2026-12-07, 12-29 모든 상세 조회 실패로 넓힘).
 # 맥북 판정기가 Aside 로 다시 읽는다(collector/fetch.py aside_page_text). 수동 실행만.
 name: requeue-blocked
 on:
@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: bash scripts/cf_env.sh
-      - name: Requeue stuck HTTP 403 items
+      - name: Requeue stuck detail failures
         run: |
           python3 - <<'PY'
           import os, json, urllib.request
@@ -32,9 +32,17 @@ jobs:
           # 보류 사유 요약(2026-12-10): 공개 행사 주소의 도메인과 오류 앞부분만 출력(본문·개인정보 없음)
           for r in q("SELECT substr(url, instr(url,'//')+2, instr(substr(url, instr(url,'//')+2), '/')-1) AS host, substr(last_error,1,70) AS err, attempts, COUNT(*) AS n, MIN(first_seen) AS since FROM pending WHERE status = 'stuck' GROUP BY host, err ORDER BY n DESC LIMIT 60")["results"]:
               print("stuck", r)
-          where = "status = 'stuck' AND last_error LIKE '%HTTP 403%'"
+          now = "strftime('%Y-%m-%dT%H:%M:%fZ','now')"
+          # 없어진 페이지(404·410)인데 'gone' 구분이 생긴 12-10 전에 보류된 옛 항목 → 'gone'(삭제하지 않고 따로 셈)
+          r = q("UPDATE pending SET status = 'gone', updated_at = " + now + " WHERE status = 'stuck' AND (last_error LIKE 'detail-unavailable: HTTP 404%' OR last_error LIKE 'detail-unavailable: HTTP 410%')")
+          print("gone", r.get("meta", {}).get("changes"))
+          # https:// 가 빠져 엉뚱한 하위 주소로 붙은 링크 바로잡기(collector/fetch.py normalize_url, 2026-12-29)
+          r = q("UPDATE pending SET url = 'https://www.hylandhillssports.com/' WHERE status = 'stuck' AND url LIKE 'https://www.hylandhills.gov/%/www.hylandhillssports.com'")
+          print("url fixed", r.get("meta", {}).get("changes"))
+          # 나머지 상세 조회 실패(403·406·5xx·시간 초과 등)는 모두 다시 대기로(2026-12-29: 403 만 되돌리던 것을 넓힘)
+          where = "status = 'stuck' AND last_error LIKE '%detail-%'"
           print("before", q("SELECT COUNT(*) AS n FROM pending WHERE " + where)["results"])
-          r = q("UPDATE pending SET status = 'queued', attempts = 0, lease_id = NULL, lease_until = NULL, updated_at = strftime('%Y-%m-%dT%H:%M:%fZ','now') WHERE " + where)
+          r = q("UPDATE pending SET status = 'queued', attempts = 0, last_error = NULL, lease_id = NULL, lease_until = NULL, updated_at = " + now + " WHERE " + where)
           print("changed", r.get("meta", {}).get("changes"))
           print("after", q("SELECT status, COUNT(*) AS n FROM pending GROUP BY status")["results"])
           PY

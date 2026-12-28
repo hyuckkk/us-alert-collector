@@ -169,10 +169,10 @@ class WorkerAPI:
                     continue
                 if x["status"] != "extracted":
                     r["lease_until"], r["lease_id"] = None, None
+                if x.get("error"):  # Worker 와 같게: 돌려놓기(release)도 사유는 남긴다
+                    r["last_error"] = x["error"]
                 if x["status"] == "release":
                     continue
-                if x.get("error"):
-                    r["last_error"] = x["error"]
                 if x["status"] == "retry":
                     r["attempts"] += 1
                     r["status"] = "stuck" if r["attempts"] >= 6 else "queued"
