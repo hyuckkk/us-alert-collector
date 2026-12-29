@@ -1,8 +1,7 @@
 {
  "schema": "school-sports-feed/1",
- "updated": "2026-12-28T21:44:22Z",
+ "updated": "2026-12-29T21:29:27Z",
  "sources_read": [
-  "adams-fair",
   "arb-broomfield-hs",
   "arb-century-ms-arb",
   "arb-holy-family",
@@ -19,22 +18,13 @@
   "arb-thornton",
   "arb-westlake-ms-arb",
   "arb-westminster-hs",
-  "boulder-fair",
-  "cb-ball-arena",
-  "cb-coliseum-nw",
-  "cb-comanews-0",
-  "cb-golden-gloves",
-  "cb-tapology-co",
-  "cb-tkd-karate",
   "colorado-summit",
   "comanews",
   "costa",
   "csal",
   "eagles",
-  "greeley-stampede",
   "ibjjf",
   "kihapp-co",
-  "larimer-fair",
   "ncaa-afa",
   "ncaa-ccu",
   "ncaa-csu",
@@ -43,6 +33,7 @@
   "ncaa-mines",
   "ncaa-regis",
   "ncaa-unc",
+  "northglenn-ms",
   "nwss-rodeo",
   "outlaws",
   "pro-avalanche",
@@ -55,13 +46,12 @@
   "rapids2",
   "sabaki",
   "shadow-ridge-ms",
-  "silver-hills-ms",
   "smoothcomp",
+  "stem-lab",
   "tiab-co",
   "usafencing-co",
   "usaw-co",
-  "usawkf-co",
-  "westlake-ms"
+  "usawkf-co"
  ],
  "replaces": [
   "afa-athletics-ics",
@@ -73,52 +63,34 @@
  "errors": [
   {
    "ids": [
-    "northglenn-ms"
+    "silver-hills-ms"
    ],
-   "error": "Cloudflare 차단: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
+   "error": "Sorry, you have been blocked; You are unable to access finalsitecdn.com"
   },
   {
    "ids": [
-    "stem-lab"
+    "westlake-ms"
    ],
-   "error": "Cloudflare 차단: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
+   "error": "Sorry, you have been blocked; You are unable to access finalsitecdn.com"
   },
   {
    "ids": [
     "owlz"
    ],
-   "error": "Site in Maintenance Mode, please contact Support."
+   "error": "https://www.nocoowlz.com/ redirected to the official site maintenance page; Schedule was unavailable."
   }
  ],
  "count": {
   "elementary": 54,
   "middle": 16,
-  "high": 656,
-  "university": 978,
+  "high": 670,
+  "university": 982,
   "minor": 20,
-  "pro": 76,
+  "pro": 75,
   "event": 29,
   "combat": 40
  },
  "games": [
-  {
-   "source": "espn",
-   "school_id": "pro-nuggets",
-   "school": "Denver Nuggets",
-   "level": "pro",
-   "city": "Denver",
-   "date": "2026-12-28",
-   "end_date": "",
-   "time": "8:30 PM",
-   "home": "Denver Nuggets",
-   "away": "Minnesota Timberwolves",
-   "sport": "Basketball",
-   "team_level": "NBA",
-   "location": "Ball Arena",
-   "cost": "",
-   "url": "https://www.espn.com/nba/game/_/gameId/401910210/timberwolves-nuggets",
-   "evidence": "Minnesota Timberwolves at Denver Nuggets"
-  },
   {
    "source": "sidearm",
    "school_id": "ncaa-cu",
@@ -273,8 +245,8 @@
    "end_date": "",
    "time": "",
    "home": "USA Fencing",
-   "away": "Hangover Open Walk N' Roll Tournament begins in 4 days.",
-   "event_name": "Hangover Open Walk N' Roll Tournament begins in 4 days.",
+   "away": "Hangover Open Walk N' Roll Tournament begins in 3 days.",
+   "event_name": "Hangover Open Walk N' Roll Tournament begins in 3 days.",
    "sport": "Fencing",
    "team_level": "",
    "location": "Denver, CO",
@@ -282,7 +254,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://member.usafencing.org/details/tournaments/14100",
-   "evidence": "Jan 1, 2027 | Hangover Open Walk N' Roll Tournament begins in 4 days. | Denver, CO"
+   "evidence": "Jan 1, 2027 | Hangover Open Walk N' Roll Tournament begins in 3 days. | Denver, CO"
   },
   {
    "source": "espn",
@@ -2715,13 +2687,13 @@
    "end_date": "",
    "time": "5:00 PM",
    "home": "Air Force Academy",
-   "away": "Seattle University",
+   "away": "Colorado School of Mines",
    "sport": "Men's Swimming and Diving",
    "team_level": "",
    "location": "USAFA, CO, Cadet Natatorium",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27236&sport_id=12",
-   "evidence": "Air Force Academy Men's Swimming and Diving vs Seattle University"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27235&sport_id=12",
+   "evidence": "Air Force Academy Men's Swimming and Diving vs Colorado School of Mines"
   },
   {
    "source": "sidearm",
@@ -2751,13 +2723,13 @@
    "end_date": "",
    "time": "5:00 PM",
    "home": "Air Force Academy",
-   "away": "Colorado School of Mines",
+   "away": "Seattle University",
    "sport": "Men's Swimming and Diving",
    "team_level": "",
    "location": "USAFA, CO, Cadet Natatorium",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27235&sport_id=12",
-   "evidence": "Air Force Academy Men's Swimming and Diving vs Colorado School of Mines"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27236&sport_id=12",
+   "evidence": "Air Force Academy Men's Swimming and Diving vs Seattle University"
   },
   {
    "source": "sidearm",
@@ -3078,10 +3050,10 @@
    "away": "Tucson Roadrunners",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Fri, Jan 8 7:05PM Home VS Tucson Roadrunners venue=Blue Arena"
+   "evidence": "Fri, Jan 8 7:05PM Home VS Tucson Roadrunners; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "arbiter",
@@ -3426,13 +3398,31 @@
    "end_date": "",
    "time": "11:00 AM",
    "home": "Air Force Academy",
-   "away": "Colorado School of Mines",
+   "away": "Colorado Mesa University",
    "sport": "Men's Swimming and Diving",
    "team_level": "",
    "location": "USAFA, CO, Cadet Natatorium",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27238&sport_id=12",
-   "evidence": "Air Force Academy Men's Swimming and Diving vs Colorado School of Mines"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27237&sport_id=12",
+   "evidence": "Air Force Academy Men's Swimming and Diving vs Colorado Mesa University"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-afa",
+   "school": "Air Force Academy",
+   "level": "university",
+   "city": "",
+   "date": "2027-01-09",
+   "end_date": "",
+   "time": "11:00 AM",
+   "home": "Air Force Academy",
+   "away": "Colorado Mesa University",
+   "sport": "Women's Swimming and Diving",
+   "team_level": "",
+   "location": "USAFA, CO, Cadet Natatorium",
+   "cost": "",
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27200&sport_id=20",
+   "evidence": "Air Force Academy Women's Swimming and Diving vs Colorado Mesa University"
   },
   {
    "source": "sidearm",
@@ -3462,42 +3452,6 @@
    "end_date": "",
    "time": "11:00 AM",
    "home": "Air Force Academy",
-   "away": "Colorado School of Mines",
-   "sport": "Women's Swimming and Diving",
-   "team_level": "",
-   "location": "USAFA, CO, Cadet Natatorium",
-   "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27201&sport_id=20",
-   "evidence": "Air Force Academy Women's Swimming and Diving vs Colorado School of Mines"
-  },
-  {
-   "source": "sidearm",
-   "school_id": "ncaa-afa",
-   "school": "Air Force Academy",
-   "level": "university",
-   "city": "",
-   "date": "2027-01-09",
-   "end_date": "",
-   "time": "11:00 AM",
-   "home": "Air Force Academy",
-   "away": "Colorado Mesa University",
-   "sport": "Men's Swimming and Diving",
-   "team_level": "",
-   "location": "USAFA, CO, Cadet Natatorium",
-   "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27237&sport_id=12",
-   "evidence": "Air Force Academy Men's Swimming and Diving vs Colorado Mesa University"
-  },
-  {
-   "source": "sidearm",
-   "school_id": "ncaa-afa",
-   "school": "Air Force Academy",
-   "level": "university",
-   "city": "",
-   "date": "2027-01-09",
-   "end_date": "",
-   "time": "11:00 AM",
-   "home": "Air Force Academy",
    "away": "Seattle University",
    "sport": "Women's Swimming and Diving",
    "team_level": "",
@@ -3516,13 +3470,31 @@
    "end_date": "",
    "time": "11:00 AM",
    "home": "Air Force Academy",
-   "away": "Colorado Mesa University",
+   "away": "Colorado School of Mines",
+   "sport": "Men's Swimming and Diving",
+   "team_level": "",
+   "location": "USAFA, CO, Cadet Natatorium",
+   "cost": "",
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27238&sport_id=12",
+   "evidence": "Air Force Academy Men's Swimming and Diving vs Colorado School of Mines"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-afa",
+   "school": "Air Force Academy",
+   "level": "university",
+   "city": "",
+   "date": "2027-01-09",
+   "end_date": "",
+   "time": "11:00 AM",
+   "home": "Air Force Academy",
+   "away": "Colorado School of Mines",
    "sport": "Women's Swimming and Diving",
    "team_level": "",
    "location": "USAFA, CO, Cadet Natatorium",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27200&sport_id=20",
-   "evidence": "Air Force Academy Women's Swimming and Diving vs Colorado Mesa University"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27201&sport_id=20",
+   "evidence": "Air Force Academy Women's Swimming and Diving vs Colorado School of Mines"
   },
   {
    "source": "gofan",
@@ -3550,15 +3522,15 @@
    "city": "Denver",
    "date": "2027-01-09",
    "end_date": "",
-   "time": "11:00 AM - 1:00 PM",
-   "home": "Team Colorado Vs Team World",
-   "away": "CINCH World Team Semi-Final",
+   "time": "11:00 AM - 1:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Team Colorado Vs Team World: CINCH World Team Semi-Final",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Team Colorado Vs Team World: CINCH World Team Semi-Final 11:00 AM - 1:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Team Colorado Vs Team World: CINCH World Team Semi-Final 11:00 AM - 1:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "sidearm",
@@ -3910,15 +3882,15 @@
    "city": "Denver",
    "date": "2027-01-09",
    "end_date": "",
-   "time": "3:30 PM - 5:30 PM",
-   "home": "Team Colorado Vs Team World",
-   "away": "Casamigos Colorado Team Semi-Final",
+   "time": "3:30 PM - 5:30 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Team Colorado Vs Team World: Casamigos Colorado Team Semi-Final",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Team Colorado Vs Team World: Casamigos Colorado Team Semi-Final 3:30 PM - 5:30 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Team Colorado Vs Team World: Casamigos Colorado Team Semi-Final 3:30 PM - 5:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "csal",
@@ -4059,10 +4031,10 @@
    "away": "Tucson Roadrunners",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Sat, Jan 9 6:05PM Home VS Tucson Roadrunners venue=Blue Arena"
+   "evidence": "Sat, Jan 9 6:05PM Home VS Tucson Roadrunners; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "csal",
@@ -4216,15 +4188,15 @@
    "city": "Denver",
    "date": "2027-01-09",
    "end_date": "",
-   "time": "8:00 PM - 10:00 PM",
-   "home": "Team Colorado Vs Team World",
-   "away": "FINALS",
+   "time": "8:00 PM - 10:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Team Colorado Vs Team World FINALS",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Team Colorado Vs Team World FINALS 8:00 PM - 10:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Team Colorado Vs Team World FINALS 8:00 PM - 10:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -4291,15 +4263,15 @@
    "city": "Denver",
    "date": "2027-01-10",
    "end_date": "",
-   "time": "2:00 PM - 4:00 PM",
-   "home": "Mexican Rodeo Extravaganza",
+   "time": "2:00 PM - 4:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "Mexican Rodeo Extravaganza",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Mexican Rodeo Extravaganza 2:00 PM - 4:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Mexican Rodeo Extravaganza 2:00 PM - 4:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "espn",
@@ -4327,15 +4299,15 @@
    "city": "Denver",
    "date": "2027-01-10",
    "end_date": "",
-   "time": "6:30 PM - 8:30 PM",
-   "home": "Mexican Rodeo Extravaganza",
+   "time": "6:30 PM - 8:30 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "Mexican Rodeo Extravaganza",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Mexican Rodeo Extravaganza 6:30 PM - 8:30 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Mexican Rodeo Extravaganza 6:30 PM - 8:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "csal",
@@ -4435,15 +4407,15 @@
    "city": "Denver",
    "date": "2027-01-11",
    "end_date": "",
-   "time": "7:00 PM - 9:00 PM",
-   "home": "PBR Bull Riding",
-   "away": "Semi-Final 1",
+   "time": "7:00 PM - 9:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
+   "away": "PBR Bull Riding: Semi-Final 1",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos PBR Bull Riding: Semi-Final 1 7:00 PM - 9:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos PBR Bull Riding: Semi-Final 1 7:00 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "csal",
@@ -4921,15 +4893,15 @@
    "city": "Denver",
    "date": "2027-01-12",
    "end_date": "",
-   "time": "7:00 PM - 9:00 PM",
-   "home": "PBR Bull Riding",
-   "away": "Semi-Final 2",
+   "time": "7:00 PM - 9:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
+   "away": "PBR Bull Riding: Semi-Final 2",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos PBR Bull Riding: Semi-Final 2 7:00 PM - 9:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos PBR Bull Riding: Semi-Final 2 7:00 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "team",
@@ -4944,10 +4916,10 @@
    "away": "Milwaukee Admirals",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Tue, Jan 12 7:05PM Home VS Milwaukee Admirals venue=Blue Arena"
+   "evidence": "Tue, Jan 12 7:05PM Home VS Milwaukee Admirals; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "arbiter",
@@ -5281,15 +5253,15 @@
    "city": "Denver",
    "date": "2027-01-13",
    "end_date": "",
-   "time": "7:00 PM - 9:00 PM",
-   "home": "PBR Bull Riding",
-   "away": "FINALS",
+   "time": "7:00 PM - 9:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
+   "away": "PBR Bull Riding FINALS",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos PBR Bull Riding FINALS 7:00 PM - 9:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos PBR Bull Riding FINALS 7:00 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "team",
@@ -5304,10 +5276,10 @@
    "away": "Milwaukee Admirals",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Wed, Jan 13 7:05PM Home VS Milwaukee Admirals venue=Blue Arena"
+   "evidence": "Wed, Jan 13 7:05PM Home VS Milwaukee Admirals; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "arbiter",
@@ -5785,15 +5757,15 @@
    "city": "Denver",
    "date": "2027-01-14",
    "end_date": "",
-   "time": "7:00 PM - 9:00 PM",
-   "home": "Pro Rodeo",
-   "away": "CU Night",
+   "time": "7:00 PM - 9:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo - CU Night",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo - CU Night 7:00 PM - 9:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo - CU Night 7:00 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "sidearm",
@@ -5965,15 +5937,15 @@
    "city": "Denver",
    "date": "2027-01-15",
    "end_date": "",
-   "time": "1:30 PM - 3:30 PM",
-   "home": "Pro Rodeo",
+   "time": "1:30 PM - 3:30 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "Pro Rodeo",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo 1:30 PM - 3:30 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 1:30 PM - 3:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "sidearm",
@@ -6541,15 +6513,15 @@
    "city": "Denver",
    "date": "2027-01-15",
    "end_date": "",
-   "time": "8:00 PM - 10:00 PM",
-   "home": "Pro Rodeo",
+   "time": "8:00 PM - 10:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "Pro Rodeo",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo 8:00 PM - 10:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 8:00 PM - 10:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "sidearm",
@@ -6751,12 +6723,12 @@
    "time": "10:00 AM",
    "home": "University of Denver",
    "away": "Wyoming",
-   "sport": "Women's Swimming & Diving",
+   "sport": "Men's Swimming & Diving",
    "team_level": "",
    "location": "Denver, Colo., El Pomar Natatorium",
    "cost": "",
-   "url": "https://denverpioneers.com/calendar.aspx?game_id=16128&sport_id=16",
-   "evidence": "University of Denver Women's Swimming & Diving vs Wyoming - Senior Day | Dive: 10 a.m. MT | Senior Day: 12 p.m. MT | Swim: 12:20 p.m. MT"
+   "url": "https://denverpioneers.com/calendar.aspx?game_id=16110&sport_id=8",
+   "evidence": "University of Denver Men's Swimming & Diving vs Wyoming - Senior Day | Dive: 10 a.m. MT | Senior Day: 12 p.m. MT | Swim: 12:20 p.m. MT"
   },
   {
    "source": "sidearm",
@@ -6769,12 +6741,12 @@
    "time": "10:00 AM",
    "home": "University of Denver",
    "away": "Wyoming",
-   "sport": "Men's Swimming & Diving",
+   "sport": "Women's Swimming & Diving",
    "team_level": "",
    "location": "Denver, Colo., El Pomar Natatorium",
    "cost": "",
-   "url": "https://denverpioneers.com/calendar.aspx?game_id=16110&sport_id=8",
-   "evidence": "University of Denver Men's Swimming & Diving vs Wyoming - Senior Day | Dive: 10 a.m. MT | Senior Day: 12 p.m. MT | Swim: 12:20 p.m. MT"
+   "url": "https://denverpioneers.com/calendar.aspx?game_id=16128&sport_id=16",
+   "evidence": "University of Denver Women's Swimming & Diving vs Wyoming - Senior Day | Dive: 10 a.m. MT | Senior Day: 12 p.m. MT | Swim: 12:20 p.m. MT"
   },
   {
    "source": "csal",
@@ -6820,15 +6792,15 @@
    "city": "Denver",
    "date": "2027-01-16",
    "end_date": "",
-   "time": "11:00 AM - 1:00 PM",
-   "home": "Pro Rodeo",
-   "away": "CSU Performance",
+   "time": "11:00 AM - 1:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo - CSU Performance",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo - CSU Performance 11:00 AM - 1:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo - CSU Performance 11:00 AM - 1:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "team",
@@ -6843,10 +6815,10 @@
    "away": "Abbotsford Canucks",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Sun, Jan 17 3:05PM Home VS Abbotsford Canucks venue=Blue Arena"
+   "evidence": "Sun, Jan 17 3:05PM Home VS Abbotsford Canucks; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "arbiter",
@@ -7144,15 +7116,15 @@
    "city": "Denver",
    "date": "2027-01-16",
    "end_date": "",
-   "time": "3:30 PM - 5:30 PM",
-   "home": "Pro Rodeo",
+   "time": "3:30 PM - 5:30 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "Pro Rodeo",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo 3:30 PM - 5:30 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 3:30 PM - 5:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "csal",
@@ -7275,10 +7247,10 @@
    "away": "Abbotsford Canucks",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Sat, Jan 16 6:05PM Home VS Abbotsford Canucks venue=Blue Arena"
+   "evidence": "Sat, Jan 16 6:05PM Home VS Abbotsford Canucks; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "sidearm",
@@ -7396,15 +7368,15 @@
    "city": "Denver",
    "date": "2027-01-16",
    "end_date": "",
-   "time": "8:00 PM - 10:00 PM",
-   "home": "Pro Rodeo",
+   "time": "8:00 PM - 10:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "Pro Rodeo",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo 8:00 PM - 10:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 8:00 PM - 10:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -7651,15 +7623,15 @@
    "city": "Denver",
    "date": "2027-01-17",
    "end_date": "",
-   "time": "2:00 PM - 4:00 PM",
-   "home": "Hunger Action Pro Rodeo",
+   "time": "2:00 PM - 4:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "Hunger Action Pro Rodeo",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Hunger Action Pro Rodeo 2:00 PM - 4:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Hunger Action Pro Rodeo 2:00 PM - 4:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "sidearm",
@@ -7705,15 +7677,15 @@
    "city": "Denver",
    "date": "2027-01-17",
    "end_date": "",
-   "time": "6:30 PM - 8:30 PM",
-   "home": "Pro Rodeo",
+   "time": "6:30 PM - 8:30 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "Pro Rodeo",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo 6:30 PM - 8:30 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 6:30 PM - 8:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "sidearm",
@@ -7834,15 +7806,15 @@
    "city": "Denver",
    "date": "2027-01-18",
    "end_date": "",
-   "time": "1:00 PM - 3:00 PM",
-   "home": "Pro Rodeo",
+   "time": "1:00 PM - 3:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "Pro Rodeo",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo 1:00 PM - 3:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 1:00 PM - 3:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "team",
@@ -7852,15 +7824,15 @@
    "city": "Denver",
    "date": "2027-01-18",
    "end_date": "",
-   "time": "6:00 PM - 8:00 PM",
-   "home": "MLK Jr. African-American Heritage Rodeo",
+   "time": "6:00 PM - 8:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "MLK Jr. African-American Heritage Rodeo",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos MLK Jr. African-American Heritage Rodeo 6:00 PM - 8:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos MLK Jr. African-American Heritage Rodeo 6:00 PM - 8:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -8140,15 +8112,15 @@
    "city": "Denver",
    "date": "2027-01-19",
    "end_date": "",
-   "time": "7:00 PM - 9:00 PM",
-   "home": "Military Appreciation Pro Rodeo",
+   "time": "7:00 PM - 9:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "Military Appreciation Pro Rodeo",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Military Appreciation Pro Rodeo 7:00 PM - 9:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Military Appreciation Pro Rodeo 7:00 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -8194,15 +8166,15 @@
    "city": "Denver",
    "date": "2027-01-20",
    "end_date": "",
-   "time": "1:30 PM - 3:30 PM",
-   "home": "Pro Rodeo",
+   "time": "1:30 PM - 3:30 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "Pro Rodeo",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo 1:30 PM - 3:30 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 1:30 PM - 3:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -8500,15 +8472,15 @@
    "city": "Denver",
    "date": "2027-01-20",
    "end_date": "",
-   "time": "7:00 PM - 9:00 PM",
-   "home": "First Responders Pro Rodeo",
+   "time": "7:00 PM - 9:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "First Responders Pro Rodeo",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos First Responders Pro Rodeo 7:00 PM - 9:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos First Responders Pro Rodeo 7:00 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "csal",
@@ -8644,15 +8616,15 @@
    "city": "Denver",
    "date": "2027-01-21",
    "end_date": "",
-   "time": "1:30 PM - 3:30 PM",
-   "home": "Pro Rodeo",
+   "time": "1:30 PM - 3:30 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "Pro Rodeo",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo 1:30 PM - 3:30 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 1:30 PM - 3:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -9022,15 +8994,15 @@
    "city": "Denver",
    "date": "2027-01-21",
    "end_date": "",
-   "time": "7:00 PM - 9:00 PM",
-   "home": "Pro Rodeo",
+   "time": "7:00 PM - 9:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "Pro Rodeo",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo 7:00 PM - 9:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 7:00 PM - 9:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "sidearm",
@@ -9187,15 +9159,15 @@
    "city": "Denver",
    "date": "2027-01-22",
    "end_date": "",
-   "time": "1:30 PM - 3:30 PM",
-   "home": "Pro Rodeo",
+   "time": "1:30 PM - 3:30 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
    "away": "Pro Rodeo",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo 1:30 PM - 3:30 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo 1:30 PM - 3:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -9529,15 +9501,15 @@
    "city": "Denver",
    "date": "2027-01-22",
    "end_date": "",
-   "time": "8:00 PM - 10:00 PM",
-   "home": "Pro Rodeo",
-   "away": "Rodeo Buck's Cancer",
+   "time": "8:00 PM - 10:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo: Rodeo Buck's Cancer",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo: Rodeo Buck's Cancer 8:00 PM - 10:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo: Rodeo Buck's Cancer 8:00 PM - 10:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "sidearm",
@@ -9790,15 +9762,15 @@
    "city": "Denver",
    "date": "2027-01-23",
    "end_date": "",
-   "time": "11:00 AM - 1:00 PM",
-   "home": "Pro Rodeo",
-   "away": "Semi-Final 1",
+   "time": "11:00 AM - 1:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo: Semi-Final 1",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo: Semi-Final 1 11:00 AM - 1:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo: Semi-Final 1 11:00 AM - 1:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "sidearm",
@@ -10078,15 +10050,15 @@
    "city": "Denver",
    "date": "2027-01-23",
    "end_date": "",
-   "time": "3:30 PM - 5:30 PM",
-   "home": "Pro Rodeo",
-   "away": "Semi-Final 2",
+   "time": "3:30 PM - 5:30 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo: Semi-Final 2",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo: Semi-Final 2 3:30 PM - 5:30 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo: Semi-Final 2 3:30 PM - 5:30 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "espn",
@@ -10186,15 +10158,15 @@
    "city": "Denver",
    "date": "2027-01-23",
    "end_date": "",
-   "time": "8:00 PM - 10:00 PM",
-   "home": "Pro Rodeo",
-   "away": "Semi-Final 3",
+   "time": "8:00 PM - 10:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo: Semi-Final 3",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo: Semi-Final 3 8:00 PM - 10:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo: Semi-Final 3 8:00 PM - 10:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "arbiter",
@@ -10405,15 +10377,15 @@
    "city": "Denver",
    "date": "2027-01-24",
    "end_date": "",
-   "time": "2:00 PM - 4:00 PM",
-   "home": "Pro Rodeo",
-   "away": "FINALS",
+   "time": "2:00 PM - 4:00 PM UTC-7",
+   "home": "National Western Stock Show Rodeo",
+   "away": "Pro Rodeo FINALS",
    "sport": "Rodeo",
    "team_level": "프로 로데오(PRCA)",
    "location": "Denver Coliseum",
-   "cost": "",
+   "cost": "Ticketed Event",
    "url": "https://nationalwestern.com/schedule/",
-   "evidence": "venue=Denver Coliseum; Ticketed Event·Rodeos Pro Rodeo FINALS 2:00 PM - 4:00 PM UTC-7 Denver Coliseum"
+   "evidence": "Ticketed Event·Rodeos Pro Rodeo FINALS 2:00 PM - 4:00 PM UTC-7 Denver Coliseum; venue=Denver Coliseum"
   },
   {
    "source": "espn",
@@ -11623,6 +11595,24 @@
   },
   {
    "source": "arbiter",
+   "school_id": "arb-broomfield-hs",
+   "school": "Broomfield High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-01-29",
+   "end_date": "",
+   "time": "3:00 PM",
+   "home": "Horizon High School",
+   "away": "Broomfield High School",
+   "sport": "Swimming",
+   "team_level": "Varsity Girls",
+   "location": "Horizon High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106344853/2571/827143/93",
+   "evidence": "Varsity Girls Swimming at Horizon High School"
+  },
+  {
+   "source": "arbiter",
    "school_id": "arb-legacy",
    "school": "Legacy High School",
    "level": "high",
@@ -12207,13 +12197,13 @@
    "end_date": "",
    "time": "",
    "home": "Colorado School of Mines",
-   "away": "Colorado School of Mines",
-   "sport": "Club Men's Ultimate",
+   "away": "Slalom or Parallel Slalom",
+   "sport": "Club Ski Team",
    "team_level": "",
-   "location": "Phoenix, AZ",
+   "location": "18338 Powderhorn Rd, Mesa, CO",
    "cost": "",
-   "url": "https://minesathletics.com/calendar.aspx?game_id=27630&sport_id=56",
-   "evidence": "Colorado School of Mines Club Men's Ultimate vs Colorado School of Mines"
+   "url": "https://minesathletics.com/calendar.aspx?game_id=27637&sport_id=34",
+   "evidence": "Colorado School of Mines Club Ski Team vs Slalom or Parallel Slalom - Wonderbump"
   },
   {
    "source": "sidearm",
@@ -12225,13 +12215,13 @@
    "end_date": "",
    "time": "",
    "home": "Colorado School of Mines",
-   "away": "Slalom or Parallel Slalom",
-   "sport": "Club Ski Team",
+   "away": "Colorado School of Mines",
+   "sport": "Club Men's Ultimate",
    "team_level": "",
-   "location": "18338 Powderhorn Rd, Mesa, CO",
+   "location": "Phoenix, AZ",
    "cost": "",
-   "url": "https://minesathletics.com/calendar.aspx?game_id=27637&sport_id=34",
-   "evidence": "Colorado School of Mines Club Ski Team vs Slalom or Parallel Slalom - Wonderbump"
+   "url": "https://minesathletics.com/calendar.aspx?game_id=27630&sport_id=56",
+   "evidence": "Colorado School of Mines Club Men's Ultimate vs Colorado School of Mines"
   },
   {
    "source": "sidearm",
@@ -12337,12 +12327,12 @@
    "time": "10:00 AM",
    "home": "University of Denver",
    "away": "Air Force",
-   "sport": "Men's Swimming & Diving",
+   "sport": "Women's Swimming & Diving",
    "team_level": "",
    "location": "Denver, Colo., El Pomar Natatorium",
    "cost": "",
-   "url": "https://denverpioneers.com/calendar.aspx?game_id=16111&sport_id=8",
-   "evidence": "University of Denver Men's Swimming & Diving vs Air Force - Sprint Eliminator | Dive: 10 a.m. MT | Swim: 12 p.m. MT"
+   "url": "https://denverpioneers.com/calendar.aspx?game_id=16129&sport_id=16",
+   "evidence": "University of Denver Women's Swimming & Diving vs Air Force - Dive: 10 a.m. MT | Swim: 12 p.m. MT"
   },
   {
    "source": "sidearm",
@@ -12355,12 +12345,12 @@
    "time": "10:00 AM",
    "home": "University of Denver",
    "away": "Air Force",
-   "sport": "Women's Swimming & Diving",
+   "sport": "Men's Swimming & Diving",
    "team_level": "",
    "location": "Denver, Colo., El Pomar Natatorium",
    "cost": "",
-   "url": "https://denverpioneers.com/calendar.aspx?game_id=16129&sport_id=16",
-   "evidence": "University of Denver Women's Swimming & Diving vs Air Force - Dive: 10 a.m. MT | Swim: 12 p.m. MT"
+   "url": "https://denverpioneers.com/calendar.aspx?game_id=16111&sport_id=8",
+   "evidence": "University of Denver Men's Swimming & Diving vs Air Force - Sprint Eliminator | Dive: 10 a.m. MT | Swim: 12 p.m. MT"
   },
   {
    "source": "sidearm",
@@ -12391,12 +12381,12 @@
    "time": "12:00 PM",
    "home": "Air Force Academy",
    "away": "Colorado Sprint Championships",
-   "sport": "Men's Swimming and Diving",
+   "sport": "Women's Swimming and Diving",
    "team_level": "",
    "location": "USAFA, CO, Cadet Natatorium",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27245&sport_id=12",
-   "evidence": "Air Force Academy Men's Swimming and Diving vs Colorado Sprint Championships"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27209&sport_id=20",
+   "evidence": "Air Force Academy Women's Swimming and Diving vs Colorado Sprint Championships"
   },
   {
    "source": "sidearm",
@@ -12409,12 +12399,12 @@
    "time": "12:00 PM",
    "home": "Air Force Academy",
    "away": "Colorado Sprint Championships",
-   "sport": "Women's Swimming and Diving",
+   "sport": "Men's Swimming and Diving",
    "team_level": "",
    "location": "USAFA, CO, Cadet Natatorium",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27209&sport_id=20",
-   "evidence": "Air Force Academy Women's Swimming and Diving vs Colorado Sprint Championships"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27245&sport_id=12",
+   "evidence": "Air Force Academy Men's Swimming and Diving vs Colorado Sprint Championships"
   },
   {
    "source": "sidearm",
@@ -12595,6 +12585,24 @@
    "cost": "",
    "url": "https://minesathletics.com/calendar.aspx?game_id=27059&sport_id=11",
    "evidence": "Colorado School of Mines Women's Basketball vs Regis"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-broomfield-hs",
+   "school": "Broomfield High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-01-30",
+   "end_date": "",
+   "time": "1:30 PM",
+   "home": "Horizon High School",
+   "away": "Broomfield High School",
+   "sport": "Swimming",
+   "team_level": "Varsity Girls",
+   "location": "Horizon High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106344871/2571/827143/93",
+   "evidence": "Varsity Girls Swimming at Horizon High School"
   },
   {
    "source": "arbiter",
@@ -12919,6 +12927,24 @@
    "cost": "",
    "url": "https://minesathletics.com/calendar.aspx?game_id=27108&sport_id=27",
    "evidence": "Colorado School of Mines Club Ice Hockey vs Colorado State University"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-broomfield-hs",
+   "school": "Broomfield High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-01-30",
+   "end_date": "",
+   "time": "8:30 AM",
+   "home": "Horizon High School",
+   "away": "Broomfield High School",
+   "sport": "Swimming",
+   "team_level": "Varsity Girls",
+   "location": "Horizon High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106344865/2571/827143/93",
+   "evidence": "Varsity Girls Swimming at Horizon High School"
   },
   {
    "source": "arbiter",
@@ -15114,13 +15140,13 @@
    "end_date": "",
    "time": "6:30 PM",
    "home": "Air Force Academy",
-   "away": "San Jose State",
+   "away": "Pennsylvania",
    "sport": "Women's Gymnastics",
    "team_level": "",
    "location": "USAFA, Colo., Cadet West Gym - Gymnastics",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27413&sport_id=18",
-   "evidence": "Air Force Academy Women's Gymnastics vs San Jose State"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27414&sport_id=18",
+   "evidence": "Air Force Academy Women's Gymnastics vs Pennsylvania"
   },
   {
    "source": "sidearm",
@@ -15132,13 +15158,13 @@
    "end_date": "",
    "time": "6:30 PM",
    "home": "Air Force Academy",
-   "away": "Pennsylvania",
+   "away": "San Jose State",
    "sport": "Women's Gymnastics",
    "team_level": "",
    "location": "USAFA, Colo., Cadet West Gym - Gymnastics",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27414&sport_id=18",
-   "evidence": "Air Force Academy Women's Gymnastics vs Pennsylvania"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27413&sport_id=18",
+   "evidence": "Air Force Academy Women's Gymnastics vs San Jose State"
   },
   {
    "source": "sidearm",
@@ -15297,10 +15323,10 @@
    "away": "Coachella Valley Firebirds",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Fri, Feb 5 7:05PM Home VS Coachella Valley Firebirds venue=Blue Arena"
+   "evidence": "Fri, Feb 5 7:05PM Home VS Coachella Valley Firebirds; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "sidearm",
@@ -15930,10 +15956,10 @@
    "away": "Coachella Valley Firebirds",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Sat, Feb 6 6:05PM Home VS Coachella Valley Firebirds venue=Blue Arena"
+   "evidence": "Sat, Feb 6 6:05PM Home VS Coachella Valley Firebirds; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "sidearm",
@@ -17232,13 +17258,13 @@
    "end_date": "",
    "time": "6:30 PM",
    "home": "Air Force Academy",
-   "away": "Ball State",
+   "away": "Centenary",
    "sport": "Women's Gymnastics",
    "team_level": "",
    "location": "USAFA, Colo., Cadet West Gym - Gymnastics",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27416&sport_id=18",
-   "evidence": "Air Force Academy Women's Gymnastics vs Ball State"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27418&sport_id=18",
+   "evidence": "Air Force Academy Women's Gymnastics vs Centenary"
   },
   {
    "source": "sidearm",
@@ -17268,13 +17294,13 @@
    "end_date": "",
    "time": "6:30 PM",
    "home": "Air Force Academy",
-   "away": "Centenary",
+   "away": "Ball State",
    "sport": "Women's Gymnastics",
    "team_level": "",
    "location": "USAFA, Colo., Cadet West Gym - Gymnastics",
    "cost": "",
-   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27418&sport_id=18",
-   "evidence": "Air Force Academy Women's Gymnastics vs Centenary"
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27416&sport_id=18",
+   "evidence": "Air Force Academy Women's Gymnastics vs Ball State"
   },
   {
    "source": "arbiter",
@@ -19917,10 +19943,10 @@
    "away": "Coachella Valley Firebirds",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Tue, Feb 23 7:05PM Home VS Coachella Valley Firebirds venue=Blue Arena"
+   "evidence": "Tue, Feb 23 7:05PM Home VS Coachella Valley Firebirds; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "sidearm",
@@ -20025,10 +20051,10 @@
    "away": "Coachella Valley Firebirds",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Wed, Feb 24 7:05PM Home VS Coachella Valley Firebirds venue=Blue Arena"
+   "evidence": "Wed, Feb 24 7:05PM Home VS Coachella Valley Firebirds; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "sidearm",
@@ -21864,10 +21890,10 @@
    "away": "San Jose Barracuda",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Fri, Mar 5 7:05PM Home VS San Jose Barracuda venue=Blue Arena"
+   "evidence": "Fri, Mar 5 7:05PM Home VS San Jose Barracuda; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "sidearm",
@@ -22353,10 +22379,10 @@
    "away": "San Jose Barracuda",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Sat, Mar 6 6:05PM Home VS San Jose Barracuda venue=Blue Arena"
+   "evidence": "Sat, Mar 6 6:05PM Home VS San Jose Barracuda; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "sidearm",
@@ -22602,13 +22628,13 @@
    "end_date": "",
    "time": "",
    "home": "Colorado State",
-   "away": "The Lamkin",
-   "sport": "Men's Golf",
+   "away": "NCAA Diving Zones",
+   "sport": "Women's Swimming & Diving",
    "team_level": "",
-   "location": "San Diego, CA / The Grand Golf Course",
+   "location": "Flagstaff, AZ",
    "cost": "",
-   "url": "https://csurams.com/calendar.aspx?game_id=22181&sport_id=5",
-   "evidence": "Colorado State University Men's Golf  The Lamkin"
+   "url": "https://csurams.com/calendar.aspx?game_id=22159&sport_id=11",
+   "evidence": "Colorado State University Women's Swimming & Diving vs NCAA Diving Zones"
   },
   {
    "source": "sidearm",
@@ -22620,13 +22646,13 @@
    "end_date": "",
    "time": "",
    "home": "Colorado State",
-   "away": "NCAA Diving Zones",
-   "sport": "Women's Swimming & Diving",
+   "away": "The Lamkin",
+   "sport": "Men's Golf",
    "team_level": "",
-   "location": "Flagstaff, AZ",
+   "location": "San Diego, CA / The Grand Golf Course",
    "cost": "",
-   "url": "https://csurams.com/calendar.aspx?game_id=22159&sport_id=11",
-   "evidence": "Colorado State University Women's Swimming & Diving vs NCAA Diving Zones"
+   "url": "https://csurams.com/calendar.aspx?game_id=22181&sport_id=5",
+   "evidence": "Colorado State University Men's Golf  The Lamkin"
   },
   {
    "source": "sidearm",
@@ -23037,10 +23063,10 @@
    "away": "Henderson Silver Knights",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Tue, Mar 9 7:05PM Home VS Henderson Silver Knights venue=Blue Arena"
+   "evidence": "Tue, Mar 9 7:05PM Home VS Henderson Silver Knights; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "sidearm",
@@ -23253,10 +23279,10 @@
    "away": "Henderson Silver Knights",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Wed, Mar 10 7:05PM Home VS Henderson Silver Knights venue=Blue Arena"
+   "evidence": "Wed, Mar 10 7:05PM Home VS Henderson Silver Knights; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "sidearm",
@@ -25959,10 +25985,10 @@
    "away": "Ontario Reign",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Fri, Mar 19 7:05PM Home VS Ontario Reign venue=Blue Arena"
+   "evidence": "Fri, Mar 19 7:05PM Home VS Ontario Reign; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "sidearm",
@@ -26209,12 +26235,12 @@
    "time": "12:00 PM",
    "home": "Colorado School of Mines",
    "away": "Colorado Christian",
-   "sport": "Baseball",
+   "sport": "Softball",
    "team_level": "",
-   "location": "Golden, Colo., Jim Darden Field",
+   "location": "Golden, Colo., Joe Coors, Jr. Softball Field",
    "cost": "",
-   "url": "https://minesathletics.com/calendar.aspx?game_id=27524&sport_id=1",
-   "evidence": "Colorado School of Mines Baseball vs Colorado Christian"
+   "url": "https://minesathletics.com/calendar.aspx?game_id=27359&sport_id=10",
+   "evidence": "Colorado School of Mines Softball vs Colorado Christian"
   },
   {
    "source": "sidearm",
@@ -26227,12 +26253,12 @@
    "time": "12:00 PM",
    "home": "Colorado School of Mines",
    "away": "Colorado Christian",
-   "sport": "Softball",
+   "sport": "Baseball",
    "team_level": "",
-   "location": "Golden, Colo., Joe Coors, Jr. Softball Field",
+   "location": "Golden, Colo., Jim Darden Field",
    "cost": "",
-   "url": "https://minesathletics.com/calendar.aspx?game_id=27359&sport_id=10",
-   "evidence": "Colorado School of Mines Softball vs Colorado Christian"
+   "url": "https://minesathletics.com/calendar.aspx?game_id=27524&sport_id=1",
+   "evidence": "Colorado School of Mines Baseball vs Colorado Christian"
   },
   {
    "source": "sidearm",
@@ -26409,10 +26435,10 @@
    "away": "Ontario Reign",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Sat, Mar 20 6:05PM Home VS Ontario Reign venue=Blue Arena"
+   "evidence": "Sat, Mar 20 6:05PM Home VS Ontario Reign; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "espn",
@@ -28396,24 +28422,6 @@
   },
   {
    "source": "arbiter",
-   "school_id": "arb-holy-family",
-   "school": "Holy Family High School",
-   "level": "high",
-   "city": "Broomfield",
-   "date": "2027-04-01",
-   "end_date": "",
-   "time": "4:00 PM",
-   "home": "Holy Family High School",
-   "away": "Niwot High School",
-   "sport": "Baseball",
-   "team_level": "Varsity Boys",
-   "location": "Holy Family High School, 5195 W 144th Ave",
-   "cost": "",
-   "url": "https://arbiterlive.com/Teams/Game/99274857/10313/8081589/93",
-   "evidence": "Varsity Boys Baseball vs. Niwot High School"
-  },
-  {
-   "source": "arbiter",
    "school_id": "arb-horizon",
    "school": "Horizon High School",
    "level": "high",
@@ -29016,13 +29024,13 @@
    "end_date": "",
    "time": "12:00 PM",
    "home": "Colorado School of Mines",
-   "away": "CSU Pueblo",
-   "sport": "Baseball",
+   "away": "New Mexico Highlands",
+   "sport": "Softball",
    "team_level": "",
-   "location": "Golden, Colo., Jim Darden Field",
+   "location": "Golden, Colo., Joe Coors, Jr. Softball Field",
    "cost": "",
-   "url": "https://minesathletics.com/calendar.aspx?game_id=27532&sport_id=1",
-   "evidence": "Colorado School of Mines Baseball vs CSU Pueblo"
+   "url": "https://minesathletics.com/calendar.aspx?game_id=27367&sport_id=10",
+   "evidence": "Colorado School of Mines Softball vs New Mexico Highlands"
   },
   {
    "source": "sidearm",
@@ -29034,13 +29042,13 @@
    "end_date": "",
    "time": "12:00 PM",
    "home": "Colorado School of Mines",
-   "away": "New Mexico Highlands",
-   "sport": "Softball",
+   "away": "CSU Pueblo",
+   "sport": "Baseball",
    "team_level": "",
-   "location": "Golden, Colo., Joe Coors, Jr. Softball Field",
+   "location": "Golden, Colo., Jim Darden Field",
    "cost": "",
-   "url": "https://minesathletics.com/calendar.aspx?game_id=27367&sport_id=10",
-   "evidence": "Colorado School of Mines Softball vs New Mexico Highlands"
+   "url": "https://minesathletics.com/calendar.aspx?game_id=27532&sport_id=1",
+   "evidence": "Colorado School of Mines Baseball vs CSU Pueblo"
   },
   {
    "source": "sidearm",
@@ -29509,6 +29517,24 @@
    "cost": "",
    "url": "https://arbiterlive.com/Teams/Game/100389921/2571/8081485/93",
    "evidence": "Varsity Boys Baseball vs. Fort Collins High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-holy-family",
+   "school": "Holy Family High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-04-06",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Mead High School",
+   "away": "Holy Family High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Mead High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106364781/10313/8081589/93",
+   "evidence": "Varsity Boys Baseball at Mead High School"
   },
   {
    "source": "arbiter",
@@ -30426,10 +30452,10 @@
    "away": "Bakersfield Condors",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Fri, Apr 9 7:05PM Home VS Bakersfield Condors venue=Blue Arena"
+   "evidence": "Fri, Apr 9 7:05PM Home VS Bakersfield Condors; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "sidearm",
@@ -30804,10 +30830,10 @@
    "away": "Bakersfield Condors",
    "sport": "Hockey",
    "team_level": "AHL(애벌랜치 2군)",
-   "location": "Blue Arena",
+   "location": "Blue Federal Credit Union Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "Sat, Apr 10 6:05PM Home VS Bakersfield Condors venue=Blue Arena"
+   "evidence": "Sat, Apr 10 6:05PM Home VS Bakersfield Condors; venue=Blue Federal Credit Union Arena"
   },
   {
    "source": "arbiter",
@@ -33768,6 +33794,204 @@
    "evidence": "University of Northern Colorado Men's Golf vs Big Sky Conference - Day 2"
   },
   {
+   "source": "arbiter",
+   "school_id": "arb-broomfield-hs",
+   "school": "Broomfield High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-04-27",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Erie High School",
+   "away": "Broomfield High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Erie High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106032137/2571/8081485/93",
+   "evidence": "Varsity Boys Baseball at Erie High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-holy-family",
+   "school": "Holy Family High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-04-27",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Niwot High School",
+   "away": "Holy Family High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Niwot High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/99275076/10313/8081589/93",
+   "evidence": "Varsity Boys Baseball at Niwot High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-legacy",
+   "school": "Legacy High School",
+   "level": "high",
+   "city": "Broomfield",
+   "date": "2027-04-27",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Legacy High School",
+   "away": "Rocky Mountain High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Legacy High School, 2701 W 136th Ave",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106155782/12619/7620834/93",
+   "evidence": "Varsity Boys Baseball vs. Rocky Mountain High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-mountain-range",
+   "school": "Mountain Range High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2027-04-27",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Mountain Range High School",
+   "away": "Prairie View High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Mountain Range High School, 12500 Huron St",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106237453/32438/7620845/93",
+   "evidence": "Varsity Boys Baseball vs. Prairie View High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-standley-lake",
+   "school": "Standley Lake High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-04-27",
+   "end_date": "",
+   "time": "4:00 PM",
+   "home": "Wheat Ridge High School",
+   "away": "Standley Lake High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Wheat Ridge High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/104617020/22440/8081447/93",
+   "evidence": "Varsity Boys Baseball at Wheat Ridge High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-horizon",
+   "school": "Horizon High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-04-27",
+   "end_date": "",
+   "time": "4:30 PM",
+   "home": "Fairview High School",
+   "away": "Horizon High School",
+   "sport": "Baseball",
+   "team_level": "Varsity Boys",
+   "location": "Fairview High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/101192549/10478/7635444/93",
+   "evidence": "Varsity Boys Baseball at Fairview High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-mountain-range",
+   "school": "Mountain Range High School",
+   "level": "high",
+   "city": "Westminster",
+   "date": "2027-04-27",
+   "end_date": "",
+   "time": "6:00 PM",
+   "home": "Mountain Range High School",
+   "away": "Thornton High School",
+   "sport": "Soccer",
+   "team_level": "Varsity Girls",
+   "location": "Mountain Range High School, 12500 Huron St",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106207345/32438/7728878/93",
+   "evidence": "Varsity Girls Soccer vs. Thornton High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-broomfield-hs",
+   "school": "Broomfield High School",
+   "level": "high",
+   "city": "Broomfield",
+   "date": "2027-04-27",
+   "end_date": "",
+   "time": "6:30 PM",
+   "home": "Broomfield High School",
+   "away": "Legacy High School",
+   "sport": "Soccer",
+   "team_level": "Varsity Girls",
+   "location": "Broomfield High School, 1 Eagle Way",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/105310581/2571/3329994/93",
+   "evidence": "Varsity Girls Soccer vs. Legacy High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-horizon",
+   "school": "Horizon High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-04-27",
+   "end_date": "",
+   "time": "6:30 PM",
+   "home": "Rocky Mountain High School",
+   "away": "Horizon High School",
+   "sport": "Soccer",
+   "team_level": "Varsity Girls",
+   "location": "Rocky Mountain High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/106155342/10478/7728802/93",
+   "evidence": "Varsity Girls Soccer at Rocky Mountain High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-legacy",
+   "school": "Legacy High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-04-27",
+   "end_date": "",
+   "time": "6:30 PM",
+   "home": "Centaurus High School",
+   "away": "Legacy High School",
+   "sport": "Volleyball",
+   "team_level": "Varsity Boys",
+   "location": "Centaurus High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/101951510/12619/10934299/93",
+   "evidence": "Varsity Boys Volleyball at Centaurus High School"
+  },
+  {
+   "source": "arbiter",
+   "school_id": "arb-northglenn",
+   "school": "Northglenn High School",
+   "level": "high",
+   "city": "",
+   "date": "2027-04-27",
+   "end_date": "",
+   "time": "6:30 PM",
+   "home": "Boulder High School",
+   "away": "Northglenn High School",
+   "sport": "Soccer",
+   "team_level": "Varsity Girls",
+   "location": "Boulder High School",
+   "cost": "",
+   "url": "https://arbiterlive.com/Teams/Game/104465104/16506/7726337/93",
+   "evidence": "Varsity Girls Soccer at Boulder High School"
+  },
+  {
    "source": "sidearm",
    "school_id": "ncaa-cu",
    "school": "CU Boulder",
@@ -33784,6 +34008,78 @@
    "cost": "",
    "url": "https://cubuffs.com/calendar.aspx?game_id=18122&sport_id=7",
    "evidence": "Colorado Men's Golf vs Third Round"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-afa",
+   "school": "Air Force Academy",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-28",
+   "end_date": "",
+   "time": "",
+   "home": "Air Force Academy",
+   "away": "MW Men's Tennis Championships",
+   "sport": "Men's Tennis",
+   "team_level": "",
+   "location": "Las Vegas, NV",
+   "cost": "",
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27171&sport_id=13",
+   "evidence": "Air Force Academy Men's Tennis vs MW Men's Tennis Championships"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-unc",
+   "school": "Northern Colorado",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-28",
+   "end_date": "",
+   "time": "",
+   "home": "Northern Colorado",
+   "away": "Big Sky Conference",
+   "sport": "Men's Golf",
+   "team_level": "",
+   "location": "Payson, Ariz, The Rim Golf Club",
+   "cost": "",
+   "url": "https://uncbears.com/calendar.aspx?game_id=15321&sport_id=6",
+   "evidence": "University of Northern Colorado Men's Golf vs Big Sky Conference - Day 3"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-afa",
+   "school": "Air Force Academy",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-28",
+   "end_date": "",
+   "time": "3:00 PM",
+   "home": "Air Force Academy",
+   "away": "University of St. Thomas",
+   "sport": "Baseball",
+   "team_level": "",
+   "location": "USAFA, CO, Erdle Field - Baseball",
+   "cost": "",
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27480&sport_id=1",
+   "evidence": "Air Force Academy Baseball vs University of St. Thomas"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-cu",
+   "school": "CU Boulder",
+   "level": "university",
+   "city": "",
+   "date": "2027-04-28",
+   "end_date": "",
+   "time": "8:00 AM",
+   "home": "CU Boulder",
+   "away": "Fourth Round",
+   "sport": "Men's Golf",
+   "team_level": "",
+   "location": "Columbus, Texas",
+   "cost": "",
+   "url": "https://cubuffs.com/calendar.aspx?game_id=18123&sport_id=7",
+   "evidence": "Colorado Men's Golf vs Fourth Round"
   },
   {
    "source": "combat",
