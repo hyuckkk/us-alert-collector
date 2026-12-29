@@ -1,8 +1,3 @@
-We value your privacy
-
-This website or its third-party tools process personal data. You can opt out of the sale of your personal information by clicking on the “Opt Out” link. Privacy Policy
-
-Opt Out
 Skip to Content
 Report an Issue
 Save a Trip
@@ -31,7 +26,7 @@ Month
 Today
 Now
  - 
-December 24
+February 17, 2027
 Select date.
 Filters
 
@@ -53,90 +48,91 @@ Event Status
 Open filter
 Virtual Events
 Open filter
-December 2026
-NOV
-02
-TO
-DEC
-18
-Neighborhood Leadership Academy Application Process
-1:00 am - 11:00 pm
-View Event Details
+January 2027
 WED
-DEC
-09
-Board of County Commissioners, County Manager, and County Attorney Administrative Item Review
-9:00 am
-Adams County Government Center
-View Event Details
-WED
-DEC
-09
+JAN
+13
 Board of County Commissioners Study Session
 10:00 am
 Adams County Government Center
 View Event Details
-THU
-DEC
-10
-Adams County Planning Commission
-5:15 pm
-Conference Center Rooms Platte River C & D, Adams County Government Center
-View Event Details
-SAT
-DEC
-12
-2026 ACSO and ACFR Toy Drive Collection Event
-10:30 am - 3:00 pm
-Walmart Supercenter Thornton
-View Event Details
 TUE
-DEC
-15
+JAN
+19
 Board of County Commissioners Public Hearing
 9:30 am
 Adams County Government Center
 View Event Details
 WED
-DEC
-16
-Canceled: Board of County Commissioners Study Session
+JAN
+20
+Board of County Commissioners Study Session
 10:00 am
 Adams County Government Center
 View Event Details
-WED
-DEC
-16
-Liquor & Marijuana Licensing Authority
-6:00 pm
-Conference Center Rooms Platte River C & D, Adams County Government Center
-View Event Details
 THU
-DEC
-17
-Adams County Board of Adjustment Meeting
-5:15 pm
-Conference Center Rooms Platte River C & D, Adams County Government Center
+JAN
+21
+Adams County Multi Industry Job Fair
+11:00 am - 1:00 pm
+Human Services Center Level 1 – Apple Rooms
 View Event Details
 TUE
-DEC
-22
-Canceled: Board of County Commissioners Public Hearing
+JAN
+26
+Board of County Commissioners Public Hearing
 9:30 am
 Adams County Government Center
 View Event Details
 WED
-DEC
-23
-Canceled: Board of County Commissioners Study Session
+JAN
+27
+Board of County Commissioners Study Session
 10:00 am
+Adams County Government Center
 View Event Details
-THU
-DEC
-24
-Adams County Planning Commission
-5:15 pm
-Conference Center Rooms Platte River C & D, Adams County Government Center
+February 2027
+TUE
+FEB
+02
+Board of County Commissioners Public Hearing
+9:30 am
+Adams County Government Center
+View Event Details
+WED
+FEB
+03
+Board of County Commissioners Study Session
+10:00 am
+Adams County Government Center
+View Event Details
+TUE
+FEB
+09
+Board of County Commissioners Public Hearing
+9:30 am
+Adams County Government Center
+View Event Details
+WED
+FEB
+10
+Board of County Commissioners Study Session
+10:00 am
+Adams County Government Center
+View Event Details
+TUE
+FEB
+16
+Board of County Commissioners Public Hearing
+9:30 am
+Adams County Government Center
+View Event Details
+WED
+FEB
+17
+Board of County Commissioners Study Session
+10:00 am
+Adams County Government Center
 View Event Details
 Previous Events
 Next Events

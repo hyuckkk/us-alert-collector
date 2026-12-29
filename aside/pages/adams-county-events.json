@@ -1,12 +1,12 @@
 {
  "id": "adams-county-events",
  "url": "https://adcogov.org/events",
- "pages": 0,
- "read_at": "2026-12-28T20:41:03Z",
+ "pages": 8,
+ "read_at": "2026-12-29T20:41:04Z",
  "ok": true,
  "error": "",
- "final_url": "https://adamscountyco.gov/about-adams-county/events/",
- "title": "Adams County Events & Public Meetings",
+ "final_url": "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+ "title": "Events from December 14, 2027 – December 15, 2027 – Adams County, CO",
  "links": [
   [
    "https://adamscountyco.gov/privacy-policy/",
@@ -305,11 +305,19 @@
    "Previous Events"
   ],
   [
-   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-122926/",
+   "https://adamscountyco.gov/events/list/page/2/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-01-13/",
    "View Event Details"
   ],
   [
-   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-123026/",
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-01-19/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-01-20/",
    "View Event Details"
   ],
   [
@@ -317,8 +325,44 @@
    "View Event Details"
   ],
   [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-01-26/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-01-27/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-02-02/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-02-03/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-02-09/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-02-10/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-02-16/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-02-17/",
+   "View Event Details"
+  ],
+  [
    "https://adamscountyco.gov/events/list/?pagename=about-adams-county%2Fevents&shortcode=d050c0bb&eventDisplay=past",
    "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/2/?shortcode=d050c0bb",
+   "Next Events"
   ],
   [
    "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist",
@@ -431,7 +475,3703 @@
   [
    "https://thinkaor.com/",
    "Powered by"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=powered-by-cookieyes",
+   "Visit CookieYes website"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Skip to Content"
+  ],
+  [
+   "https://adamscountyco.gov/report-an-issue/",
+   "Report an Issue"
+  ],
+  [
+   "https://adamscountyco.gov/save-a-trip/",
+   "Save a Trip"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/residents/",
+   "Residents"
+  ],
+  [
+   "https://adamscountyco.gov/residents/household/",
+   "Household"
+  ],
+  [
+   "https://adamscountyco.gov/residents/neighborhood/",
+   "Neighborhood"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Public Health                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/residents/things-to-do/",
+   "Things To Do"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/sustainability/",
+   "Sustainability"
+  ],
+  [
+   "https://adamscountyco.gov/residents/roads-transportation/",
+   "Roads & Transportation"
+  ],
+  [
+   "https://adamscountyco.gov/residents/resources-for-individuals/",
+   "Resources for Individuals"
+  ],
+  [
+   "https://adamscountyco.gov/residents/employment/",
+   "Employment"
+  ],
+  [
+   "https://adamscountyco.gov/business/",
+   "Business"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-resources/",
+   "Business Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-services/",
+   "Business Services"
+  ],
+  [
+   "https://adamscountyco.gov/business/grants-incentives/",
+   "Grants & Incentives"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/economic-development/",
+   "Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/business/employer-assistance-resources/",
+   "Employer Assistance & Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/county-contracts/",
+   "County Contracts"
+  ],
+  [
+   "https://adamscountyco.gov/business/tax-information/",
+   "Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/maps-data/",
+   "Maps & Data"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/treasurer-division/property-tax-information/",
+   "Property Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/business-personal-property/",
+   "Business Personal Property"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/act/",
+   "Achieving Compliance Together (ACT)"
+  ],
+  [
+   "https://adamscountyco.gov/services/",
+   "Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/",
+   "Our County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/budget-finance/",
+   "Budget & Finance"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/casp/",
+   "Colorado Air and Space Port"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/communications/",
+   "Communications"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/",
+   "Community & Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/",
+   "Community Safety & Well-Being"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-attorney/",
+   "County Attorney"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-manager/",
+   "County Manager"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/",
+   "Facilities & Fleet Management"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Health Department                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n             "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/",
+   "Information Technology & Innovation"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/office-of-emergency-management/",
+   "Office of Emergency Management"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/",
+   "People & Culture Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/public-works/",
+   "Public Works"
+  ],
+  [
+   "https://www.acretirement.org/",
+   "Retirement                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                    "
+  ],
+  [
+   "https://animalshelter.adcogov.org/",
+   "Riverdale Animal Shelter                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n      "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/",
+   "Assessor"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/",
+   "Board of County Commissioners"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/",
+   "Clerk & Recorder"
+  ],
+  [
+   "https://officeofthecoroner.com/",
+   "Coroner                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamsbroomfieldda.org/",
+   "District Attorney's Office                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n    "
+  ],
+  [
+   "https://adamssheriffco.gov/",
+   "Sheriff                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/",
+   "Treasurer & Public Trustee"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/citizen-advisory-boards-and-commissions/",
+   "Citizen Advisory Boards and Commissions"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/history-profile/",
+   "History & Profile"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/building-locations/",
+   "Building Locations"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/cities-towns/",
+   "Cities & Towns"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/citizen-engagement/",
+   "Citizen Engagement"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/fire-districts/",
+   "Fire Districts"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/your-tax-dollars-at-work/",
+   "Your Tax Dollars at Work"
+  ],
+  [
+   "https://adcogov.clearpointstrategy.com/",
+   "Notable Initiatives                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/public-meetings/",
+   "Public Meetings"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/3/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-02-23/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-02-24/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-03-02/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-03-03/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-03-09/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-03-10/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-03-16/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-03-17/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-03-23/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-03-24/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-03-30/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-03-31/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/3/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist",
+   "Google Calendar"
+  ],
+  [
+   "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook 365"
+  ],
+  [
+   "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook Live"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/2/?shortcode=d050c0bb&ical=1",
+   "Export .ics file"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/2/?shortcode=d050c0bb&outlook-ical=1",
+   "Export Outlook .ics file"
+  ],
+  [
+   "https://maps.app.goo.gl/jatnWoVMPbkyFGRS8",
+   "4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)"
+  ],
+  [
+   "https://www.facebook.com/AdamsCountyGov/",
+   "Facebook SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.instagram.com/adamscountyco/",
+   "Instagram SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://nextdoor.com/agency-detail/co/adams-county/adams-county/?i=yyxrkntyczcxzfqbplsw",
+   "Nextdoor SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://twitter.com/adamscountygov",
+   "Logo SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.youtube.com/channel/UC7KDbF1XykrYlxnfhEH5XVA/feed",
+   "Youtube SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/service/report-child-abuse-or-neglect/",
+   "Report Child Abuse or Neglect"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Foreclosure Reports"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/career-opportunities/",
+   "Career Opportunities"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/",
+   "Recording"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/marriage-civil-union-license/",
+   "Marriage Licenses"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/maps-public-records/",
+   "Maps & Public Records"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/motor-vehicle/",
+   "Motor Vehicle"
+  ],
+  [
+   "https://gisapp.adcogov.org/PropertySearch",
+   "Property Lookup"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "privacy policy"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://adamscountyco.gov/website-feedback/",
+   "Website Feedback"
+  ],
+  [
+   "https://thinkaor.com/",
+   "Powered by"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=powered-by-cookieyes",
+   "Visit CookieYes website"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Skip to Content"
+  ],
+  [
+   "https://adamscountyco.gov/report-an-issue/",
+   "Report an Issue"
+  ],
+  [
+   "https://adamscountyco.gov/save-a-trip/",
+   "Save a Trip"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/residents/",
+   "Residents"
+  ],
+  [
+   "https://adamscountyco.gov/residents/household/",
+   "Household"
+  ],
+  [
+   "https://adamscountyco.gov/residents/neighborhood/",
+   "Neighborhood"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Public Health                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/residents/things-to-do/",
+   "Things To Do"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/sustainability/",
+   "Sustainability"
+  ],
+  [
+   "https://adamscountyco.gov/residents/roads-transportation/",
+   "Roads & Transportation"
+  ],
+  [
+   "https://adamscountyco.gov/residents/resources-for-individuals/",
+   "Resources for Individuals"
+  ],
+  [
+   "https://adamscountyco.gov/residents/employment/",
+   "Employment"
+  ],
+  [
+   "https://adamscountyco.gov/business/",
+   "Business"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-resources/",
+   "Business Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-services/",
+   "Business Services"
+  ],
+  [
+   "https://adamscountyco.gov/business/grants-incentives/",
+   "Grants & Incentives"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/economic-development/",
+   "Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/business/employer-assistance-resources/",
+   "Employer Assistance & Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/county-contracts/",
+   "County Contracts"
+  ],
+  [
+   "https://adamscountyco.gov/business/tax-information/",
+   "Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/maps-data/",
+   "Maps & Data"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/treasurer-division/property-tax-information/",
+   "Property Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/business-personal-property/",
+   "Business Personal Property"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/act/",
+   "Achieving Compliance Together (ACT)"
+  ],
+  [
+   "https://adamscountyco.gov/services/",
+   "Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/",
+   "Our County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/budget-finance/",
+   "Budget & Finance"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/casp/",
+   "Colorado Air and Space Port"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/communications/",
+   "Communications"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/",
+   "Community & Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/",
+   "Community Safety & Well-Being"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-attorney/",
+   "County Attorney"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-manager/",
+   "County Manager"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/",
+   "Facilities & Fleet Management"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Health Department                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n             "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/",
+   "Information Technology & Innovation"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/office-of-emergency-management/",
+   "Office of Emergency Management"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/",
+   "People & Culture Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/public-works/",
+   "Public Works"
+  ],
+  [
+   "https://www.acretirement.org/",
+   "Retirement                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                    "
+  ],
+  [
+   "https://animalshelter.adcogov.org/",
+   "Riverdale Animal Shelter                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n      "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/",
+   "Assessor"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/",
+   "Board of County Commissioners"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/",
+   "Clerk & Recorder"
+  ],
+  [
+   "https://officeofthecoroner.com/",
+   "Coroner                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamsbroomfieldda.org/",
+   "District Attorney's Office                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n    "
+  ],
+  [
+   "https://adamssheriffco.gov/",
+   "Sheriff                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/",
+   "Treasurer & Public Trustee"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/citizen-advisory-boards-and-commissions/",
+   "Citizen Advisory Boards and Commissions"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/history-profile/",
+   "History & Profile"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/building-locations/",
+   "Building Locations"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/cities-towns/",
+   "Cities & Towns"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/citizen-engagement/",
+   "Citizen Engagement"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/fire-districts/",
+   "Fire Districts"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/your-tax-dollars-at-work/",
+   "Your Tax Dollars at Work"
+  ],
+  [
+   "https://adcogov.clearpointstrategy.com/",
+   "Notable Initiatives                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/public-meetings/",
+   "Public Meetings"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/2/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/4/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-04-06/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-04-07/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-04-13/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-04-14/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-04-20/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-04-21/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-04-27/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-04-28/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-05-04/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-05-05/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-05-11/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-05-12/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/2/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/4/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist",
+   "Google Calendar"
+  ],
+  [
+   "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook 365"
+  ],
+  [
+   "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook Live"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/3/?shortcode=d050c0bb&ical=1",
+   "Export .ics file"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/3/?shortcode=d050c0bb&outlook-ical=1",
+   "Export Outlook .ics file"
+  ],
+  [
+   "https://maps.app.goo.gl/jatnWoVMPbkyFGRS8",
+   "4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)"
+  ],
+  [
+   "https://www.facebook.com/AdamsCountyGov/",
+   "Facebook SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.instagram.com/adamscountyco/",
+   "Instagram SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://nextdoor.com/agency-detail/co/adams-county/adams-county/?i=yyxrkntyczcxzfqbplsw",
+   "Nextdoor SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://twitter.com/adamscountygov",
+   "Logo SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.youtube.com/channel/UC7KDbF1XykrYlxnfhEH5XVA/feed",
+   "Youtube SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/service/report-child-abuse-or-neglect/",
+   "Report Child Abuse or Neglect"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Foreclosure Reports"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/career-opportunities/",
+   "Career Opportunities"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/",
+   "Recording"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/marriage-civil-union-license/",
+   "Marriage Licenses"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/maps-public-records/",
+   "Maps & Public Records"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/motor-vehicle/",
+   "Motor Vehicle"
+  ],
+  [
+   "https://gisapp.adcogov.org/PropertySearch",
+   "Property Lookup"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "privacy policy"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://adamscountyco.gov/website-feedback/",
+   "Website Feedback"
+  ],
+  [
+   "https://thinkaor.com/",
+   "Powered by"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=powered-by-cookieyes",
+   "Visit CookieYes website"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Skip to Content"
+  ],
+  [
+   "https://adamscountyco.gov/report-an-issue/",
+   "Report an Issue"
+  ],
+  [
+   "https://adamscountyco.gov/save-a-trip/",
+   "Save a Trip"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/residents/",
+   "Residents"
+  ],
+  [
+   "https://adamscountyco.gov/residents/household/",
+   "Household"
+  ],
+  [
+   "https://adamscountyco.gov/residents/neighborhood/",
+   "Neighborhood"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Public Health                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/residents/things-to-do/",
+   "Things To Do"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/sustainability/",
+   "Sustainability"
+  ],
+  [
+   "https://adamscountyco.gov/residents/roads-transportation/",
+   "Roads & Transportation"
+  ],
+  [
+   "https://adamscountyco.gov/residents/resources-for-individuals/",
+   "Resources for Individuals"
+  ],
+  [
+   "https://adamscountyco.gov/residents/employment/",
+   "Employment"
+  ],
+  [
+   "https://adamscountyco.gov/business/",
+   "Business"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-resources/",
+   "Business Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-services/",
+   "Business Services"
+  ],
+  [
+   "https://adamscountyco.gov/business/grants-incentives/",
+   "Grants & Incentives"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/economic-development/",
+   "Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/business/employer-assistance-resources/",
+   "Employer Assistance & Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/county-contracts/",
+   "County Contracts"
+  ],
+  [
+   "https://adamscountyco.gov/business/tax-information/",
+   "Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/maps-data/",
+   "Maps & Data"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/treasurer-division/property-tax-information/",
+   "Property Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/business-personal-property/",
+   "Business Personal Property"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/act/",
+   "Achieving Compliance Together (ACT)"
+  ],
+  [
+   "https://adamscountyco.gov/services/",
+   "Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/",
+   "Our County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/budget-finance/",
+   "Budget & Finance"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/casp/",
+   "Colorado Air and Space Port"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/communications/",
+   "Communications"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/",
+   "Community & Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/",
+   "Community Safety & Well-Being"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-attorney/",
+   "County Attorney"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-manager/",
+   "County Manager"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/",
+   "Facilities & Fleet Management"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Health Department                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n             "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/",
+   "Information Technology & Innovation"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/office-of-emergency-management/",
+   "Office of Emergency Management"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/",
+   "People & Culture Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/public-works/",
+   "Public Works"
+  ],
+  [
+   "https://www.acretirement.org/",
+   "Retirement                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                    "
+  ],
+  [
+   "https://animalshelter.adcogov.org/",
+   "Riverdale Animal Shelter                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n      "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/",
+   "Assessor"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/",
+   "Board of County Commissioners"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/",
+   "Clerk & Recorder"
+  ],
+  [
+   "https://officeofthecoroner.com/",
+   "Coroner                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamsbroomfieldda.org/",
+   "District Attorney's Office                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n    "
+  ],
+  [
+   "https://adamssheriffco.gov/",
+   "Sheriff                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/",
+   "Treasurer & Public Trustee"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/citizen-advisory-boards-and-commissions/",
+   "Citizen Advisory Boards and Commissions"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/history-profile/",
+   "History & Profile"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/building-locations/",
+   "Building Locations"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/cities-towns/",
+   "Cities & Towns"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/citizen-engagement/",
+   "Citizen Engagement"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/fire-districts/",
+   "Fire Districts"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/your-tax-dollars-at-work/",
+   "Your Tax Dollars at Work"
+  ],
+  [
+   "https://adcogov.clearpointstrategy.com/",
+   "Notable Initiatives                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/public-meetings/",
+   "Public Meetings"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/3/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/5/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-05-18/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-05-19/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-05-25/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-05-26/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-06-01/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-06-02/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-06-08/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-06-09/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-06-15/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-06-16/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-06-22/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-06-23/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/3/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/5/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist",
+   "Google Calendar"
+  ],
+  [
+   "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook 365"
+  ],
+  [
+   "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook Live"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/4/?shortcode=d050c0bb&ical=1",
+   "Export .ics file"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/4/?shortcode=d050c0bb&outlook-ical=1",
+   "Export Outlook .ics file"
+  ],
+  [
+   "https://maps.app.goo.gl/jatnWoVMPbkyFGRS8",
+   "4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)"
+  ],
+  [
+   "https://www.facebook.com/AdamsCountyGov/",
+   "Facebook SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.instagram.com/adamscountyco/",
+   "Instagram SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://nextdoor.com/agency-detail/co/adams-county/adams-county/?i=yyxrkntyczcxzfqbplsw",
+   "Nextdoor SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://twitter.com/adamscountygov",
+   "Logo SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.youtube.com/channel/UC7KDbF1XykrYlxnfhEH5XVA/feed",
+   "Youtube SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/service/report-child-abuse-or-neglect/",
+   "Report Child Abuse or Neglect"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Foreclosure Reports"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/career-opportunities/",
+   "Career Opportunities"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/",
+   "Recording"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/marriage-civil-union-license/",
+   "Marriage Licenses"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/maps-public-records/",
+   "Maps & Public Records"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/motor-vehicle/",
+   "Motor Vehicle"
+  ],
+  [
+   "https://gisapp.adcogov.org/PropertySearch",
+   "Property Lookup"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "privacy policy"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://adamscountyco.gov/website-feedback/",
+   "Website Feedback"
+  ],
+  [
+   "https://thinkaor.com/",
+   "Powered by"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=powered-by-cookieyes",
+   "Visit CookieYes website"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Skip to Content"
+  ],
+  [
+   "https://adamscountyco.gov/report-an-issue/",
+   "Report an Issue"
+  ],
+  [
+   "https://adamscountyco.gov/save-a-trip/",
+   "Save a Trip"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/residents/",
+   "Residents"
+  ],
+  [
+   "https://adamscountyco.gov/residents/household/",
+   "Household"
+  ],
+  [
+   "https://adamscountyco.gov/residents/neighborhood/",
+   "Neighborhood"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Public Health                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/residents/things-to-do/",
+   "Things To Do"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/sustainability/",
+   "Sustainability"
+  ],
+  [
+   "https://adamscountyco.gov/residents/roads-transportation/",
+   "Roads & Transportation"
+  ],
+  [
+   "https://adamscountyco.gov/residents/resources-for-individuals/",
+   "Resources for Individuals"
+  ],
+  [
+   "https://adamscountyco.gov/residents/employment/",
+   "Employment"
+  ],
+  [
+   "https://adamscountyco.gov/business/",
+   "Business"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-resources/",
+   "Business Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-services/",
+   "Business Services"
+  ],
+  [
+   "https://adamscountyco.gov/business/grants-incentives/",
+   "Grants & Incentives"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/economic-development/",
+   "Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/business/employer-assistance-resources/",
+   "Employer Assistance & Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/county-contracts/",
+   "County Contracts"
+  ],
+  [
+   "https://adamscountyco.gov/business/tax-information/",
+   "Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/maps-data/",
+   "Maps & Data"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/treasurer-division/property-tax-information/",
+   "Property Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/business-personal-property/",
+   "Business Personal Property"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/act/",
+   "Achieving Compliance Together (ACT)"
+  ],
+  [
+   "https://adamscountyco.gov/services/",
+   "Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/",
+   "Our County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/budget-finance/",
+   "Budget & Finance"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/casp/",
+   "Colorado Air and Space Port"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/communications/",
+   "Communications"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/",
+   "Community & Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/",
+   "Community Safety & Well-Being"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-attorney/",
+   "County Attorney"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-manager/",
+   "County Manager"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/",
+   "Facilities & Fleet Management"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Health Department                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n             "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/",
+   "Information Technology & Innovation"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/office-of-emergency-management/",
+   "Office of Emergency Management"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/",
+   "People & Culture Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/public-works/",
+   "Public Works"
+  ],
+  [
+   "https://www.acretirement.org/",
+   "Retirement                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                    "
+  ],
+  [
+   "https://animalshelter.adcogov.org/",
+   "Riverdale Animal Shelter                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n      "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/",
+   "Assessor"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/",
+   "Board of County Commissioners"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/",
+   "Clerk & Recorder"
+  ],
+  [
+   "https://officeofthecoroner.com/",
+   "Coroner                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamsbroomfieldda.org/",
+   "District Attorney's Office                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n    "
+  ],
+  [
+   "https://adamssheriffco.gov/",
+   "Sheriff                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/",
+   "Treasurer & Public Trustee"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/citizen-advisory-boards-and-commissions/",
+   "Citizen Advisory Boards and Commissions"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/history-profile/",
+   "History & Profile"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/building-locations/",
+   "Building Locations"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/cities-towns/",
+   "Cities & Towns"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/citizen-engagement/",
+   "Citizen Engagement"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/fire-districts/",
+   "Fire Districts"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/your-tax-dollars-at-work/",
+   "Your Tax Dollars at Work"
+  ],
+  [
+   "https://adcogov.clearpointstrategy.com/",
+   "Notable Initiatives                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/public-meetings/",
+   "Public Meetings"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/4/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/6/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-06-29/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-06-30/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-07-06/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-07-07/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-07-13/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-07-14/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-07-20/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-07-21/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-07-27/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-07-28/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-08-03/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-08-04/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/4/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/6/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist",
+   "Google Calendar"
+  ],
+  [
+   "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook 365"
+  ],
+  [
+   "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook Live"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/5/?shortcode=d050c0bb&ical=1",
+   "Export .ics file"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/5/?shortcode=d050c0bb&outlook-ical=1",
+   "Export Outlook .ics file"
+  ],
+  [
+   "https://maps.app.goo.gl/jatnWoVMPbkyFGRS8",
+   "4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)"
+  ],
+  [
+   "https://www.facebook.com/AdamsCountyGov/",
+   "Facebook SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.instagram.com/adamscountyco/",
+   "Instagram SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://nextdoor.com/agency-detail/co/adams-county/adams-county/?i=yyxrkntyczcxzfqbplsw",
+   "Nextdoor SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://twitter.com/adamscountygov",
+   "Logo SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.youtube.com/channel/UC7KDbF1XykrYlxnfhEH5XVA/feed",
+   "Youtube SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/service/report-child-abuse-or-neglect/",
+   "Report Child Abuse or Neglect"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Foreclosure Reports"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/career-opportunities/",
+   "Career Opportunities"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/",
+   "Recording"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/marriage-civil-union-license/",
+   "Marriage Licenses"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/maps-public-records/",
+   "Maps & Public Records"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/motor-vehicle/",
+   "Motor Vehicle"
+  ],
+  [
+   "https://gisapp.adcogov.org/PropertySearch",
+   "Property Lookup"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "privacy policy"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://adamscountyco.gov/website-feedback/",
+   "Website Feedback"
+  ],
+  [
+   "https://thinkaor.com/",
+   "Powered by"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=powered-by-cookieyes",
+   "Visit CookieYes website"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Skip to Content"
+  ],
+  [
+   "https://adamscountyco.gov/report-an-issue/",
+   "Report an Issue"
+  ],
+  [
+   "https://adamscountyco.gov/save-a-trip/",
+   "Save a Trip"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/residents/",
+   "Residents"
+  ],
+  [
+   "https://adamscountyco.gov/residents/household/",
+   "Household"
+  ],
+  [
+   "https://adamscountyco.gov/residents/neighborhood/",
+   "Neighborhood"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Public Health                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/residents/things-to-do/",
+   "Things To Do"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/sustainability/",
+   "Sustainability"
+  ],
+  [
+   "https://adamscountyco.gov/residents/roads-transportation/",
+   "Roads & Transportation"
+  ],
+  [
+   "https://adamscountyco.gov/residents/resources-for-individuals/",
+   "Resources for Individuals"
+  ],
+  [
+   "https://adamscountyco.gov/residents/employment/",
+   "Employment"
+  ],
+  [
+   "https://adamscountyco.gov/business/",
+   "Business"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-resources/",
+   "Business Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-services/",
+   "Business Services"
+  ],
+  [
+   "https://adamscountyco.gov/business/grants-incentives/",
+   "Grants & Incentives"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/economic-development/",
+   "Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/business/employer-assistance-resources/",
+   "Employer Assistance & Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/county-contracts/",
+   "County Contracts"
+  ],
+  [
+   "https://adamscountyco.gov/business/tax-information/",
+   "Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/maps-data/",
+   "Maps & Data"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/treasurer-division/property-tax-information/",
+   "Property Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/business-personal-property/",
+   "Business Personal Property"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/act/",
+   "Achieving Compliance Together (ACT)"
+  ],
+  [
+   "https://adamscountyco.gov/services/",
+   "Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/",
+   "Our County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/budget-finance/",
+   "Budget & Finance"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/casp/",
+   "Colorado Air and Space Port"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/communications/",
+   "Communications"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/",
+   "Community & Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/",
+   "Community Safety & Well-Being"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-attorney/",
+   "County Attorney"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-manager/",
+   "County Manager"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/",
+   "Facilities & Fleet Management"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Health Department                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n             "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/",
+   "Information Technology & Innovation"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/office-of-emergency-management/",
+   "Office of Emergency Management"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/",
+   "People & Culture Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/public-works/",
+   "Public Works"
+  ],
+  [
+   "https://www.acretirement.org/",
+   "Retirement                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                    "
+  ],
+  [
+   "https://animalshelter.adcogov.org/",
+   "Riverdale Animal Shelter                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n      "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/",
+   "Assessor"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/",
+   "Board of County Commissioners"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/",
+   "Clerk & Recorder"
+  ],
+  [
+   "https://officeofthecoroner.com/",
+   "Coroner                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamsbroomfieldda.org/",
+   "District Attorney's Office                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n    "
+  ],
+  [
+   "https://adamssheriffco.gov/",
+   "Sheriff                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/",
+   "Treasurer & Public Trustee"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/citizen-advisory-boards-and-commissions/",
+   "Citizen Advisory Boards and Commissions"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/history-profile/",
+   "History & Profile"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/building-locations/",
+   "Building Locations"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/cities-towns/",
+   "Cities & Towns"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/citizen-engagement/",
+   "Citizen Engagement"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/fire-districts/",
+   "Fire Districts"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/your-tax-dollars-at-work/",
+   "Your Tax Dollars at Work"
+  ],
+  [
+   "https://adcogov.clearpointstrategy.com/",
+   "Notable Initiatives                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/public-meetings/",
+   "Public Meetings"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/5/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/7/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-08-10/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-08-11/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-08-17/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-08-18/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-08-24/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-08-25/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-08-31/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-09-01/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-09-07/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-09-08/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-09-14/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-09-15/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/5/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/7/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist",
+   "Google Calendar"
+  ],
+  [
+   "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook 365"
+  ],
+  [
+   "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook Live"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/6/?shortcode=d050c0bb&ical=1",
+   "Export .ics file"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/6/?shortcode=d050c0bb&outlook-ical=1",
+   "Export Outlook .ics file"
+  ],
+  [
+   "https://maps.app.goo.gl/jatnWoVMPbkyFGRS8",
+   "4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)"
+  ],
+  [
+   "https://www.facebook.com/AdamsCountyGov/",
+   "Facebook SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.instagram.com/adamscountyco/",
+   "Instagram SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://nextdoor.com/agency-detail/co/adams-county/adams-county/?i=yyxrkntyczcxzfqbplsw",
+   "Nextdoor SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://twitter.com/adamscountygov",
+   "Logo SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.youtube.com/channel/UC7KDbF1XykrYlxnfhEH5XVA/feed",
+   "Youtube SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/service/report-child-abuse-or-neglect/",
+   "Report Child Abuse or Neglect"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Foreclosure Reports"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/career-opportunities/",
+   "Career Opportunities"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/",
+   "Recording"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/marriage-civil-union-license/",
+   "Marriage Licenses"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/maps-public-records/",
+   "Maps & Public Records"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/motor-vehicle/",
+   "Motor Vehicle"
+  ],
+  [
+   "https://gisapp.adcogov.org/PropertySearch",
+   "Property Lookup"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "privacy policy"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://adamscountyco.gov/website-feedback/",
+   "Website Feedback"
+  ],
+  [
+   "https://thinkaor.com/",
+   "Powered by"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=powered-by-cookieyes",
+   "Visit CookieYes website"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Skip to Content"
+  ],
+  [
+   "https://adamscountyco.gov/report-an-issue/",
+   "Report an Issue"
+  ],
+  [
+   "https://adamscountyco.gov/save-a-trip/",
+   "Save a Trip"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/residents/",
+   "Residents"
+  ],
+  [
+   "https://adamscountyco.gov/residents/household/",
+   "Household"
+  ],
+  [
+   "https://adamscountyco.gov/residents/neighborhood/",
+   "Neighborhood"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Public Health                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/residents/things-to-do/",
+   "Things To Do"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/sustainability/",
+   "Sustainability"
+  ],
+  [
+   "https://adamscountyco.gov/residents/roads-transportation/",
+   "Roads & Transportation"
+  ],
+  [
+   "https://adamscountyco.gov/residents/resources-for-individuals/",
+   "Resources for Individuals"
+  ],
+  [
+   "https://adamscountyco.gov/residents/employment/",
+   "Employment"
+  ],
+  [
+   "https://adamscountyco.gov/business/",
+   "Business"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-resources/",
+   "Business Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-services/",
+   "Business Services"
+  ],
+  [
+   "https://adamscountyco.gov/business/grants-incentives/",
+   "Grants & Incentives"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/economic-development/",
+   "Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/business/employer-assistance-resources/",
+   "Employer Assistance & Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/county-contracts/",
+   "County Contracts"
+  ],
+  [
+   "https://adamscountyco.gov/business/tax-information/",
+   "Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/maps-data/",
+   "Maps & Data"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/treasurer-division/property-tax-information/",
+   "Property Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/business-personal-property/",
+   "Business Personal Property"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/act/",
+   "Achieving Compliance Together (ACT)"
+  ],
+  [
+   "https://adamscountyco.gov/services/",
+   "Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/",
+   "Our County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/budget-finance/",
+   "Budget & Finance"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/casp/",
+   "Colorado Air and Space Port"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/communications/",
+   "Communications"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/",
+   "Community & Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/",
+   "Community Safety & Well-Being"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-attorney/",
+   "County Attorney"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-manager/",
+   "County Manager"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/",
+   "Facilities & Fleet Management"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Health Department                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n             "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/",
+   "Information Technology & Innovation"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/office-of-emergency-management/",
+   "Office of Emergency Management"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/",
+   "People & Culture Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/public-works/",
+   "Public Works"
+  ],
+  [
+   "https://www.acretirement.org/",
+   "Retirement                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                    "
+  ],
+  [
+   "https://animalshelter.adcogov.org/",
+   "Riverdale Animal Shelter                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n      "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/",
+   "Assessor"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/",
+   "Board of County Commissioners"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/",
+   "Clerk & Recorder"
+  ],
+  [
+   "https://officeofthecoroner.com/",
+   "Coroner                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamsbroomfieldda.org/",
+   "District Attorney's Office                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n    "
+  ],
+  [
+   "https://adamssheriffco.gov/",
+   "Sheriff                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/",
+   "Treasurer & Public Trustee"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/citizen-advisory-boards-and-commissions/",
+   "Citizen Advisory Boards and Commissions"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/history-profile/",
+   "History & Profile"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/building-locations/",
+   "Building Locations"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/cities-towns/",
+   "Cities & Towns"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/citizen-engagement/",
+   "Citizen Engagement"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/fire-districts/",
+   "Fire Districts"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/your-tax-dollars-at-work/",
+   "Your Tax Dollars at Work"
+  ],
+  [
+   "https://adcogov.clearpointstrategy.com/",
+   "Notable Initiatives                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/public-meetings/",
+   "Public Meetings"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/6/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/8/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-09-21/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-09-22/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-09-28/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-09-29/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-10-05/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-10-06/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-10-12/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-10-13/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-10-19/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-10-20/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-10-26/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-10-27/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/6/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/8/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist",
+   "Google Calendar"
+  ],
+  [
+   "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook 365"
+  ],
+  [
+   "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook Live"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/7/?shortcode=d050c0bb&ical=1",
+   "Export .ics file"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/7/?shortcode=d050c0bb&outlook-ical=1",
+   "Export Outlook .ics file"
+  ],
+  [
+   "https://maps.app.goo.gl/jatnWoVMPbkyFGRS8",
+   "4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)"
+  ],
+  [
+   "https://www.facebook.com/AdamsCountyGov/",
+   "Facebook SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.instagram.com/adamscountyco/",
+   "Instagram SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://nextdoor.com/agency-detail/co/adams-county/adams-county/?i=yyxrkntyczcxzfqbplsw",
+   "Nextdoor SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://twitter.com/adamscountygov",
+   "Logo SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.youtube.com/channel/UC7KDbF1XykrYlxnfhEH5XVA/feed",
+   "Youtube SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/service/report-child-abuse-or-neglect/",
+   "Report Child Abuse or Neglect"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Foreclosure Reports"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/career-opportunities/",
+   "Career Opportunities"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/",
+   "Recording"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/marriage-civil-union-license/",
+   "Marriage Licenses"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/maps-public-records/",
+   "Maps & Public Records"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/motor-vehicle/",
+   "Motor Vehicle"
+  ],
+  [
+   "https://gisapp.adcogov.org/PropertySearch",
+   "Property Lookup"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "privacy policy"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://adamscountyco.gov/website-feedback/",
+   "Website Feedback"
+  ],
+  [
+   "https://thinkaor.com/",
+   "Powered by"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=powered-by-cookieyes",
+   "Visit CookieYes website"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Skip to Content"
+  ],
+  [
+   "https://adamscountyco.gov/report-an-issue/",
+   "Report an Issue"
+  ],
+  [
+   "https://adamscountyco.gov/save-a-trip/",
+   "Save a Trip"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/residents/",
+   "Residents"
+  ],
+  [
+   "https://adamscountyco.gov/residents/household/",
+   "Household"
+  ],
+  [
+   "https://adamscountyco.gov/residents/neighborhood/",
+   "Neighborhood"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Public Health                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/residents/things-to-do/",
+   "Things To Do"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/sustainability/",
+   "Sustainability"
+  ],
+  [
+   "https://adamscountyco.gov/residents/roads-transportation/",
+   "Roads & Transportation"
+  ],
+  [
+   "https://adamscountyco.gov/residents/resources-for-individuals/",
+   "Resources for Individuals"
+  ],
+  [
+   "https://adamscountyco.gov/residents/employment/",
+   "Employment"
+  ],
+  [
+   "https://adamscountyco.gov/business/",
+   "Business"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-resources/",
+   "Business Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-services/",
+   "Business Services"
+  ],
+  [
+   "https://adamscountyco.gov/business/grants-incentives/",
+   "Grants & Incentives"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/economic-development/",
+   "Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/business/employer-assistance-resources/",
+   "Employer Assistance & Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/county-contracts/",
+   "County Contracts"
+  ],
+  [
+   "https://adamscountyco.gov/business/tax-information/",
+   "Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/maps-data/",
+   "Maps & Data"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/treasurer-division/property-tax-information/",
+   "Property Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/business-personal-property/",
+   "Business Personal Property"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/act/",
+   "Achieving Compliance Together (ACT)"
+  ],
+  [
+   "https://adamscountyco.gov/services/",
+   "Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/",
+   "Our County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/budget-finance/",
+   "Budget & Finance"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/casp/",
+   "Colorado Air and Space Port"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/communications/",
+   "Communications"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/",
+   "Community & Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/",
+   "Community Safety & Well-Being"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-attorney/",
+   "County Attorney"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-manager/",
+   "County Manager"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/",
+   "Facilities & Fleet Management"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Health Department                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n             "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/",
+   "Information Technology & Innovation"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/office-of-emergency-management/",
+   "Office of Emergency Management"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/",
+   "People & Culture Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/public-works/",
+   "Public Works"
+  ],
+  [
+   "https://www.acretirement.org/",
+   "Retirement                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                    "
+  ],
+  [
+   "https://animalshelter.adcogov.org/",
+   "Riverdale Animal Shelter                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n      "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/",
+   "Assessor"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/",
+   "Board of County Commissioners"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/",
+   "Clerk & Recorder"
+  ],
+  [
+   "https://officeofthecoroner.com/",
+   "Coroner                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamsbroomfieldda.org/",
+   "District Attorney's Office                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n    "
+  ],
+  [
+   "https://adamssheriffco.gov/",
+   "Sheriff                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/",
+   "Treasurer & Public Trustee"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/citizen-advisory-boards-and-commissions/",
+   "Citizen Advisory Boards and Commissions"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/history-profile/",
+   "History & Profile"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/building-locations/",
+   "Building Locations"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/cities-towns/",
+   "Cities & Towns"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/citizen-engagement/",
+   "Citizen Engagement"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/fire-districts/",
+   "Fire Districts"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/your-tax-dollars-at-work/",
+   "Your Tax Dollars at Work"
+  ],
+  [
+   "https://adcogov.clearpointstrategy.com/",
+   "Notable Initiatives                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/public-meetings/",
+   "Public Meetings"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/7/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/9/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-11-02/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-11-03/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-11-09/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-11-10/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-11-16/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-11-17/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-11-23/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-11-24/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-11-30/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-12-01/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-12-07/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-12-08/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/7/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/9/?shortcode=d050c0bb",
+   "Next Events"
+  ],
+  [
+   "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist",
+   "Google Calendar"
+  ],
+  [
+   "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook 365"
+  ],
+  [
+   "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook Live"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/8/?shortcode=d050c0bb&ical=1",
+   "Export .ics file"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/8/?shortcode=d050c0bb&outlook-ical=1",
+   "Export Outlook .ics file"
+  ],
+  [
+   "https://maps.app.goo.gl/jatnWoVMPbkyFGRS8",
+   "4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)"
+  ],
+  [
+   "https://www.facebook.com/AdamsCountyGov/",
+   "Facebook SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.instagram.com/adamscountyco/",
+   "Instagram SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://nextdoor.com/agency-detail/co/adams-county/adams-county/?i=yyxrkntyczcxzfqbplsw",
+   "Nextdoor SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://twitter.com/adamscountygov",
+   "Logo SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.youtube.com/channel/UC7KDbF1XykrYlxnfhEH5XVA/feed",
+   "Youtube SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/service/report-child-abuse-or-neglect/",
+   "Report Child Abuse or Neglect"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Foreclosure Reports"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/career-opportunities/",
+   "Career Opportunities"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/",
+   "Recording"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/marriage-civil-union-license/",
+   "Marriage Licenses"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/maps-public-records/",
+   "Maps & Public Records"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/motor-vehicle/",
+   "Motor Vehicle"
+  ],
+  [
+   "https://gisapp.adcogov.org/PropertySearch",
+   "Property Lookup"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "privacy policy"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://adamscountyco.gov/website-feedback/",
+   "Website Feedback"
+  ],
+  [
+   "https://thinkaor.com/",
+   "Powered by"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=powered-by-cookieyes",
+   "Visit CookieYes website"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Skip to Content"
+  ],
+  [
+   "https://adamscountyco.gov/report-an-issue/",
+   "Report an Issue"
+  ],
+  [
+   "https://adamscountyco.gov/save-a-trip/",
+   "Save a Trip"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/residents/",
+   "Residents"
+  ],
+  [
+   "https://adamscountyco.gov/residents/household/",
+   "Household"
+  ],
+  [
+   "https://adamscountyco.gov/residents/neighborhood/",
+   "Neighborhood"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Public Health                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/residents/things-to-do/",
+   "Things To Do"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/sustainability/",
+   "Sustainability"
+  ],
+  [
+   "https://adamscountyco.gov/residents/roads-transportation/",
+   "Roads & Transportation"
+  ],
+  [
+   "https://adamscountyco.gov/residents/resources-for-individuals/",
+   "Resources for Individuals"
+  ],
+  [
+   "https://adamscountyco.gov/residents/employment/",
+   "Employment"
+  ],
+  [
+   "https://adamscountyco.gov/business/",
+   "Business"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-resources/",
+   "Business Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/business-services/",
+   "Business Services"
+  ],
+  [
+   "https://adamscountyco.gov/business/grants-incentives/",
+   "Grants & Incentives"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/economic-development/",
+   "Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/business/employer-assistance-resources/",
+   "Employer Assistance & Resources"
+  ],
+  [
+   "https://adamscountyco.gov/business/county-contracts/",
+   "County Contracts"
+  ],
+  [
+   "https://adamscountyco.gov/business/tax-information/",
+   "Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/maps-data/",
+   "Maps & Data"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/treasurer-division/property-tax-information/",
+   "Property Tax Information"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/business-personal-property/",
+   "Business Personal Property"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/act/",
+   "Achieving Compliance Together (ACT)"
+  ],
+  [
+   "https://adamscountyco.gov/services/",
+   "Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/",
+   "Our County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/budget-finance/",
+   "Budget & Finance"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/casp/",
+   "Colorado Air and Space Port"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/communications/",
+   "Communications"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/",
+   "Community & Economic Development"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-safety-wellbeing/",
+   "Community Safety & Well-Being"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-attorney/",
+   "County Attorney"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/county-manager/",
+   "County Manager"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/facilities-fleet-management/",
+   "Facilities & Fleet Management"
+  ],
+  [
+   "https://adamscountyhealthdepartment.org/",
+   "Health Department                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n             "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/",
+   "Information Technology & Innovation"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/office-of-emergency-management/",
+   "Office of Emergency Management"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/",
+   "People & Culture Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/public-works/",
+   "Public Works"
+  ],
+  [
+   "https://www.acretirement.org/",
+   "Retirement                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                    "
+  ],
+  [
+   "https://animalshelter.adcogov.org/",
+   "Riverdale Animal Shelter                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n      "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/assessor/",
+   "Assessor"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/",
+   "Board of County Commissioners"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/",
+   "Clerk & Recorder"
+  ],
+  [
+   "https://officeofthecoroner.com/",
+   "Coroner                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamsbroomfieldda.org/",
+   "District Attorney's Office                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n    "
+  ],
+  [
+   "https://adamssheriffco.gov/",
+   "Sheriff                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       "
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/",
+   "Treasurer & Public Trustee"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/citizen-advisory-boards-and-commissions/",
+   "Citizen Advisory Boards and Commissions"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/history-profile/",
+   "History & Profile"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/building-locations/",
+   "Building Locations"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/cities-towns/",
+   "Cities & Towns"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/citizen-engagement/",
+   "Citizen Engagement"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/fire-districts/",
+   "Fire Districts"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/your-tax-dollars-at-work/",
+   "Your Tax Dollars at Work"
+  ],
+  [
+   "https://adcogov.clearpointstrategy.com/",
+   "Notable Initiatives                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/public-meetings/",
+   "Public Meetings"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Chinese (Simplified)"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Indonesian"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Portuguese"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/",
+   "About Adams County"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/8/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-12-14/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-12-15/",
+   "View Event Details"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/8/?shortcode=d050c0bb",
+   "Previous Events"
+  ],
+  [
+   "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist",
+   "Google Calendar"
+  ],
+  [
+   "https://outlook.office.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook 365"
+  ],
+  [
+   "https://outlook.live.com/owa?path=/calendar/action/compose&rru=addsubscription&url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO",
+   "Outlook Live"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/9/?shortcode=d050c0bb&ical=1",
+   "Export .ics file"
+  ],
+  [
+   "https://adamscountyco.gov/events/list/page/9/?shortcode=d050c0bb&outlook-ical=1",
+   "Export Outlook .ics file"
+  ],
+  [
+   "https://maps.app.goo.gl/jatnWoVMPbkyFGRS8",
+   "4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)"
+  ],
+  [
+   "https://www.facebook.com/AdamsCountyGov/",
+   "Facebook SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.instagram.com/adamscountyco/",
+   "Instagram SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://nextdoor.com/agency-detail/co/adams-county/adams-county/?i=yyxrkntyczcxzfqbplsw",
+   "Nextdoor SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://twitter.com/adamscountygov",
+   "Logo SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://www.youtube.com/channel/UC7KDbF1XykrYlxnfhEH5XVA/feed",
+   "Youtube SVG graphic (opens in a new tab)"
+  ],
+  [
+   "https://adamscountyco.gov/service/report-child-abuse-or-neglect/",
+   "Report Child Abuse or Neglect"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/planning-development/",
+   "Planning & Development"
+  ],
+  [
+   "https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb",
+   "Foreclosure Reports"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/people-culture-services/career-opportunities/",
+   "Career Opportunities"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/",
+   "Recording"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/marriage-civil-union-license/",
+   "Marriage Licenses"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/human-services/",
+   "Human Services"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/information-technology-innovation/maps-public-records/",
+   "Maps & Public Records"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/",
+   "Parks, Open Space & Cultural Arts"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/motor-vehicle/",
+   "Motor Vehicle"
+  ],
+  [
+   "https://gisapp.adcogov.org/PropertySearch",
+   "Property Lookup"
+  ],
+  [
+   "https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/",
+   "Permits & Licensing"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "privacy policy"
+  ],
+  [
+   "https://adamscountyco.gov/accessibility-policy/",
+   "Accessibility Policy"
+  ],
+  [
+   "https://adamscountyco.gov/privacy-policy/",
+   "Privacy Policy"
+  ],
+  [
+   "https://adamscountyco.gov/website-feedback/",
+   "Website Feedback"
+  ],
+  [
+   "https://thinkaor.com/",
+   "Powered by"
   ]
  ],
- "html": "<html><body><a href=\"https://adamscountyco.gov/privacy-policy/\">Privacy Policy</a>\n<a href=\"https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&amp;utm_source=cookie-banner&amp;utm_medium=powered-by-cookieyes\">Visit CookieYes website</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/events/\">Skip to Content</a>\n<a href=\"https://adamscountyco.gov/report-an-issue/\">Report an Issue</a>\n<a href=\"https://adamscountyco.gov/save-a-trip/\">Save a Trip</a>\n<a href=\"https://adamscountyco.gov/stay-connected/\">Connect</a>\n<a href=\"https://adamscountyco.gov/\"></a>\n<a href=\"https://adamscountyco.gov/residents/\">Residents</a>\n<a href=\"https://adamscountyco.gov/residents/household/\">Household</a>\n<a href=\"https://adamscountyco.gov/residents/neighborhood/\">Neighborhood</a>\n<a href=\"https://adamscountyhealthdepartment.org/\">Public Health                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)</a>\n<a href=\"https://adamscountyco.gov/residents/safety/\">Safety</a>\n<a href=\"https://adamscountyco.gov/residents/things-to-do/\">Things To Do</a>\n<a href=\"https://adamscountyco.gov/our-county/facilities-fleet-management/sustainability/\">Sustainability</a>\n<a href=\"https://adamscountyco.gov/residents/roads-transportation/\">Roads &amp; Transportation</a>\n<a href=\"https://adamscountyco.gov/residents/resources-for-individuals/\">Resources for Individuals</a>\n<a href=\"https://adamscountyco.gov/residents/employment/\">Employment</a>\n<a href=\"https://adamscountyco.gov/business/\">Business</a>\n<a href=\"https://adamscountyco.gov/business/business-resources/\">Business Resources</a>\n<a href=\"https://adamscountyco.gov/business/business-services/\">Business Services</a>\n<a href=\"https://adamscountyco.gov/business/grants-incentives/\">Grants &amp; Incentives</a>\n<a href=\"https://adamscountyco.gov/our-county/community-economic-development/economic-development/\">Economic Development</a>\n<a href=\"https://adamscountyco.gov/our-county/community-economic-development/planning-development/\">Planning &amp; Development</a>\n<a href=\"https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/\">Permits &amp; Licensing</a>\n<a href=\"https://adamscountyco.gov/business/employer-assistance-resources/\">Employer Assistance &amp; Resources</a>\n<a href=\"https://adamscountyco.gov/business/county-contracts/\">County Contracts</a>\n<a href=\"https://adamscountyco.gov/business/tax-information/\">Tax Information</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/assessor/maps-data/\">Maps &amp; Data</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/treasurer-division/property-tax-information/\">Property Tax Information</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/assessor/business-personal-property/\">Business Personal Property</a>\n<a href=\"https://adamscountyco.gov/our-county/community-safety-wellbeing/act/\">Achieving Compliance Together (ACT)</a>\n<a href=\"https://adamscountyco.gov/services/\">Services</a>\n<a href=\"https://adamscountyco.gov/our-county/\">Our County</a>\n<a href=\"https://adamscountyco.gov/our-county/budget-finance/\">Budget &amp; Finance</a>\n<a href=\"https://adamscountyco.gov/our-county/casp/\">Colorado Air and Space Port</a>\n<a href=\"https://adamscountyco.gov/our-county/communications/\">Communications</a>\n<a href=\"https://adamscountyco.gov/our-county/community-economic-development/\">Community &amp; Economic Development</a>\n<a href=\"https://adamscountyco.gov/our-county/community-safety-wellbeing/\">Community Safety &amp; Well-Being</a>\n<a href=\"https://adamscountyco.gov/our-county/county-attorney/\">County Attorney</a>\n<a href=\"https://adamscountyco.gov/our-county/county-manager/\">County Manager</a>\n<a href=\"https://adamscountyco.gov/our-county/facilities-fleet-management/\">Facilities &amp; Fleet Management</a>\n<a href=\"https://adamscountyco.gov/our-county/human-services/\">Human Services</a>\n<a href=\"https://adamscountyco.gov/our-county/information-technology-innovation/\">Information Technology &amp; Innovation</a>\n<a href=\"https://adamscountyco.gov/our-county/office-of-emergency-management/\">Office of Emergency Management</a>\n<a href=\"https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/\">Parks, Open Space &amp; Cultural Arts</a>\n<a href=\"https://adamscountyco.gov/our-county/people-culture-services/\">People &amp; Culture Services</a>\n<a href=\"https://adamscountyco.gov/our-county/public-works/\">Public Works</a>\n<a href=\"https://www.acretirement.org/\">Retirement                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                    </a>\n<a href=\"https://animalshelter.adcogov.org/\">Riverdale Animal Shelter                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n      </a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/assessor/\">Assessor</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/\">Board of County Commissioners</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/\">Clerk &amp; Recorder</a>\n<a href=\"https://officeofthecoroner.com/\">Coroner                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       </a>\n<a href=\"https://adamsbroomfieldda.org/\">District Attorney&#x27;s Office                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n    </a>\n<a href=\"https://adamssheriffco.gov/\">Sheriff                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       </a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/\">Treasurer &amp; Public Trustee</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/\">About Adams County</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/citizen-advisory-boards-and-commissions/\">Citizen Advisory Boards and Commissions</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/history-profile/\">History &amp; Profile</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/building-locations/\">Building Locations</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/cities-towns/\">Cities &amp; Towns</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/citizen-engagement/\">Citizen Engagement</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/fire-districts/\">Fire Districts</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/your-tax-dollars-at-work/\">Your Tax Dollars at Work</a>\n<a href=\"https://adcogov.clearpointstrategy.com/\">Notable Initiatives                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/public-meetings/\">Public Meetings</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/news/\">News</a>\n<a href=\"https://adamscountyco.gov/accessibility-policy/\">Accessibility Policy</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/\"></a>\n<a href=\"https://adamscountyco.gov/events/list/?shortcode=d050c0bb\">List</a>\n<a href=\"https://adamscountyco.gov/events/month/?shortcode=d050c0bb\">Month</a>\n<a href=\"https://adamscountyco.gov/events/today/?shortcode=d050c0bb\">Day</a>\n<a href=\"https://adamscountyco.gov/events/list/?pagename=about-adams-county%2Fevents&amp;shortcode=d050c0bb&amp;eventDisplay=past\">Previous Events</a>\n<a href=\"https://adamscountyco.gov/events/list/?pagename=about-adams-county%2Fevents&amp;shortcode=d050c0bb\">Today</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-122926/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-123026/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/adams-county-multi-industry-job-fair-012126/\">View Event Details</a>\n<a href=\"https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist\">Google Calendar</a>\n<a href=\"https://outlook.office.com/owa?path=/calendar/action/compose&amp;rru=addsubscription&amp;url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&amp;name=Adams+County,+CO+Adams+County+Events+&amp;+Public+Meetings\">Outlook 365</a>\n<a href=\"https://outlook.live.com/owa?path=/calendar/action/compose&amp;rru=addsubscription&amp;url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&amp;name=Adams+County,+CO+Adams+County+Events+&amp;+Public+Meetings\">Outlook Live</a>\n<a href=\"https://adamscountyco.gov/events/list/?shortcode=d050c0bb&amp;ical=1\">Export .ics file</a>\n<a href=\"https://adamscountyco.gov/events/list/?shortcode=d050c0bb&amp;outlook-ical=1\">Export Outlook .ics file</a>\n<a href=\"https://maps.app.goo.gl/jatnWoVMPbkyFGRS8\">4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)</a>\n<a href=\"https://www.facebook.com/AdamsCountyGov/\">Facebook SVG graphic (opens in a new tab)</a>\n<a href=\"https://www.instagram.com/adamscountyco/\">Instagram SVG graphic (opens in a new tab)</a>\n<a href=\"https://nextdoor.com/agency-detail/co/adams-county/adams-county/?i=yyxrkntyczcxzfqbplsw\">Nextdoor SVG graphic (opens in a new tab)</a>\n<a href=\"https://twitter.com/adamscountygov\">Logo SVG graphic (opens in a new tab)</a>\n<a href=\"https://www.youtube.com/channel/UC7KDbF1XykrYlxnfhEH5XVA/feed\">Youtube SVG graphic (opens in a new tab)</a>\n<a href=\"https://adamscountyco.gov/service/report-child-abuse-or-neglect/\">Report Child Abuse or Neglect</a>\n<a href=\"https://adamscountyco.gov/our-county/people-culture-services/career-opportunities/\">Career Opportunities</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/\">Recording</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/marriage-civil-union-license/\">Marriage Licenses</a>\n<a href=\"https://adamscountyco.gov/our-county/information-technology-innovation/maps-public-records/\">Maps &amp; Public Records</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/motor-vehicle/\">Motor Vehicle</a>\n<a href=\"https://gisapp.adcogov.org/PropertySearch\">Property Lookup</a>\n<a href=\"https://adamscountyco.gov/website-feedback/\">Website Feedback</a>\n<a href=\"https://thinkaor.com/\">Powered by</a>\n<div>Skip to Content\nReport an Issue\nSave a Trip\nConnect\nEN\nSearch\nSearch\nResidents\nBusiness\nServices\nOur County\nAbout Adams County\n\nHomeAbout Adams CountyEvents\n\nAdams County Events\n\nFestivals, concerts, meetings, and community activities. Stay up-to-date on exciting events in Adams County! From community festivals and celebrations to important public meetings to concerts and family-friendly activities, there’s something for everyone to enjoy.\n\nEvents\nEvents Search and Views Navigation\nEnter Keyword. Search for Events by Keyword.\nEvent Views Navigation\nList\nMonth\nToday\nUpcoming\nSelect date.\nFilters\n\nChanging any of the form inputs will cause the list of events to refresh with the filtered results.\n\nDepartment\nOpen filter\nEvent Category\nOpen filter\nVenues\nOpen filter\nDay\nOpen filter\nTime\nOpen filter\nSeries\nOpen filter\nEvent Status\nOpen filter\nVirtual Events\nOpen filter\nDecember 2026\nTUE\nDEC\n29\nCanceled: Board of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nDEC\n30\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nJanuary 2027\nTHU\nJAN\n21\nAdams County Multi Industry Job Fair\n11:00 am - 1:00 pm\nHuman Services Center Level 1 – Apple Rooms\nView Event Details\nPrevious Events\nNext Events\nSubscribe to calendar \n\nAdams County Government Center\n\n4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)\n\nPh:\n\n303.659.2120\n|\n800.824.7842\nUseful Links\nReport Child Abuse or Neglect\nPlanning &amp; Development\nForeclosure Reports\nCareer Opportunities\nRecording\nMarriage Licenses\nHuman Services\nMaps &amp; Public Records\nParks, Open Space &amp; Cultural Arts\nMotor Vehicle\nProperty Lookup\nPermits &amp; Licensing\nNewsletter Sign-Up\n\nEmail\n\nBy submitting, you agree to our privacy policy.\n\nCAPTCHA\nSubscribe\n\n© 2026 Adams County Government. All Rights Reserved.\n\nAccessibility Policy\nPrivacy Policy\nWebsite Feedback\nPowered by</div></body></html>"
+ "html": "<html><body><a href=\"https://adamscountyco.gov/privacy-policy/\">Privacy Policy</a>\n<a href=\"https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&amp;utm_source=cookie-banner&amp;utm_medium=powered-by-cookieyes\">Visit CookieYes website</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/events/\">Skip to Content</a>\n<a href=\"https://adamscountyco.gov/report-an-issue/\">Report an Issue</a>\n<a href=\"https://adamscountyco.gov/save-a-trip/\">Save a Trip</a>\n<a href=\"https://adamscountyco.gov/stay-connected/\">Connect</a>\n<a href=\"https://adamscountyco.gov/\"></a>\n<a href=\"https://adamscountyco.gov/residents/\">Residents</a>\n<a href=\"https://adamscountyco.gov/residents/household/\">Household</a>\n<a href=\"https://adamscountyco.gov/residents/neighborhood/\">Neighborhood</a>\n<a href=\"https://adamscountyhealthdepartment.org/\">Public Health                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)</a>\n<a href=\"https://adamscountyco.gov/residents/safety/\">Safety</a>\n<a href=\"https://adamscountyco.gov/residents/things-to-do/\">Things To Do</a>\n<a href=\"https://adamscountyco.gov/our-county/facilities-fleet-management/sustainability/\">Sustainability</a>\n<a href=\"https://adamscountyco.gov/residents/roads-transportation/\">Roads &amp; Transportation</a>\n<a href=\"https://adamscountyco.gov/residents/resources-for-individuals/\">Resources for Individuals</a>\n<a href=\"https://adamscountyco.gov/residents/employment/\">Employment</a>\n<a href=\"https://adamscountyco.gov/business/\">Business</a>\n<a href=\"https://adamscountyco.gov/business/business-resources/\">Business Resources</a>\n<a href=\"https://adamscountyco.gov/business/business-services/\">Business Services</a>\n<a href=\"https://adamscountyco.gov/business/grants-incentives/\">Grants &amp; Incentives</a>\n<a href=\"https://adamscountyco.gov/our-county/community-economic-development/economic-development/\">Economic Development</a>\n<a href=\"https://adamscountyco.gov/our-county/community-economic-development/planning-development/\">Planning &amp; Development</a>\n<a href=\"https://adamscountyco.gov/our-county/community-economic-development/permits-licensing/\">Permits &amp; Licensing</a>\n<a href=\"https://adamscountyco.gov/business/employer-assistance-resources/\">Employer Assistance &amp; Resources</a>\n<a href=\"https://adamscountyco.gov/business/county-contracts/\">County Contracts</a>\n<a href=\"https://adamscountyco.gov/business/tax-information/\">Tax Information</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/assessor/maps-data/\">Maps &amp; Data</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/treasurer-division/property-tax-information/\">Property Tax Information</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/assessor/business-personal-property/\">Business Personal Property</a>\n<a href=\"https://adamscountyco.gov/our-county/community-safety-wellbeing/act/\">Achieving Compliance Together (ACT)</a>\n<a href=\"https://adamscountyco.gov/services/\">Services</a>\n<a href=\"https://adamscountyco.gov/our-county/\">Our County</a>\n<a href=\"https://adamscountyco.gov/our-county/budget-finance/\">Budget &amp; Finance</a>\n<a href=\"https://adamscountyco.gov/our-county/casp/\">Colorado Air and Space Port</a>\n<a href=\"https://adamscountyco.gov/our-county/communications/\">Communications</a>\n<a href=\"https://adamscountyco.gov/our-county/community-economic-development/\">Community &amp; Economic Development</a>\n<a href=\"https://adamscountyco.gov/our-county/community-safety-wellbeing/\">Community Safety &amp; Well-Being</a>\n<a href=\"https://adamscountyco.gov/our-county/county-attorney/\">County Attorney</a>\n<a href=\"https://adamscountyco.gov/our-county/county-manager/\">County Manager</a>\n<a href=\"https://adamscountyco.gov/our-county/facilities-fleet-management/\">Facilities &amp; Fleet Management</a>\n<a href=\"https://adamscountyco.gov/our-county/human-services/\">Human Services</a>\n<a href=\"https://adamscountyco.gov/our-county/information-technology-innovation/\">Information Technology &amp; Innovation</a>\n<a href=\"https://adamscountyco.gov/our-county/office-of-emergency-management/\">Office of Emergency Management</a>\n<a href=\"https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/\">Parks, Open Space &amp; Cultural Arts</a>\n<a href=\"https://adamscountyco.gov/our-county/people-culture-services/\">People &amp; Culture Services</a>\n<a href=\"https://adamscountyco.gov/our-county/public-works/\">Public Works</a>\n<a href=\"https://www.acretirement.org/\">Retirement                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                    </a>\n<a href=\"https://animalshelter.adcogov.org/\">Riverdale Animal Shelter                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n      </a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/assessor/\">Assessor</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/\">Board of County Commissioners</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/\">Clerk &amp; Recorder</a>\n<a href=\"https://officeofthecoroner.com/\">Coroner                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       </a>\n<a href=\"https://adamsbroomfieldda.org/\">District Attorney&#x27;s Office                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n    </a>\n<a href=\"https://adamssheriffco.gov/\">Sheriff                                 \n                                                                     \n                                       \n                                          \n                                          \n                                       \n                       </a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/treasurer-public-trustee/\">Treasurer &amp; Public Trustee</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/\">About Adams County</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/board-of-county-commissioners/citizen-advisory-boards-and-commissions/\">Citizen Advisory Boards and Commissions</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/history-profile/\">History &amp; Profile</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/building-locations/\">Building Locations</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/cities-towns/\">Cities &amp; Towns</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/citizen-engagement/\">Citizen Engagement</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/fire-districts/\">Fire Districts</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/your-tax-dollars-at-work/\">Your Tax Dollars at Work</a>\n<a href=\"https://adcogov.clearpointstrategy.com/\">Notable Initiatives                        \n                                                   \n                              \n                                 \n                                 \n                              \n                              (opens in a new tab)</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/public-meetings/\">Public Meetings</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/news/\">News</a>\n<a href=\"https://adamscountyco.gov/accessibility-policy/\">Accessibility Policy</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/\"></a>\n<a href=\"https://adamscountyco.gov/events/list/?shortcode=d050c0bb\">List</a>\n<a href=\"https://adamscountyco.gov/events/month/?shortcode=d050c0bb\">Month</a>\n<a href=\"https://adamscountyco.gov/events/today/?shortcode=d050c0bb\">Day</a>\n<a href=\"https://adamscountyco.gov/events/list/?pagename=about-adams-county%2Fevents&amp;shortcode=d050c0bb&amp;eventDisplay=past\">Previous Events</a>\n<a href=\"https://adamscountyco.gov/events/list/page/2/?shortcode=d050c0bb\">Next Events</a>\n<a href=\"https://adamscountyco.gov/events/list/?pagename=about-adams-county%2Fevents&amp;shortcode=d050c0bb\">Today</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-01-13/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-01-19/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-01-20/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/adams-county-multi-industry-job-fair-012126/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-01-26/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-01-27/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-02-02/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-02-03/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-02-09/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-02-10/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-02-16/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-02-17/\">View Event Details</a>\n<a href=\"https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist\">Google Calendar</a>\n<a href=\"https://outlook.office.com/owa?path=/calendar/action/compose&amp;rru=addsubscription&amp;url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&amp;name=Adams+County,+CO+Adams+County+Events+&amp;+Public+Meetings\">Outlook 365</a>\n<a href=\"https://outlook.live.com/owa?path=/calendar/action/compose&amp;rru=addsubscription&amp;url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&amp;name=Adams+County,+CO+Adams+County+Events+&amp;+Public+Meetings\">Outlook Live</a>\n<a href=\"https://adamscountyco.gov/events/list/?shortcode=d050c0bb&amp;ical=1\">Export .ics file</a>\n<a href=\"https://adamscountyco.gov/events/list/?shortcode=d050c0bb&amp;outlook-ical=1\">Export Outlook .ics file</a>\n<a href=\"https://maps.app.goo.gl/jatnWoVMPbkyFGRS8\">4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)</a>\n<a href=\"https://www.facebook.com/AdamsCountyGov/\">Facebook SVG graphic (opens in a new tab)</a>\n<a href=\"https://www.instagram.com/adamscountyco/\">Instagram SVG graphic (opens in a new tab)</a>\n<a href=\"https://nextdoor.com/agency-detail/co/adams-county/adams-county/?i=yyxrkntyczcxzfqbplsw\">Nextdoor SVG graphic (opens in a new tab)</a>\n<a href=\"https://twitter.com/adamscountygov\">Logo SVG graphic (opens in a new tab)</a>\n<a href=\"https://www.youtube.com/channel/UC7KDbF1XykrYlxnfhEH5XVA/feed\">Youtube SVG graphic (opens in a new tab)</a>\n<a href=\"https://adamscountyco.gov/service/report-child-abuse-or-neglect/\">Report Child Abuse or Neglect</a>\n<a href=\"https://adamscountyco.gov/our-county/people-culture-services/career-opportunities/\">Career Opportunities</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/\">Recording</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/recording/marriage-civil-union-license/\">Marriage Licenses</a>\n<a href=\"https://adamscountyco.gov/our-county/information-technology-innovation/maps-public-records/\">Maps &amp; Public Records</a>\n<a href=\"https://adamscountyco.gov/our-county/elected-officials/clerk-recorder/motor-vehicle/\">Motor Vehicle</a>\n<a href=\"https://gisapp.adcogov.org/PropertySearch\">Property Lookup</a>\n<a href=\"https://adamscountyco.gov/website-feedback/\">Website Feedback</a>\n<a href=\"https://thinkaor.com/\">Powered by</a>\n<a href=\"https://adamscountyco.gov/about-adams-county/events/?shortcode=d050c0bb\">Skip to Content</a>\n<a href=\"https://adamscountyco.gov/page/2/?post_type=tribe_events&amp;eventDisplay=day&amp;shortcode=d050c0bb\">Day</a>\n<a href=\"https://adamscountyco.gov/events/list/page/3/?shortcode=d050c0bb\">Next Events</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-02-23/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-02-24/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-03-02/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-03-03/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-03-09/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-03-10/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-03-16/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-03-17/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-03-23/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-03-24/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-03-30/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-03-31/\">View Event Details</a>\n<a href=\"https://outlook.office.com/owa?path=/calendar/action/compose&amp;rru=addsubscription&amp;url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&amp;name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO\">Outlook 365</a>\n<a href=\"https://outlook.live.com/owa?path=/calendar/action/compose&amp;rru=addsubscription&amp;url=webcal%3A%2F%2Fadamscountyco.gov%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist&amp;name=Adams+County,+CO+Upcoming+Events+%E2%80%93+Adams+County,+CO\">Outlook Live</a>\n<a href=\"https://adamscountyco.gov/events/list/page/2/?shortcode=d050c0bb&amp;ical=1\">Export .ics file</a>\n<a href=\"https://adamscountyco.gov/events/list/page/2/?shortcode=d050c0bb&amp;outlook-ical=1\">Export Outlook .ics file</a>\n<a href=\"https://adamscountyco.gov/page/3/?post_type=tribe_events&amp;eventDisplay=day&amp;shortcode=d050c0bb\">Day</a>\n<a href=\"https://adamscountyco.gov/events/list/page/4/?shortcode=d050c0bb\">Next Events</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-04-06/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-04-07/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-04-13/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-04-14/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-04-20/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-04-21/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-04-27/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-04-28/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-05-04/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-05-05/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-05-11/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-05-12/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/events/list/page/3/?shortcode=d050c0bb&amp;ical=1\">Export .ics file</a>\n<a href=\"https://adamscountyco.gov/events/list/page/3/?shortcode=d050c0bb&amp;outlook-ical=1\">Export Outlook .ics file</a>\n<a href=\"https://adamscountyco.gov/page/4/?post_type=tribe_events&amp;eventDisplay=day&amp;shortcode=d050c0bb\">Day</a>\n<a href=\"https://adamscountyco.gov/events/list/page/5/?shortcode=d050c0bb\">Next Events</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-05-18/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-05-19/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-05-25/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-05-26/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-06-01/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-06-02/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-06-08/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-06-09/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-06-15/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-06-16/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-06-22/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-06-23/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/events/list/page/4/?shortcode=d050c0bb&amp;ical=1\">Export .ics file</a>\n<a href=\"https://adamscountyco.gov/events/list/page/4/?shortcode=d050c0bb&amp;outlook-ical=1\">Export Outlook .ics file</a>\n<a href=\"https://adamscountyco.gov/page/5/?post_type=tribe_events&amp;eventDisplay=day&amp;shortcode=d050c0bb\">Day</a>\n<a href=\"https://adamscountyco.gov/events/list/page/6/?shortcode=d050c0bb\">Next Events</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-06-29/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-06-30/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-07-06/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-07-07/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-07-13/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-07-14/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-07-20/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-07-21/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-07-27/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-07-28/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-08-03/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-08-04/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/events/list/page/5/?shortcode=d050c0bb&amp;ical=1\">Export .ics file</a>\n<a href=\"https://adamscountyco.gov/events/list/page/5/?shortcode=d050c0bb&amp;outlook-ical=1\">Export Outlook .ics file</a>\n<a href=\"https://adamscountyco.gov/page/6/?post_type=tribe_events&amp;eventDisplay=day&amp;shortcode=d050c0bb\">Day</a>\n<a href=\"https://adamscountyco.gov/events/list/page/7/?shortcode=d050c0bb\">Next Events</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-08-10/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-08-11/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-08-17/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-08-18/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-08-24/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-08-25/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-08-31/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-09-01/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-09-07/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-09-08/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-09-14/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-09-15/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/events/list/page/6/?shortcode=d050c0bb&amp;ical=1\">Export .ics file</a>\n<a href=\"https://adamscountyco.gov/events/list/page/6/?shortcode=d050c0bb&amp;outlook-ical=1\">Export Outlook .ics file</a>\n<a href=\"https://adamscountyco.gov/page/7/?post_type=tribe_events&amp;eventDisplay=day&amp;shortcode=d050c0bb\">Day</a>\n<a href=\"https://adamscountyco.gov/events/list/page/8/?shortcode=d050c0bb\">Next Events</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-09-21/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-09-22/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-09-28/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-09-29/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-10-05/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-10-06/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-10-12/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-10-13/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-10-19/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-10-20/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-10-26/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-10-27/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/events/list/page/7/?shortcode=d050c0bb&amp;ical=1\">Export .ics file</a>\n<a href=\"https://adamscountyco.gov/events/list/page/7/?shortcode=d050c0bb&amp;outlook-ical=1\">Export Outlook .ics file</a>\n<a href=\"https://adamscountyco.gov/page/8/?post_type=tribe_events&amp;eventDisplay=day&amp;shortcode=d050c0bb\">Day</a>\n<a href=\"https://adamscountyco.gov/events/list/page/9/?shortcode=d050c0bb\">Next Events</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-11-02/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-11-03/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-11-09/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-11-10/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-11-16/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-11-17/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-11-23/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-11-24/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-11-30/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-12-01/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-12-07/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-12-08/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/events/list/page/8/?shortcode=d050c0bb&amp;ical=1\">Export .ics file</a>\n<a href=\"https://adamscountyco.gov/events/list/page/8/?shortcode=d050c0bb&amp;outlook-ical=1\">Export Outlook .ics file</a>\n<a href=\"https://adamscountyco.gov/page/9/?post_type=tribe_events&amp;eventDisplay=day&amp;shortcode=d050c0bb\">Day</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-public-hearing-2027/2027-12-14/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/event/board-of-county-commissioners-study-session-2027/2027-12-15/\">View Event Details</a>\n<a href=\"https://adamscountyco.gov/events/list/page/9/?shortcode=d050c0bb&amp;ical=1\">Export .ics file</a>\n<a href=\"https://adamscountyco.gov/events/list/page/9/?shortcode=d050c0bb&amp;outlook-ical=1\">Export Outlook .ics file</a>\n<div>Skip to Content\nReport an Issue\nSave a Trip\nConnect\nEN\nSearch\nSearch\nResidents\nBusiness\nServices\nOur County\nAbout Adams County\n\nHomeAbout Adams CountyEvents\n\nAdams County Events\n\nFestivals, concerts, meetings, and community activities. Stay up-to-date on exciting events in Adams County! From community festivals and celebrations to important public meetings to concerts and family-friendly activities, there’s something for everyone to enjoy.\n\nEvents\nEvents Search and Views Navigation\nEnter Keyword. Search for Events by Keyword.\nEvent Views Navigation\nList\nMonth\nToday\nNow\n - \nFebruary 17, 2027\nSelect date.\nFilters\n\nChanging any of the form inputs will cause the list of events to refresh with the filtered results.\n\nDepartment\nOpen filter\nEvent Category\nOpen filter\nVenues\nOpen filter\nDay\nOpen filter\nTime\nOpen filter\nSeries\nOpen filter\nEvent Status\nOpen filter\nVirtual Events\nOpen filter\nJanuary 2027\nWED\nJAN\n13\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nJAN\n19\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nJAN\n20\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTHU\nJAN\n21\nAdams County Multi Industry Job Fair\n11:00 am - 1:00 pm\nHuman Services Center Level 1 – Apple Rooms\nView Event Details\nTUE\nJAN\n26\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nJAN\n27\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nFebruary 2027\nTUE\nFEB\n02\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nFEB\n03\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nFEB\n09\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nFEB\n10\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nFEB\n16\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nFEB\n17\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nPrevious Events\nNext Events\nSubscribe to calendar \n\nAdams County Government Center\n\n4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)\n\nPh:\n\n303.659.2120\n|\n800.824.7842\nUseful Links\nReport Child Abuse or Neglect\nPlanning &amp; Development\nForeclosure Reports\nCareer Opportunities\nRecording\nMarriage Licenses\nHuman Services\nMaps &amp; Public Records\nParks, Open Space &amp; Cultural Arts\nMotor Vehicle\nProperty Lookup\nPermits &amp; Licensing\nNewsletter Sign-Up\n\nEmail\n\nBy submitting, you agree to our privacy policy.\n\nCAPTCHA\nSubscribe\n\n© 2026 Adams County Government. All Rights Reserved.\n\nAccessibility Policy\nPrivacy Policy\nWebsite Feedback\nPowered by\nSkip to Content\nReport an Issue\nSave a Trip\nConnect\nEN\nSearch\nSearch\nResidents\nBusiness\nServices\nOur County\nAbout Adams County\n\nHomeAbout Adams CountyEvents\n\nAdams County Events\n\nFestivals, concerts, meetings, and community activities. Stay up-to-date on exciting events in Adams County! From community festivals and celebrations to important public meetings to concerts and family-friendly activities, there’s something for everyone to enjoy.\n\nEvents\nEvents Search and Views Navigation\nEnter Keyword. Search for Events by Keyword.\nEvent Views Navigation\nList\nMonth\nToday\nFebruary 23, 2027\n - \nMarch 31, 2027\nSelect date.\nFilters\n\nChanging any of the form inputs will cause the list of events to refresh with the filtered results.\n\nDepartment\nOpen filter\nEvent Category\nOpen filter\nVenues\nOpen filter\nDay\nOpen filter\nTime\nOpen filter\nSeries\nOpen filter\nEvent Status\nOpen filter\nVirtual Events\nOpen filter\nFebruary 2027\nTUE\nFEB\n23\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nFEB\n24\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nMarch 2027\nTUE\nMAR\n02\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nMAR\n03\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nMAR\n09\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nMAR\n10\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nMAR\n16\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nMAR\n17\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nMAR\n23\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nMAR\n24\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nMAR\n30\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nMAR\n31\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nPrevious Events\nNext Events\nSubscribe to calendar \n\nAdams County Government Center\n\n4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)\n\nPh:\n\n303.659.2120\n|\n800.824.7842\nUseful Links\nReport Child Abuse or Neglect\nPlanning &amp; Development\nForeclosure Reports\nCareer Opportunities\nRecording\nMarriage Licenses\nHuman Services\nMaps &amp; Public Records\nParks, Open Space &amp; Cultural Arts\nMotor Vehicle\nProperty Lookup\nPermits &amp; Licensing\nNewsletter Sign-Up\n\nEmail\n\nBy submitting, you agree to our privacy policy.\n\nCAPTCHA\nSubscribe\n\n© 2026 Adams County Government. All Rights Reserved.\n\nAccessibility Policy\nPrivacy Policy\nWebsite Feedback\nPowered by\nSkip to Content\nReport an Issue\nSave a Trip\nConnect\nEN\nSearch\nSearch\nResidents\nBusiness\nServices\nOur County\nAbout Adams County\n\nHomeAbout Adams CountyEvents\n\nAdams County Events\n\nFestivals, concerts, meetings, and community activities. Stay up-to-date on exciting events in Adams County! From community festivals and celebrations to important public meetings to concerts and family-friendly activities, there’s something for everyone to enjoy.\n\nEvents\nEvents Search and Views Navigation\nEnter Keyword. Search for Events by Keyword.\nEvent Views Navigation\nList\nMonth\nToday\nApril 6, 2027\n - \nMay 12, 2027\nSelect date.\nFilters\n\nChanging any of the form inputs will cause the list of events to refresh with the filtered results.\n\nDepartment\nOpen filter\nEvent Category\nOpen filter\nVenues\nOpen filter\nDay\nOpen filter\nTime\nOpen filter\nSeries\nOpen filter\nEvent Status\nOpen filter\nVirtual Events\nOpen filter\nApril 2027\nTUE\nAPR\n06\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nAPR\n07\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nAPR\n13\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nAPR\n14\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nAPR\n20\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nAPR\n21\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nAPR\n27\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nAPR\n28\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nMay 2027\nTUE\nMAY\n04\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nMAY\n05\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nMAY\n11\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nMAY\n12\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nPrevious Events\nNext Events\nSubscribe to calendar \n\nAdams County Government Center\n\n4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)\n\nPh:\n\n303.659.2120\n|\n800.824.7842\nUseful Links\nReport Child Abuse or Neglect\nPlanning &amp; Development\nForeclosure Reports\nCareer Opportunities\nRecording\nMarriage Licenses\nHuman Services\nMaps &amp; Public Records\nParks, Open Space &amp; Cultural Arts\nMotor Vehicle\nProperty Lookup\nPermits &amp; Licensing\nNewsletter Sign-Up\n\nEmail\n\nBy submitting, you agree to our privacy policy.\n\nCAPTCHA\nSubscribe\n\n© 2026 Adams County Government. All Rights Reserved.\n\nAccessibility Policy\nPrivacy Policy\nWebsite Feedback\nPowered by\nSkip to Content\nReport an Issue\nSave a Trip\nConnect\nEN\nSearch\nSearch\nResidents\nBusiness\nServices\nOur County\nAbout Adams County\n\nHomeAbout Adams CountyEvents\n\nAdams County Events\n\nFestivals, concerts, meetings, and community activities. Stay up-to-date on exciting events in Adams County! From community festivals and celebrations to important public meetings to concerts and family-friendly activities, there’s something for everyone to enjoy.\n\nEvents\nEvents Search and Views Navigation\nEnter Keyword. Search for Events by Keyword.\nEvent Views Navigation\nList\nMonth\nToday\nMay 18, 2027\n - \nJune 23, 2027\nSelect date.\nFilters\n\nChanging any of the form inputs will cause the list of events to refresh with the filtered results.\n\nDepartment\nOpen filter\nEvent Category\nOpen filter\nVenues\nOpen filter\nDay\nOpen filter\nTime\nOpen filter\nSeries\nOpen filter\nEvent Status\nOpen filter\nVirtual Events\nOpen filter\nMay 2027\nTUE\nMAY\n18\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nMAY\n19\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nMAY\n25\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nMAY\n26\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nJune 2027\nTUE\nJUN\n01\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nJUN\n02\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nJUN\n08\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nJUN\n09\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nJUN\n15\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nJUN\n16\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nJUN\n22\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nJUN\n23\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nPrevious Events\nNext Events\nSubscribe to calendar \n\nAdams County Government Center\n\n4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)\n\nPh:\n\n303.659.2120\n|\n800.824.7842\nUseful Links\nReport Child Abuse or Neglect\nPlanning &amp; Development\nForeclosure Reports\nCareer Opportunities\nRecording\nMarriage Licenses\nHuman Services\nMaps &amp; Public Records\nParks, Open Space &amp; Cultural Arts\nMotor Vehicle\nProperty Lookup\nPermits &amp; Licensing\nNewsletter Sign-Up\n\nEmail\n\nBy submitting, you agree to our privacy policy.\n\nCAPTCHA\nSubscribe\n\n© 2026 Adams County Government. All Rights Reserved.\n\nAccessibility Policy\nPrivacy Policy\nWebsite Feedback\nPowered by\nSkip to Content\nReport an Issue\nSave a Trip\nConnect\nEN\nSearch\nSearch\nResidents\nBusiness\nServices\nOur County\nAbout Adams County\n\nHomeAbout Adams CountyEvents\n\nAdams County Events\n\nFestivals, concerts, meetings, and community activities. Stay up-to-date on exciting events in Adams County! From community festivals and celebrations to important public meetings to concerts and family-friendly activities, there’s something for everyone to enjoy.\n\nEvents\nEvents Search and Views Navigation\nEnter Keyword. Search for Events by Keyword.\nEvent Views Navigation\nList\nMonth\nToday\nJune 29, 2027\n - \nAugust 4, 2027\nSelect date.\nFilters\n\nChanging any of the form inputs will cause the list of events to refresh with the filtered results.\n\nDepartment\nOpen filter\nEvent Category\nOpen filter\nVenues\nOpen filter\nDay\nOpen filter\nTime\nOpen filter\nSeries\nOpen filter\nEvent Status\nOpen filter\nVirtual Events\nOpen filter\nJune 2027\nTUE\nJUN\n29\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nJUN\n30\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nJuly 2027\nTUE\nJUL\n06\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nJUL\n07\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nJUL\n13\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nJUL\n14\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nJUL\n20\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nJUL\n21\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nJUL\n27\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nJUL\n28\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nAugust 2027\nTUE\nAUG\n03\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nAUG\n04\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nPrevious Events\nNext Events\nSubscribe to calendar \n\nAdams County Government Center\n\n4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)\n\nPh:\n\n303.659.2120\n|\n800.824.7842\nUseful Links\nReport Child Abuse or Neglect\nPlanning &amp; Development\nForeclosure Reports\nCareer Opportunities\nRecording\nMarriage Licenses\nHuman Services\nMaps &amp; Public Records\nParks, Open Space &amp; Cultural Arts\nMotor Vehicle\nProperty Lookup\nPermits &amp; Licensing\nNewsletter Sign-Up\n\nEmail\n\nBy submitting, you agree to our privacy policy.\n\nCAPTCHA\nSubscribe\n\n© 2026 Adams County Government. All Rights Reserved.\n\nAccessibility Policy\nPrivacy Policy\nWebsite Feedback\nPowered by\nSkip to Content\nReport an Issue\nSave a Trip\nConnect\nEN\nSearch\nSearch\nResidents\nBusiness\nServices\nOur County\nAbout Adams County\n\nHomeAbout Adams CountyEvents\n\nAdams County Events\n\nFestivals, concerts, meetings, and community activities. Stay up-to-date on exciting events in Adams County! From community festivals and celebrations to important public meetings to concerts and family-friendly activities, there’s something for everyone to enjoy.\n\nEvents\nEvents Search and Views Navigation\nEnter Keyword. Search for Events by Keyword.\nEvent Views Navigation\nList\nMonth\nToday\nAugust 10, 2027\n - \nSeptember 15, 2027\nSelect date.\nFilters\n\nChanging any of the form inputs will cause the list of events to refresh with the filtered results.\n\nDepartment\nOpen filter\nEvent Category\nOpen filter\nVenues\nOpen filter\nDay\nOpen filter\nTime\nOpen filter\nSeries\nOpen filter\nEvent Status\nOpen filter\nVirtual Events\nOpen filter\nAugust 2027\nTUE\nAUG\n10\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nAUG\n11\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nAUG\n17\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nAUG\n18\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nAUG\n24\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nAUG\n25\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nAUG\n31\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nSeptember 2027\nWED\nSEP\n01\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nSEP\n07\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nSEP\n08\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nSEP\n14\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nSEP\n15\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nPrevious Events\nNext Events\nSubscribe to calendar \n\nAdams County Government Center\n\n4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)\n\nPh:\n\n303.659.2120\n|\n800.824.7842\nUseful Links\nReport Child Abuse or Neglect\nPlanning &amp; Development\nForeclosure Reports\nCareer Opportunities\nRecording\nMarriage Licenses\nHuman Services\nMaps &amp; Public Records\nParks, Open Space &amp; Cultural Arts\nMotor Vehicle\nProperty Lookup\nPermits &amp; Licensing\nNewsletter Sign-Up\n\nEmail\n\nBy submitting, you agree to our privacy policy.\n\nCAPTCHA\nSubscribe\n\n© 2026 Adams County Government. All Rights Reserved.\n\nAccessibility Policy\nPrivacy Policy\nWebsite Feedback\nPowered by\nSkip to Content\nReport an Issue\nSave a Trip\nConnect\nEN\nSearch\nSearch\nResidents\nBusiness\nServices\nOur County\nAbout Adams County\n\nHomeAbout Adams CountyEvents\n\nAdams County Events\n\nFestivals, concerts, meetings, and community activities. Stay up-to-date on exciting events in Adams County! From community festivals and celebrations to important public meetings to concerts and family-friendly activities, there’s something for everyone to enjoy.\n\nEvents\nEvents Search and Views Navigation\nEnter Keyword. Search for Events by Keyword.\nEvent Views Navigation\nList\nMonth\nToday\nSeptember 21, 2027\n - \nOctober 27, 2027\nSelect date.\nFilters\n\nChanging any of the form inputs will cause the list of events to refresh with the filtered results.\n\nDepartment\nOpen filter\nEvent Category\nOpen filter\nVenues\nOpen filter\nDay\nOpen filter\nTime\nOpen filter\nSeries\nOpen filter\nEvent Status\nOpen filter\nVirtual Events\nOpen filter\nSeptember 2027\nTUE\nSEP\n21\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nSEP\n22\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nSEP\n28\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nSEP\n29\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nOctober 2027\nTUE\nOCT\n05\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nOCT\n06\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nOCT\n12\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nOCT\n13\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nOCT\n19\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nOCT\n20\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nOCT\n26\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nOCT\n27\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nPrevious Events\nNext Events\nSubscribe to calendar \n\nAdams County Government Center\n\n4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)\n\nPh:\n\n303.659.2120\n|\n800.824.7842\nUseful Links\nReport Child Abuse or Neglect\nPlanning &amp; Development\nForeclosure Reports\nCareer Opportunities\nRecording\nMarriage Licenses\nHuman Services\nMaps &amp; Public Records\nParks, Open Space &amp; Cultural Arts\nMotor Vehicle\nProperty Lookup\nPermits &amp; Licensing\nNewsletter Sign-Up\n\nEmail\n\nBy submitting, you agree to our privacy policy.\n\nCAPTCHA\nSubscribe\n\n© 2026 Adams County Government. All Rights Reserved.\n\nAccessibility Policy\nPrivacy Policy\nWebsite Feedback\nPowered by\nSkip to Content\nReport an Issue\nSave a Trip\nConnect\nEN\nSearch\nSearch\nResidents\nBusiness\nServices\nOur County\nAbout Adams County\n\nHomeAbout Adams CountyEvents\n\nAdams County Events\n\nFestivals, concerts, meetings, and community activities. Stay up-to-date on exciting events in Adams County! From community festivals and celebrations to important public meetings to concerts and family-friendly activities, there’s something for everyone to enjoy.\n\nEvents\nEvents Search and Views Navigation\nEnter Keyword. Search for Events by Keyword.\nEvent Views Navigation\nList\nMonth\nToday\nNovember 2, 2027\n - \nDecember 8, 2027\nSelect date.\nFilters\n\nChanging any of the form inputs will cause the list of events to refresh with the filtered results.\n\nDepartment\nOpen filter\nEvent Category\nOpen filter\nVenues\nOpen filter\nDay\nOpen filter\nTime\nOpen filter\nSeries\nOpen filter\nEvent Status\nOpen filter\nVirtual Events\nOpen filter\nNovember 2027\nTUE\nNOV\n02\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nNOV\n03\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nNOV\n09\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nNOV\n10\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nNOV\n16\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nNOV\n17\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nNOV\n23\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nNOV\n24\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nNOV\n30\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nDecember 2027\nWED\nDEC\n01\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nTUE\nDEC\n07\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nDEC\n08\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nPrevious Events\nNext Events\nSubscribe to calendar \n\nAdams County Government Center\n\n4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)\n\nPh:\n\n303.659.2120\n|\n800.824.7842\nUseful Links\nReport Child Abuse or Neglect\nPlanning &amp; Development\nForeclosure Reports\nCareer Opportunities\nRecording\nMarriage Licenses\nHuman Services\nMaps &amp; Public Records\nParks, Open Space &amp; Cultural Arts\nMotor Vehicle\nProperty Lookup\nPermits &amp; Licensing\nNewsletter Sign-Up\n\nEmail\n\nBy submitting, you agree to our privacy policy.\n\nCAPTCHA\nSubscribe\n\n© 2026 Adams County Government. All Rights Reserved.\n\nAccessibility Policy\nPrivacy Policy\nWebsite Feedback\nPowered by\nSkip to Content\nReport an Issue\nSave a Trip\nConnect\nEN\nSearch\nSearch\nResidents\nBusiness\nServices\nOur County\nAbout Adams County\n\nHomeAbout Adams CountyEvents\n\nAdams County Events\n\nFestivals, concerts, meetings, and community activities. Stay up-to-date on exciting events in Adams County! From community festivals and celebrations to important public meetings to concerts and family-friendly activities, there’s something for everyone to enjoy.\n\nEvents\nEvents Search and Views Navigation\nEnter Keyword. Search for Events by Keyword.\nEvent Views Navigation\nList\nMonth\nToday\nUpcoming\nSelect date.\nFilters\n\nChanging any of the form inputs will cause the list of events to refresh with the filtered results.\n\nDepartment\nOpen filter\nEvent Category\nOpen filter\nVenues\nOpen filter\nDay\nOpen filter\nTime\nOpen filter\nSeries\nOpen filter\nEvent Status\nOpen filter\nVirtual Events\nOpen filter\nDecember 2027\nTUE\nDEC\n14\nBoard of County Commissioners Public Hearing\n9:30 am\nAdams County Government Center\nView Event Details\nWED\nDEC\n15\nBoard of County Commissioners Study Session\n10:00 am\nAdams County Government Center\nView Event Details\nPrevious Events\nNext Events\nSubscribe to calendar \n\nAdams County Government Center\n\n4430 South Adams County Parkway\nBrighton, Colorado 80601\n(opens in a new tab)\n\nPh:\n\n303.659.2120\n|\n800.824.7842\nUseful Links\nReport Child Abuse or Neglect\nPlanning &amp; Development\nForeclosure Reports\nCareer Opportunities\nRecording\nMarriage Licenses\nHuman Services\nMaps &amp; Public Records\nParks, Open Space &amp; Cultural Arts\nMotor Vehicle\nProperty Lookup\nPermits &amp; Licensing\nNewsletter Sign-Up\n\nEmail\n\nBy submitting, you agree to our privacy policy.\n\nCAPTCHA\nSubscribe\n\n© 2026 Adams County Government. All Rights Reserved.\n\nAccessibility Policy\nPrivacy Policy\nWebsite Feedback\nPowered by</div></body></html>"
 }
