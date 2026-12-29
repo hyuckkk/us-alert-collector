@@ -44,6 +44,9 @@ jobs:
               candidates = [r for r in rows if urllib.parse.urlsplit(r["url"]).hostname == host and ((re.search(r"HTTP [0-9]{3}|[A-Za-z]+Error|TimeoutException", r.get("last_error") or "").group(0) if re.search(r"HTTP [0-9]{3}|[A-Za-z]+Error|TimeoutException", r.get("last_error") or "") else "unclassified") == error)]
               samples.extend({"host": host, "path": urllib.parse.urlsplit(r["url"]).path, "error": error} for r in candidates[:3])
           print(json.dumps({"samples": samples}))
+          # 아직 대기 중이지만 상세 페이지를 못 읽은 항목(맥북이 서버에 넘긴 것 포함)
+          for r in api("/d1/database/" + ids[0] + "/query", {"sql": "SELECT url, status, attempts, substr(last_error, 1, 90) AS err FROM pending WHERE status = 'queued' AND last_error IS NOT NULL ORDER BY url LIMIT 200", "params": []})[0]["results"]:
+              print(json.dumps({"waiting": r["url"].split("?")[0], "attempts": r["attempts"], "err": r["err"]}, ensure_ascii=False))
           for host in sorted({h for h, _ in counts}):
               mine = [r for r in rows if (urllib.parse.urlsplit(r["url"]).hostname or "unknown") == host]
               print(json.dumps({"when": host, "n": len(mine), "first_seen": [min(r["first_seen"] for r in mine), max(r["first_seen"] for r in mine)], "last_try": [min(r["updated_at"] or "" for r in mine), max(r["updated_at"] or "" for r in mine)]}))
