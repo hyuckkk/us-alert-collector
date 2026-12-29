@@ -231,7 +231,8 @@ def test_B2_bot_blocked_detail_waits_for_mac_aside_without_using_attempts(world,
 
 # ---------------------------------------------------------------- B3. 맥북이 못 연 페이지는 서버가 열어 볼 때까지 시도 횟수를 쓰지 않는다(2026-12-29 보류 56건)
 @pytest.mark.parametrize("mode, err, aside, last_error, status, attempts, marker", [
-    ("mac", "HTTP 406", True, None, "queued", 0, True),          # 일시 차단: 서버에 넘김
+    ("mac", "HTTP 503", True, None, "queued", 0, True),          # 맥북에서 막힘: 서버에 넘김
+    ("light", "HTTP 406", False, None, "queued", 0, False),      # 406 도 맥북 Aside 몫: 세지 않음
     ("mac", "HTTP 403", True, None, "queued", 0, True),          # Aside 로도 못 엶(한국 접속 차단): 서버에 넘김
     ("mac", "HTTP 403", False, "TRIED-OLD", "queued", 0, True),  # Aside 를 못 쓰는 회차가 '맥북 실패' 표시를 지우지 않음
     ("mac", "HTTP 404", True, None, "queued", 1, False),         # 없어진 페이지는 그대로 셈
@@ -284,3 +285,20 @@ def test_B3_link_without_scheme_goes_to_its_own_site():
     from fetch import normalize_url
     assert normalize_url("www.hylandhillssports.com", "https://www.hylandhills.gov/programs/youth-adult-sports/") == "https://www.hylandhillssports.com/"
     assert normalize_url("www.html", "https://a.org/b/") == "https://a.org/b/www.html"
+
+
+def test_B3_download_and_past_links_are_not_collected():
+    from fetch import parse_html
+    html = "".join(f'<a href="{u}">Community event link</a>' for u in (
+        "/events/list/?shortcode=1&outlook-ical=1", "/events/today/?ical=1", "/events/photo/?eventDisplay=past", "/event/musical=1/", "/event/lantern-walk/?musical=1"))
+    assert [e.url for e in parse_html(html, {"id": "t", "url": "https://v.org/events/"})] == ["https://v.org/event/musical=1/", "https://v.org/event/lantern-walk/?musical=1"]
+
+
+def test_B3_406_page_is_read_with_aside(monkeypatch):
+    import httpx
+    import fetch
+    monkeypatch.setattr(fetch, "ASIDE_BIN", "/x/aside")
+    monkeypatch.setattr(fetch, "_ASIDE_USED", [0])
+    monkeypatch.setattr(fetch, "aside_page_text", lambda url: "Lantern Walk July 10, 2027 $20 " * 20)
+    e = Entry("cand-1", "https://www.artscomplex.com/events/detail/x", "Lantern Walk")
+    assert fetch.fetch_detail(e, httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(406)))) and e.extra["detail_via"] == "aside"

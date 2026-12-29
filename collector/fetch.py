@@ -27,6 +27,8 @@ TIMEOUT = 25.0
 MAX_BYTES = 3_000_000
 # html 정보원에 link_pattern 이 없을 때 쓰는 기본 거르기: 행사·강좌·소식으로 보이는 주소만 남겨 메뉴 링크를 뺀다
 EVENTISH = re.compile(r"/(events?|calendar|programs?|class(es)?|camps?|activit|exhibit|news|release|register|tickets?|schedule|workshop|festival)", re.I)
+# 행사 페이지가 아닌 버튼 주소: 달력 파일 내려받기(ical)·지난 행사 보기(2026-12-29 보류 56건 중 7건)
+NOT_PAGE = re.compile(r"(^|&)((outlook-)?ical=1|eventDisplay=past)(&|$)", re.I)
 TRACKING = re.compile(r"^(utm_[a-z]+|fbclid|gclid|mc_[a-z]+|_hs[a-z]+|ref)$", re.I)
 
 
@@ -218,6 +220,8 @@ def parse_html(html: str, source: dict) -> list[Entry]:
         url = normalize_url(href, link_base)
         if _host(url) != host or url in seen or url.rstrip("/") == normalize_url(base).rstrip("/"):
             continue
+        if NOT_PAGE.search(urllib.parse.urlsplit(url).query):
+            continue
         if not pat.search(urllib.parse.urlsplit(url).path + "?" + urllib.parse.urlsplit(url).query):
             continue
         seen.add(url)
@@ -281,6 +285,8 @@ def event_body_start(text: str, title: str) -> int:
 # ---------------------------------------------------------------- 맥북 Aside 로 다시 읽기
 # Cloudflare 봇 확인(403)이 걸린 사이트(jeffco.us·visitgolden·cpw 등)는 프로그램 조회는 막히지만 실제 브라우저(Aside)로는 열린다(2026-12-07 확인).
 # 맥북 판정기만 US_ASIDE_DETAIL 에 aside CLI 경로를 넣어 켠다. GitHub 실행에는 Aside 가 없으므로 꺼져 있다.
+# artscomplex.com 은 프로그램 조회에 406 을 준다(실제 브라우저로는 열림, 2026-12-29 확인).
+BROWSER_ONLY = (403, 406)
 ASIDE_BIN = os.environ.get("US_ASIDE_DETAIL", "")
 # Explicit operator test cap only. Regular collection yields to the next scheduled job.
 ASIDE_MAX = int(os.environ.get("US_ASIDE_DETAIL_MAX") or 0) or float("inf")
@@ -332,9 +338,9 @@ def fetch_detail(entry: Entry, client: httpx.Client, chars: int = 4500) -> bool:
     """html 정보원의 새 링크는 링크 글자만 있으므로, 상세 페이지 본문을 가져와 AI 가 날짜·가격·연령을 볼 수 있게 한다(토큰 0)."""
     try:
         status, text = page_text(client, entry.url)
-        if not text and status == 403 and ASIDE_BIN:
+        if not text and status in BROWSER_ONLY and ASIDE_BIN:
             if aside_exhausted():
-                entry.extra["detail_error"] = "HTTP 403 (aside-cap)"
+                entry.extra["detail_error"] = f"HTTP {status} (aside-cap)"
                 return False
             text = aside_page_text(entry.url)
             if text:

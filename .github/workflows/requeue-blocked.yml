@@ -40,6 +40,12 @@ jobs:
           # https:// 가 빠져 엉뚱한 하위 주소로 붙은 링크 바로잡기(collector/fetch.py normalize_url, 2026-12-29)
           r = q("UPDATE pending SET url = 'https://www.hylandhillssports.com/' WHERE status = 'stuck' AND instr(url, 'hylandhills.gov/') > 0 AND instr(url, '/www.hylandhillssports.com') > 0")
           print("url fixed", r.get("meta", {}).get("changes"))
+          # 행사 페이지가 아닌 버튼 주소(달력 파일 내려받기·지난 행사 보기)는 제외(collector/fetch.py NOT_PAGE)
+          r = q("UPDATE pending SET status = 'excluded', updated_at = " + now + " WHERE status IN ('stuck', 'queued') AND source_id NOT LIKE 'watch%' AND (url LIKE '%ical=1%' OR url LIKE '%eventDisplay=past%')")
+          print("excluded", r.get("meta", {}).get("changes"))
+          # 맥북이 서버에 넘긴 406 은 이제 Aside 로 읽으므로 맥북이 바로 다시 열게 표시를 지운다
+          r = q("UPDATE pending SET last_error = NULL WHERE status = 'queued' AND last_error LIKE '%맥북 조회 실패 HTTP 406%'")
+          print("mac again", r.get("meta", {}).get("changes"))
           # 나머지 상세 조회 실패(403·406·5xx·시간 초과 등)는 모두 다시 대기로(2026-12-29: 403 만 되돌리던 것을 넓힘)
           where = "status = 'stuck' AND last_error LIKE '%detail-%'"
           print("before", q("SELECT COUNT(*) AS n FROM pending WHERE " + where)["results"])

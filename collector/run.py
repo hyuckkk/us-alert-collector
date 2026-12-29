@@ -452,14 +452,14 @@ class Run:
                         # 시도 횟수를 쓰지 않고 돌려놓는다(6번 넘으면 보류로 빠져 맥북도 못 가져감, 12-07 보류 261건 중 238건).
                         # 맥북에서 Aside 한도(실행당 30장)를 넘어 못 읽은 것도 다음 실행으로 그냥 넘긴다.
                         # 그 밖의 실패(한국 접속 차단·일시 차단 406·429·5xx 등)도 맥북에서는 횟수를 쓰지 않고 미국 서버(GitHub)에 넘긴다.
-                        # 사이트마다 열리는 쪽이 다르다(2026-12-29 확인: northglenn.org·northglennarts.org 는 서버만, artscomplex.com 은 맥북만). 한쪽이 30분 간격으로 6번을 다 쓰지 않게 한다.
+                        # 사이트마다 열리는 쪽이 다르다(2026-12-29 확인: northglenn.org·northglennarts.org 는 서버만, artscomplex.com·visitgolden.com 은 맥북 Aside 만). 한쪽이 30분 간격으로 6번을 다 쓰지 않게 한다.
                         # 시도 횟수는 서버까지 실패했을 때만 센다. 없어진 페이지(404·410)는 어디서나 그대로 센다.
                         err = e.extra.get("detail_error")
-                        waiting = err == "HTTP 403 (aside-cap)" or (err == "HTTP 403" and not aside_enabled())
+                        waiting = str(err).endswith("(aside-cap)") or (err in ("HTTP 403", "HTTP 406") and not aside_enabled())
                         if self._mac_extracts() and waiting and not prior[i].startswith(MAC_TRIED):
-                            no_detail[i] = "not-attempted: detail-blocked HTTP 403 (맥북 Aside 대기)"
+                            no_detail[i] = f"not-attempted: detail-blocked {str(err)[:8]} (맥북 Aside 대기)"
                         elif on_mac and waiting:
-                            no_detail[i] = prior[i] if prior[i].startswith(MAC_TRIED) else "not-attempted: detail-blocked HTTP 403 (맥북 Aside 대기)"
+                            no_detail[i] = prior[i] if prior[i].startswith(MAC_TRIED) else f"not-attempted: detail-blocked {str(err)[:8]} (맥북 Aside 대기)"
                         elif on_mac and err not in ("HTTP 404", "HTTP 410"):
                             no_detail[i] = mac_tried(err)
         self.m["detail_missing"] = len(no_detail) - len(skipped)  # 넘겨 둔 항목 때문에 판정기가 남은 묶음을 멈추지 않게 뺀다
