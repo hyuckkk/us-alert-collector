@@ -34,10 +34,6 @@ Filterable Event List
 
 Find an Event
 
-Filter by Location
-
-All Locations
-
 Filter by Type
 
 Colorado Parks and Wildlife Commission
@@ -54,11 +50,11 @@ Clear All Filters
 
 Dec
 
-14
+31
 
-Commissioner Office Hours - Peter Maguire
+Commissioner Office Hours - Dallas May
 
-Dec 14, 2026 · 5:00pm
+Dec 31, 2026 · 8:00am - 9:00am
 
 Are you looking for an opportunity to meet with a CPW commissioner to discuss CPW topics in greater detail? If so, Commissioner...
 
