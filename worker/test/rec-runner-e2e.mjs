@@ -62,6 +62,17 @@ try {
     const old = await admin("/admin/queue", { op: "take_rec", older_than_minutes: 120, limit: 5 });
     assert.deepEqual(old.items.map((x) => x.key), ["a2"]);
   });
+
+  await step("승인 대기 목록: 판정기 키로 대기 중인 사람만 읽고, 키가 틀리면 막는다", async () => {
+    const ins = (id, bot, st) => sql(`INSERT INTO recipients (chat_id, bot, name, status, joined_at, updated_at) VALUES ('${id}', '${bot}', '시험 ${id}', '${st}', '2026-12-07T00:00:00Z', '2026-12-07T00:00:00Z')`);
+    ins("p1", "life", "pending"); ins("p2", "family", "active");
+    const get = (key) => fetch(`${E.W}/rec/pending-recipients`, { headers: { authorization: `Bearer ${key}` } });
+    assert.equal((await get("wrong-key".repeat(5))).status, 401);
+    const d = await (await get(REC)).json();
+    const mine = d.items.filter((x) => ["p1", "p2"].includes(x.chat_id));
+    assert.deepEqual(mine.map((x) => [x.chat_id, x.handle]), [["p1", "@ColoradoLife_bot"]]);
+    sql("DELETE FROM recipients WHERE chat_id IN ('p1', 'p2')");
+  });
 } finally {
   E.stop();
 }
