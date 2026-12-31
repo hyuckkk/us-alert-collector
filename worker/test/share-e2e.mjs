@@ -37,6 +37,28 @@ try {
     assert.equal(sql(`SELECT status FROM recipients WHERE chat_id = '${FRIEND}'`)[0].status, "pending");
   });
 
+  await step("신청자에게 묻기: 묻기 전 글은 전달하지 않고, 한 번만 묻고, 답장은 소유자에게 전달(명령은 전달하지 않음)", async () => {
+    const ask = (over = {}) => admin("/rec/ask-pending", { bot: "kids", chat_id: FRIEND, text: "누구신지 여쭙니다", ...over });
+    let n = E.calls.length;
+    await hook("kids", msg(FRIEND, "묻기 전 글"));
+    assert.equal(to(n, OWNER).length, 0);
+    assert.equal((await ask({ dry: true })).dry, true);
+    assert.equal((await ask({ chat_id: OWNER })).ok, false, "대기 중이 아닌 사람에게는 보내지 않음");
+    assert.equal(to(n, FRIEND).length, 0);
+    assert.equal((await ask()).ok, true);
+    assert.equal((await ask()).ok, false, "두 번 묻지 않음");
+    assert.deepEqual(to(n, FRIEND).map((c) => c.payload.text), ["누구신지 여쭙니다"]);
+    n = E.calls.length;
+    await hook("kids", msg(FRIEND, "저는 이웃입니다"));
+    assert.ok(to(n, OWNER).some((c) => c.payload.text.includes("저는 이웃입니다") && c.payload.text.includes(`/approve ${FRIEND}`)));
+    assert.match(to(n, FRIEND)[0].payload.text, /전달했습니다/);
+    n = E.calls.length;
+    await hook("kids", msg(FRIEND, "/help"));
+    assert.equal(to(n, OWNER).length, 0);
+    for (let i = 0; i < 10; i++) await hook("kids", msg(FRIEND, `추가 ${i}`));
+    assert.equal(to(n, OWNER).length, 9, "하루 10통까지");
+  });
+
   await step("소유자 승인 → 지인에게 승인 안내, 첫 요약은 2주 안 접수 시작·마감 4건만(먼 행사 40건·한 달 뒤 접수는 넣지 않음)", async () => {
     const n = E.calls.length;
     await hook("kids", msg(OWNER, `/approve ${FRIEND}`));

@@ -31,6 +31,7 @@
  *   POST /admin/queue           수집기 처리 대기열 {op: check|add|take|take_rec|result|stats}
  *   POST /rec/queue, /rec/enqueue  맥북 추천 판정기 전용(REC_RUNNER_KEY): await_rec 꺼내기·연장·결과, 판정된 행사 등록
  *   GET  /rec/collect-status     맥북 수집 감시: 마지막 수집 실행·성공 시각(알림 없이)
+ *   POST /rec/ask-pending  승인 대기 신청자에게 누구인지 묻기 {bot, chat_id, text, dry}(한 사람에 한 번), 답장은 소유자에게 전달
  *   GET  /rec/pending-recipients  승인 대기 신청 목록(맥북 주 1회 알림용, 읽기 전용)
  *   GET/POST /rec/candidates     맥북 Claude 정보원 후보 검토: 대기 후보 목록 / {decisions:[{id,add,reason}]} 반영(소유자에게 알리지 않음)
  *   GET  /admin/event-index     같은 행사 판별용 최근 행사 목록
@@ -318,6 +319,35 @@ async function personCommand(env, fromId, cmd, args) {
   ].join("\n");
 }
 
+// 승인 대기 중인 신청자에게 누구인지 묻기(2027-01-01). 같은 사람에게는 봇마다 한 번만 보낸다
+async function askPending(env, { bot, chat_id, text, dry }) {
+  const id = String(chat_id || ""), t = String(text || "").trim();
+  if (!BOTS[bot] || !id || !t || t.length > 1500) return { ok: false, error: "bot, chat_id, text(1500자 이내) 필요" };
+  const r = await env.DB.prepare("SELECT name, status FROM recipients WHERE chat_id = ? AND bot = ?").bind(id, bot).first();
+  if (!r || r.status !== "pending") return { ok: false, error: "승인 대기 중인 신청자가 아님" };
+  const asked = await kvGet(env, `ask:${bot}:${id}`);
+  if (dry) return { ok: true, dry: true, name: r.name, asked, text: t };
+  if (asked || !(await claimNotice(env, `ask:${bot}:${id}`))) return { ok: false, error: "이미 물어봄", asked };
+  const d = await tg(env, bot, "sendMessage", { chat_id: id, text: t, disable_web_page_preview: true });
+  if (d.ok) await kvSet(env, `ask:${bot}:${id}`, nowIso());
+  else if (!d.network) await env.DB.prepare("DELETE FROM notices WHERE key = ?").bind(`ask:${bot}:${id}`).run(); // 확실히 안 간 경우만 다시 보낼 수 있게
+  return { ok: !!d.ok, uncertain: !!d.network, message_id: d.result && d.result.message_id, error: d.ok ? undefined : d.description };
+}
+// 물어본 신청자의 답장만 소유자에게 전달한다. 하루 10통까지(모르는 사람이 소유자에게 글을 쏟아붓지 못하게), 넘으면 신청자에게 알린다
+async function relayPendingReply(env, bot, from, text, reply) {
+  const id = String(from.id || "");
+  if (text.startsWith("/") || !(await kvGet(env, `ask:${bot}:${id}`))) return;
+  const r = await env.DB.prepare("SELECT status FROM recipients WHERE chat_id = ? AND bot = ?").bind(id, bot).first();
+  if (!r || r.status !== "pending") return;
+  const key = `askn:${bot}:${id}:${localDate(env)}`;
+  const n = Number(await kvGet(env, key)) || 0;
+  if (n >= 10) { await reply("오늘은 더 전달할 수 없습니다. 내일 다시 보내 주세요.\nNo more messages can be forwarded today. Please try again tomorrow."); return; }
+  const name = [from.first_name, from.last_name].filter(Boolean).join(" ") || "이름 없음";
+  const d = await notifyOwner(env, `[${BOTS[bot].label}] 신청자 답장: ${name}${from.username ? " @" + from.username : ""}\n\n${text.slice(0, 1500)}${text.length > 1500 ? "…(뒤는 줄임)" : ""}\n\n승인: ${BOTS[bot].handle} 에서 /approve ${id}`);
+  if (d.ok) await kvSet(env, key, String(n + 1));
+  await reply(d.ok ? "운영자에게 전달했습니다.\nYour message has been forwarded." : "전달하지 못했습니다. 잠시 뒤 다시 보내 주세요.\nCould not forward your message. Please try again later.");
+}
+
 async function handleMessage(env, bot, m) {
   const from = m.from || {};
   const fromId = String(from.id || "");
@@ -371,7 +401,7 @@ async function handleMessage(env, bot, m) {
     return;
   }
   const active = await isActiveRecipient(env, bot, fromId);
-  if (!active) return;
+  if (!active) { await relayPendingReply(env, bot, from, text, reply); return; }
   if (isOwner(env, fromId)) await pipeline.watchdog(env); // GitHub Actions 가 통째로 멈춰도 소유자가 봇을 쓰면 감지
   if (["/settings", "/quiet", "/tz", "/city", "/from", "/digest"].includes(cmd)) { await reply(await personCommand(env, fromId, cmd, args)); return; }
   if (cmd === "/sports" || sportsWord(text)) {
@@ -653,6 +683,7 @@ export default {
         if (body.op === "result") body.items = (body.items || []).filter((x) => x && ["done", "release", "retry", "extracted"].includes(x.status));
         return json(await pipeline.queue(env, body));
       }
+      if (p === "/rec/ask-pending") return json(await askPending(env, body));
       if (p === "/rec/enqueue") return json(await pipeline.enqueue(env, body));
       if (p === "/rec/discover-candidates") return json(await pipeline.candidates(env, { candidates: body.candidates || [] }));
       if (p === "/rec/discover-done") {
