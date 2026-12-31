@@ -31,7 +31,7 @@
  *   POST /admin/queue           수집기 처리 대기열 {op: check|add|take|take_rec|result|stats}
  *   POST /rec/queue, /rec/enqueue  맥북 추천 판정기 전용(REC_RUNNER_KEY): await_rec 꺼내기·연장·결과, 판정된 행사 등록
  *   GET  /rec/collect-status     맥북 수집 감시: 마지막 수집 실행·성공 시각(알림 없이)
- *   GET/POST /rec/candidates     맥북 Claude 정보원 후보 검토: 대기 후보 목록 / {decisions:[{id,add,reason}]} 반영 + 소유자 요약
+ *   GET/POST /rec/candidates     맥북 Claude 정보원 후보 검토: 대기 후보 목록 / {decisions:[{id,add,reason}]} 반영(소유자에게 알리지 않음)
  *   GET  /admin/event-index     같은 행사 판별용 최근 행사 목록
  *   POST /admin/watch           상세 페이지 재검사 {op: due|update|stats}
  *   GET  /admin/ai-health       AI 중단 여부 · POST /admin/unverified  AI 장기 중단 시 검증 전 정보(소유자만)

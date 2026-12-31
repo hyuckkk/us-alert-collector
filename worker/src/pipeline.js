@@ -1431,7 +1431,7 @@ export async function candidates(env, body, url) {
   return { ok: true, upserted: rows.length, awaiting_verification: waiting.n };
 }
 
-// 맥북 Claude 검토용: 검증까지 끝난 대기 후보 목록, 그리고 검토 결과 반영 + 소유자에게 요약 한 통.
+// 맥북 Claude 검토용: 검증까지 끝난 대기 후보 목록, 그리고 검토 결과 반영(소유자에게 알리지 않음).
 export async function reviewCandidates(env, method, body) {
   if (method === "GET") {
     const rows = await all(env.DB.prepare("SELECT id, url, name, reason, bots, hits, verified FROM candidates WHERE status = 'pending' AND verified IS NOT NULL ORDER BY last_seen DESC LIMIT 30"));
@@ -1446,13 +1446,8 @@ export async function reviewCandidates(env, method, body) {
     await env.DB.prepare("UPDATE candidates SET notified = 1 WHERE id = ?").bind(c.id).run();
     (d.add ? added : skipped).push(`· ${c.name || c.url} — ${String(d.reason || "").slice(0, 120)}`);
   }
-  if (added.length || skipped.length) {
-    const lines = ["🔎 정보원 후보 검토 (Claude가 페이지 확인)"];
-    if (added.length) lines.push(`\n➕ 감시 목록에 추가 ${added.length}곳`, ...added);
-    if (skipped.length) lines.push(`\n건너뜀 ${skipped.length}곳`, ...skipped);
-    await notifyOwner(env, lines.join("\n"));
-  }
-  return { ok: true, added: added.length, skipped: skipped.length };
+  // 2027-01-01 소유자 지시: 검토 결과는 소유자에게 보내지 않는다(알아서 처리). 내역은 응답으로만 돌려주고 검토한 쪽이 기록한다.
+  return { ok: true, added: added.length, skipped: skipped.length, details: { added, skipped } };
 }
 
 export async function decideCandidate(env, id, promote) {

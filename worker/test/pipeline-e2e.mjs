@@ -183,7 +183,7 @@ try {
     assert.equal(last.length, 1); assert.ok(!/hyland/.test(last[0].payload.text) && /새 문제/.test(last[0].payload.text));
   });
 
-  await step("정보원 후보: 2회 발견 → 검증 결과는 저장만(질문 없음) → 검토 결과를 /rec/candidates 로 반영 → 요약 한 통", async () => {
+  await step("정보원 후보: 2회 발견 → 검증 결과는 저장만(질문 없음) → 검토 결과를 /rec/candidates 로 반영(소유자에게 알림 없음)", async () => {
     const c = { url: "https://newsite.org/events", name: "New Site", reason: "kids classes", bots: ["kids"] };
     const d = { url: "https://dup.example.com/x", name: "Dup Site", reason: "same", bots: ["life"] };
     await admin("/admin/candidates", { candidates: [c, d] });
@@ -202,10 +202,8 @@ try {
     const res = await (await fetch(`${E.W}/rec/candidates`, { method: "POST", headers: { authorization: `Bearer ${ADMIN}`, "content-type": "application/json" },
       body: JSON.stringify({ decisions: [{ id: id(c.url), add: true, reason: "어린이 수업 일정이 날짜별로 올라옴" }, { id: id(d.url), add: false, reason: "이미 보는 사이트" }] }) })).json();
     assert.equal(res.added, 1); assert.equal(res.skipped, 1);
-    const q = sends(n, OWNER);
-    assert.equal(q.length, 1);
-    assert.match(q[0].payload.text, /감시 목록에 추가 1곳/);
-    assert.match(q[0].payload.text, /이미 보는 사이트/);
+    assert.equal(sends(n, OWNER).length, 0);
+    assert.match(res.details.skipped[0], /이미 보는 사이트/);
     const s = await admin("/admin/sources-extra");
     assert.ok(s.sources.find((x) => x.url === c.url));
     assert.ok(!s.sources.find((x) => x.url === d.url));
