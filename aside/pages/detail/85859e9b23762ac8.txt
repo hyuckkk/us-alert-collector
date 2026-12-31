@@ -24,7 +24,9 @@ Event Views Navigation
 List
 Month
 Today
-Upcoming
+Now
+ - 
+February 17, 2027
 Select date.
 Filters
 
@@ -46,42 +48,91 @@ Event Status
 Open filter
 Virtual Events
 Open filter
-December 2026
-THU
-DEC
-24
-Canceled: Adams County Planning Commission
-5:15 pm
-Conference Center Rooms Platte River C & D, Adams County Government Center
-View Event Details
-FRI
-DEC
-25
-Christmas Day
-8:00 am - 5:00 pm
-Adams County
-View Event Details
-TUE
-DEC
-29
-Canceled: Board of County Commissioners Public Hearing
-9:30 am
-Adams County Government Center
-View Event Details
+January 2027
 WED
-DEC
-30
+JAN
+13
 Board of County Commissioners Study Session
 10:00 am
 Adams County Government Center
 View Event Details
-January 2027
+TUE
+JAN
+19
+Board of County Commissioners Public Hearing
+9:30 am
+Adams County Government Center
+View Event Details
+WED
+JAN
+20
+Board of County Commissioners Study Session
+10:00 am
+Adams County Government Center
+View Event Details
 THU
 JAN
 21
 Adams County Multi Industry Job Fair
 11:00 am - 1:00 pm
 Human Services Center Level 1 – Apple Rooms
+View Event Details
+TUE
+JAN
+26
+Board of County Commissioners Public Hearing
+9:30 am
+Adams County Government Center
+View Event Details
+WED
+JAN
+27
+Board of County Commissioners Study Session
+10:00 am
+Adams County Government Center
+View Event Details
+February 2027
+TUE
+FEB
+02
+Board of County Commissioners Public Hearing
+9:30 am
+Adams County Government Center
+View Event Details
+WED
+FEB
+03
+Board of County Commissioners Study Session
+10:00 am
+Adams County Government Center
+View Event Details
+TUE
+FEB
+09
+Board of County Commissioners Public Hearing
+9:30 am
+Adams County Government Center
+View Event Details
+WED
+FEB
+10
+Board of County Commissioners Study Session
+10:00 am
+Adams County Government Center
+View Event Details
+TUE
+FEB
+16
+Board of County Commissioners Public Hearing
+9:30 am
+Adams County Government Center
+View Event Details
+WED
+FEB
+17
+Board of County Commissioners Study Session
+10:00 am
+Adams County Government Center
 View Event Details
 Previous Events
 Next Events

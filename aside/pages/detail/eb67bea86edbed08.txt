@@ -1,83 +1,87 @@
-Saltar al contenido principal
-Spanish
+انتقل إلى المحتوى الرئيسي
+عطلة رأس السنة
+
+يوم الجمعة الموافق 1 يناير، سيتم إغلاق جميع مكاتب ومرافق المدينة، بما في ذلك مكتبة بيميس العامة، ومتحف ليتلتون، ومحكمة ليتلتون البلدية، وسجلات الشرطة.
+
+Arabic
 is your current preferred language.
-Visita
-Exposiciones
-Eventos y programas
-Investigación
-Sobre nosotros
-Arte público
+يزور
+المعروضات
+الفعاليات والبرامج
+بحث
+معلومات عنا
+الفن العام
 
-Seleccione la tecla Escape para cerrar el menú. El foco se establecerá entonces en el primer elemento del menú.
+اضغط على مفتاح الهروب (Escape) لإغلاق القائمة. سيتم بعد ذلك تعيين التركيز على العنصر الأول في القائمة.
 
-Buscar
-Inicio / Exposiciones / Interior de las exposiciones / Galería de historia
-Galería de Historia
+يبحث
+الرئيسية / المعارض / داخل المعارض / معرض التاريخ
+معرض التاريخ
 
-La exposición histórica que se exhibe actualmente ofrece una fascinante perspectiva de las personas, los lugares y los acontecimientos de Littleton, desde su fundación en la década de 1860 hasta la actualidad, a través de fotografías históricas, objetos únicos y relatos cautivadores que utilizan las colecciones del museo. Próximamente, el museo iniciará la fase de planificación de un rediseño completo de su exposición de historia local, invitando a la comunidad a compartir sus opiniones para crear una narrativa más inclusiva y accesible sobre Littleton y sus alrededores.
+يُقدّم المعرض التاريخي نظرةً شيّقةً على سكان ليتلتون وأماكنها وأحداثها، منذ استيطانها في ستينيات القرن التاسع عشر وحتى يومنا هذا، من خلال صور تاريخية وقطع أثرية فريدة وسرديات جذابة، مستخدمًا مقتنيات المتحف. وسيبدأ المتحف قريبًا مرحلة التخطيط لإعادة تصميم شاملة لمعرضه التاريخي المحلي، داعيًا المجتمع المحلي إلى إبداء آرائه واقتراحاته لإنشاء سرد أكثر شمولًا وسهولةً في الوصول إليه حول ليتلتون والمنطقة المحيطة بها.
 
-Exposición temporal America 250 - Colorado 150 
+معرض مؤقت بعنوان "أمريكا 250 - كولورادو 150" 
 
-Fechas de exhibición: del 30 de enero de 2026 a finales de 2026.
+مواعيد العرض: 30 يناير 2026 - نهاية عام 2026
 
-El Museo de Littleton se enorgullece en presentar una selección de objetos de su colección de artefactos históricos que conmemoran tanto el 150.º aniversario de la fundación del estado de Colorado como el 250.º aniversario de la fundación de la nación. Estas piezas se exhibirán en el vestíbulo principal del museo y en una vitrina en la Galería de Historia durante todo el año 2026.
+يفخر متحف ليتلتون بتقديم مجموعة مختارة من القطع الأثرية التاريخية التي تضمها، احتفاءً بالذكرى المئوية والخمسين لانضمام كولورادو إلى الولايات المتحدة، والذكرى المئوية والخمسين لتأسيس الأمة الأمريكية. وستُعرض هذه القطع في الردهة الرئيسية للمتحف، بالإضافة إلى عرضها في خزانة عرض في قاعة التاريخ، طوال عام ٢٠٢٦.
 
-La celebración de aniversarios importantes en los Estados Unidos siempre ha estado marcada por los acontecimientos históricos que los precedieron. Inmediatamente después de la Guerra de Independencia, los ciudadanos reconocieron la importancia de la fundación de la nación y comenzaron a coleccionar recuerdos de la época. El centenario de Estados Unidos en 1876 tuvo lugar poco más de una década después del fin de la Guerra Civil, y tanto líderes como ciudadanos buscaban maneras de revitalizar el orgullo nacional tras un período oscuro en la historia del país. El resultado de este deseo de elevar el orgullo y la moral estadounidenses fue una gran exposición en Filadelfia, que mostró los avances estadounidenses en arte, tecnología, agricultura y ciencias. La Exposición del Centenario atrajo a más de nueve millones de visitantes, y el impulso a la moral parece haber sido un éxito, como lo demuestra el comentario de un visitante: «Nadie puede ver la feria sin sentir una punzada de orgullo patriótico».  
+لطالما تأثرت احتفالات الذكرى المئوية في الولايات المتحدة الأمريكية بالأحداث التاريخية التي سبقتها. فمباشرةً بعد حرب الاستقلال، أدرك المواطنون أهمية تأسيس الأمة وبدأوا بجمع التذكارات من تلك الحقبة. وجاءت الذكرى المئوية لتأسيس أمريكا عام ١٨٧٦ بعد أكثر من عقد بقليل من انتهاء الحرب الأهلية، وكان القادة والمواطنون على حد سواء يبحثون عن سبل لإحياء الفخر الوطني بعد فترة عصيبة في تاريخ البلاد. وكانت نتيجة هذه الرغبة في تعزيز الفخر والمعنويات الأمريكية إقامة معرض ضخم في فيلادلفيا، استعرض التقدم الأمريكي في الفنون والتكنولوجيا والزراعة والعلوم. وقد استقطب معرض الذكرى المئوية أكثر من تسعة ملايين زائر، ويبدو أن رفع المعنويات كان ناجحًا، حيث أشار أحد الزوار إلى أنه "لا يمكن لأحد أن يرى المعرض دون أن يشعر بنشوة الفخر الوطني".  
 
-Mientras los estadounidenses celebraban el centenario del país a nivel nacional, Colorado transitaba de territorio a estado de pleno derecho. Tras cuatro intentos distintos que comenzaron en 1864, Colorado se convirtió oficialmente en el Estado del Centenario el 1 de agosto de 1876. Una vez que supieron que la estadidad era inminente, los coloradenses comenzaron a celebrar este hito con anticipación, con un desfile en Denver el 4 de julio de 1876. Durante el desfile se ofrecieron un total de 13 brindis en honor a todo y a todos, desde la bandera de los Estados Unidos, los presidentes Washington y Lincoln, la música, el pueblo, la prensa y las mujeres, entre otros. 
+بينما احتفل الأمريكيون بالذكرى المئوية لتأسيس بلادهم على الصعيد الوطني، كانت كولورادو تنتقل من كونها إقليمًا إلى ولاية كاملة. بعد أربع محاولات منفصلة بدأت عام 1864، أصبحت كولورادو رسميًا ولاية المئوية في الأول من أغسطس عام 1876. وبمجرد أن علم سكان كولورادو بقرب انضمامها إلى الاتحاد، بدأوا الاحتفال بهذا الإنجاز مبكرًا بمسيرة في دنفر في الرابع من يوليو عام 1876. وقُدِّم خلال المسيرة ما مجموعه 13 نخبًا، احتفاءً بكل شيء وكل شخص، بدءًا من علم الولايات المتحدة، والرئيسين واشنطن ولينكولن، والموسيقى، والشعب، والصحافة، والنساء، على سبيل المثال لا الحصر. 
 
-Para el bicentenario de Estados Unidos en 1976, la nación había vivido cuatro guerras, además de importantes convulsiones culturales y políticas. A pesar de todo esto, los ecos de las celebraciones de aniversarios anteriores evocaban el patriotismo que rodeó la Guerra de Independencia. Comunidades de todo el país se unieron para celebrar. 
+بحلول الذكرى المئوية الثانية لتأسيس الولايات المتحدة عام ١٩٧٦، كانت البلاد قد خاضت أربع حروب، بالإضافة إلى اضطرابات ثقافية وسياسية كبيرة. ورغم كل ذلك، فقد عادت أصداء مشاعر الاحتفالات السابقة بالذكرى السنوية إلى روح الوطنية التي سادت خلال حرب الاستقلال. واجتمعت المجتمعات في جميع أنحاء البلاد للاحتفال. 
 
-En Colorado, se formó una comisión estatal para supervisar las celebraciones del centenario del estado y documentar los festejos locales. En Littleton, los ciudadanos conmemoraron la ocasión durante todo el año con eventos como conciertos, festivales de arte, la Semana de Bienvenida del Oeste e incluso un espectáculo aéreo. 
+في كولورادو، شُكّلت لجنة على مستوى الولاية للإشراف على احتفالات الذكرى المئوية لتأسيسها وتوثيق الاحتفالات المحلية. وفي ليتلتون، احتفل المواطنون بهذه المناسبة على مدار العام بفعاليات متنوعة كالحفلات الموسيقية، والمهرجانات الفنية، وأسبوع الترحيب بالغرب، وحتى عرض جوي. 
 
-Mientras la nación conmemora el 250 aniversario de su fundación a lo largo de 2026, Colorado celebrará su 150 aniversario, conocido como el "sesquicentenario". Dado que Colorado es el único estado centenario, es el único que conmemorará dos aniversarios con eventos durante todo el año. 
+بينما تحتفل الأمة بالذكرى الخمسمائة والخمسين لتأسيسها طوال عام 2026، ستحتفل ولاية كولورادو بالذكرى المئة والخمسين لتأسيسها، والتي تُسمى "الذكرى المئوية والخمسين". ولأن كولورادو هي الولاية الوحيدة التي تحتفل بالذكرى المئوية، فهي الولاية الوحيدة التي ستحتفل بذكرى مزدوجة من خلال فعاليات تذكارية على مدار العام. 
 
-El Museo de Littleton se enorgullece en presentar una selección de objetos de su colección de artefactos históricos que conmemoran tanto el 150.º aniversario de la fundación del estado de Colorado como el 250.º aniversario de la fundación de la nación. Estas piezas se exhibirán en el vestíbulo principal del museo y en una vitrina en la Galería de Historia desde el 30 de enero hasta finales de 2026.
-
- 
-
-Para obtener más información sobre las celebraciones, visite: 
-
-Eventos en Littleton – Eventos en Littleton, Colorado 
-
-Eventos de Colorado – Historia de Colorado 
-
-Eventos nacionales – America250 
-
-Volver arriba
-Pie de página del sitio
-Contáctanos
-
-Museo de Littleton
-6028 S. Gallup Street
-Littleton, CO 80120
-Ver en el mapa
-T 303-795-3950
-
-Pie de página del sitio
-Visita otros sitios de Littleton
-Ciudad de Littleton
-Visita Littleton
-Biblioteca Pública Bemis
-Policía de Littleton
-Pie de página del sitio
-Comparte y conecta
-Danos "Me gusta" en Facebook
-Síguenos en Twitter.
-Mira nuestro canal de YouTube
-Síguenos en Instagram
-
-Pie de página del sitio
-Horario de funcionamiento del museo
-
-De martes a sábado: de 9:00 a 17:00.
-Domingo: de 11:00 a 17:00.
-Última entrada a las 16:30.
-
-Cerrado los lunes y festivos.
+يفخر متحف ليتلتون بتقديم مجموعة مختارة من القطع الأثرية التاريخية التي تضمها، احتفاءً بالذكرى المئوية والخمسين لانضمام كولورادو إلى الولايات المتحدة، والذكرى المئوية والخمسين لتأسيس الأمة الأمريكية. ستُعرض هذه القطع في الردهة الرئيسية للمتحف، بالإضافة إلى عرضها في خزانة عرض في قاعة التاريخ، وذلك من 30 يناير وحتى نهاية عام 2026.
 
  
 
-Declaración de accesibilidad digital
+للمزيد من المعلومات حول الاحتفالات، يرجى زيارة: 
 
-© 2026 Museo de Littleton - Ciudad de Littleton, Colorado
+فعاليات ليتلتون – فعاليات في ليتلتون، كولورادو 
+
+أحداث كولورادو – تاريخ كولورادو 
+
+الفعاليات الوطنية – أمريكا 250 
+
+العودة إلى الأعلى
+تذييل الموقع
+اتصل بنا
+
+متحف ليتلتون،
+6028 شارع ساوث غالوب
+، ليتلتون، كولورادو 80120،
+عرض على الخريطة،
+هاتف: 303-795-3950
+
+تذييل الموقع
+قم بزيارة مواقع ليتلتون الأخرى
+مدينة ليتلتون
+قم بزيارة ليتلتون
+مكتبة بيميس العامة
+شرطة ليتلتون
+تذييل الموقع
+شارك وتواصل
+تابعنا على فيسبوك
+تابعونا على تويتر
+تابعوا قناتنا على يوتيوب
+تابعونا على إنستغرام
+
+تذييل الموقع
+مواعيد عمل المتحف
+
+من الثلاثاء إلى السبت: من الساعة 9 صباحًا حتى 5 مساءً،
+الأحد: من الساعة 11 صباحًا حتى 5 مساءً،
+آخر موعد للدخول الساعة 4:30 مساءً
+
+مغلق يوم الاثنين والعطلات الرسمية
+
+ 
+
+بيان إمكانية الوصول الرقمي
+
+© ٢٠٢٦ متحف ليتلتون - مدينة ليتلتون، كولورادو
