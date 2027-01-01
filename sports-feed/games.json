@@ -1,6 +1,6 @@
 {
  "schema": "school-sports-feed/1",
- "updated": "2026-12-31T21:43:34Z",
+ "updated": "2027-01-01T21:36:07Z",
  "sources_read": [
   "arb-broomfield-hs",
   "arb-century-ms-arb",
@@ -8,7 +8,6 @@
   "arb-horizon",
   "arb-legacy",
   "arb-mountain-range",
-  "arb-northglenn",
   "arb-northglenn-ms-arb",
   "arb-rocky-top-ms-arb",
   "arb-shadow-ridge-ms-arb",
@@ -18,10 +17,6 @@
   "arb-thornton",
   "arb-westlake-ms-arb",
   "arb-westminster-hs",
-  "cb-ball-arena",
-  "cb-coliseum-nw",
-  "cb-comanews-0",
-  "cb-tapology-co",
   "colorado-summit",
   "comanews",
   "costa",
@@ -70,62 +65,32 @@
    "ids": [
     "shadow-ridge-ms"
    ],
-   "error": "Cloudflare 차단: Sorry, you have been blocked; You are unable to access finalsitecdn.com"
+   "error": "Cloudflare 차단: Sorry, you have been blocked; You are unable to access finalsitecdn.com."
   },
   {
    "ids": [
     "owlz"
    ],
    "error": "Site in Maintenance Mode, please contact Support."
+  },
+  {
+   "ids": [
+    "arb-northglenn"
+   ],
+   "error": "TimeoutError: The read operation timed out"
   }
  ],
  "count": {
   "elementary": 54,
   "middle": 16,
   "high": 687,
-  "university": 987,
+  "university": 996,
   "minor": 21,
-  "pro": 75,
+  "pro": 76,
   "event": 29,
   "combat": 39
  },
  "games": [
-  {
-   "source": "sidearm",
-   "school_id": "ncaa-du",
-   "school": "University of Denver",
-   "level": "university",
-   "city": "",
-   "date": "2026-12-31",
-   "end_date": "",
-   "time": "2:00 PM",
-   "home": "University of Denver",
-   "away": "Santa Clara",
-   "sport": "Women's Basketball",
-   "team_level": "",
-   "location": "Denver, Colo., Hamilton Gymnasium",
-   "cost": "",
-   "url": "https://denverpioneers.com/calendar.aspx?game_id=16231&sport_id=10",
-   "evidence": "University of Denver Women's Basketball vs Santa Clara - New Year's Eve Family Party with the Pios"
-  },
-  {
-   "source": "sidearm",
-   "school_id": "ncaa-unc",
-   "school": "Northern Colorado",
-   "level": "university",
-   "city": "",
-   "date": "2026-12-31",
-   "end_date": "",
-   "time": "2:00 PM",
-   "home": "Northern Colorado",
-   "away": "Montana",
-   "sport": "Women's Basketball",
-   "team_level": "",
-   "location": "Greeley, Colo., Bank of Colorado Arena",
-   "cost": "",
-   "url": "https://uncbears.com/calendar.aspx?game_id=15079&sport_id=10",
-   "evidence": "University of Northern Colorado Women's Basketball vs Montana"
-  },
   {
    "source": "usafencing",
    "school_id": "usafencing-co",
@@ -136,8 +101,8 @@
    "end_date": "",
    "time": "",
    "home": "USA Fencing",
-   "away": "Hangover Open Walk N' Roll Tournament begins in 1 days.",
-   "event_name": "Hangover Open Walk N' Roll Tournament begins in 1 days.",
+   "away": "Hangover Open Walk N' Roll Happening now!",
+   "event_name": "Hangover Open Walk N' Roll Happening now!",
    "sport": "Fencing",
    "team_level": "",
    "location": "Denver, CO",
@@ -145,7 +110,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://member.usafencing.org/details/tournaments/14100",
-   "evidence": "Jan 1, 2027 | Hangover Open Walk N' Roll Tournament begins in 1 days. | Denver, CO"
+   "evidence": "Jan 1, 2027 | Hangover Open Walk N' Roll Happening now! | Denver, CO"
   },
   {
    "source": "espn",
@@ -2944,7 +2909,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "FRI, JAN 8 / 7:05PM / HOME / VS / TUCSON ROADRUNNERS / venue=Blue Arena"
+   "evidence": "Fri, Jan 8 7:05PM Home VS Tucson Roadrunners; venue=Blue Arena"
   },
   {
    "source": "arbiter",
@@ -3127,7 +3092,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://smoothcomp.com/en/event/36609",
-   "evidence": "Colorado Wolverines PGF Qualifier #3 (Pre-Season 10) | 2027 January 09 | Westminster, CO"
+   "evidence": "Colorado Wolverines PGF Qualifier #3 (Pre-Season 10) | January 09 | Westminster, CO"
   },
   {
    "source": "usaw",
@@ -3925,7 +3890,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "SAT, JAN 9 / 6:05PM / HOME / VS / TUCSON ROADRUNNERS / venue=Blue Arena"
+   "evidence": "Sat, Jan 9 6:05PM Home VS Tucson Roadrunners; venue=Blue Arena"
   },
   {
    "source": "csal",
@@ -4810,7 +4775,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "TUE, JAN 12 / 7:05PM / HOME / VS / MILWAUKEE ADMIRALS / venue=Blue Arena"
+   "evidence": "Tue, Jan 12 7:05PM Home VS Milwaukee Admirals; venue=Blue Arena"
   },
   {
    "source": "arbiter",
@@ -5170,7 +5135,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "WED, JAN 13 / 7:05PM / HOME / VS / MILWAUKEE ADMIRALS / venue=Blue Arena"
+   "evidence": "Wed, Jan 13 7:05PM Home VS Milwaukee Admirals; venue=Blue Arena"
   },
   {
    "source": "arbiter",
@@ -6709,7 +6674,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "SUN, JAN 17 / 3:05PM / HOME / VS / ABBOTSFORD CANUCKS / venue=Blue Arena"
+   "evidence": "Sun, Jan 17 3:05PM Home VS Abbotsford Canucks; venue=Blue Arena"
   },
   {
    "source": "arbiter",
@@ -7141,7 +7106,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "SAT, JAN 16 / 6:05PM / HOME / VS / ABBOTSFORD CANUCKS / venue=Blue Arena"
+   "evidence": "Sat, Jan 16 6:05PM Home VS Abbotsford Canucks; venue=Blue Arena"
   },
   {
    "source": "sidearm",
@@ -15181,7 +15146,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "FRI, FEB 5 / 7:05PM / HOME / VS / COACHELLA VALLEY FIREBIRDS / venue=Blue Arena"
+   "evidence": "Fri, Feb 5 7:05PM Home VS Coachella Valley Firebirds; venue=Blue Arena"
   },
   {
    "source": "sidearm",
@@ -15346,7 +15311,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://smoothcomp.com/en/event/37354",
-   "evidence": "PBG OPEN SUB-ONLY-JWI-OVERTIME - GI-OR-NOGI | 2027 February 06 | Castle Rock, Colorado"
+   "evidence": "PBG OPEN SUB-ONLY-JWI-OVERTIME - GI-OR-NOGI | February 06 | Castle Rock, Colorado"
   },
   {
    "source": "arbiter",
@@ -15814,7 +15779,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "SAT, FEB 6 / 6:05PM / HOME / VS / COACHELLA VALLEY FIREBIRDS / venue=Blue Arena"
+   "evidence": "Sat, Feb 6 6:05PM Home VS Coachella Valley Firebirds; venue=Blue Arena"
   },
   {
    "source": "sidearm",
@@ -15925,7 +15890,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://smoothcomp.com/en/event/37479",
-   "evidence": "'27 Winter Classic | 2027 February 07 | Dumont, CO 80436"
+   "evidence": "'27 Winter Classic | February 07 | Dumont, CO 80436"
   },
   {
    "source": "usaw",
@@ -17302,7 +17267,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://grapplingindustries.smoothcomp.com/en/event/34749",
-   "evidence": "Grappling Industries DENVER | 2027 February 13 | Denver, CO"
+   "evidence": "Grappling Industries DENVER | February 13 | Denver, CO"
   },
   {
    "source": "usaw",
@@ -18988,7 +18953,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://smoothcomp.com/en/event/36398",
-   "evidence": "2027 Colorado State Championships | 2027 February 20 | Denver CO"
+   "evidence": "2027 Colorado State Championships | February 20 | Denver CO"
   },
   {
    "source": "sidearm",
@@ -19801,7 +19766,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "TUE, FEB 23 / 7:05PM / HOME / VS / COACHELLA VALLEY FIREBIRDS / venue=Blue Arena"
+   "evidence": "Tue, Feb 23 7:05PM Home VS Coachella Valley Firebirds; venue=Blue Arena"
   },
   {
    "source": "sidearm",
@@ -19909,7 +19874,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "WED, FEB 24 / 7:05PM / HOME / VS / COACHELLA VALLEY FIREBIRDS / venue=Blue Arena"
+   "evidence": "Wed, Feb 24 7:05PM Home VS Coachella Valley Firebirds; venue=Blue Arena"
   },
   {
    "source": "sidearm",
@@ -21748,7 +21713,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "FRI, MAR 5 / 7:05PM / HOME / VS / SAN JOSE BARRACUDA / venue=Blue Arena"
+   "evidence": "Fri, Mar 5 7:05PM Home VS San Jose Barracuda; venue=Blue Arena"
   },
   {
    "source": "sidearm",
@@ -22237,7 +22202,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "SAT, MAR 6 / 6:05PM / HOME / VS / SAN JOSE BARRACUDA / venue=Blue Arena"
+   "evidence": "Sat, Mar 6 6:05PM Home VS San Jose Barracuda; venue=Blue Arena"
   },
   {
    "source": "sidearm",
@@ -22939,7 +22904,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "TUE, MAR 9 / 7:05PM / HOME / VS / HENDERSON SILVER KNIGHTS / venue=Blue Arena"
+   "evidence": "Tue, Mar 9 7:05PM Home VS Henderson Silver Knights; venue=Blue Arena"
   },
   {
    "source": "sidearm",
@@ -23155,7 +23120,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "WED, MAR 10 / 7:05PM / HOME / VS / HENDERSON SILVER KNIGHTS / venue=Blue Arena"
+   "evidence": "Wed, Mar 10 7:05PM Home VS Henderson Silver Knights; venue=Blue Arena"
   },
   {
    "source": "sidearm",
@@ -24202,7 +24167,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://naga.smoothcomp.com/en/event/35583",
-   "evidence": "NAGA Denver Grappling Championship Kids & Teens (17 & Under) | 2027 March 13 | Denver, CO"
+   "evidence": "NAGA Denver Grappling Championship Kids & Teens (17 & Under) | March 13 | Denver, CO"
   },
   {
    "source": "sidearm",
@@ -24691,7 +24656,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://naga.smoothcomp.com/en/event/36769",
-   "evidence": "NAGA Denver Grappling Championship Adults 18 & Up | 2027 March 14 | Arvada, CO"
+   "evidence": "NAGA Denver Grappling Championship Adults 18 & Up | March 14 | Arvada, CO"
   },
   {
    "source": "sidearm",
@@ -25861,7 +25826,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "FRI, MAR 19 / 7:05PM / HOME / VS / ONTARIO REIGN / venue=Blue Arena"
+   "evidence": "Fri, Mar 19 7:05PM Home VS Ontario Reign; venue=Blue Arena"
   },
   {
    "source": "sidearm",
@@ -26311,7 +26276,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "SAT, MAR 20 / 6:05PM / HOME / VS / ONTARIO REIGN / venue=Blue Arena"
+   "evidence": "Sat, Mar 20 6:05PM Home VS Ontario Reign; venue=Blue Arena"
   },
   {
    "source": "espn",
@@ -30085,8 +30050,8 @@
    "end_date": "2027-04-11",
    "time": "",
    "home": "USA Fencing",
-   "away": "RYC/RCC of the Rockies",
-   "event_name": "RYC/RCC of the Rockies",
+   "away": "RYC/RCC of the Rockies Open registration closes on Mar 26.",
+   "event_name": "RYC/RCC of the Rockies Open registration closes on Mar 26.",
    "sport": "Fencing",
    "team_level": "",
    "location": "Denver Fencing Center Denver, CO",
@@ -30094,7 +30059,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://member.usafencing.org/details/tournaments/12291",
-   "evidence": "Apr 9 - 11, 2027 | RYC/RCC of the Rockies | Denver Fencing Center Denver, CO"
+   "evidence": "Apr 9 - 11, 2027 | RYC/RCC of the Rockies Open registration closes on Mar 26. | Denver Fencing Center Denver, CO"
   },
   {
    "source": "sidearm",
@@ -30328,7 +30293,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "FRI, APR 9 / 7:05PM / HOME / VS / BAKERSFIELD CONDORS / venue=Blue Arena"
+   "evidence": "Fri, Apr 9 7:05PM Home VS Bakersfield Condors; venue=Blue Arena"
   },
   {
    "source": "sidearm",
@@ -30706,7 +30671,7 @@
    "location": "Blue Arena",
    "cost": "",
    "url": "https://www.coloradoeagles.com/games",
-   "evidence": "SAT, APR 10 / 6:05PM / HOME / VS / BAKERSFIELD CONDORS / venue=Blue Arena"
+   "evidence": "Sat, Apr 10 6:05PM Home VS Bakersfield Condors; venue=Blue Arena"
   },
   {
    "source": "arbiter",
@@ -31969,7 +31934,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://impactbjj.smoothcomp.com/en/event/37273",
-   "evidence": "Colorado Impact BJJ 2027 | 2027 April 17 | Arvada, CO"
+   "evidence": "Colorado Impact BJJ 2027 | April 17 | Arvada, CO"
   },
   {
    "source": "arbiter",
@@ -34498,6 +34463,222 @@
    "evidence": "AAU Colorado Grappling State Championship — National Qualifier for AAU Nationals May 1st, 2027"
   },
   {
+   "source": "sidearm",
+   "school_id": "ncaa-cu",
+   "school": "CU Boulder",
+   "level": "university",
+   "city": "Boulder",
+   "date": "2027-05-01",
+   "end_date": "",
+   "time": "",
+   "home": "CU Boulder",
+   "away": "First & Second Rounds",
+   "sport": "Tennis",
+   "team_level": "",
+   "location": "TBD",
+   "cost": "",
+   "url": "https://cubuffs.com/calendar.aspx?game_id=18229&sport_id=10",
+   "evidence": "Colorado Tennis vs First & Second Rounds"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-cu",
+   "school": "CU Boulder",
+   "level": "university",
+   "city": "",
+   "date": "2027-05-01",
+   "end_date": "",
+   "time": "",
+   "home": "CU Boulder",
+   "away": "Doug Max Invitational",
+   "sport": "Track and Field",
+   "team_level": "",
+   "location": "Fort Collins, Colo.",
+   "cost": "",
+   "url": "https://cubuffs.com/calendar.aspx?game_id=18368&sport_id=11",
+   "evidence": "Colorado Track and Field vs Doug Max Invitational"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-du",
+   "school": "University of Denver",
+   "level": "university",
+   "city": "",
+   "date": "2027-05-01",
+   "end_date": "",
+   "time": "",
+   "home": "University of Denver",
+   "away": "Round 3",
+   "sport": "Men's Golf",
+   "team_level": "",
+   "location": "North Plains, Ore.",
+   "cost": "",
+   "url": "https://denverpioneers.com/calendar.aspx?game_id=16162&sport_id=3",
+   "evidence": "University of Denver Men's Golf vs Round 3"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-unc",
+   "school": "Northern Colorado",
+   "level": "university",
+   "city": "",
+   "date": "2027-05-01",
+   "end_date": "",
+   "time": "",
+   "home": "Northern Colorado",
+   "away": "Doug Max Invitational",
+   "sport": "Men's Outdoor Track & Field",
+   "team_level": "",
+   "location": "Fort Collins, CO",
+   "cost": "",
+   "url": "https://uncbears.com/calendar.aspx?game_id=15291&sport_id=25",
+   "evidence": "University of Northern Colorado Men's Outdoor Track & Field  Doug Max Invitational"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-unc",
+   "school": "Northern Colorado",
+   "level": "university",
+   "city": "",
+   "date": "2027-05-01",
+   "end_date": "",
+   "time": "",
+   "home": "Northern Colorado",
+   "away": "Doug Max Invitational",
+   "sport": "Women's Outdoor Track & Field",
+   "team_level": "",
+   "location": "Fort Collins, CO",
+   "cost": "",
+   "url": "https://uncbears.com/calendar.aspx?game_id=15303&sport_id=27",
+   "evidence": "University of Northern Colorado Women's Outdoor Track & Field  Doug Max Invitational"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-regis",
+   "school": "Regis University",
+   "level": "university",
+   "city": "",
+   "date": "2027-05-01",
+   "end_date": "",
+   "time": "12:00 PM",
+   "home": "Regis University",
+   "away": "Metropolitan State University of Denver",
+   "sport": "Baseball",
+   "team_level": "",
+   "location": "Denver, Colo., Regis Baseball Field",
+   "cost": "",
+   "url": "https://regisrangers.com/calendar.aspx?game_id=7064&sport_id=1",
+   "evidence": "Regis University Baseball vs Metropolitan State University of Denver"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-unc",
+   "school": "Northern Colorado",
+   "level": "university",
+   "city": "",
+   "date": "2027-05-01",
+   "end_date": "",
+   "time": "12:00 PM",
+   "home": "Northern Colorado",
+   "away": "Montana",
+   "sport": "Softball",
+   "team_level": "",
+   "location": "Greeley, Colo., Gloria Rodriguez Field",
+   "cost": "",
+   "url": "https://uncbears.com/calendar.aspx?game_id=15266&sport_id=9",
+   "evidence": "University of Northern Colorado Softball vs Montana"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-unc",
+   "school": "Northern Colorado",
+   "level": "university",
+   "city": "",
+   "date": "2027-05-01",
+   "end_date": "",
+   "time": "12:00 PM",
+   "home": "Northern Colorado",
+   "away": "St. Thomas",
+   "sport": "Baseball",
+   "team_level": "",
+   "location": "Greeley, Colo., Jackson Field",
+   "cost": "",
+   "url": "https://uncbears.com/calendar.aspx?game_id=15214&sport_id=1",
+   "evidence": "University of Northern Colorado Baseball vs St. Thomas"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-afa",
+   "school": "Air Force Academy",
+   "level": "university",
+   "city": "",
+   "date": "2027-05-01",
+   "end_date": "",
+   "time": "1:00 PM",
+   "home": "Air Force Academy",
+   "away": "University of Hawaii",
+   "sport": "Baseball",
+   "team_level": "",
+   "location": "USAFA, CO, Erdle Field - Baseball",
+   "cost": "",
+   "url": "https://goairforcefalcons.com/calendar.aspx?game_id=27482&sport_id=1",
+   "evidence": "Air Force Academy Baseball vs University of Hawaii"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-csu",
+   "school": "Colorado State",
+   "level": "university",
+   "city": "",
+   "date": "2027-05-01",
+   "end_date": "",
+   "time": "3:00 PM",
+   "home": "Colorado State",
+   "away": "Oregon State",
+   "sport": "Softball",
+   "team_level": "",
+   "location": "Fort Collins, CO",
+   "cost": "",
+   "url": "https://csurams.com/calendar.aspx?game_id=22409&sport_id=15",
+   "evidence": "Colorado State University Softball vs Oregon State"
+  },
+  {
+   "source": "sidearm",
+   "school_id": "ncaa-regis",
+   "school": "Regis University",
+   "level": "university",
+   "city": "",
+   "date": "2027-05-01",
+   "end_date": "",
+   "time": "3:00 PM",
+   "home": "Regis University",
+   "away": "Metropolitan State University of Denver",
+   "sport": "Baseball",
+   "team_level": "",
+   "location": "Denver, Colo., Regis Baseball Field",
+   "cost": "",
+   "url": "https://regisrangers.com/calendar.aspx?game_id=7065&sport_id=1",
+   "evidence": "Regis University Baseball vs Metropolitan State University of Denver"
+  },
+  {
+   "source": "espn",
+   "school_id": "pro-rockies",
+   "school": "Colorado Rockies",
+   "level": "pro",
+   "city": "Denver",
+   "date": "2027-05-01",
+   "end_date": "",
+   "time": "6:10 PM",
+   "home": "Colorado Rockies",
+   "away": "Athletics",
+   "sport": "Baseball",
+   "team_level": "MLB",
+   "location": "Coors Field",
+   "cost": "",
+   "url": "https://www.espn.com/mlb/game/_/gameId/401894249/athletics-rockies",
+   "evidence": "Athletics Athletics at Colorado Rockies"
+  },
+  {
    "source": "smoothcomp",
    "school_id": "smoothcomp",
    "school": "Smoothcomp 대회",
@@ -34516,7 +34697,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://grapplingindustries.smoothcomp.com/en/event/34750",
-   "evidence": "Grappling Industries DENVER | 2027 May 08 | Denver, CO"
+   "evidence": "Grappling Industries DENVER | May 08 | Denver, CO"
   },
   {
    "source": "smoothcomp",
@@ -34537,7 +34718,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://smoothcomp.com/en/event/36265",
-   "evidence": "Tap Cancer Out 2027 Colorado BJJ Open | 2027 June 12 | Aurora, CO"
+   "evidence": "Tap Cancer Out 2027 Colorado BJJ Open | June 12 | Aurora, CO"
   },
   {
    "source": "smoothcomp",
@@ -34558,7 +34739,7 @@
    "ages": "",
    "entry_age": "",
    "url": "https://smoothcomp.com/en/event/36139",
-   "evidence": "Técnica Grappling Invitational | 2027 June 19 | Black Hawk, CO"
+   "evidence": "Técnica Grappling Invitational | June 19 | Black Hawk, CO"
   }
  ]
 }
